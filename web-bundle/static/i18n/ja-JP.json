@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "通知:"
+    },
+    "debounce": {
+      "defer_global": "キーボード全体でのデバウンス処理について。\n\n状態変化が発生したとき：\nグローバルタイマー（全体用タイマー）が設定されます。\n\nDEBOUNCEミリ秒の間、追加の変化がなかった場合：\nその間に発生したすべての入力変化が確定し、一括でプッシュされます。",
+      "defer_per_key": "キーごとのデバウンス処理について：\nキーの状態が変化するたびに、そのキー専用のタイマーが設定されます。設定した時間（ミリ秒）の間、そのキーで追加の変化が起きなかった場合にのみ、キーの状態変化が確定されます。",
+      "eager_defer_per_key": "キーごとのデバウンス処理について。\n\nキー押下の状態変化：\n入力は即時に反応します。その後、そのキーに対して DEBOUNCEミリ秒の間、追加の入力を受け付けない ように処理されます。\n\nキー解放の状態変化：\nそのキー専用のタイマーが設定されます。もし DEBOUNCEミリ秒の間、追加の変化が起こらなければ、キー解放の状態変化が確定されます。",
+      "eager_per_key": "キーごとのデバウンス処理。いずれかの状態変化が発生すると即座に反応し、その後、そのキーに対してはDEBOUNCEミリ秒の間追加の入力を受け付けません。",
+      "none": "デバウンス処理は行われません。",
+      "tip": {
+        "1": "「EAGER PER KEY」は推奨されるデバウンスモードで、キーを押すと即座に反応しますが、その後の入力は、設定した応答時間中は無視されます。",
+        "2": "他のデバウンスモードを選択したい場合は、上部の「?」ボタンをクリックして、それぞれのデバウンスモードの説明をご確認ください。",
+        "3": "応答時間がほぼ 0ms に近づくと、ダブルクリックの問題が発生する可能性があります。"
+      }
+    },
+    "macro": {
+      "gesture": "常にジェスチャーモードを有効にする",
+      "gesture_description": "オンにすると、トラックボールは常にジェスチャーモードになり、カーソル操作が無効lになります。",
+      "gesture_not_configured": "開くことができません。まず「ボタン機能 - トラックボール」設定で出力値を設定してください。",
+      "scroll": "常にスクロールモードを有効にする",
+      "scroll_description": "オンにすると、トラックボールは常にスクロールモードになり、カーソル操作が無効lになります。",
+      "title": "マクロパッド向け設定（1つのみ選択可）"
+    },
+    "nkro": {
+      "desc": "NKRO（Nキー・ロールオーバー）は、キーボード入力技術の一つで、無制限のキーを同時に押しても入力の衝突や信号の欠落が発生しない仕組みです。\nNKROを無効にすると、キーボードは最大6キーまでの同時押下を正しく認識します。",
+      "title": "NKRO設定"
+    },
+    "performance": {
+      "mode_battery": "バッテリーモード",
+      "mode_high": "パフォーマンスモード",
+      "mode_normal": "デフォルトモード",
+      "title": "パフォーマンスモード切替"
+    },
+    "poll_rate": "ポーリングレート設定",
+    "poll_rate_tip": {
+      "bt": "Bluetooth接続モード",
+      "bt_desc": "Bluetooth接続モードではポーリングレートは125Hzに固定されます。接続の制約により、この設定は変更できません。",
+      "fr": "2.4GHz接続モード",
+      "usb": "ケーブル接続モード"
+    },
+    "sleep": {
+      "backlight": "オートバックライトオフ開始時間",
+      "magnet": "キーボードマトリックススキャン待機時間",
+      "magnet_range": "マトリックススキャンの待機時間は、バックライト消灯の遅延より長く、スリープタイムアウト期間より短く設定する必要があります。",
+      "magnet_tip": "ホールエフェクトキーボードのマトリックススキャン待機時間は60秒以上でなければなりません。",
+      "time": "オートスリープモード開始時間"
+    },
+    "tips": {
+      "keepLayer_close": "2. オフにした場合、「レイヤー1」の編集画面に移動するとNape Proも連動して「レイヤー1」に切り替わります",
+      "keepLayer_enable": "1. オンにすると、例えばNape Proが「レイヤー0」で動作している場合、「レイヤー1」の編集画面に移動してもNape Proは「レイヤー0」のキーマップのまま使用できます"
+    },
+    "title": {
+      "keepLayer": "レイヤー編集モード"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. トラックボールはデフォルトでカーソル操作に使用されます\\n2. オンにすると、トラックボールを設定した距離だけ転がしてレイヤーを切り替えられ、一定時間操作がないと自動的に通常のレイヤーに戻ります\\n    （「Snap Action」→ トラックボールで設定できます）",
+      "title": "トラックボールでレイヤー切り替え"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "デバイスが接続されました",
+        "idle": "タップしてデバイスを接続",
+        "pending": "認証を起動しています..."
+      },
+      "download_assistant": {
+        "idle": "クリックして最新の Assistant をダウンロード"
+      },
+      "resume_assistant": {
+        "done": "処理を続行",
+        "idle": "Assistant が有効になりました",
+        "pending": "処理を続行しています…",
+        "prompt": "開きました"
+      },
+      "undo_remap": {
+        "done": "キーの再割り当てを元に戻しました",
+        "idle": "このキーの再割り当てを元に戻す",
+        "pending": "元に戻しています..."
+      }
+    },
+    "clear_tooltip": "会話をクリア",
+    "close_tooltip": "閉じました",
+    "deep_thinking": "深い思考",
+    "generated_content_notice": "AI が生成したコンテンツには誤りが含まれる場合があります。ご確認ください。",
+    "input_placeholder": "Keychron AIに質問する",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "迅速な応答を重視",
+        "label": "高速"
+      },
+      "deepseek-v4-pro": {
+        "description": "より複雑なタスク向け",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "バランス型",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "通常",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "実行は完了しましたが、表示可能な応答を受信できませんでした。",
+    "pin": {
+      "tooltip_off": "固定を解除",
+      "tooltip_on": "チャットウィンドウを固定"
+    },
+    "pinned_success": "ダイアログウィンドウが固定され、ドラッグできなくなりました。",
+    "quick": {
+      "connect_keyboard": "Space キーを A に再割り当て",
+      "remap_space": "ライティング効果を Band Spiral Val に変更",
+      "set_light": "Discord を開くのを手伝って"
+    },
+    "result": {
+      "connect_failed": "接続に失敗しました：{{error}}",
+      "device_connected": "デバイスが接続されました",
+      "no_device_undo": "デバイスが接続されていないため、再割り当てを元に戻せません。",
+      "no_remap_to_undo": "元に戻す再割り当てがありません。",
+      "undo_failed": "再割り当てを元に戻せませんでした：{{error}}",
+      "undo_success": "最後の再割り当てを元に戻し、{{count}} 個のキーを復元しました。"
+    },
+    "select_model": "モデルを選択",
+    "status": {
+      "answering": "返信中",
+      "executing": "実行中",
+      "loading": "読み込み中",
+      "thinking": "思考中",
+      "verifying": "検証中"
+    },
+    "stopped": "停止しました",
+    "title": "Keychron AI",
+    "unpinned_success": "固定を解除しました",
+    "welcome": "こんにちは！「Keychron AI アシスタント」は、デバイスの接続、キーの再割り当て、ライティング効果のカスタマイズ、マクロの作成などをお手伝いします。何でもお気軽にお尋ねください！"
+  },
+  "application": {
+    "addr": "クイック起動ウェブページ",
+    "add_addr": "アドレスを追加",
+    "apple_silicon_version": "Apple Silicon 用ダウンロード（.pkg）",
+    "app_duplicate": "そのアプリケーションはすでに存在します。再度追加する必要はありません。",
+    "app_hint": "ショートカットキーを設定できます。すぐに開きたいソフトを選択し、それをキーに割り当ててください。",
+    "app_placeholder": "アプリケーションを選択してください。",
+    "clear_all": "すべてクリア",
+    "desktop_old_content": "この機能を使用するには、最新バージョンのデスクトップサービスをダウンロードしてインストールしてください。",
+    "desktop_old_title": "古いバージョンのデスクトップサービスが検出されました。",
+    "download_keychron_assistant": "インストールされていない場合は、クリックしてダウンロードしてください。",
+    "download_new_assistant_tip": "すべての機能を使用するには、最新の Keychron Assistant をダウンロードしてください。",
+    "download_zip_tip": "注意：Keychron Assist をインストールする前に、ダウンロードしたファイルを解凍する必要があります。",
+    "file_not_found": "ファイルが存在しません",
+    "intel_version": "Intel Mac 用ダウンロード（.dmg）",
+    "keySetting": "このキーにはすでにショートカットが割り当てられています！",
+    "key_no_conf": "ショートカットキーが設定されていません。",
+    "limited": "最大制限を超えています。現在、クイック起動の上限は5です。将来的にこの数を増やす予定です。",
+    "need_keychron_assistant": "この機能を使用するには、Keychron Assistant が実行されている必要があります。",
+    "no_key_selected": "キーが選択されていません",
+    "open_assistant_no_response_tip": "「開く」をクリックしても何も起こらない場合は、最新の Assistant をダウンロードして再度お試しください。",
+    "open_tip1": "1. クイックスタート機能とは、素早く起動したいアプリケーションを特定のボタンに割り当て、そのボタンをクリックして素早く起動する機能です。",
+    "open_tip2": "2. まず Assist をダウンロードしてから、素早く起動したいアプリケーションを追加してください。最後に Launcher に戻ってキー割り当てと起動を行います。",
+    "select_key_to_bind": "この設定を割り当てるキーをキーボードから選択してください。",
+    "soft": "クイックスタートアプリケーション",
+    "submit_hint": "すぐに開きたいソフトを選択し、［送信］をクリックしてください。送信後、クイックオープンを有効化して使用できます。",
+    "title_placeholder": "カスタムタイトル（任意）",
+    "unsupported_feature": "サポートされていない機能",
+    "unsupported_feature_download_new_version": "この機能はサポートされていません。最新バージョンをダウンロードしてお試しください。",
+    "url": "素早くウェブページを開く",
+    "url_hint": "ショートカットキーを設定できます。素早く開きたいウェブアドレスを選択し、それをキーに割り当ててください。",
+    "url_placeholder": "有効なURLを入力してください。"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "続ける",
+      "later": "後で",
+      "openSystemPreferences": "システム環境設定を開く",
+      "restartMessage": "アクセシビリティ権限が正常に付与されました。有効にするにはアプリを再起動する必要があります。",
+      "restartNow": "今すぐ再起動",
+      "restartTitle": "権限が付与されました",
+      "step1": "下のボタンをクリックしてシステムのアクセシビリティ権限ページに移動します",
+      "step2": "Launcher Assistant のスイッチを見つけて認証をオンにします",
+      "step3": "パスワードを入力してください",
+      "step4": "認証後、アプリを終了して再度開くと有効になります",
+      "welcomeTitle": "Assistantへようこそ"
+    },
+    "click_no_response_tip": "コンピューターのマウス設定を開いて、ポインター、スクロール、クリックのオプションを設定します。",
+    "common": {
+      "add": "追加",
+      "back": "戻る",
+      "delete": "削除",
+      "info": "情報",
+      "refresh": "更新",
+      "settings": "設定"
+    },
+    "hint_reset": "デバイスの変更を検出しました。レイアウトの違いにより、一部のキーがクイックスタートに表示されている通りに動作しない可能性があります。新しいレイアウトに合わせて設定をリセットしますか？",
+    "hint_reset_1": "別のデバイスに切り替えたことが検出されました。設定をリセットしますか？",
+    "hint_reset_2": "（注：モデル間でキー配列が異なるため、クイックスタートの表示が実際の機能と一致せず、一部のキーが動作しない場合があります。）",
+    "home": {
+      "addAddress": "アドレスを追加",
+      "addSoftwareDescription": "下にすぐ開きたいソフトを追加し、「クイックスタート」をクリックしてLauncherよりボタンを割り当ててください。",
+      "delete": "削除",
+      "onceAddedDescription": "下にアプリを追加したら、ボタンをクリックして戻ってください。",
+      "quickStartApplication": "クイックスタートアプリケーション",
+      "search": "検索",
+      "setUpQuickStart": "クイックスタート設定",
+      "tooltipText1": "クイックスタート機能とは、特定のボタンに素早く起動したいアプリケーションを割り当て、そのボタンをクリックするとアプリを即座に起動できる機能です。",
+      "tooltipText2": "2. 下の「＋」マークをクリックして、起動したいクイックスタートを選択し、「クイックスタートを開く」をクリックすると、Launcherに戻ってキー割り当てを行い、開始できます。"
+    },
+    "license": {
+      "agree": "同意",
+      "disagreeAndWithdraw": "同意せず取り消す",
+      "userLicenseAgreement": "ユーザー使用許諾契約",
+      "welcomeDescription": "同意してください",
+      "welcomeDescriptionEnd": "より良いサービスをご提供できるようにするために",
+      "welcomeTitle": "Assistantへようこそ"
+    },
+    "open_title": "1. クイックスタートを使用するには Assist をダウンロードする必要があります",
+    "open_title2": "2. ソフトウェアの更新により、最新バージョンの Assist をダウンロードしてインストールすることをお勧めします。",
+    "settings": {
+      "aikeyUpdate": "AIKey の機能強化：カスタマイズ可能なテンプレートとクイックトリガー、コマンドのディスパッチと応答処理の改善により、より優れた安定性と使いやすさを実現します。",
+      "autostart": "起動時に自動的に開始",
+      "currentLatestVersion": "現在の最新バージョン",
+      "endUserLicenseAgreement": "エンドユーザー使用許諾契約",
+      "fixedKnownIssues": "既知の不具合を修正しました",
+      "interfaceOptimization": "インターフェース最適化",
+      "language": "言語",
+      "mosUpdate": "MOS スクロール/加速の最適化：加速カーブとサンプリング戦略を再設計し、低速・高速の両方でより滑らかで一貫した操作を実現。ジッターと遅延を低減しました。",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. Keychron Assistant の商標は Keychron が所有するか、関連当局に登録されています。その他すべての商標はそれぞれの所有者に帰属します。",
+      "nkroDescription2": "NKROを無効にすると、キーボードは最大6キーまでの同時押下を正しく認識します。",
+      "selectLanguage": "言語を選択",
+      "title": "設定",
+      "updateLog": "更新ログ"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Gateron Jade 磁気スイッチ",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Lime-fast 磁気スイッチ",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "一部のキーがキャリブレーションに失敗しました。キーボード上のスイッチおよびキーの設定を確認してください。",
+    "set_successfully": "スイッチ構成が正常に変更されました。",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "キーボード上で交換した磁気スイッチが、選択した磁気スイッチのオプションと一致しているか確認してください。",
+    "sure_content2": "下の「確認」ボタンをクリックすると、これらのキーを調整するためのキャリブレーションページに進みます。",
+    "sure_title": "スイッチタイプを変更してもよろしいですか？",
+    "switch_type_settings": "スイッチタイプ設定",
+    "tip": {
+      "1": "この機能を使うと、キーボード全体の磁気スイッチタイプを設定できます。\n設定後は、選択した磁気スイッチタイプに応じてキーの枠の色が変わります。\n\n設定手順は以下の通りです：",
+      "2": "まずキーボード上のすべての磁気スイッチを交換してください（キーボード全体でサポートできる磁気スイッチは1種類のみです）。その後、交換したスイッチが下のリストに表示されているか確認してください。",
+      "3": "下の磁気スイッチタイプのオプションを選択し、「すべてのキーを設定」ボタンをクリックして設定を完了してください。",
+      "4": "磁気スイッチの種類による差異の影響を避けるため、すべてのキーを再キャリブレーションしてください。"
+    },
+    "tip_reset": "このリセットボタンをクリックすると、以前に設定したすべてのクイック起動アイテムがクリアされます。",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC KOM 磁気スイッチ"
+  },
+  "common": {
+    "advance": "アドバンス",
+    "basic": "ベーシック",
+    "beta_test_version": "ベータテスト",
+    "cancel": "クローズ",
+    "cancel_btn": "キャンセル",
+    "clear": "クリア",
+    "close": "オフ",
+    "connected": "接続完了",
+    "connect_btn": "接続",
+    "connect_tip": "HIDデバイスに接続しようとしています",
+    "create": "作成",
+    "delete": "削除",
+    "deleteConfirm": "このデータをリセットしてもよろしいですか？",
+    "disconnected": "接続していません",
+    "download": "ダウンロード",
+    "empty": "空",
+    "error": "エラー",
+    "export": "エクスポート",
+    "general": "一般",
+    "hide": "非表示",
+    "iknow": "了解しました",
+    "import": "インポート",
+    "is": "はい",
+    "keyboard": "キーボード",
+    "key_back": "元に戻す",
+    "key_confirm": "確定",
+    "loading": "ローディング",
+    "matrix": "テストマトリックス",
+    "max_string_length": "テキストが最大文字数制限を超えています",
+    "min": "分",
+    "mouse": "マウス",
+    "noResult": "結果なし",
+    "not": "いいえ",
+    "notSubmit": "未送信のデータです。今すぐ送信しますか？",
+    "on": "オン",
+    "open": "オン",
+    "paired": "ペアリング済み",
+    "plugged_in": "接続済み",
+    "plug_and_ret": "デバイスを接続して再度お試しください。",
+    "plug_and_retry": "デバイスを接続して再度お試しください",
+    "recover": "回復する",
+    "reset": "リセット",
+    "resetLayout": "レイアウトをリセット",
+    "reset_single": "単一リセット",
+    "resolution_not_support": "ブラウザのウィンドウが小さすぎるため、キーボードマップを表示できません。",
+    "results": "件の結果",
+    "save": "保存",
+    "search": "検索",
+    "select": "選択",
+    "selectall": "すべて選択",
+    "status": {
+      "update_success": "更新に成功しました"
+    },
+    "submit": "保存",
+    "timeSync": "画面時刻を調整",
+    "turnoff": "オフにする",
+    "turnon": "オンにする",
+    "type": "タイプ",
+    "upload": "アップロード",
+    "view": "表示",
+    "warring": "例外アラート",
+    "window_too_small": "ウィンドウが小さすぎるため、プレビューを表示できません"
+  },
+  "connecting": "接続中",
+  "cross": {
+    "btn": {
+      "active": "キーボード/マウスの画面間共有",
+      "agree": "同意",
+      "cancel": "キャンセル",
+      "close": "閉じる",
+      "connect": "接続",
+      "disconnect": "切断",
+      "minimize": "最小化",
+      "quick": {
+        "connect": "クイック接続"
+      },
+      "reject": "拒否",
+      "reject_cancel": "キャンセル",
+      "trust": "デバイスを信頼",
+      "waiting": "待機中..."
+    },
+    "disconnect_confirm": {
+      "content": "切断するとファイル転送が停止します。開始済みの転送は履歴に保存され、待機中のファイルは破棄されます。",
+      "title": "ファイル転送中"
+    },
+    "file_transfer": {
+      "average_speed": "平均速度",
+      "change": "変更",
+      "clear": "クリア",
+      "clear_failed_desc": "ローカルの転送履歴をクリアできません",
+      "clear_failed_title": "クリアに失敗しました",
+      "connected": "接続済み",
+      "delete": "削除",
+      "desc": "あらゆるファイル形式 · 接続されたコンピュータへの安定した転送",
+      "direction": {
+        "receive": "受信",
+        "send": "送信"
+      },
+      "dir_err_desc": "選択した受信フォルダーは使用できません",
+      "dir_err_title": "フォルダーの更新に失敗しました",
+      "dir_ok_desc": "新しいファイルは選択したフォルダーに保存されます",
+      "dir_ok_title": "保存フォルダーを更新しました",
+      "drop_unavailable_desc": "「選択」ボタンを使用してこのファイルを選んでください",
+      "drop_unavailable_title": "ファイルパスを読み取れません",
+      "elapsed_label": "経過時間",
+      "enable": "ファイル転送を有効にする",
+      "file_missing_desc": "元のファイルが移動または削除されているため、再送信できません。",
+      "file_missing_title": "元のファイルが存在しません",
+      "history": "転送履歴",
+      "no_active": "実行中の転送はありません",
+      "no_history": "転送履歴がありません",
+      "open": "設定",
+      "open_err_desc": "受信フォルダーを開けません",
+      "open_err_title": "フォルダーを開けません",
+      "open_folder": "開く",
+      "peer_cancelled": "相手のデバイスが転送をキャンセルしました",
+      "quick_send": "クイック送信",
+      "quick_send_desc": "ファイルを選択して、接続された PC に直接送信します",
+      "receive_failed_desc": "ファイルが不完全か、ローカルに保存できませんでした",
+      "receive_failed_title": "ファイルの受信に失敗しました",
+      "receiving": "受信中",
+      "receiving_path": "ローカル保存パス",
+      "resend": "再送信",
+      "select_button": "ファイルを選択",
+      "select_desc": "転送する特定のファイルを選択します",
+      "select_title": "クリックしてファイルを選択",
+      "sending": "送信中",
+      "send_failed_desc": "選択したファイルを送信できません",
+      "send_failed_title": "ファイル転送に失敗しました",
+      "send_to": "送信先",
+      "status": {
+        "cancelled": "キャンセル済み",
+        "failed": "失敗",
+        "received": "受信済み",
+        "receive_error": "受信エラー",
+        "sent": "送信済み"
+      },
+      "title": "ファイル転送",
+      "transfer_time": "転送時間",
+      "transmitting": "転送中",
+      "unsupported_file": "このファイル形式は転送に対応していません",
+      "waiting": "待機中"
+    },
+    "notification": {
+      "conn_end_t": "切断されました",
+      "conn_err_t": "接続に失敗しました",
+      "conn_lost_t": "接続が切断されました",
+      "conn_reject_t": "接続リクエストが拒否されました",
+      "conn_req_err": "接続リクエストの送信に失敗しました",
+      "hist_clear_err": "接続履歴のクリアに失敗しました",
+      "hist_clear_ok": "接続履歴をクリアしました",
+      "id_err_t": "検証に失敗しました",
+      "network_lost": "ネットワーク接続が切断されました。画面間セッションが終了しました。",
+      "op_err_t": "操作に失敗しました",
+      "op_ok_t": "成功",
+      "pair_id_err": "ペアリングされたデバイスの検証に失敗しました",
+      "pair_ok": "デバイスのペアリングに成功しました",
+      "pair_ok_t": "ペアリング済み",
+      "peer_end": "相手のデバイスが画面間セッションを終了しました",
+      "peer_reject": "相手のデバイスがリクエストを拒否しました",
+      "reconfirm_t": "再確認が必要です",
+      "sync_err_t": "同期に失敗しました",
+      "trust_id_changed": "信頼済みデバイスの識別情報が変更されました。接続リクエストを再確認してください。",
+      "trust_id_err": "信頼済みデバイスの検証に失敗しました",
+      "trust_rm_err": "信頼済みデバイスの削除に失敗しました",
+      "trust_sync_err": "信頼認証情報が相手のデバイスに同期されていません"
+    },
+    "page": {
+      "sub_desc": "2 台の PC を接続 · キーボード/マウスを画面間で共有 · クリップボードの手動同期 · ファイルの直接ドラッグ — 1 台の PC のように自然に",
+      "sub_title": "機能プレビュー",
+      "title": "画面間共有"
+    },
+    "panel": {
+      "desc": "最大 2 台の PC を接続可能（ローカルを含む）· ペアリング後にデバイス機能が利用可能",
+      "found": "台のデバイスが見つかりました",
+      "history": {
+        "active": "発信",
+        "passive": "着信",
+        "subtitle": "最近接続したデバイス",
+        "title": "接続履歴"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "その他",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "同じ Wi-Fi ルーター上のすべての PC をスキャン中",
+        "start": "スキャンを開始",
+        "stop": "スキャンを停止",
+        "title": "ローカルネットワークをスキャン中.."
+      },
+      "tag_1": "信頼済み",
+      "title": "PC を接続"
+    },
+    "scan": {
+      "incoming_notice": "承認すると、相手がこのパソコンとクロススクリーン接続を確立できるようになります",
+      "incoming_subtitle": "このコンピューターへの接続リクエスト",
+      "incoming_title": "着信接続リクエスト",
+      "network_changed_cancel": "後で",
+      "network_changed_confirm": "再スキャン",
+      "network_changed_desc": "ネットワーク環境が変わりました。再スキャンしますか？",
+      "network_changed_title": "ネットワークが変更されました",
+      "rejected": "接続リクエストが相手のデバイスに拒否されました",
+      "request_confirm": "相手の確認を待っています... リクエストの有効期限まで",
+      "request_tip": "接続リクエスト先",
+      "trust": "今後の接続のためにこのデバイスを信頼します。",
+      "unavailable": "相手のデバイスは現在利用できません"
+    },
+    "settings": {
+      "automatic_connection": "デバイスに自動接続",
+      "automatic_connection_help": "自動接続：このパソコンからデバイスを選択すると、次回起動時に自動で接続します。",
+      "automatic_connection_hint": "（両方のデバイスで設定が必要です）",
+      "clear_automatic_device": "自動接続デバイスをクリア",
+      "close": "閉じる",
+      "confirm": "確認",
+      "disconnect_shortcut": "画面間共有を切断",
+      "disconnect_shortcut_help": "クロススクリーンが機能しなくなった場合は、このショートカットキーで接続を切断できます。",
+      "enter_shortcut_key": "カスタムキーを入力",
+      "no_trusted_devices": "信頼済みデバイスがありません",
+      "remove_confirmation": "{device} の信頼を解除しますか？",
+      "remove_device": "信頼済みデバイスを削除",
+      "select_device": "信頼済みデバイスを選択",
+      "shortcut_hint": "(英字・数字・F1–F12に対応。BackspaceまたはDeleteで設定をクリア)",
+      "shortcut_keys": "ショートカット",
+      "system_lock_shortcut": "画面をロック",
+      "title": "信頼と自動接続",
+      "trusted_count": "信頼済みデバイス（{count}）",
+      "trust_help": "信頼：信頼済みのデバイスは次回から確認なしで接続できます。"
+    },
+    "step": {
+      "collapse": "折りたたむ",
+      "connected": "接続済み",
+      "desc": "Keychron Assistant で別の PC をスキャンしてペアリング · 接続すると、画面間でのキーボード・マウス操作、ファイル転送が利用可能になります",
+      "desc_1": "同じローカルエリアネットワーク上の PC を自動検出してリクエストを送信",
+      "desc_2": "相手が「許可」をクリックしてペアリングを完了",
+      "desc_3": "すべての画面間機能が利用可能",
+      "expand": "展開",
+      "local": "ローカル",
+      "network_changed_cancel": "後で",
+      "network_changed_confirm": "再スキャン",
+      "network_changed_desc": "ネットワーク環境が変わりました。再スキャンしますか？",
+      "network_changed_title": "ネットワークが変更されました",
+      "title": "接続フロー",
+      "title_1": "スキャンとリクエスト",
+      "title_2": "相手が確認",
+      "title_3": "接続完了",
+      "trust": "接続済み · 信頼済み",
+      "wait_1": "待機中：",
+      "wait_2": "「許可」のクリックを",
+      "wait_3": "別の PC とペアリング中"
+    },
+    "tabs": {
+      "file_transfer": "ファイル転送",
+      "settings": "設定"
+    },
+    "time": {
+      "ago": "前",
+      "days": "日",
+      "hours": "時間",
+      "just_now": "たった今",
+      "last": "前回",
+      "last_connection": "前回の接続",
+      "minutes": "分",
+      "months": "か月",
+      "seconds": "秒"
+    },
+    "view": {
+      "bottom": "下",
+      "desc": "マウスカーソルが指定した画面の端を越えると、キーボードとマウスが接続されたデバイスを操作します。",
+      "left": "左",
+      "off": "オフ",
+      "right": "右",
+      "title": "画面越え位置を設定",
+      "top": "上"
+    },
+    "web": {
+      "auto_connect_target": "自動接続の対象",
+      "center_cursor": "カーソルを中央に",
+      "clipboard": "クリップボード",
+      "clipboard_desc": "PC 間でコピーした内容を手動で同期",
+      "connect_assistant": "Assistant を開く",
+      "connect_hint": "接続機能は Assistant 内で行う必要があります。",
+      "custom_screenshot": "カスタムスクリーンショット",
+      "direction": "方向",
+      "drop_box_key": "ドロップボックスのショートカット",
+      "exit_application": "切断",
+      "file_transfer": "ファイル転送",
+      "file_transfer_desc": "ファイルを選択するか、ショートカットを押してドロップボックスを開きます",
+      "hold_ctrl": "Ctrl を押しながら画面を越える",
+      "in_progress": "タスク",
+      "items": "項目",
+      "keyboard_mouse": "キーボード/マウス共有",
+      "keyboard_mouse_desc": "カーソルが画面の端を越えると操作を切り替えます",
+      "loading": "Assistant から画面間の状態を取得中…",
+      "lock_pc": "PC をロック",
+      "max": "最大",
+      "not_set": "なし",
+      "off": "オフ",
+      "on": "オン",
+      "ongoing": "進行中",
+      "read_only": "表示のみ · 設定の変更は Keychron Assistant で行ってください",
+      "recent_items": "最近の項目",
+      "save_dir": "保存フォルダー",
+      "settings": "設定",
+      "settings_desc": "信頼済みデバイス · 自動接続 · ショートカット",
+      "shortcut_mapping": "ショートカットの割り当て",
+      "switch_pc": "PC を切り替え",
+      "sync_mode": "同期モード",
+      "target_device": "対象デバイス",
+      "title": "画面間の状態",
+      "trusted_devices": "信頼済みデバイス",
+      "trust_auto_connect": "信頼と自動接続"
+    }
+  },
+  "debounce": {
+    "backlight": "バックライトのスリープ時間は5秒未満に設定できません。",
+    "mode": "デバウンスモード",
+    "press": "プレスダウン秒",
+    "release": "リセット秒",
+    "response": "応答秒数",
+    "scan": "スキャン速度",
+    "setting": "キーボードバウンス時間設定",
+    "sleep_limit": "スリープ時間は1分未満に設定できません。",
+    "tip": "自動バックライトオフの開始時間は、自動スリープモードの開始時間よりも短く設定する必要があります。",
+    "warning": {
+      "content": "（注意：10ms 未満に設定すると、二重クリックのリスクがあります。慎重に設定してください。）",
+      "title": "設定してもよろしいですか？"
+    }
+  },
+  "demo": {
+    "device_keyboard": "キーボードデモ",
+    "device_mouse": "マウスデモ",
+    "exit": "デモモードを終了",
+    "keyboard": "キーボードなしで試す",
+    "mode": "デモモード",
+    "mouse": "マウスなしで試す",
+    "tip": "ご注意：現在はデモモードであり、デモンストレーションのみを目的としており、実際の機能はありません",
+    "title": "デモ"
+  },
+  "device": {
+    "version": "デバイスバージョン"
+  },
+  "device_add": "接続",
+  "device_select": {
+    "notify": "続行するにはリストからデバイスを選択してください。",
+    "select": "続き",
+    "un_select": "デバイスが選択されていません。"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "タイピングテスト"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "接続",
+      "2": "次へ",
+      "3": "前へ",
+      "6": "次へ更新",
+      "enterBootloaderMode": "アップグレードモードに入る",
+      "flash": "ファームウェアの更新",
+      "matchDevice": "デバイスをマッチさせる",
+      "retry": "再試行",
+      "startUpgrading": "アップグレードを開始"
+    },
+    "description": "説明",
+    "downloadFailed": "ファームウェアファイルのダウンロードに失敗しました",
+    "error": {
+      "diff_model": "デバイスのファームウェアモデルが一致しません",
+      "get_dfu_version": "デバイスのファームウェア更新バージョンの取得に失敗しました"
+    },
+    "flashError": "ファームウェアのダウンロードに失敗",
+    "flashSuccess": "ファームウェアのアップデートに成功しました。",
+    "info": {
+      "currentVersion": "現在のバージョン",
+      "latestVersion": "最新バージョン",
+      "updateSize": "ファームウェアサイズ",
+      "updateTime": "最終更新"
+    },
+    "mouse": {
+      "step1_hid_device": "キーボードの K、E、Y キーを順番に押してください。HIDデバイス接続のプロンプトが表示されたら、次のステップに進んでください。"
+    },
+    "notFound": "デバイスの最新ファームウェアが見つかりませんでした。",
+    "productNotExist": "デバイス情報が取得できない",
+    "requestFail": "デバイスの取得に失敗しました。他のプログラムで使用されていないか確認してください。",
+    "syncQuickStart": "クイックスタートを同期",
+    "tip": {
+      "confirm": "ご確認ください",
+      "currentSelect": "現在選択中"
+    },
+    "tips": {
+      "0": "現在のデバイスにはファームウェアのアップデートはありません。",
+      "4": "Windowsデバイスを使用し、QMK Toolbox Driverをインストールしていない場合は、以下の手順に従ってください。すでにQMK Toolbox Driverをインストールしている場合は、[次へ]をクリックします。",
+      "5": "下の「Toolboxダウンロード」ボタンをクリックして、Toolboxをダウンロードし、解凍します。",
+      "6": "ファイルを解凍した後、Toolboxアイコンを右クリックするか、システムの検索バーで「driver」を検索し、「管理者として実行」を選択して開きます。",
+      "7": "開いたらメニュー「ツール」をクリックする。",
+      "8": "「ドライバのインストール」をクリックし、引き続き「はい」をクリックしてファームウェアドライバのインストールを開始し、インストールを待ちます。",
+      "9": "インストールが完了したら、「次へ」をクリックしてファームウェアの更新プロセスを開始します。",
+      "10": "注：クリックできます",
+      "11": "以下の手順に従ってください。",
+      "12": "現在の状態で、キーボードのUSBケーブルを抜き、キーボードの接続を解除します。",
+      "13": "キーボードを外した状態で、キーボードのESCを長押しし、同時にキーボードをUSBケーブルでパソコンに接続します。キーボードをファームウェアのアップデート準備状態にします。",
+      "15": "照合に成功すると、「Flash Firmware」ボタンが表示されますので、クリックしてファームウェアのアップデートを開始します。",
+      "16": "ファームウェア更新中はデバイスを取り外さないでください。",
+      "18": "Toolboxのダウンロード",
+      "19": "Toolboxドライバーのインストール説明ビデオ",
+      "20": "Toolbox Driverのインストール手順の詳細をご覧ください。",
+      "22": "1.Toggle the keyboard switch to Windows mode.",
+      "23": "青色のインジケーターが点灯するまで、キーボードの Fnキー と 「－」キー を同時に5秒以上押し続けて、ファームウェア更新の準備をしてください。",
+      "24": "マッチングに成功すると「ファームウェアをフラッシュ」ボタンが表示されます。クリックしてファームウェアの更新を開始してください。",
+      "25": "下の「デバイスをマッチ」ボタンをクリックし、({{ mode }}) で始まるデバイスを選択してマッチングしてください。",
+      "26": "USBモードでBluetoothモジュールをアップグレードしてください。",
+      "27": "下のボタンをクリックして最新のファームウェアバージョンを取得してください。",
+      "28": "キーボードを切断した状態で左上のキーを押し続け、そのままUSBケーブルでキーボードをパソコンに接続すると、ファームウェア更新モードに入ります。",
+      "29": "キーボードを切断した状態でキーキャップを外し、スイッチの横にあるリセットスイッチの穴を見つけます。ピンで穴の中のスイッチを押しながら、USBケーブルでキーボードをパソコンに接続すると、ファームウェア更新モードに入ります。",
+      "bl-exceeded": "リトライ回数を超過しました。ケーブルを接続し直してください",
+      "clickMatchBtn": "下の「デバイスをマッチング」ボタンをクリックし、{{dfuName}}で始まるデバイスを選択してマッチングしてください",
+      "currentDongle": "（キーボード/マウスのアップグレードには有線接続をご使用ください。このページは現在レシーバーを表示しています。）",
+      "link_wired_content": "ワイヤレスでのファームウェア更新中、マウスはスリープモードに入り操作できなくなります",
+      "link_wired_title": "アップグレード前に有線接続してください",
+      "longPress": "まずESCを押し、次にTabキーを同時に3秒間押してください。",
+      "matchErr": "現在ペアリングされていません。アップグレードするデバイスを手動で選択してください。",
+      "mouseTip2": "2. すでにリンクされていて、マッチが利用可能な場合、ファームウェアの更新をクリックして更新を開始します。",
+      "mouseTip4": "Connect Deviceボタンをクリックし、Bootloaderを選択します。",
+      "mouseTip6": "（ファームウェアをフラッシュしている間は、レシーバーをコンピュータから取り外さないでください。）",
+      "mouseTip7": "更新が完了するまでお待ちください。成功メッセージが表示されます。",
+      "patch": {
+        "1": "この更新はセキュリティパッチです。まず以下の手順に従って更新してください。",
+        "2": "現在の状態で、キーボードのUSBケーブルを抜いて接続を切断してください。",
+        "3": "キーボードが切断された状態で、スペースキーのキーキャップを取り外し、スイッチの横にある小さな金属ボタンを見つけてください。",
+        "4": "ボタンを押しながら、USBケーブルでキーボードをコンピューターに再接続してください。",
+        "5": "下の「デバイスをマッチング」ボタンをクリックし、（DFU）と表示されたデバイスを選択してペアリングしてください。",
+        "6": "ペアリングに成功すると、「ファームウェアを書き込む」ボタンが表示されます。クリックしてセキュリティパッチの更新を開始してください。"
+      },
+      "toFlash": "マッチングに成功すると「ファームウェアを書き込む」ボタンが表示されます。クリックしてファームウェアの更新を開始してください"
+    },
+    "update": {
+      "dfu_check": "選択したDFUデバイスが正しいかご確認ください"
+    },
+    "update_available": "アップグレード可能なファームウェアがあります。",
+    "update_latest": "これは最新のファームウェアバージョンです。",
+    "update_success": "更新に成功しました。「接続」ボタンをクリックして現在のデバイスに接続してください。",
+    "warning": "ファームウェアの書き込み中は、デバイスへの潜在的な損傷を防ぐためにデバイスを取り外したり、ページを更新したりしないでください。",
+    "write": "書き込み"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "デバイスマニュアル",
+      "tutorial": "チュートリアル",
+      "user_feedback": "ユーザーフィードバック"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Launcherで自動スリープモードとバックライトオフの開始時間を設定する方法は？",
+        "set_keyboard_bounce_time": "Launcherでキーボードのバウンス時間を設定する方法は？"
+      },
+      "backlight": {
+        "set_backlight_keys": "Launcherでバックライトキーを設定する方法は？",
+        "set_mix_rgb": "LauncherでMix RGBを設定する方法は？",
+        "set_per_key_rgb": "LauncherでキーごとのRGBを設定する方法は？"
+      },
+      "bridge_firmware_update": "Keychronレシーバーのファームウェアを書き込む方法",
+      "create_mouse_macro": "Launcherでマウスマクロを作成する方法",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Launcherで工場出荷時設定への復元とファームウェアの更新を行う方法は？"
+      },
+      "he_mode": {
+        "manage_he_profile": "LauncherでHEプロファイルを管理する方法は？",
+        "set_gamepad_analog_and_curves": "Launcherでゲームパッドのアナログとカーブを設定する方法は？",
+        "set_long_press_switch": "Launcherで長押しスイッチを設定する方法は？",
+        "set_one_key_multiple_commands": "Launcherで1つのキーに複数のコマンドを設定する方法は？",
+        "set_snap_click": "LauncherでSnap Clickを設定する方法は？",
+        "use_he_mode": "Keychron LauncherでHEモードを使用する方法は？"
+      },
+      "keymap": {
+        "fn_keys_function": "KeychronキーボードでFnキーはどのように機能しますか？",
+        "remap_key": "Launcherでキーをリマップする方法は？",
+        "set_keymap_language": "Launcherでキーマップ言語を設定する方法は？",
+        "use_different_function_layers": "異なる機能レイヤーを使用する方法は？"
+      },
+      "key_test": {
+        "custom_sounds": "キーボードのサウンドをカスタマイズする方法は？",
+        "perform_keyboard_key_testing": "Launcherでキーボードキーテストを実行する方法は？"
+      },
+      "macro": {
+        "create_macro": "Launcherでマクロを作成する方法は？"
+      },
+      "make_mouse_factory_reset_setting": "Launcherでマウスの工場出荷時リセットを設定する方法",
+      "mouse_angle_adjustment": "Launcherで角度調整を使用する方法",
+      "mouse_firmware_update": "マウスファームウェア更新チュートリアル",
+      "mouse_receiver_firmware_update": "Keychronレシーバーのファームウェアを書き込む方法",
+      "quick_start": {
+        "download_and_install_assistant": "Keychron-Assistantのダウンロードとインストール方法は？",
+        "set_quick_start": "Launcherでクイックスタートを設定する方法は？"
+      },
+      "set_mouse_customize_buttons": "Launcherでマウスのカスタムボタンを設定する方法",
+      "set_mouse_debounce_time": "Launcherでマウスのデバウンス時間を設定する方法",
+      "set_mouse_dpi_and_polling_rate": "LauncherでマウスのDPIとポーリングレートを設定する方法",
+      "set_mouse_system_features_setting": "Launcherでマウスのシステム機能を設定する方法"
+    },
+    "user_manual": "ユーザーマニュアル"
+  },
+  "issue": {
+    "content": "内容",
+    "device": "デバイス",
+    "email": "Eメール",
+    "tips": {
+      "content": "コンテンツは必須です",
+      "device": "デバイスは必須です",
+      "email": "無効なメールアドレス",
+      "input": "内容を入力してください",
+      "send": "レポート送信",
+      "title": "タイトルは必須です"
+    },
+    "type": {
+      "1": "ボタンの誤作動/反応なし",
+      "2": "接続の問題",
+      "3": "ハードウェアの故障",
+      "4": "レイアウト/寸法が不適切",
+      "5": "ドライバーの問題",
+      "6": "その他",
+      "7": "質問の種類を選択してください"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "キーボードのトラックボールセンサーの角度を調整し、少し傾けた状態でも水平方向に正確にトラッキングできるようにします。",
+    "menu": "角度調整",
+    "preview": "調整前後の比較",
+    "reset": "0°にリセット",
+    "title": "角度調整"
+  },
+  "keycap": {
+    "character": "文字キー",
+    "fnc": "ファンクションキー",
+    "general": "一般",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "数字キー",
+    "symbol": "記号キー",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": " 長押し = 上のキー（修飾キー） ・ タップ = 下のキー "
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "キーコンボ",
+      "combo_description": "カスタムショートカット",
+      "launch_app": "アプリを起動",
+      "launch_app_description": "ワンクリックでアプリを起動",
+      "launch_web": "ウェブを開く",
+      "launch_web_description": "ワンクリックでウェブを開く",
+      "macro": "マクロ",
+      "macro_description": "一連の動作",
+      "remap": "リマップ",
+      "remap_description": "別のキーを割り当て",
+      "title": "{{key}} をリマップ",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "キーを選択",
+    "knob_not_support": "現在のファームウエアはノブのカスタムをサポートしていません。ファームウエアをアップデートしてください。",
+    "layer": {
+      "1": "1. 長押しすると対象レイヤーを一時的に有効化し、キーを離すと元の値に戻ります。",
+      "2": "2. 下位レイヤーから上位レイヤーへ適用した場合のみ有効です。上位レイヤーから下位レイヤーへの適用は機能しません。",
+      "3": "1. クリックで対象レイヤーをオフ/有効化します。対象レイヤーをオフにすると、最上位の有効なレイヤーが選択されます。",
+      "4": "2. デフォルトレイヤーはオフにできません。すべてのレイヤーがオフの場合、デフォルトレイヤーが使用されます。",
+      "5": "長押し機能はMOと同じ、5回クリック機能はTGと同じです",
+      "6": "1. クリック/長押しでレイヤーを有効化します。下位レベルから上位レベルへのみ有効化できます。",
+      "7": "Snap Tapは磁気スイッチキーのみ対応しています",
+      "8": "クリックで対象レイヤーを一方向に有効化します。上位・下位レイヤーを区別しません。",
+      "9": "単一項目をクリックすると、対象のデフォルトレイヤーを一時的に有効化します。上位・下位レイヤーを区別しません。",
+      "10": "1. キーボードの電源が切れると、システムスイッチの設定に対応するデフォルトレイヤーに戻ります（例：WindowsはLayer 2、macOSはLayer 0に対応）。",
+      "11": "2. 一部のキーボードモデルには物理的なシステムスイッチがなく、通常はLayer 0などの固定デフォルトレイヤーに戻ります。",
+      "error_info": "キーボードのシステム設定がコンピューターのシステムと一致していません。修飾キーの機能が変わる場合があります。",
+      "tip": "ヒント："
+    },
+    "modal": {
+      "combo": {
+        "description": "1つ以上の修飾キーと主キーを選択してください。",
+        "modifier_keys": "修飾キー",
+        "press_primary_key": "主キーを押してください",
+        "primary_key": "主キー",
+        "title": "キーコンボ"
+      },
+      "launch_app": {
+        "app": "アプリ",
+        "description": "このキーを押すと、指定したアプリが開きます。",
+        "no_available_apps": "利用できるアプリがありません",
+        "search_apps": "アプリを検索",
+        "title": "アプリを起動"
+      },
+      "launch_web": {
+        "description": "このキーを押すと、指定したウェブページが開きます。",
+        "title": "ウェブを開く",
+        "web_page_url": "ウェブページのURL"
+      },
+      "macro": {
+        "description": "入力欄で直接マクロを記録できます。押したキーが順番に記録されます。",
+        "macro_keys": "マクロキー",
+        "press_key": "記録するキーを押してください",
+        "title": "マクロを記録"
+      },
+      "remap": {
+        "description": "「{{key}}」を何に変更しますか？",
+        "press_key": "割り当てるキーを押してください",
+        "primary_keys": "主キー",
+        "title": "キーをリマップ"
+      }
+    },
+    "modtap": {
+      "double": "ダブルタップ",
+      "held": "長押し",
+      "heldTip": "長押し時",
+      "heldUnsupported": "現在のファームウェアでは、長押しは修飾キー（または修飾キーの組み合わせ）と MO(n) レイヤーのみに対応しています",
+      "noKey": "まずキーボード上でキーを選択してください",
+      "selectKey": "キーを選択",
+      "tap": "タップ",
+      "tapTip": "タップ時"
+    },
+    "reset": {
+      "all": "すべての設定をリセットしてもよろしいですか？",
+      "single": "このキーの設定をリセットしてもよろしいですか？",
+      "title": "リセットしてもよろしいですか？"
+    },
+    "scrollWheel": {
+      "scroll": "左右スクロール",
+      "title": "スクロールホイール",
+      "volume": "音量調整"
+    },
+    "sidePad": {
+      "scroll": "上下スクロール",
+      "selectFirst": "まずキーボード上でサイドパッドを選択してください",
+      "title": "サイドパッド",
+      "volume": "音量調整"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "追加する前に、現在のリスト内容を確定してください",
+      "alreadyExists": "このキーの組み合わせは既に存在します",
+      "bindList": "コマンド割り当てリスト",
+      "disTapLayer": "レイヤーは長押しにのみ設定できます",
+      "duplicateKey": "このキーは既に記録されています",
+      "emptyList": "下の + をクリックして同時押しの割り当てを追加",
+      "emptyOutput": "タップまたは長押しの出力キーを設定してください",
+      "held": "長押し",
+      "maxLen": "記録できるキーは最大4つです",
+      "maxList": "保存できる最大数を超えました",
+      "minLen": "キーを2つ以上記録してください",
+      "noRow": "まずリストで割り当てを追加または選択してください",
+      "selectKey": "キーを選択",
+      "tap": "タップ",
+      "titlePlaceholder": "タイトルを入力してください"
+    },
+    "tabs": {
+      "assist": "クイックスタート",
+      "basic": "基本",
+      "custom": "カスタム",
+      "layers": "レイヤー",
+      "macro": "マクロ",
+      "media": "メディア",
+      "modtap": "長押し / タップ",
+      "mouse": "マウス",
+      "qmk_lighting": "ライトニング",
+      "scroll_wheel": "スクロールホイール",
+      "side_pad": "サイドパッド",
+      "simultaneous": "同時押し",
+      "special": "スペシャル",
+      "touchpad": "スクロールパッド",
+      "trackball": "trackball",
+      "wt_lighting": "ライトニング"
+    },
+    "touchpad": {
+      "minScrollStep": "最小スクロール量",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "強制ジェスチャー",
+      "forceGestureDesc": "ジェスチャーキーを押し続けなくても、トラックボールを動かすだけで上記のジェスチャーを実行します",
+      "forceScroll": "強制スクロール",
+      "forceScrollDesc": "トラックボールを動かすとスクロールします。強制ジェスチャーと同時にオンにはできません",
+      "gestureNotConfigured": "先にジェスチャーを設定して保存してください",
+      "layer": {
+        "distance": "スクロール距離",
+        "distanceDesc": "切り替えに必要なスクロール距離（1-80px）",
+        "distancePlaceholder": "1-80pxで入力",
+        "idleTime": "無操作時間",
+        "idleTimeDesc": "無操作後に自動で元に戻るまでの時間（秒）",
+        "idleTimePlaceholder": "0.1-3sで入力",
+        "layer": "切り替え先レイヤー",
+        "layerDesc": "トラックボールを転がすと、このキーレイヤーに切り替わります",
+        "layerPlaceholder": "0-{{max}}で入力",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "デフォルトに戻す",
+        "tip": "トラックボールを設定した距離を超えて転がすと切り替え先レイヤーに切り替わり、無操作時間が経過すると自動的に元に戻ります",
+        "title": "トラックボールでレイヤー切り替え"
+      },
+      "maxMods": "選択できる修飾キーは最大2つです",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "承認 / 許可",
+    "capture_hint": "下のエリアをクリックし、ショートカットキーを同時に押してください。",
+    "choose_tool": "AI コーディングツールを選ぶ",
+    "choose_tool_desc": "codex、claude、またはカスタムプロファイルを選んで、マクロパッドを試してみましょう。",
+    "confirm": "確定",
+    "custom": "カスタム {{index}}",
+    "custom_shortcut": "カスタムショートカット",
+    "dictation": "音声入力の設定",
+    "dictation_desc": "このキーで音声入力します。方法を選んでください：",
+    "dictation_key": "音声入力",
+    "dictation_title": "{{index}}番キー：音声入力",
+    "finish": "完了",
+    "got_it": "わかりました",
+    "guide": "ユーザーガイド",
+    "guide_preview_done": "ガイドが完了しました。",
+    "mac_dictation_image_alt": "Mac のキーボード設定：音声入力をオンにし、カスタムショートカットを選び、Command と H を押します。",
+    "mac_dictation_step1": "「システム設定 › キーボード」を開き、「音声入力」をオンにします。",
+    "mac_dictation_step2": "「ショートカット」で「カスタマイズ…」を選びます。",
+    "mac_dictation_step3": "次のキーを押す",
+    "mac_dictation_title": "Mac で音声入力を設定",
+    "mac_setup": "Mac では初回設定が必要です。",
+    "main_key": "メインキー",
+    "manual_hint": "修飾キーを選んでから、メインキーを押します。",
+    "manual_select": "記録できませんか？手動で選択",
+    "microphone_notice": "音声入力を使う前に、マイクを接続し、OS で必要な権限を許可してください。",
+    "modifiers": "修飾キー",
+    "new_chat_key": "新しい会話",
+    "next": "次へ",
+    "open_system_settings": "システム設定を開く",
+    "previous": "戻る",
+    "profiles": "プロファイル",
+    "profile_keys": "{{profile}}のキープレビュー",
+    "profile_keys_desc": "各キーの機能を確認してから、音声入力の方法を選びましょう。以下は推奨ショートカットの例です。",
+    "reject_key": "拒否 / 一時停止",
+    "rerecord": "記録し直す",
+    "skip_dictation": "音声入力キーをスキップ",
+    "skip_guide": "ガイドをスキップ",
+    "system_dictation": "システムの音声入力",
+    "view_method": "手順を見る",
+    "waiting_key": "キー入力を待機中…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "カスタム",
+      "default_layer": "デフォルトレイヤー",
+      "display": "表示レイヤーを選択",
+      "functional": "実際の機能レイヤー",
+      "funtional": "現在",
+      "warn": "ボタンが機能しない場合は、システムスイッチを切り替えて再度電源を入れてください。"
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": "…に切り替えますか？",
+    "connect": {
+      "1": "ケーブルまたは2.4Gレシーバーを使用してデバイスを接続してください。\n（一部のモデルは有線モードのみ対応）",
+      "2": "左上の「接続」ボタンをクリックし、設定したいデバイスを選択してください。"
+    },
+    "detectedKeyboardLanguage": "キーボードの言語が…であることを検出しました。",
+    "guide_tip": "下記のガイドに従ってデバイスを接続してください。",
+    "keepCurrentSetting": "現在の設定を保持",
+    "lang": "レイアウト言語",
+    "resetSuccessContent": "キーボードのレイアウトが正常にリセットされました。",
+    "resetSuccessTitle": "リセットに成功しました。",
+    "select_device": "接続したいデバイスを選択してください",
+    "switchImmediately": "今すぐ切り替え"
+  },
+  "light": {
+    "ai": {
+      "generate": "生成",
+      "generating": "生成中",
+      "han_not_allowed": "有効な文字を入力してください。",
+      "no_layout": "Setting not supported",
+      "placeholder": "英字 / 数字 / 記号を1文字入力",
+      "tip": "文字を入力して「生成」をクリックすると、現在のキーボードレイアウトに合わせて、文字がメインキーエリアの中央に表示されます。"
+    },
+    "brightness": "明るさ",
+    "color": "カラー",
+    "common": {
+      "setting_color": "色の設定"
+    },
+    "commonColor": "共通カラー",
+    "customColor": "色を定義",
+    "decorate_light": {
+      "0": "なし",
+      "1": "単色ライティング効果",
+      "2": "ブリージングライト効果",
+      "3": "色相循環",
+      "4": "イルミネーション効果"
+    },
+    "effect": "効果",
+    "effect speed": "スピード",
+    "hue": "色度",
+    "layer2": "RGB ゾーン",
+    "led": {
+      "sub": {
+        "title": "ヒント：色を設定する際は、下のLEDストリップを選択してください。"
+      },
+      "title": "ライトバー"
+    },
+    "level": "レベル",
+    "mix": {
+      "config": "照明効果設定",
+      "hxxg": {
+        "hue": "色相",
+        "saturability": "彩度",
+        "speed": "スピード"
+      },
+      "rk": "この機能を使うと、同じキーボード上に2つの異なるキーゾーンを設定し、それぞれに異なるRGBライティング効果を適用できます。各ゾーンでは、ループ内で異なる時間帯を設定でき、さらに各時間帯ごとに異なるRGBライティング効果を設定できます。",
+      "timeLine": {
+        "second_tips": "秒数の入力値が大きすぎるか小さすぎます。",
+        "title": "タイムライン"
+      },
+      "verify_duration": {
+        "tip1": "入力値は数値であり、1より大きく99未満でなければなりません！",
+        "tip2": "小数点以下は2桁までしか入力できません。",
+        "tip3": "入力された値が大きすぎます",
+        "tip4": "入力された値が小さすぎます。"
+      }
+    },
+    "notSupport": "デバイスがライト設定をサポートしていません",
+    "perkey": {
+      "effect": "効果選択",
+      "effects": {
+        "0": "一般",
+        "1": "ブリージング",
+        "2": "シングルキー・レスポンス",
+        "3": "隣接キー・レスポンス",
+        "4": "キーボード全体"
+      },
+      "redo": "やり直し",
+      "region": "エリア選択",
+      "region_select": "領域選択",
+      "region_tip": "キーボードキーでエリアを選択し、色を設定します。保存]をクリックすると、対応する領域の色が変更されます。",
+      "rk": "各キーの色は個別に設定できます。キーを選択し、色設定エリアをクリックして色を変更し、保存することでキーの色を変更できます。",
+      "save_warn": "RGBゾーンが多すぎます。いくつかのRGBゾーンを削除してから、もう一度お試しください。",
+      "select_tip": "選択されたボタンでは領域を作成できません。",
+      "select_warn": "ボタンを選択してください。",
+      "undo": "元に戻す"
+    },
+    "saturation": "彩度",
+    "settingAllBrightnessArea": "すべてのゾーンの明るさを設定",
+    "tabs": {
+      "ai_light": "AIライト効果",
+      "decorate_light": "装飾ライト",
+      "indication": "インジケーター ライト",
+      "led_light": "ライトストリップ制御",
+      "mix_rgb": "ミックス RGB",
+      "perkey_rgb": "キーごとのRGB",
+      "screen": "画面調整",
+      "selection": "バックライト",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "明るさ"
+  },
+  "lights": {
+    "0. None": "なし",
+    "1. Solid Color": "ソリッドカラー",
+    "10. Cycle Pinwheel": "サイクル・ピンホイール",
+    "11. Cycle Spiral": "サイクル・スパイラル",
+    "12. Dual Beacon": "デュアル・ビーコン",
+    "13. Rainbow Beacon": "スペクトルランプ",
+    "14. Jellybean Raindrops": "ジェリービーンズ・レインドロップス",
+    "15. Pixel Rain": "ピクセルレイン",
+    "16. Typing Heatmap": "タイピング・ヒートマップ",
+    "17. Digital Rain": "デジタル・ライ",
+    "18. Reactive Simple": "リアクティブ・シンプル",
+    "19. Reactive Multiwide": "リアクティブ・マルチワイド",
+    "2. Breathing": "ブリージング",
+    "20. Reactive Multinexus": "リアクティブ・マルチネクサス",
+    "21. Splash": "スプラッシュ",
+    "22. Solid Splash": "ソリッドスプラッシュ",
+    "23. Per Key Rgb": "キーごとのRGB",
+    "3. Band Spiral Val": "バンドスパイラルバル",
+    "4. Cycle All": "サイクル・オール",
+    "5. Cycle Left Right": "サイクル・左右",
+    "6. Cycle Up Down": "サイクル・アップダウン",
+    "7. Rainbow Moving Chevron": "レインボー・ムービング・シェブロン",
+    "8. Cycle Out In": "サイクル・アウトイン",
+    "9. Cycle Out In Dual": "サイクル・アウトインデュアル"
+  },
+  "macro": {
+    "allchar": "すべての文字",
+    "anyKey": "任意のキーを押すまで",
+    "closeDelay": "ディレイの無効化",
+    "code": "コード入力",
+    "common": {
+      "flash": "フラッシュ",
+      "title": "マクロを割り当てるには、まずマクロを選択し、上部にあるデバイスボタンをクリックしてください。"
+    },
+    "config": "配置",
+    "delay": "遅延",
+    "delaySet": "ディレイの設定",
+    "dynamicDelay": "ダイナミック ディレイ",
+    "endREC": "記録を停止",
+    "enterDown": "下方への挿入",
+    "enterUp": "上方への挿入",
+    "fixedDelay": "固定ディレイ",
+    "hold": "キーを離すまで",
+    "inputdelay": "ディレイ時間を入力してください。",
+    "inputtexct": "テキスト入力",
+    "insertDelay": "ディレイを挿入",
+    "keydown": "押下",
+    "keyup": "解除",
+    "loopCount": "ループ回数",
+    "loopCurrentDown": "もう一度押すまで",
+    "loopDown": "任意のキー 停止",
+    "loopOne": "1回ループ",
+    "loopSet": "ループ設定",
+    "loopUp": "リリース停止",
+    "macroReccord": "記録",
+    "macroSetup": "マクロ",
+    "mouse": "マウス",
+    "notEqual": "ディテクト・フローイング・キーが解除されていません、継続しますか？",
+    "record": "記録",
+    "rename": "リネーム",
+    "save": "保存",
+    "setRepeatCount": "繰り返し回数",
+    "specialText": "テキストの詳細指定",
+    "startREC": "記録を開始",
+    "stop": "ストップ",
+    "text": "インサート ディレイ",
+    "texttype": "英語、数字、基本的な記号のみ入力できます。",
+    "tip": {
+      "clickCopy": "クリックしてテキストをコピー",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "ここでいう固定ディレイとは、各イベントに組み込まれている遅延のことを指します。つまり、そのイベント自体が遅延を含んでいます。",
+      "keyDelay": "ディレイ：{200}、単位：ミリ秒",
+      "keyDown": "リセット：{-KC_A}",
+      "keyText": "テキスト：ABCDEF",
+      "keyUp": "押下： {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "実行したいマクロを入力してください..",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "もう一度押すまで"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "磁気スイッチ",
+      "mechanical": "メカニカルスイッチ",
+      "tip": "ヒント",
+      "title": "スイッチ統計"
+    },
+    "calibration": {
+      "1": "キャリブレーションを開始すると、すべてのキーが赤色に点灯します。各キーを順番に底まで押し込むと、そのキーの磁気スイッチのキャリブレーションが完了します。",
+      "2": "キャリブレーション開始",
+      "3": "キャリブレーションが完了すると、キー本体とLauncher画面上の対応するキーが緑色に変わります。",
+      "4": "すべてのキーのキャリブレーションが完了すると、システムは自動的にキャリブレーションモードを終了します。",
+      "5": "五方向ノブなど、一部の操作部はキャリブレーション不要です。",
+      "6": "五方向ノブなど、一部の操作部はキャリブレーション不要です。",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "カーブ・プリセットモード",
+      "save": "カーブの保存",
+      "title": "ロッカー・カーブ設定"
+    },
+    "directive": {
+      "bottomBack": "バウンスバック、リバウンド復帰",
+      "bottomIn": "下部からのイン、下からスライドイン",
+      "bottomOut": "底突き、最下部に到達",
+      "trigger": "開始トリガー、起動トリガー"
+    },
+    "distance": {
+      "advance_mode": "アドバンス",
+      "basic_mode": "ベーシック",
+      "current": "現在のキー",
+      "globalDis": "全てのオペレーション距離を設定",
+      "globalRt": "すべてのキートリガーを設定する",
+      "limitTip": "値が上限を超えています。再度入力してください。",
+      "magnet_calibrate": "トリガーデモ",
+      "magnet_calibrate_point": "トリガーポイント",
+      "magnet_calibrate_tip": "トリガーデモはシングルキーのみをサポートします",
+      "magnet_calibrate_tip_desc": "キーを選択し、右上のスイッチボタンをオンにすると、選択したキーのトリガーシミュレートされます。",
+      "magnet_calibrate_tip_empty": "キーを選択してください",
+      "profile_help": "\"fn\" + \"p\" + \"z / x / c\"を押すと、プロファイルを素早くプロファイル1/2/3に切り替えることができます。",
+      "result": "入力キーの値",
+      "sensitive": "感度",
+      "setting": "動作距離の設定",
+      "show_mode_dis": "アクチュエーション距離",
+      "show_mode_hide": "データなし",
+      "show_mode_rt": "Rapid Trigger",
+      "speed_trigger": "ラピッドトリガー",
+      "trigger_distance": "(押す）トリガー距離",
+      "trigger_distance_reset": "(解除）リセット距離",
+      "trigger_distance_twice": "(押す）トリガー距離"
+    },
+    "dkr": {
+      "desc": "Max trigger count",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "マッピングをクリア",
+      "left_emu": "左ジョイスティックシミュレーション",
+      "reflect": {
+        "conflict": "このキーは設定されています"
+      },
+      "titles": {
+        "1": "ジョイスティックボタンの選択",
+        "2": "ジョイスティックボタンの設定",
+        "4": "キーボードのキーを有効または無効にする",
+        "5": "ジョイスティックのシミュレート中にタイピングができる場合は有効に、できない場合は無効にしてください。",
+        "6": "ジョイスティック・エフェクトのデモ",
+        "7": "コントローラー認識機能",
+        "8": "1.無効にすると、キーボードはコントローラーとして認識されなくなります。",
+        "9": "2.この機能に関する操作を行った後は、変更を有効にするためにケーブルを抜き差しする必要があります。",
+        "10": "標準コントローラー",
+        "11": "Xboxコントローラー",
+        "12": "コントローラーモードの選択",
+        "13": "コントローラーモードに切り替えた後、変更を有効にするためにケーブルを抜き差しする必要があります。",
+        "xbox": "1.Xboxのオン/オフ時にケーブルを抜き差しした後にのみ変更が有効になります。</br>2.XboxはmacOSシステムに対応していません。"
+      }
+    },
+    "mode": {
+      "default": "デフォルト",
+      "gamepad": "ゲームパッド",
+      "gaming": "ゲーミング"
+    },
+    "multi_cmd": {
+      "b": "ボトムイン",
+      "fulfilled": "スペースがいっぱいです。既存のコマンドを削除して新しいコマンドを設定して下さい。",
+      "list": "バインディングリスト",
+      "setting": "1つのキーで複数のコマンド",
+      "test": "テストキー"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappyは磁気スイッチキーのみ対応しています",
+      "only_support_magnetic": "メカニカルスイッチキーが選択されています。このメニューは磁気スイッチキーのみ対応しています。"
+    },
+    "profile": "プロフィール",
+    "rename": "リネーム",
+    "simulate": "シミュレートする",
+    "snap_tap": {
+      "absolute_priority": "絶対優先",
+      "AP": "2つのキーを同時に押したとき、一方のキーに高いトリガー優先度を割り当てます。</br>*キー中央のアイコンをクリックすると優先度を切り替えられます。",
+      "cancel_mode": "ニュートラル",
+      "CM": "2つのボタンを設定できます。2つのボタンを同時に押すと、どちらのボタンもトリガーされません。",
+      "create": "作成",
+      "key_exist": "その設定キーは既に存在します。",
+      "last_key_priority": "後入力優先",
+      "LKP": "2つのキーを同時に押すと、最後にトリガーされたキーがトリガーされ、もう一方のキーがリセッ トされるように設定することができる。\n\n2キーを選択すると、2つのキーがバインドされ、最後にトリガーされたキーがトリガーされたままになり、もう一方のキーがリリースされるようになります。",
+      "SC": "2つのキーを設定し、両方のキーが同時に押されたとき、より深く押された方がトリガーされ、もう一方がリセットされるようにすることができる。",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "切り替えてもよろしいですか？",
+    "sure_switch_gamepad_desc": "ゲームコントローラーモードに切り替えると、一部のボタンが機能しなくなります。",
+    "tab": {
+      "calibration": "キャリブレーション",
+      "curve": "カーブ",
+      "distance": "動作距離",
+      "exit_calibration": "キャリブレーションを終了",
+      "joystick_reflect": "ゲームパッド アナログ",
+      "multi_cmd": "1つのキーで複数のコマンド",
+      "snap_tap": "スナップ・アクション",
+      "toggle": "長押しスイッチ",
+      "toggle_tip": "この機能では、1回押すだけでキーを高速連打できます。",
+      "turbo": "ターボ",
+      "turbo_tip": "ボタンを押している間、連続クリック効果を生み出します"
+    },
+    "toggle": {
+      "drk_guide_tip": "この機能では、キーを深く押すほどトリガー回数が増えます。",
+      "keySpeed": {
+        "times": "最大トリガー回数",
+        "title": "キー押下速度",
+        "unit": "回"
+      },
+      "selected": "選択されたキー",
+      "set": "キーセット",
+      "title": "オープン"
+    }
+  },
+  "menu": {
+    "addconnect": "デバイスを追加",
+    "assist": "クイックスタート",
+    "bluetooth_firmware": "ワイヤレスファームウェア",
+    "disconnect": "切断",
+    "expTools": "拡張ツール",
+    "fr_firmware": "受信機のアップデート",
+    "help": "ヘルプセンター",
+    "issue": "バグレポート",
+    "keyboard_advance": "アドバンスモード",
+    "keyboard_firmware": "ファームウェアアップデート",
+    "keyboard_he": "HEモード",
+    "keyboard_light": "ライトニング",
+    "keyboard_macro": "マクロ",
+    "keyboard_map": "キーマップ",
+    "keyboard_test": "キーテスト",
+    "keyset": "Action",
+    "scroll": "スクロール強化",
+    "setting": "設定",
+    "switchSetting": "スイッチ設定"
+  },
+  "mouse": {
+    "batteryLife": "バッテリー持続時間",
+    "common": {
+      "disableKey": "このボタンを無効にしてもよろしいですか？",
+      "resetAll": "この操作により、保存されたデータはすべて削除されます。続行しますか？",
+      "resetBtn": "デフォルト設定に戻しますか？"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "有線",
+      "customDPITips": "カスタムDPI値を設定して特定のキーに割り当てられます。そのキーを押し続けると、対応する設定が適用されます。",
+      "dpiTip": "DPI（ドット/インチ）はカーソルの感度を設定します。値が高いほど、同じ手の動きでカーソルがより遠くまで移動します。",
+      "gear": "レベル",
+      "previousSetting": "{{time}}秒間操作がない場合、自動的に確認されます。「戻す」をクリックすると、前の設定に戻ります。",
+      "properties": "システムのマウス設定",
+      "properties_open": "システムのマウス設定を開く",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "ポーリングレート",
+      "reportRateDesc": "最大8000Hzまで対応",
+      "reportTip": "デバイスがコンピュータにレポートを送信する頻度を調整します。",
+      "title": "DPI設定",
+      "wireless": "2.4GHz",
+      "xyTip": "X軸DPIは水平方向のカーソル感度を、Y軸DPIは垂直方向の感度を制御します。",
+      "xy_split_label": "X/Y分割"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "標準",
+      "custom_mode": "カスタム",
+      "desc": "マウスの移動速度に応じて、カーソル感度をリアルタイムで動的に調整します。",
+      "jump_mode": "ジャンプ",
+      "mode": "モード選択",
+      "multiplier": "出力倍率",
+      "natural_mode": "なだらか",
+      "speed": "入力速度",
+      "title": "ダイナミックDPI"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "深い",
+      "distinguish_key": "左右ボタンを独立設定",
+      "gear": "段階",
+      "left_btn": "左ボタン",
+      "light_blocked": "光路が遮断",
+      "light_desc": "待機時は光ビームが遮断されているため、クリックは登録されません。ボタンを押すと光路が開き、光がセンサーに届いてクリックが発火します。金属接点がないため、摂耗やダブルクリックの経年劣化がありません。",
+      "light_led": "LED",
+      "light_mode": "光学",
+      "light_pd": "受光センサー",
+      "light_triggered": "トリガー済み",
+      "magnet_desc": "クリックが登録されるまでの押し込み距離を選択します。",
+      "magnet_mode": "磁気",
+      "motor_desc": "振動の強さを設定します。",
+      "motor_tip": "振動の強さを設定します。",
+      "motor_trigger": "触覚フィードバック",
+      "off": "OFF",
+      "right_btn": "右ボタン",
+      "rt_desc": "リリースおよび再トリガーに必要な移動距離を設定します。",
+      "rt_tip1": "ラピッドトリガー：</br>最初のクリックが登録された後、ボタンを設定した距離だけ戻すとリリースされ、そこから設定した距離だけ押し込むと次のクリックが登録されます。ボタンを完全に離す必要はありません。</br>アクチュエーションは最初のクリックに必要な押し込みの深さを、ラピッドトリガーはリリースおよび再トリガーに必要な移動距離を設定します。",
+      "rt_tip2": "ストローク共有の制限：</br>アクチュエーションとラピッドトリガーのストローク設定値の合計は、総ストロークを超えることはできません（例：総ストロークが12段階で、アクチュエーションを5段階に設定した場合、ラピッドトリガーは最大7段階まで設定できます）。",
+      "shared_btn": "マウスボタン",
+      "title": "マウスボタントリガー設定",
+      "travel_easy": "反応しやすい",
+      "travel_easy_tip": "軽く押すだけでクリックが登録されます。ボタンに指を置いているだけで誤クリックが起きることがあります（例：ゲームで意図せず発砲する、項目を誤ってクリックするなど）。その場合は、アクチュエーション距離を大きくしてください。",
+      "travel_hard": "反応しにくい",
+      "travel_hard_tip": "クリックを登録するには深く押し込む必要があります。軽く押しただけでは反応しないことがあります（例：ゲームで弾が発射されない、項目を選択するためにもう一度押す必要があるなど）。その場合は、アクチュエーション距離を小さくしてください。",
+      "travel_recommend": "おすすめ",
+      "travel_recommend_tip": "おすすめ",
+      "travel_tip": "誤作動しやすい",
+      "trigger_point": "アクチュエーション設定",
+      "trigger_travel": "アクチュエーション"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "{{count}} 回クリック",
+      "current_level": "レベル",
+      "hold": "押下時間",
+      "idle": "マウスボタンを押してみてください",
+      "last_hold": "前回の押下時間",
+      "optical_title": "光学信号",
+      "press_level": "動作点：レベル {{level}}",
+      "reset": "クリックしてリセット",
+      "travel_title": "リアルタイムストローク"
+    },
+    "key": {
+      "backward": "戻る",
+      "brightnessDown": "明るさを下げる",
+      "brightnessUp": "明るさを上げる",
+      "calculate": "電卓",
+      "colorSwitch": "ライトカラーの切り替え",
+      "copy": "コピー",
+      "customDpi": "カスタムDPI",
+      "cut": "カット",
+      "default": "デフォルト",
+      "dock": "Dock オン/オフ",
+      "downScroll": "下スクロール",
+      "dpiLoop": "DPIを循環",
+      "email": "メール",
+      "fn": "Fn",
+      "forward": "進む",
+      "he": "光/磁マイクロスイッチ",
+      "home": "デスクトップを表示",
+      "homePage": "ホームページを開く",
+      "launchPad": "Launchpad",
+      "left": "左クリック",
+      "leftClick": "左クリック",
+      "leftDouble": "左ダブルクリック",
+      "leftLock": "左クリックロック",
+      "leftScroll": "左スクロール",
+      "leftScrollSustain": "左に連続スクロール",
+      "leftTilt": "左に傾ける",
+      "left_lock": "左クリックロック",
+      "lickDoubleClick": "左ダブルクリック",
+      "light": "ランプ効果",
+      "lightModeSwitch": "カラフルブリージング循環",
+      "loop": "ループ",
+      "loopColorfulBreathing": "カラフルブリージング循環",
+      "loopDpi": "DPIを循環",
+      "loopOpticalMagnetic": "光/磁マイクロスイッチ循環",
+      "loopPollingRate": "ポーリングレートを循環",
+      "middle": "ミドルクリック",
+      "middleClick": "中クリック",
+      "modeToggleAll": "光学/磁気を循環",
+      "mute": "ミュート",
+      "myComputer": "マイコンピュータ",
+      "next": "次へ",
+      "nextDpi": "次のDPI",
+      "nextPollingRate": "次のポーリングレート",
+      "pageDown": "ページダウン",
+      "pageUp": "ページアップ",
+      "paste": "貼り付け",
+      "pause": "再生/一時停止",
+      "player": "プレーヤー",
+      "prevDpi": "前のDPI",
+      "previous": "前へ",
+      "prevPollingRate": "前のポーリングレート",
+      "refresh": "リフレッシュ",
+      "restoreFactory": "工場出荷時リセット",
+      "right": "右クリック",
+      "rightClick": "右クリック",
+      "rightScroll": "右スクロール",
+      "rightScrollSustain": "右に連続スクロール",
+      "rightTilt": "右に傾ける",
+      "screenshot": "スクリーンショット",
+      "scrollLeftClick": "スクロール左クリック",
+      "scrollRightClick": "右クリック",
+      "sideKey": "サイドキー",
+      "speedSwitch": "ライト速度の切り替え",
+      "stop": "停止",
+      "swichLight": "ライト効果の切り替え",
+      "switchApp": "アプリケーション切り替え",
+      "task": "Mission Control",
+      "trackballToScroll": "トラックボールをスクロールに変換",
+      "upScroll": "上にスクロール",
+      "volumeDown": "音量を下げる",
+      "volumeUp": "音量を上げる",
+      "webLessen": "縮小",
+      "webMagnify": "拡大"
+    },
+    "keyboard": "キーボード",
+    "key_fun": {
+      "basic": "基本ボタン",
+      "disable": "ボタンを無効化",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "ゲーミングキー",
+      "game_tip": "マッピングしたキーを押し続けると、選択したキーストロークを繰り返し出力します。回数とレートは調整可能です。",
+      "keyboard": "キーボードショートカット",
+      "keyboard_tip": "1つ以上の修飾キーを選択し、標準キーを追加します。フィールドをクリックしてキーを押すか、右側から選択してください。",
+      "macro": "マクロ",
+      "media": "マルチメディアキー",
+      "pollingRate": "ポーリングレート",
+      "profile": "プロファイル",
+      "sensitive": "感度",
+      "shortCut": "ショートカットキー"
+    },
+    "key_game": {
+      "count": "回数",
+      "infinite": "無制限",
+      "rate": "レート"
+    },
+    "light": {
+      "colorFlowing": "ワーウィック ストリーマー",
+      "flashLight": "点滅するネオンライト",
+      "fullColorCycle": "フルカラーサイクル",
+      "soleBreathe": "ブリージング",
+      "soleFlowing": "競馬",
+      "soleLight": "ソリッドカラー"
+    },
+    "macro": {
+      "isEmpty": "記録を空にすることはできません"
+    },
+    "menu": {
+      "angle": "角度調整",
+      "dpi": "DPI設定",
+      "gestures": "Gesture",
+      "he": "光/磁マイクロスイッチ",
+      "key": "カスタマイズ",
+      "light": "ライト",
+      "macro": "マクロ",
+      "poll_rate": "ポーリングレート",
+      "profile": "プロファイル",
+      "sys": "アドバンス"
+    },
+    "mouse": "マウス",
+    "polling_rate": {
+      "daily": "オフィス",
+      "fps20k": "センサーサンプリングモード",
+      "game": "ゲーミング",
+      "office_mode": "標準モード",
+      "office_mode_desc": "安定したスキャンでスムーズに動作します。",
+      "rage_content": "競技モードを有効にすると消費電力が増加します。",
+      "rage_desc": "20K以上のセンサースキャンレートで低遅延・高精度を実現します。消費電力が増加します。",
+      "rage_mode": "競技モード",
+      "rage_title": "競技モードを有効にしますか？"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "フォートナイト",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "オーバーウォッチ",
+      "m007": "PUBG",
+      "m008": "コール オブ デューティ",
+      "m009": "バトルフィールド",
+      "m010": "DOTA2",
+      "m011": "リーグ・オブ・レジェンド",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "アイコンを変更",
+      "selectMode": "選択モード"
+    },
+    "scroll": {
+      "acceleration": "速度加速",
+      "consecutive_times": "連続スクロール回数",
+      "demo": "スクロールデモ",
+      "direction": "スクロール方向",
+      "duration": "スクロール時間",
+      "interval": "スクロール間隔（ms）",
+      "scroll": "水平スクロール",
+      "speed": "スクロール速度",
+      "step": "最小スクロールステップ",
+      "tip_acceleration": "スクロール加速を現在値の倍数に設定します。",
+      "tip_consecutive_times": "連続スクロール後、自動的にスムーズスクロールに切り替わります",
+      "tip_demo": "ここで強化されたスクロール設定を試すことができます",
+      "tip_direction": "マウススクロールの方向を変更します",
+      "tip_disconnect": "スクロール強化機能を使用するにはAssistのダウンロードが必要です",
+      "tip_interval": "連続スクロールの間隔時間",
+      "tip_speed": "スクロール速度を上げます"
+    },
+    "shortcut_tooltip": {
+      "general": "以下の機能設定は、Mac および Windows のノートパソコンでのみ有効です（デスクトップパソコンでは無効です）。",
+      "mac": "以下の機能設定はMacシステムでのみ有効になります",
+      "win": "以下の機能設定はWindowsシステムでのみ有効になります"
+    },
+    "sys": {
+      "angle": "角度調整",
+      "angle_correction_after": "調整後",
+      "angle_correction_no": "調整前",
+      "angle_preview": "調整前後",
+      "angle_reset_btn": "0°にリセット",
+      "backward": "反転",
+      "battery_indicator": "バッテリー残量表示",
+      "delay": "デバウンス時間",
+      "forward": "標準",
+      "funConfig": "システム機能",
+      "keyResponseTime": "キー応答時間",
+      "leftLock": "左クリックロック",
+      "line": "アングルスナップ",
+      "lock": "ロック",
+      "lod": "リフトオフ距離",
+      "motion": "モーションシンク",
+      "pairBond": "ペアリングショートカット",
+      "pairLimit": "ペアリングキーは1〜3キーのみ対応しています。",
+      "power": "電源管理",
+      "respSeconds": "応答時間（ミリ秒）",
+      "scroll": "スクロール方向",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "センサー性能",
+      "sleep": "デバイススリープ",
+      "unlock": "ロック解除",
+      "wave": "リップルコントロール"
+    },
+    "tip": {
+      "leftLock": "左クリック設定がロックされており、設定できません。"
+    },
+    "tips": {
+      "advanceDelayDesc": "詳細モードでは、各キーごとに独立した応答遅延を設定できます。",
+      "angleDesc": "マウスセンサーの角度を調整し、少し傾けて持ったマウスでも水平軸で正確に追跡できるようにします。",
+      "delayDesc": "遅延を設定して、マウスの高速クリックやチャタリングによる誤トリガーを防ぎます。",
+      "factorySetDesc": "これをクリックすると、デバイスの現在の設定が消去され、工場出荷時の状態に戻ります",
+      "fps20kDesc": "マウスセンサーは毎秒20,000フレームのマウスパッド表面画像をキャプチャし、マウスの動きに対して正確で遅延のない追跡を実現します。",
+      "indicatorDesc": "このスイッチは通常時のバッテリー残量表示のみを制御し、低残量の通知には影響しません。",
+      "leftLockDesc": "左クリックロックが有効な間、左ボタンは再マッピングできません。",
+      "lineDesc": "手の微細な震えをインテリジェントにフィルタリングし、水平軸・垂直軸に沿った軌跡のずれを軽減します。",
+      "lodCurr": "現在のマウスのリフトオフ距離",
+      "lodDesc": "マウスの動きが検出・追跡される最大の高さです。",
+      "motionDesc": "センサー入力とシステム応答を同期させ、カーソルのカクつきや遅延を軽減します。",
+      "pairBondDesc": "キーの組み合わせをカスタマイズし、4秒間同時に押すとBluetooth/2.4Gペアリングモードに入ります。",
+      "scrollDirDesc": "マウスホイールを上下にスクロールしたときの画面上のコンテンツの移動方向",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "直線や円などの軌跡を描く際のマウスの精度と安定性を向上させます。",
+      "sleepDesc": "ワイヤレスモードで、デバイスが一定時間アイドル状態のときに自動スリープに対応します。",
+      "waveDesc": "手の震えによるカーソルの波状の軌跡を軽減し、よりスムーズな動きを実現します。"
+    },
+    "wheel": {
+      "adjustTimeout": "キャリブレーションタイムアウト",
+      "sensitivity": "感度"
+    }
+  },
+  "notify": {
+    "emptyHid": "HIDデバイスが選択されていません",
+    "fail": "失敗",
+    "fr_not_connect": "デバイスがスリープモードに入るとドライバーは使用できません。いずれかのボタンに触れることでデバイスを復帰させることができます",
+    "hidAlreadyConnected": "HIDデバイスが接続されました",
+    "hidConfNotBrand": "このブランドは現在サポートされていません",
+    "hidConfNotFound": "有効なHIDデバイス構成が見つかりません",
+    "hidDeviceNotFount": "HIDデバイスが存在しない",
+    "hidUnconnected": "HIDデバイスが接続されていません",
+    "import": {
+      "layout": "キーボードのレイアウトが正常にインポートされました。",
+      "title": "インポート成功"
+    },
+    "invalid_macro_json": "無効な構成",
+    "invalid_rgb_json": "無効な構成",
+    "keyboard_not_support_wireless": "このキーボードのファームウェアはワイヤレスをサポートしていません",
+    "keycodeNotFound": "キーコード設定エラー",
+    "limited": "上限を超えました",
+    "macroSizeLimit": "マクロサイズが使用可能サイズを超えています",
+    "notSupportHid": "このデバイスはHIDサービスの対象外です",
+    "select_key": "Please select a button first",
+    "sleep": "接続されたデバイスがないか、デバイスがスリープモードになっています。",
+    "success": "成功",
+    "success_competitive": "競技モードに切り替えました",
+    "success_connect": "接続に成功しました",
+    "success_office": "標準モードに切り替えました",
+    "unknownErr": "不明なエラー"
+  },
+  "onboarding": {
+    "completed": "ガイド完了 🎉",
+    "connect": {
+      "description": "USBケーブルでキーボードをパソコンに接続してください。",
+      "title": "キーボードを接続"
+    },
+    "entry": "はじめに",
+    "flow": {
+      "connect": "デバイスを接続",
+      "keymap": "キーをリマップ",
+      "light": "バックライト効果"
+    },
+    "hint": "ハイライト部分をクリックして操作を完了するか、ツアーをスキップしてください。",
+    "keymap": {
+      "select_a": {
+        "description": "下の機能パネルで「A」をクリックし、スペースキーをリマップします。",
+        "title": "ステップ2 ・「A」にリマップ"
+      },
+      "select_space": {
+        "description": "キーボード下部のスペースキーをクリックして選択します。",
+        "title": "ステップ1 ・ スペースキーを選択"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "右側のカラーピッカーで色を緑に設定します。",
+        "title": "ステップ2 ・ 緑に設定"
+      },
+      "select_static": {
+        "description": "下のライティング効果から「単色」を選択します。",
+        "title": "ステップ1 ・「単色」を選択"
+      }
+    },
+    "skip": "ツアーをスキップ",
+    "step": "ステップ"
+  },
+  "os_key_switch": {
+    "cancel": "キャンセル",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "現在のOS：{{os}}",
+    "desc": {
+      "mac": "Alt キーと Win キーを Opt キーと Cmd キーに変更しますか？",
+      "win": "Opt キーと Cmd キーを Alt キーと Win キーに変更しますか？"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "キーマップ切り替え",
+    "title": {
+      "mac": "このコンピュータで macOS が検出されました",
+      "win": "このコンピュータで Windows が検出されました"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "画像形式はPNG、JPG、またはGIFのみ対応しています"
+    },
+    "resolution": {
+      "limit": "画像サイズは240×240を超えることはできません"
+    },
+    "size": {
+      "limit": "画像ファイルサイズは300KBを超えることはできません"
+    },
+    "upload": {
+      "format": "PNGまたはJPG（最大500KB）"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "この機能では最大{{count}}個のキーを選択できます"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "スキャン間隔"
+    },
+    "file_extra_properties_not_supported": "ファイルに未対応の属性が含まれています。",
+    "file_import_failed": "ファイルのインポートに失敗しました",
+    "file_upload_no_config_file": "構成ファイルが検出されません。アップロードしてください。",
+    "info": "デバイス情報",
+    "infos": {
+      "bluVersion": "Bluetoothバージョン",
+      "deviceDesc": "ファームウェアバージョン",
+      "name": "製品名"
+    },
+    "json_config": "Json設定",
+    "lng": "言語",
+    "log": "実行ログ",
+    "onlyview": "このキーボードは設定を変更できません。",
+    "other": "その他",
+    "others": {
+      "debounce": {
+        "name": "キー遅延応答",
+        "tip": "有効にすると、最小遅延応答を0msに設定できます",
+        "title": "最小値を調整",
+        "warning": {
+          "title": "有効にしてもよろしいですか？"
+        }
+      }
+    },
+    "theme": "外観",
+    "updateLog": "バージョン履歴"
+  },
+  "snap": {
+    "list": "コマンド割り当てリスト"
+  },
+  "test": {
+    "btn": {
+      "reset": "再テスト",
+      "reset_bindings": "バインドをクリア"
+    },
+    "msg": {
+      "bind_success": "{{count}}個のキーが{{audioName}}にバインドされました",
+      "bind_success_single": "{{keyName}}キーが{{audioName}}にバインドされました",
+      "no_key_selected": "先にバインドするキーを選択してください",
+      "reset_success": "リセットに成功しました",
+      "storage_full": "ストレージ容量が不足しています",
+      "unsupported_format": "対応していない音声形式です。MP3、WAV、OGG、またはM4Aをご使用ください。",
+      "upload_success": "音声のアップロードに成功しました"
+    },
+    "per_key_sound": {
+      "desc": "各キーに固有のサウンドを割り当てます。この機能を無効にすると、すべてのキーがデフォルトで選択されたサウンドを使用します。",
+      "tip": "テストマトリックスモード以外では、統一されたキー応答サウンドのみ設定できます。"
+    },
+    "sound": {
+      "tip": "スイッチがオンのとき、キーのテストで音によるフィードバックが有効になります。お好みのサウンドを選択できます。"
+    },
+    "sound_btn": {
+      "Balloon": "風船",
+      "CarHorn": "CarHorn",
+      "Cartoon": "カートゥーン",
+      "CoinCollecting": "コイン獲得",
+      "custom": "カスタム",
+      "default": "デフォルト",
+      "DogBarking": "犬の鳴き声",
+      "Donkey": "ロバ",
+      "Glass": "ガラス",
+      "PartyHorn": "パーティーホーン",
+      "PhoneDial": "電話のダイヤル音",
+      "Punch": "パンチ",
+      "RubberChicken": "ゴムのチキン",
+      "RubberToy": "ゴムのおもちゃ",
+      "Sneeze": "くしゃみ"
+    },
+    "title": {
+      "custom_sound": "カスタムサウンドライブラリ",
+      "per_key_sound": "キーごとのサウンド割り当て",
+      "reset_custom_bindings": "音声バインドをリセットしてもよろしいですか？",
+      "sound": "サウンドエフェクトを有効にする",
+      "sound_effect": "サウンドエフェクト選択",
+      "uploaded_sounds": "アップロード済みサウンド"
+    },
+    "upload": {
+      "browse": "参照してアップロード",
+      "info": "対応形式：MP3、WAV、OGG、M4A ·  合計上限：25 MB  ·  推奨音声：1～2秒",
+      "placeholder": "音声ファイルをここにドラッグ＆ドロップ、または"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "先にキーを選択してください。"
+    },
+    "key": {
+      "direction": "8方向を切り替え ",
+      "gesture": "ボールジェスチャ",
+      "held": "ホールド",
+      "scroll": "ボールスクロール",
+      "scrollLock": "スクロールロック",
+      "tap": "タップ"
+    },
+    "keycode": {
+      "key": "通常キー",
+      "modifiers": "修飾キー"
+    },
+    "key_fun": {
+      "basic": "基本",
+      "comb": "ショートカット",
+      "feature": "OctaShift",
+      "keyCombination": "ショートカット",
+      "layer": "レイヤー",
+      "macro": "マクロ",
+      "simulate": "同時押し",
+      "single": "応用",
+      "special": "特殊キー",
+      "trackball": "トラックボール"
+    },
+    "onlyOneNormalKey": "標準キーは1つだけ設定できます。",
+    "placeholder": {
+      "selectionKeys": "選択キー"
+    },
+    "selectInputFirst": "先に入力フィールドを選択してください。",
+    "slide": {
+      "leftSlide": "左",
+      "rightSlide": "右",
+      "underSlide": "下",
+      "upSlide": "上"
+    },
+    "tips": {
+      "angleGearsDesc": "例：キー4に「90°」を割り当てた場合、キー4をクリックすると現在のレイヤーの使用向きが90°（横向き）に設定されます。",
+      "directionDesc": "例：キー4に「8方向を切り替え」機能を割り当てた場合、キー4をクリックするたびに、トラックボールの方向が時計回りに45度回転します",
+      "disTapLayer": "レイヤーは長押しでのみ設定できます",
+      "disTwoMs": "2つのマウスキーを同時に設定することはできません",
+      "gestureDesc": "例：Key 4に「Gesture Mode」が割り当てられており、かつ「Trackball」セクション内で任意のキー値が設定されている場合、その後、Key 4を押しながらトラックボールを上下左右にスライドさせると、前述のキー値が出力されます。",
+      "held": "（長く押し続けたとき）",
+      "heldTerm": "{{ms}} msを超えて長押し",
+      "knobNotSupportSet": "ノブではこの機能を設定できません",
+      "layerDesc1": "0〜7層に対応し、各層のキーはそれぞれ異なる角度や機能に設定可能です。",
+      "layerDesc2": "例：レイヤー0のキー4には「スクロール（上/下）」を割り当て、レイヤー1のキー4には「8方向トグル」を割り当てることができます。",
+      "layerHeaderDesc": "デフォルトレイヤーは 0 です。 以下はレイヤーを有効・無効にするコマンドです。 複数のレイヤーが有効な場合、数字の大きいレイヤーのキーマップが優先されます。 基本的には、一時的に使うレイヤーには MO(n)、切り替えて使うレイヤーには TO(n) を使うのがおすすめです。 ※TG(n) はオン／オフの状態を自分で管理する必要があるため、意図しないレイヤーが有効なまま残ることがあります。",
+      "layerMODesc": "キーを押している間だけ、レイヤー n を有効にします。 キーを離すと、元の状態に戻ります。 Fn キーのように、一時的に別レイヤーを使いたいときに向いています。",
+      "layerTGDesc": "レイヤー n の有効／無効を切り替えます。 レイヤー n が無効なら有効にし、有効なら無効にします。 キーを離しても状態は変わらず、もう一度押すまで維持されます。 常にオン／オフを意識して使う必要があるため、通常は MO(n) または TO(n) のほうが扱いやすいです",
+      "layerTODesc": "一度押すと、レイヤー n に切り替えます。 このとき、デフォルトレイヤー以外の他のレイヤーはすべて無効になります。 特定のレイヤーをメインの操作レイヤーとして使いたいときに向いています。",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "例：キー4に「垂直スクロール」を割り当てると、キー4を押している間、トラックボールでウィンドウの垂直方向の移動を操作できるようになります。",
+      "selectKey": "選択キー",
+      "simulateAlreadyAddRow": "追加する前に、まず現在のリスト内容を送信してください。",
+      "simulateAlreadyExists": "この数字キーの組み合わせは既に存在します。",
+      "simulateAntiGhosting": "このキーの組み合わせはリセット機能用です。他の組み合わせを設定してください",
+      "simulateMaxLen": "最大4つのキーを選択できます",
+      "simulateMaxList": "最大保存数を超えました",
+      "simulateMinLen": "少なくとも2つのキーを選択してください",
+      "tap": "（短く押したとき）",
+      "tapTerm": "{{ms}} ms以内に離す",
+      "title_placehokder": "タイトルを入力",
+      "title_placeholder": "タイトルを入力"
+    },
+    "title": {
+      "advanceFeatures": "レイヤー操作キー",
+      "basickey": "基本キー",
+      "bindList": "同時押しリスト",
+      "defaultFeatures": "オクタシフト",
+      "dpiReturnRate": "DPI／ポーリングレート",
+      "gesture": "トラックボールジェスチャ",
+      "modifierKey": "修飾キー"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Launcherは選択されたデバイスのVIA jsonファイルを必要とします。下の「確認」ボタンをクリックし、選択されたデバイスのjsonファイルをアップロードしてください。VIA jsonファイルは製品提供元から入手できます。",
+      "title": "VIA JSONファイルのアップロード"
+    }
+  }
+}

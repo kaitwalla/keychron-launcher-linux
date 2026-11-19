@@ -1,0 +1,17 @@
+{
+  "source": "https://launcher.keychron.com/",
+  "syncedAt": "2026-11-19T04:26:05.322Z",
+  "etag": "\"6afe5741-115d\"",
+  "lastModified": "Thu, 19 Nov 2026 01:56:17 GMT",
+  "launcherVersion": "V1.5.5",
+  "stats": {
+    "core": 8,
+    "chunks": 44,
+    "assets": 253,
+    "i18n": 35,
+    "layouts": 38,
+    "cachedDevices": [
+      875824150
+    ]
+  }
+}

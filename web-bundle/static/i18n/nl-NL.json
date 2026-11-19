@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Opmerking:"
+    },
+    "debounce": {
+      "defer_global": "Terugslag per toetsenbord. Bij elke statusverandering wordt er een globale timer gezet. Wanneer er milliseconden geen veranderingen plaatsvinden worden alle invoerveranderingen geactiveerd. Dit is het hoogste prestatie algoritme met het laagste geheugengebruik.",
+      "defer_per_key": "Slaat de toetsaanslag terug. Er wordt een toetstimer ingesteld voor elke statuswijziging. Als de toets niet binnen milliseconden van de terugslag verandert, wordt de statuswijziging van de toets geactiveerd.",
+      "eager_defer_per_key": "Terugslag op een toetsaanslag. Als een toets naar beneden gedrukt is en daar van status veranderd is de reactie instantaan. Hierna volgt bij de terugslag voor milliseconden geen invoer voor die toets. Bij een omhoog staande toets statusverandering wordt er een per toets een timer gezet. Wanneer er gedurende de terugslag milliseconden geen invoer plaatsvindt, verandert de toets van status.",
+      "eager_per_key": "Terugslag per toets. Bij elke statusverandering is de reactie instantaan. Hierna is er geen verdere actie voor die toets voor TERUGSLAG milliseconden.",
+      "none": "Er wordt geen terugslag uitgevoerd.",
+      "tip": {
+        "1": "\"EAGER PER KEY\" is de aanbevolen terugslag modus: een toetsaanslag reageert meteen, maar de daaropvolgende invoer van die toets wordt genegeerd binnen de door jou ingestelde reactietijd.",
+        "2": "Om een andere terugslag modus te selecteren; klik bovenin op de \"?\" knop voor meer uitleg over de andere terugslag-modi.",
+        "3": "Er bestaat een kans dat er dubbelklik problemen ontstaan als de reactiesnelheid te dichtbij 0 ms ingesteld wordt."
+      }
+    },
+    "macro": {
+      "gesture": "Gebaarmodus altijd ingeschakeld houden",
+      "gesture_description": "Wanneer ingeschakeld hoeft u geen gebaarknop toe te wijzen.",
+      "gesture_not_configured": "Kan niet worden geopend. Ga eerst naar de instelling \"Knopfunctie - Trackball\" om de uitvoerwaarde in te stellen.",
+      "scroll": "Scrollmodus altijd ingeschakeld houden",
+      "scroll_description": "Na activering is er geen koppeling met de gebaarknoppen nodig.",
+      "title": "Gebaargedrag (kies er één)"
+    },
+    "nkro": {
+      "desc": "De toetsenbord technologie NKRO (N-Key Rollover) zorgt ervoor dat er geen signalen verloren gaan of conflicten ontstaan wanneer je meerdere toetsen tegelijkertijd indrukt.",
+      "title": "NKRO Instelling"
+    },
+    "performance": {
+      "mode_battery": "Batterijmodus",
+      "mode_high": "Hoogwaardige modus",
+      "mode_normal": "Standaardmodus",
+      "title": "Schakelen tussen Prestatiemodus"
+    },
+    "poll_rate": "Pollingsnelheid instellingen",
+    "poll_rate_tip": {
+      "bt": "Bluetooth verbinding modus",
+      "bt_desc": "In Bluetooth-modus is de pollingsnelheid vast ingesteld op 125 Hz. Vanwege verbindingsbeperkingen kan deze instelling niet worden gewijzigd.",
+      "fr": "2.4GHz connectie modus",
+      "usb": "Kabelverbinding modus"
+    },
+    "sleep": {
+      "backlight": "Automatische uitschakeling achtergrondverlichting starttijd",
+      "magnet": "Rusttijd van het Matrix Scannen van het toetsenbord",
+      "magnet_range": "De Matrix Scannen rusttijd moet langer zijn dan de achtergrondverlichting uitschakelvertraging en korter dan de slaap time-out periode.",
+      "magnet_tip": "Voor Hall Effect toetsenborden moet de rusttijd van het Matrix scannen langer zijn dan 60 seconden.",
+      "time": "Automatische slaapmodus starttijd"
+    },
+    "tips": {
+      "keepLayer_close": "2. Als deze optie is uitgeschakeld, schakelt NapePro mee met Laag 1 wanneer u naar het bewerkingsscherm van Laag 1 gaat.",
+      "keepLayer_enable": "1. Als deze optie is ingeschakeld en NapePro bijvoorbeeld op \"Laag 0\" draait, behoudt NapePro de toetsindeling van \"Laag 0\", zelfs als u naar het bewerkingsscherm van \"Laag 1\" overschakelt."
+    },
+    "title": {
+      "keepLayer": "Laagbewerkingsmodus"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. Standaard bestuurt de trackball de cursor\\n2. Als deze functie is ingeschakeld, wisselt u van laag door de trackball over een aangepaste afstand te rollen; na een periode van inactiviteit wordt automatisch teruggeschakeld naar de normale laag\\n    (Pas dit aan onder “Snap Action” → Trackball)",
+      "title": "Laagwisseling met trackball"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Apparaat verbonden",
+        "idle": "Tik om het apparaat te verbinden",
+        "pending": "Autorisatie starten..."
+      },
+      "download_assistant": {
+        "idle": "Klik om de nieuwste Assistant te downloaden"
+      },
+      "resume_assistant": {
+        "done": "Verder verwerken",
+        "idle": "Assistant ingeschakeld",
+        "pending": "Verwerking gaat verder…",
+        "prompt": "Ik heb het geopend"
+      },
+      "undo_remap": {
+        "done": "Toetstoewijzing ongedaan gemaakt",
+        "idle": "Deze toetstoewijzing ongedaan maken",
+        "pending": "Ongedaan maken..."
+      }
+    },
+    "clear_tooltip": "Gesprek wissen",
+    "close_tooltip": "gesloten",
+    "deep_thinking": "Diep nadenken",
+    "generated_content_notice": "Door AI gegenereerde inhoud kan fouten bevatten. Controleer dit.",
+    "input_placeholder": "Vraag het aan Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Gericht op snelle respons",
+        "label": "Sneller"
+      },
+      "deepseek-v4-pro": {
+        "description": "Voor complexere taken",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Gebalanceerd",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Normaal",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Uitvoering voltooid, maar er is geen weer te geven respons ontvangen.",
+    "pin": {
+      "tooltip_off": "Losmaken",
+      "tooltip_on": "Chatvenster vastzetten"
+    },
+    "pinned_success": "Het dialoogvenster is vastgezet en kan niet worden versleept.",
+    "quick": {
+      "connect_keyboard": "Wijs de Spatietoets opnieuw toe aan A",
+      "remap_space": "Wijzig het lichteffect naar Band Spiral Val",
+      "set_light": "Help me Discord te openen"
+    },
+    "result": {
+      "connect_failed": "Verbinden mislukt: {{error}}",
+      "device_connected": "Apparaat verbonden",
+      "no_device_undo": "Er is geen apparaat verbonden, dus de toewijzing kan niet ongedaan worden gemaakt.",
+      "no_remap_to_undo": "Er is geen toewijzing om ongedaan te maken.",
+      "undo_failed": "Toewijzing ongedaan maken mislukt: {{error}}",
+      "undo_success": "Laatste toewijzing ongedaan gemaakt en {{count}} toets(en) hersteld."
+    },
+    "select_model": "Model selecteren",
+    "status": {
+      "answering": "Antwoorden",
+      "executing": "Uitvoeren",
+      "loading": "Laden",
+      "thinking": "Nadenken",
+      "verifying": "Verifiëren"
+    },
+    "stopped": "Gestopt",
+    "title": "Keychron AI",
+    "unpinned_success": "Losgemaakt",
+    "welcome": "Hoi! \"Keychron AI Assistant\" kan u helpen apparaten te verbinden, toetsen opnieuw toe te wijzen, lichteffecten aan te passen, macro's te maken en meer. Stel me gerust een vraag!"
+  },
+  "application": {
+    "addr": "Open snel een webpagina",
+    "add_addr": "Adres toevoegen",
+    "apple_silicon_version": "Download voor Apple Silicon (.pkg)",
+    "app_duplicate": "Deze applicatie bestaat al. Het is niet nodig om deze opnieuw toe te voegen.",
+    "app_hint": "Het is mogelijk om een sneltoets in te stellen. Klik op de software die je snel wil kunnen open en koppel deze vervolgens aan een toets.",
+    "app_placeholder": "Selecteer een toepassing",
+    "clear_all": "Alles wissen",
+    "desktop_old_content": "Download en installeer de nieuwste versie van de desktopservice om deze functie te gebruiken.",
+    "desktop_old_title": "Verouderde desktopservice gedetecteerd.",
+    "download_keychron_assistant": "Nog niet geïnstalleerd? Klik om te downloaden",
+    "download_new_assistant_tip": "Download de nieuwste Keychron Assistant om alle functies te gebruiken.",
+    "download_zip_tip": "Opmerking: voordat je de Keychron Assistent installeerd, moet het gedownloade bestand uitgepakt worden.",
+    "file_not_found": "Bestand bestaat niet",
+    "intel_version": "Download voor Intel Macs (.dmg)",
+    "keySetting": "Deze toets heeft al een snelkoppeling!",
+    "key_no_conf": "Er zijn geen sneltoetsen ingesteld",
+    "limited": "Het maximale limiet is overschreden. Momenteel is het limiet voor snelle start mogelijkheden 5. Dit maximum zal in de toekomst waarschijnlijk verhoogd worden.",
+    "need_keychron_assistant": "Voor deze functie moet Keychron Assistent actief zijn",
+    "no_key_selected": "Geen toets geselecteerd",
+    "open_assistant_no_response_tip": "Als er niets gebeurt na het klikken op \"Openen\", download dan de nieuwste Assistant en probeer het opnieuw.",
+    "open_tip1": "1. De snelstartfunctie houdt in dat u de toepassing die u snel wilt starten aan een bepaalde knop koppelt; klik op de knop om snel te starten.",
+    "open_tip2": "2. Download eerst Assist en voeg vervolgens de toepassing toe die u snel wilt starten. Keer ten slotte terug naar de launcher voor de toetstoewijzing en het starten.",
+    "select_key_to_bind": "Selecteer een toets van het toetsenbord om deze instelling te binden",
+    "soft": "Start applicatie",
+    "submit_hint": "Selecteer de software die je snel wil kunnen openen en klik op [Indienen]. Na het indienen kun je de snelkoppeling activeren en gebruiken.",
+    "title_placeholder": "Aangepaste titel (optioneel)",
+    "unsupported_feature": "Niet-ondersteunde functie",
+    "unsupported_feature_download_new_version": "Deze functie wordt niet ondersteund. Download de nieuwste versie om het te proberen.",
+    "url": "Open snel een webpagina",
+    "url_hint": "Je kunt een sneltoets instellen voor een website. Kopieer het webadres dat je snel wil kunnen openen en koppel dit aan een toets",
+    "url_placeholder": "Vul een geldige URL in"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Ga verder",
+      "later": "Later",
+      "openSystemPreferences": "Open Systeemvoorkeuren",
+      "restartMessage": "Toegankelijkheidsrechten zijn succesvol verleend. De app moet opnieuw worden opgestart om van kracht te worden.",
+      "restartNow": "Nu opnieuw opstarten",
+      "restartTitle": "Rechten verleend",
+      "step1": "Klik op de onderstaande knop om naar de pagina met toegankelijkheidsrechten van het systeem te gaan",
+      "step2": "Zoek de Launcher Assistant-schakelaar en schakel de autorisatie in",
+      "step3": "Voer uw wachtwoord in",
+      "step4": "Sluit na de autorisatie de app af en open deze opnieuw om van kracht te worden\"",
+      "welcomeTitle": "Welkom bij de Assistent"
+    },
+    "click_no_response_tip": "Open de muisinstellingen van uw computer voor opties voor aanwijzer, scrollen en klikken.",
+    "common": {
+      "add": "Toevoegen",
+      "back": "Terugkeren",
+      "delete": "Verwijderen",
+      "info": "Info",
+      "refresh": "Vernieuwen",
+      "settings": "Instellingen"
+    },
+    "hint_reset": "Er is een apparaatwijziging gedetecteerd. Vanwege een verschil in indeling werken mogelijk sommige toetsen niet zoals weergegeven in Snelle Start. Wil je de instellingen opnieuw instellen voor de nieuwe indeling?",
+    "hint_reset_1": "Gedetecteerd dat u naar een ander apparaat bent overgeschakeld. Wilt u uw instellingen resetten?",
+    "hint_reset_2": "(Opmerking: Vanwege verschillen in de toetsindeling tussen modellen kan het zijn dat de snelle start knoppen die je hebt ingesteld niet meer goed werken.)",
+    "home": {
+      "addAddress": "Adres toevoegen",
+      "addSoftwareDescription": "Voeg hieronder de software toe die je snel wil kunnen openen en klik vervolgens op \"Snelle start\" om de knop te koppelen in de launcher.",
+      "delete": "Verwijderen",
+      "onceAddedDescription": "Wanneer je de app hieronder hebt toegevoegd; klik op de knop om terug te gaan.",
+      "quickStartApplication": "Snelle Start Applicatie",
+      "search": "Zoeken",
+      "setUpQuickStart": "Snelstart instellen",
+      "tooltipText1": "1. Met de snelle start functie kun je toepassingen die je snel op wil starten koppelen aan een knop. Na het koppelen kun je de gekozen toepassing snel starten door op de gekoppelde knop te drukken.",
+      "tooltipText2": "2. Klik op het \\\"+\\\" teken om de toepassing te selecteren die je snel wil starten. Klik vervolgens op \"Snelle Start Openen\" om terug te keren naar de launcher, toetsen toe te wijzen en de toepassing te starten."
+    },
+    "license": {
+      "agree": "Akkoord",
+      "disagreeAndWithdraw": "Weigeren en terugkeren",
+      "userLicenseAgreement": "Gebruikerslicentieovereenkomst",
+      "welcomeDescription": "Ga akkoord met de",
+      "welcomeDescriptionEnd": "zodat we je beter van dienst kunnen zijn",
+      "welcomeTitle": "Welkom bij de Assistent"
+    },
+    "open_title": "1. Snelstartwerk U moet Assist downloaden om het te gebruiken",
+    "open_title2": "2. Vanwege de software-update wordt aangeraden de nieuwste versie van Assist te downloaden en te installeren.",
+    "settings": {
+      "aikeyUpdate": "AIKey-verbeteringen: aanpasbare sjablonen en snelle activering, verbeterde commandoverdeling en responsverwerking voor betere stabiliteit en gebruiksgemak.",
+      "autostart": "Automatisch starten bij opstarten",
+      "currentLatestVersion": "huidigeLaatsteVersie",
+      "endUserLicenseAgreement": "Eindgebruikerslicentieovereenkomst",
+      "fixedKnownIssues": "Bekende problemen opgelost",
+      "interfaceOptimization": "Interface optimalisatie",
+      "language": "taal",
+      "mosUpdate": "MOS scroll-/versnellingsoptimalisatie: herwerkte versnellingscurve en samplingstrategie voor soepelere, consistentere besturing bij zowel lage als hoge snelheden, met minder trilling en latentie.",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. Het handelsmerk Keychron Assistant is eigendom van Keychron of is geregistreerd bij de betreffende instanties. Alle andere handelsmerken zijn eigendom van hun respectieve eigenaren.",
+      "nkroDescription2": "Bij het uitzetten van NKRO zal het toetsenbord tot 6 toetsaanslagen tegelijkertijd correct registeren.",
+      "selectLanguage": "selecteerTaal",
+      "title": "Instellingen",
+      "updateLog": "Bijwerkingsnotities"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Gateron Jade Magnetische Switch",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Lime-fast Magnetic Switch",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Bij één of meer toetsen is het kalibreren mislukt. Controleer de switch op het toetsenbord en de toets instelling!",
+    "set_successfully": "De switch configuratie is succesvol aangepast.",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Controleer of de vervangende switch op het toetsenbord klopt met de geselecteerde switch optie.",
+    "sure_content2": "Klik op de \"Bevestig\" knop onderin. Hiermee ga je naar de kalibratie pagina om deze toetsen te kalibreren.",
+    "sure_title": "Weet je zeker dat je het switch type wil veranderen?",
+    "switch_type_settings": "Switch Type Instellingen",
+    "tip": {
+      "1": "Met deze functie kun je voor het hele toetsenbord het type magnetische switch instellen. Na de configuratie verandert de kleur van de toetsrand afhankelijk van het type switch dat je kiest. De instellingsvolgorde is als volgt:",
+      "2": "Vervang eerst alle magnetische switches op het toetsenbord (het volledige toetsenbord ondersteunt maar één magnetische switch type) en controleer of de vervangende switches in de lijst hieronder staan.",
+      "3": "Kies het magnetische switch type hieronder en klik op de knop \"Alle knoppen instellen\" om de configuratie te voltooien.",
+      "4": "Herkalibreer alle toetsen om het verschil tussen de magnetische switch types te herstellen."
+    },
+    "tip_reset": "Als je op deze reset knop drukt, worden alle eerder geconfigureerde snelle start instellingen verwijderd.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC KOM Magnetische Switch"
+  },
+  "common": {
+    "advance": "Geavanceerde",
+    "basic": "Basis",
+    "beta_test_version": "Bètatest",
+    "cancel": "Sluiten",
+    "cancel_btn": "Annuleer",
+    "clear": "Verwijderen",
+    "close": "Sluiten",
+    "connected": "Verbonden",
+    "connect_btn": "Verbinden",
+    "connect_tip": "wil verbinden met een HID apparaat",
+    "create": "Creëren",
+    "delete": "Verwijderen",
+    "deleteConfirm": "Bevestigen dat je deze data wilt resetten?",
+    "disconnected": "Niet verbonden",
+    "download": "Downloaden",
+    "empty": "Leeg",
+    "error": "Fout",
+    "export": "Exporteren",
+    "general": "Algemeen",
+    "hide": "Verbergen",
+    "iknow": "Bevestigd",
+    "import": "Importeren",
+    "is": "Ja",
+    "keyboard": "Toetsenbord",
+    "key_back": "Herstellen",
+    "key_confirm": "Bevestig",
+    "loading": "Wordt geladen...",
+    "matrix": "Testmatrix",
+    "max_string_length": "Tekst overschrijdt de maximale lengtelimiet",
+    "min": "Minuten",
+    "mouse": "Muis",
+    "noResult": "Geen resultaten",
+    "not": "Nee",
+    "notSubmit": "Niet-ingediende gegevens. Nu indienen?",
+    "on": "aan",
+    "open": "Aan",
+    "paired": "gekoppeld",
+    "plugged_in": "Aangesloten",
+    "plug_and_ret": "Sluit het apparaat aan en probeer het opnieuw.",
+    "plug_and_retry": "Sluit het apparaat aan en probeer het opnieuw",
+    "recover": "Herstellen",
+    "reset": "Indeling resetten",
+    "resetLayout": "Indeling resetten",
+    "reset_single": "Enkele reset",
+    "resolution_not_support": "De toetsenbordkaart kan niet worden weergegeven omdat het browservenster te klein is.",
+    "results": "Resultaten",
+    "save": "Opslaan",
+    "search": "Zoeken",
+    "select": "Selecteren",
+    "selectall": "Selecteer alles",
+    "status": {
+      "update_success": "Succesvol bijgewerkt"
+    },
+    "submit": "Bevestigen",
+    "timeSync": "Schermtijd kalibreren",
+    "turnoff": "Sluiten",
+    "turnon": "Aan",
+    "type": "Type",
+    "upload": "Uploaden",
+    "view": "Bekijken",
+    "warring": "Waarschuwing",
+    "window_too_small": "Het voorbeeld kan niet worden weergegeven omdat het venster te klein is."
+  },
+  "connecting": "Aan het verbinden",
+  "cross": {
+    "btn": {
+      "active": "Toetsenbord/muis over schermen",
+      "agree": "Akkoord",
+      "cancel": "Annuleren",
+      "close": "Sluiten",
+      "connect": "Verbinden",
+      "disconnect": "Verbinding verbreken",
+      "minimize": "Minimaliseren",
+      "quick": {
+        "connect": "Snel verbinden"
+      },
+      "reject": "Weigeren",
+      "reject_cancel": "cancel",
+      "trust": "Apparaat vertrouwen",
+      "waiting": "Wachten..."
+    },
+    "disconnect_confirm": {
+      "content": "Het verbreken van de verbinding stopt bestandsoverdrachten. Gestarte overdrachten worden opgeslagen in de geschiedenis en wachtende bestanden worden verwijderd.",
+      "title": "Bestandsoverdracht bezig"
+    },
+    "file_transfer": {
+      "average_speed": "Gem. snelheid",
+      "change": "Wijzigen",
+      "clear": "Wissen",
+      "clear_failed_desc": "Kan lokale overdrachtsgeschiedenis niet wissen",
+      "clear_failed_title": "Wissen mislukt",
+      "connected": "Verbonden",
+      "delete": "Verwijderen",
+      "desc": "Elk bestandstype · Stabiele overdracht naar verbonden computers",
+      "direction": {
+        "receive": "Ontvangen",
+        "send": "Verzenden"
+      },
+      "dir_err_desc": "De geselecteerde ontvangstmap kan niet worden gebruikt",
+      "dir_err_title": "Bijwerken map mislukt",
+      "dir_ok_desc": "Nieuwe bestanden worden opgeslagen in de geselecteerde map",
+      "dir_ok_title": "Opslagmap bijgewerkt",
+      "drop_unavailable_desc": "Gebruik de knop \"Selecteren\" om dit bestand te kiezen",
+      "drop_unavailable_title": "Kan bestandspad niet lezen",
+      "elapsed_label": "Verstreken tijd",
+      "enable": "Bestandsoverdracht inschakelen",
+      "file_missing_desc": "Het originele bestand is verplaatst of verwijderd en kan niet opnieuw worden verzonden.",
+      "file_missing_title": "Origineel bestand bestaat niet",
+      "history": "Overdrachtsgeschiedenis",
+      "no_active": "Geen actieve overdrachten",
+      "no_history": "Geen overdrachtsgeschiedenis",
+      "open": "Instellingen",
+      "open_err_desc": "Kan de ontvangstmap niet openen",
+      "open_err_title": "Kan map niet openen",
+      "open_folder": "Openen",
+      "peer_cancelled": "Het andere apparaat heeft de overdracht geannuleerd",
+      "quick_send": "Snel verzenden",
+      "quick_send_desc": "Selecteer bestanden en verzend rechtstreeks naar de verbonden pc",
+      "receive_failed_desc": "Bestand onvolledig of kon niet lokaal worden opgeslagen",
+      "receive_failed_title": "Bestand ontvangen mislukt",
+      "receiving": "Ontvangen",
+      "receiving_path": "Lokaal opslagpad",
+      "resend": "Opnieuw verzenden",
+      "select_button": "Bestanden selecteren",
+      "select_desc": "Kies specifieke bestanden om over te dragen",
+      "select_title": "Klik om bestanden te selecteren",
+      "sending": "Verzenden",
+      "send_failed_desc": "Kan het geselecteerde bestand niet verzenden",
+      "send_failed_title": "Bestandsoverdracht mislukt",
+      "send_to": "Verzenden naar",
+      "status": {
+        "cancelled": "Geannuleerd",
+        "failed": "Mislukt",
+        "received": "Ontvangen",
+        "receive_error": "Ontvangstfout",
+        "sent": "Verzonden"
+      },
+      "title": "Bestandsoverdracht",
+      "transfer_time": "Overdrachtstijd",
+      "transmitting": "Overdragen",
+      "unsupported_file": "Dit bestandsformaat wordt niet ondersteund voor overdracht",
+      "waiting": "Wachten"
+    },
+    "notification": {
+      "conn_end_t": "Verbinding verbroken",
+      "conn_err_t": "Verbinding mislukt",
+      "conn_lost_t": "Verbinding verloren",
+      "conn_reject_t": "Verbindingsverzoek geweigerd",
+      "conn_req_err": "Verzenden van verbindingsverzoek mislukt",
+      "hist_clear_err": "Wissen van verbindingsgeschiedenis mislukt",
+      "hist_clear_ok": "Verbindingsgeschiedenis gewist",
+      "id_err_t": "Verificatie mislukt",
+      "network_lost": "Netwerkverbinding verloren. Cross-screen-sessie beëindigd.",
+      "op_err_t": "Bewerking mislukt",
+      "op_ok_t": "Gelukt",
+      "pair_id_err": "Verificatie van gekoppeld apparaat mislukt",
+      "pair_ok": "Apparaat succesvol gekoppeld",
+      "pair_ok_t": "Gekoppeld",
+      "peer_end": "Het andere apparaat heeft de cross-screen-sessie beëindigd",
+      "peer_reject": "Het andere apparaat heeft het verzoek geweigerd",
+      "reconfirm_t": "Herbevestiging vereist",
+      "sync_err_t": "Synchronisatie mislukt",
+      "trust_id_changed": "Identiteit van vertrouwd apparaat gewijzigd. Bevestig het verbindingsverzoek opnieuw.",
+      "trust_id_err": "Verificatie van vertrouwd apparaat mislukt",
+      "trust_rm_err": "Verwijderen van vertrouwd apparaat mislukt",
+      "trust_sync_err": "Vertrouwensreferenties niet gesynchroniseerd met het andere apparaat"
+    },
+    "page": {
+      "sub_desc": "Verbind twee pc's · Toetsenbord/muis over schermen · Klembord handmatig synchroniseren · Direct bestanden slepen — zo natuurlijk als één pc",
+      "sub_title": "Functievoorbeeld",
+      "title": "Cross-Screen"
+    },
+    "panel": {
+      "desc": "Maximaal 2 pc's verbonden (incl. lokaal) · Apparaatfuncties beschikbaar na koppeling",
+      "found": "apparaten gevonden",
+      "history": {
+        "active": "Uitgaand",
+        "passive": "Inkomend",
+        "subtitle": "Onlangs verbonden",
+        "title": "Verbindingsgeschiedenis"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Overig",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Alle pc's op dezelfde Wi-Fi-router scannen",
+        "start": "Scannen starten",
+        "stop": "Scannen stoppen",
+        "title": "Lokaal netwerk scannen.."
+      },
+      "tag_1": "Vertrouwd",
+      "title": "Pc verbinden"
+    },
+    "scan": {
+      "incoming_notice": "Na acceptatie kan het andere apparaat een cross-screenverbinding met deze computer maken",
+      "incoming_subtitle": "Verzoeken om verbinding te maken met deze computer",
+      "incoming_title": "Inkomend verbindingsverzoek",
+      "network_changed_cancel": "Niet nu",
+      "network_changed_confirm": "Opnieuw scannen",
+      "network_changed_desc": "De netwerkomgeving is gewijzigd. Opnieuw scannen?",
+      "network_changed_title": "Netwerk gewijzigd",
+      "rejected": "Het verbindingsverzoek is geweigerd door het andere apparaat",
+      "request_confirm": "Wachten op bevestiging van peer... Verzoek verloopt over",
+      "request_tip": "Verbinding aanvragen met",
+      "trust": "Vertrouw dit apparaat voor toekomstige verbindingen.",
+      "unavailable": "Dit andere apparaat is tijdelijk niet beschikbaar"
+    },
+    "settings": {
+      "automatic_connection": "Apparaat automatisch verbinden",
+      "automatic_connection_help": "Automatisch verbinden: selecteer een apparaat op deze computer om bij de volgende start automatisch verbinding te maken.",
+      "automatic_connection_hint": "(Beide apparaten moeten zijn ingesteld)",
+      "clear_automatic_device": "Automatisch verbonden apparaat wissen",
+      "close": "Sluiten",
+      "confirm": "Bevestigen",
+      "disconnect_shortcut": "Cross-Screen verbreken",
+      "disconnect_shortcut_help": "Als cross-screen niet meer werkt, gebruik deze sneltoets om de verbinding te verbreken.",
+      "enter_shortcut_key": "Aangepaste toets invoeren",
+      "no_trusted_devices": "Geen vertrouwde apparaten",
+      "remove_confirmation": "{device} niet langer vertrouwen?",
+      "remove_device": "Vertrouwd apparaat verwijderen",
+      "select_device": "Vertrouwd apparaat selecteren",
+      "shortcut_hint": "Supports letters, numbers, and F1–F12; press Backspace or Delete to clear",
+      "shortcut_keys": "Sneltoetsen",
+      "system_lock_shortcut": "Scherm vergrendelen",
+      "title": "Vertrouwen en automatisch verbinden",
+      "trusted_count": "Vertrouwde apparaten ({count})",
+      "trust_help": "Vertrouwen: een vertrouwd apparaat kan de volgende keer zonder bevestiging verbinden."
+    },
+    "step": {
+      "collapse": "Inklappen",
+      "connected": "Verbonden",
+      "desc": "Scan en koppel een andere pc in Keychron Assistant · Eenmaal verbonden zijn cross-screen toetsenbord- en muisbesturing en bestandsoverdracht beschikbaar",
+      "desc_1": "Ontdek automatisch pc's op hetzelfde lokale netwerk en verstuur een verzoek",
+      "desc_2": "De andere kant klikt op \"Toestaan\" om de koppeling te voltooien",
+      "desc_3": "Alle cross-screen-functies beschikbaar",
+      "expand": "Uitklappen",
+      "local": "Lokaal",
+      "network_changed_cancel": "Niet nu",
+      "network_changed_confirm": "Opnieuw scannen",
+      "network_changed_desc": "De netwerkomgeving is gewijzigd. Opnieuw scannen?",
+      "network_changed_title": "Netwerk gewijzigd",
+      "title": "Verbindingsstroom",
+      "title_1": "Scannen en aanvragen",
+      "title_2": "Andere kant bevestigt",
+      "title_3": "Connection Established",
+      "trust": "Verbonden · Vertrouwd",
+      "wait_1": "Wachten op",
+      "wait_2": "Om op \"Toestaan\" te klikken",
+      "wait_3": "Koppelen met een andere pc"
+    },
+    "tabs": {
+      "file_transfer": "Bestandsoverdracht",
+      "settings": "Instellingen"
+    },
+    "time": {
+      "ago": "geleden",
+      "days": "dagen",
+      "hours": "uur",
+      "just_now": "zojuist",
+      "last": "Laatste",
+      "last_connection": "Laatste verbinding",
+      "minutes": "minuten",
+      "months": "maanden",
+      "seconds": "seconds"
+    },
+    "view": {
+      "bottom": "Onder",
+      "desc": "Wanneer de muisaanwijzer de opgegeven schermrand kruist, bedienen uw toetsenbord en muis het verbonden apparaat.",
+      "left": "Links",
+      "off": "Uit",
+      "right": "Rechts",
+      "title": "Schermkruisrand instellen",
+      "top": "Boven"
+    },
+    "web": {
+      "auto_connect_target": "Doel voor automatisch verbinden",
+      "center_cursor": "Cursor centreren",
+      "clipboard": "Klembord",
+      "clipboard_desc": "Gekopieerde inhoud handmatig synchroniseren tussen pc's",
+      "connect_assistant": "Assistant openen",
+      "connect_hint": "De verbindingsfunctie moet binnen Assistant worden uitgevoerd.",
+      "custom_screenshot": "Aangepaste schermafbeelding",
+      "direction": "Richting",
+      "drop_box_key": "Sneltoets voor dropbox",
+      "exit_application": "Verbinding verbreken",
+      "file_transfer": "Bestandsoverdracht",
+      "file_transfer_desc": "Selecteer bestanden of druk op de sneltoets om de dropbox te openen",
+      "hold_ctrl": "Houd Ctrl ingedrukt om schermen te kruisen",
+      "in_progress": "taken",
+      "items": "items",
+      "keyboard_mouse": "Toetsenbord / muis delen",
+      "keyboard_mouse_desc": "Wissel de besturing wanneer de cursor de schermrand kruist",
+      "loading": "Cross-screen-status ophalen van Assistant…",
+      "lock_pc": "Pc vergrendelen",
+      "max": "Max",
+      "not_set": "Nee",
+      "off": "Uit",
+      "on": "Aan",
+      "ongoing": "Bezig",
+      "read_only": "Alleen weergeven · Wijzig instellingen in Keychron Assistant",
+      "recent_items": "Recente items",
+      "save_dir": "Opslagmap",
+      "settings": "Instellingen",
+      "settings_desc": "Vertrouwde apparaten · Automatisch verbinden · Sneltoetsen",
+      "shortcut_mapping": "Sneltoetstoewijzing",
+      "switch_pc": "Pc wisselen",
+      "sync_mode": "Synchronisatiemodus",
+      "target_device": "Doelapparaat",
+      "title": "Cross-Screen-status",
+      "trusted_devices": "Vertrouwde apparaten",
+      "trust_auto_connect": "Vertrouwen en automatisch verbinden"
+    }
+  },
+  "debounce": {
+    "backlight": "De slaaptijd van de achtergrondverlichting mag niet korter zijn dan 5 seconden",
+    "mode": "Debounce-modus",
+    "press": "Indrukseconden",
+    "release": "Resetseconden",
+    "response": "Reactieseconden",
+    "scan": "Scansnelheid",
+    "setting": "Toetsenbordbouncetijd instellingen",
+    "sleep_limit": "De slaaptijd kan niet minder zijn dan 1 minuut.",
+    "tip": "De starttijd van de automatische uitschakeling van de achtergrondverlichting moet eerder zijn dan de starttijd van de automatische slaapstand.",
+    "warning": {
+      "content": "(Let op: Instellen onder 10 ms kan dubbelklikken veroorzaken. Stel dit met zorg in.)",
+      "title": "Weet u zeker dat u dit wilt instellen?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Toetsenborddemo",
+    "device_mouse": "Muisdemo",
+    "exit": "Demonodus verlaten",
+    "keyboard": "Uitproberen zonder toetsenbord",
+    "mode": "Demonodus",
+    "mouse": "Uitproberen zonder muis",
+    "tip": "Let op: Dit staat momenteel in demomodus en dient alleen ter demonstratie zonder daadwerkelijke functionaliteit",
+    "title": "Demo"
+  },
+  "device": {
+    "version": "Apparaatversie"
+  },
+  "device_add": "Verbinden",
+  "device_select": {
+    "notify": "Kies een apparaat van de lijst om door te gaan.",
+    "select": "Ga door met selecteren",
+    "un_select": "Geen apparaat geselecteerd"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Typtest"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Verbinden",
+      "2": "Volgende",
+      "3": "Vorige",
+      "6": "Volgende update",
+      "enterBootloaderMode": "Upgrademodus openen",
+      "flash": "Firmware bijwerken",
+      "matchDevice": "Apparaat matchen",
+      "retry": "Opnieuw proberen",
+      "startUpgrading": "Upgraden starten"
+    },
+    "description": "Release-opmerkingen",
+    "downloadFailed": "Het downloaden van het firmwarebestand is mislukt",
+    "error": {
+      "diff_model": "De firmware modelen van de apparaten zijn inconsistent",
+      "get_dfu_version": "Het is niet gelukt om de firmware bijwerkingsversie van het apparaat te verkrijgen"
+    },
+    "flashError": "Downloaden van firmware mislukt",
+    "flashSuccess": "Firmware succesvol bijgewerkt",
+    "info": {
+      "currentVersion": "Huidige versie",
+      "latestVersion": "Laatste Versie",
+      "updateSize": "Firmwaregrootte",
+      "updateTime": "Laatste Update"
+    },
+    "mouse": {
+      "step1_hid_device": "Druk op de K, E en Y toetsen in die volgorde en ga naar de volgende stap zodra de opdracht voor het verbinden van het HID-apparaat verschijnt."
+    },
+    "notFound": "De nieuwste firmware voor dit apparaat is niet gevonden",
+    "productNotExist": "Apparaat informatie niet gevonden",
+    "requestFail": "Apparaat zoeken mislukt; check of het apparaat niet in gebruik is door een ander programma.",
+    "syncQuickStart": "Snelstart synchroniseren",
+    "tip": {
+      "confirm": "Bevestig",
+      "currentSelect": "Momenteel geselecteerd"
+    },
+    "tips": {
+      "0": "Voor dit apparaat is er momenteel geen firmware-update beschikbaar.",
+      "4": "Als je een Windows-apparaat gebruikt en de QMK Toolbox Driver nog niet hebt geïnstalleerd, volg dan de onderstaande stappen. Als je de QMK Toolbox Driver al hebt geïnstalleerd, klik dan op 'Volgende'.",
+      "5": "Klik op de knop 'Toolbox downloaden' hieronder om Toolbox te downloaden en uit te pakken.",
+      "6": "Pak de bestanden uit, klik met de rechtermuisknop op het Toolbox-pictogram of zoek naar “driver” in de zoekbalk van het systeem en selecteer vervolgens “Als administrator uitvoeren” om het te openen.",
+      "7": "Open het en klik op het menu 'Tool'",
+      "8": "Klik op 'Installeer drivers', klik daarna op 'Ja' om de firmware drivers te installeren en wacht op de installatie.",
+      "9": "Nadat de installatie compleet is; klik op 'Volgende' om te beginnen met het bijwerken van de firmware.",
+      "10": "Opmerking: Je kunt klikken",
+      "11": "Volg de onderstaande stappen.",
+      "12": "Ontkoppel het toetsenbord van de USB-kabel",
+      "13": "Houd de ESC toetsenbord ingedrukt en doe tegelijkertijd de USB kabel weer terug in het toetsenbord. Het toetsenbord zal zich voorbereiden op het updaten van de firmware.",
+      "15": "Als dit gelukt is, zal er een knop verschijnen met 'Firmware bijwerken'. Klik die aan.",
+      "16": "Koppel het apparaat niet los tijdens de firmware-update.",
+      "18": "Toolbox downloaden",
+      "19": "Toolbox Driver installatie instructievideo",
+      "20": ", voor een gedetailleerde uitleg over het installeren van de Toolbox Driver",
+      "22": "Klik de \"Verbind\" knop om het huidige apparaat te verbinden. Het systeem zal automatisch de firmware versie van het apparaat testen.",
+      "23": "Maak het toetsenbord gereed voor een firmware bijwerking door de Fn en nummer 1 toets samen minstens 5 seconden vast te houden totdat het blauwe indicatielampje oplicht.",
+      "24": "Nadat het matchen succesvol is zal de \"Brush firmware\" knop verschijnen. Klik hier op om de firmware bij te werken.",
+      "25": "Klik op \"Apparaat matchen' hieronder, selecteer het apparaat dat begint met ({{ modus }}) en match het.",
+      "26": "Werk de Bluetooth-module bij in USB-modus.",
+      "27": "Klik op de knop hieronder om de nieuwste firmwareversie op te halen.",
+      "28": "Houd, terwijl het toetsenbord niet is verbonden, de toets in de linkerbovenhoek ingedrukt en sluit het toetsenbord vervolgens met een USB-kabel op de computer aan om de firmware-updatemodus te openen.",
+      "29": "Verwijder, terwijl het toetsenbord is losgekoppeld, de keycap en zoek het gaatje van de resetschakelaar naast de switch. Druk met een speld op de schakelaar in het gaatje terwijl u het toetsenbord via USB op de computer aansluit. Het toetsenbord schakelt over naar de firmware-updatemodus.",
+      "bl-exceeded": "Aantal pogingen overschreden. Sluit de kabel opnieuw aan.",
+      "clickMatchBtn": "Klik op de knop 'Apparaat koppelen' hieronder en selecteer het apparaat dat begint met {{dfuName}} om het te koppelen",
+      "currentDongle": "(Gebruik een bekabelde verbinding om uw toetsenbord/muis bij te werken. Deze pagina toont momenteel de ontvanger.)",
+      "link_wired_content": "De muis gaat tijdens de draadloze firmware-update in slaapstand, waardoor deze onbruikbaar wordt",
+      "link_wired_title": "Maak een bekabelde verbinding voordat u upgradet",
+      "longPress": "Druk eerst op ESC en houd vervolgens de Tab-toets 3 seconden ingedrukt.",
+      "matchErr": "Momenteel niet gekoppeld. Selecteer handmatig het apparaat dat u wilt upgraden.",
+      "mouseTip2": "2. Als het apparaat gekoppeld en gematcht is, klik op 'Firmware bijwerken' om te starten.",
+      "mouseTip4": "Klik op 'Apparaat verbinden' en selecteer Bootloader",
+      "mouseTip6": "(Koppel de ontvanger niet los van de computer tijdens het flashen van de firmware)",
+      "mouseTip7": "Wacht op de voltooiing van de bijwerking - een \"succes\" bericht zal verschijnen.",
+      "patch": {
+        "1": "Deze update is een beveiligingspatch. Volg eerst de onderstaande stappen om bij te werken.",
+        "2": "Koppel in de huidige toestand de USB-kabel van het toetsenbord los om de verbinding te verbreken.",
+        "3": "Verwijder terwijl het toetsenbord losgekoppeld is de keycap van de spatiebalk en zoek de kleine metalen knop naast de switch.",
+        "4": "Houd de knop ingedrukt en sluit het toetsenbord weer aan op de computer met de USB-kabel.",
+        "5": "Klik op de knop Apparaat koppelen hieronder, selecteer vervolgens het apparaat met het label (DFU) en koppel het.",
+        "6": "Na een succesvolle koppeling verschijnt een knop Firmware flashen. Klik erop om de beveiligingspatch bij te werken."
+      },
+      "toFlash": "Na een succesvolle koppeling verschijnt een knop \"Firmware flashen\". Klik erop om de firmware bij te werken"
+    },
+    "update": {
+      "dfu_check": "Controleer of het geselecteerde DFU-apparaat correct is"
+    },
+    "update_available": "Er is een verbeterde firmware versie",
+    "update_latest": "Dit is de laatste firmware versie",
+    "update_success": "Bijwerken succesvol. Klik op de \"Verbind\" knop om te verbinden met het huidige apparaat.",
+    "warning": "Het apparaat verwijderen of de pagina verversen tijdens het bijwerken van de firmware kan het apparaat mogelijk beschadigen. Doe dit niet.",
+    "write": "Schrijven"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Apparaathandleiding",
+      "tutorial": "Handleiding",
+      "user_feedback": "Gebruikersfeedback"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Hoe de automatische slaapstand en starttijd voor achtergrondverlichting uit in te stellen op de Launcher?",
+        "set_keyboard_bounce_time": "Hoe de bounce-tijd van het toetsenbord in te stellen op de Launcher?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Hoe achtergrondverlichtingstoetsen in te stellen op de Launcher?",
+        "set_mix_rgb": "Hoe Mix RGB in te stellen op de Launcher?",
+        "set_per_key_rgb": "Hoe RGB per toets in te stellen op de Launcher?"
+      },
+      "bridge_firmware_update": "De firmware van de Keychron-ontvanger flashen",
+      "create_mouse_macro": "Een muismacro maken in Launcher",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Hoe de fabrieksinstellingen te herstellen en de firmware bij te werken op de Launcher?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Hoe u uw HE-profiel op de Launcher beheert?",
+        "set_gamepad_analog_and_curves": "Hoe Gamepad Analog en curven in te stellen op de Launcher?",
+        "set_long_press_switch": "Hoe u de lang-indrukken schakelaar instelt op de Launcher?",
+        "set_one_key_multiple_commands": "Hoe u meerdere commando's voor één toets instelt op de Launcher?",
+        "set_snap_click": "Hoe Snap Click in te stellen op de Launcher?",
+        "use_he_mode": "Hoe HE-modus te gebruiken op Keychron Launcher?"
+      },
+      "keymap": {
+        "fn_keys_function": "Hoe werken Fn-toetsen op Keychron-toetsenborden?",
+        "remap_key": "Hoe een toets te herprogrammeren op de Launcher?",
+        "set_keymap_language": "Hoe de taal van de toetsenbordindeling in te stellen op de Launcher?",
+        "use_different_function_layers": "Hoe de verschillende functielagen te gebruiken?"
+      },
+      "key_test": {
+        "custom_sounds": "Hoe past u het geluid van uw toetsenbord aan?",
+        "perform_keyboard_key_testing": "Hoe een toetsenbordtest uit te voeren op de Launcher?"
+      },
+      "macro": {
+        "create_macro": "Hoe een macro te maken op de Launcher?"
+      },
+      "make_mouse_factory_reset_setting": "De fabrieksreset van de muis instellen in Launcher",
+      "mouse_angle_adjustment": "De hoekaanpassing gebruiken in Launcher",
+      "mouse_firmware_update": "Handleiding voor firmware-update van de muis",
+      "mouse_receiver_firmware_update": "De firmware van de Keychron-ontvanger flashen",
+      "quick_start": {
+        "download_and_install_assistant": "Hoe de Keychron-Assistant te downloaden en te installeren?",
+        "set_quick_start": "Hoe de Snelstart in te stellen op de Launcher?"
+      },
+      "set_mouse_customize_buttons": "Aangepaste muisknoppen instellen in Launcher",
+      "set_mouse_debounce_time": "De debouncetijd van de muis instellen in Launcher",
+      "set_mouse_dpi_and_polling_rate": "De DPI en polling rate van de muis instellen in Launcher",
+      "set_mouse_system_features_setting": "De systeemfuncties van de muis instellen in Launcher"
+    },
+    "user_manual": "Gebruikershandleiding"
+  },
+  "issue": {
+    "content": "Inhoud",
+    "device": "Apparaat",
+    "email": "E-mail",
+    "tips": {
+      "content": "Inhoud is verplicht",
+      "device": "Apparaat is verplicht",
+      "email": "Ongeldig emailadres",
+      "input": "Vul een inhoud in",
+      "send": "Rapport verzonden",
+      "title": "Titel is verplicht"
+    },
+    "type": {
+      "1": "Defecte knop / geen reactie",
+      "2": "Verbindingsproblemen",
+      "3": "Hardwarestoring",
+      "4": "Ongeschikte lay-out / afmetingen",
+      "5": "Stuurprogrammaprobleem",
+      "6": "Overig",
+      "7": "Selecteer het type feedback"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Pas de sensorhoek van de toetsenbordtrackball aan, zodat deze ook bij een lichte kanteling nauwkeurig horizontaal blijft volgen.",
+    "menu": "Hoekaanpassing",
+    "preview": "Voor & na",
+    "reset": "Resetten naar 0°",
+    "title": "Hoekaanpassing"
+  },
+  "keycap": {
+    "character": "Lettertoetsen",
+    "fnc": "Functietoetsen",
+    "general": "Algemeen",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Cijfertoetsen",
+    "symbol": "Symbooltoetsen",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": "Ingedrukt houden = bovenste toets (modificatietoets)  ·  Tikken = onderste toets"
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Toetscombinatie",
+      "combo_description": "Aangepaste sneltoets",
+      "launch_app": "App openen",
+      "launch_app_description": "App openen met één klik",
+      "launch_web": "Webpagina openen",
+      "launch_web_description": "Webpagina openen met één klik",
+      "macro": "Macro",
+      "macro_description": "Een reeks acties",
+      "remap": "Opnieuw toewijzen",
+      "remap_description": "Een andere toets toewijzen",
+      "title": "{{key}} opnieuw toewijzen",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Voer een toetsaanslag in",
+    "knob_not_support": "Huidige firmware onsteunt geen knop personalisatie. Werk de firmware bij.",
+    "layer": {
+      "1": "1. Ingedrukt houden om de doellaag tijdelijk te activeren; de oorspronkelijke waarde wordt hersteld zodra de toets wordt losgelaten.",
+      "2": "2. Dit werkt alleen bij toepassing van een lagere naar een hogere laag; toepassing van een hogere naar een lagere laag werkt niet.",
+      "3": "1. Klik om de doellaag uit te schakelen/activeren; na het uitschakelen van de doellaag wordt de hoogste actieve laag geselecteerd.",
+      "4": "2. De standaardlaag kan niet worden uitgeschakeld; als alle lagen worden uitgeschakeld, wordt de standaardlaag gebruikt.",
+      "5": "De functie voor lang indrukken is gelijk aan MO; de functie voor 5 keer klikken is gelijk aan TG",
+      "6": "1. Klik/houd ingedrukt om een laag te activeren; activering is alleen mogelijk van een lager naar een hoger niveau.",
+      "7": "Snap Tap ondersteunt alleen toetsen met magnetische switches",
+      "8": "Klik om de doellaag op eenrichtingswijze te activeren, zonder onderscheid tussen bovenste en onderste lagen.",
+      "9": "Eén item aanklikken activeert tijdelijk de standaardlaag van het doel, zonder onderscheid tussen bovenste en onderste lagen.",
+      "10": "1. Nadat het toetsenbord de stroom verliest, keert het terug naar de standaardlaag die overeenkomt met de systeemschakelaarinstelling (bijv. Windows komt overeen met Laag 2 en macOS met Laag 0).",
+      "11": "2. Sommige toetsenbordmodellen hebben geen fysieke systeemschakelaar; deze keren doorgaans terug naar een vaste standaardlaag, zoals Laag 0.",
+      "error_info": "Uw toetsenbordsysteeminstelling komt niet overeen met uw computersysteem; de functies van modificatietoetsen kunnen veranderen.",
+      "tip": "tip:"
+    },
+    "modal": {
+      "combo": {
+        "description": "Selecteer een of meer modificatietoetsen en een primaire toets.",
+        "modifier_keys": "Modificatietoetsen",
+        "press_primary_key": "Druk op de primaire toets",
+        "primary_key": "Primaire toets",
+        "title": "Toetscombinatie"
+      },
+      "launch_app": {
+        "app": "App",
+        "description": "Druk op deze toets om de toegewezen app te openen.",
+        "no_available_apps": "Geen beschikbare apps",
+        "search_apps": "Apps zoeken",
+        "title": "App openen"
+      },
+      "launch_web": {
+        "description": "Druk op deze toets om de toegewezen webpagina te openen.",
+        "title": "Webpagina openen",
+        "web_page_url": "URL van webpagina"
+      },
+      "macro": {
+        "description": "Neem een macro rechtstreeks in het invoerveld op: de toetsen die je indrukt worden op volgorde vastgelegd.",
+        "macro_keys": "Macrotoetsen",
+        "press_key": "Druk op de toets om op te nemen",
+        "title": "Macro opnemen"
+      },
+      "remap": {
+        "description": "Waarin wil je “{{key}}” veranderen?",
+        "press_key": "Druk op de toets om toe te wijzen",
+        "primary_keys": "Primaire toetsen",
+        "title": "Toetsen opnieuw toewijzen"
+      }
+    },
+    "modtap": {
+      "double": "Dubbeltikken",
+      "held": "Ingedrukt houden",
+      "heldTip": "Bij ingedrukt houden",
+      "heldUnsupported": "Met de huidige firmware ondersteunt 'Ingedrukt houden' alleen modificatietoetsen (of een combinatie daarvan) en MO(n)-lagen",
+      "noKey": "Selecteer eerst een toets op het toetsenbord",
+      "selectKey": "Selecteer een toets",
+      "tap": "Tikken",
+      "tapTip": "Bij tikken"
+    },
+    "reset": {
+      "all": "Weet je zeker dat je alle instellingen wilt resetten?",
+      "single": "Wil je de instellingen van deze toets resetten?",
+      "title": "Weet je zeker dat je wil resetten?"
+    },
+    "scrollWheel": {
+      "scroll": "Naar links en rechts scrollen",
+      "title": "Scrollwiel",
+      "volume": "Volumeregeling"
+    },
+    "sidePad": {
+      "scroll": "Omhoog en omlaag scrollen",
+      "selectFirst": "Selecteer eerst een zijpaneel op het toetsenbord",
+      "title": "Zijpaneel",
+      "volume": "Volumeregeling"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Bevestig eerst de huidige lijstinhoud voordat u meer toevoegt",
+      "alreadyExists": "Deze toetscombinatie bestaat al",
+      "bindList": "Gekoppelde opdrachten",
+      "disTapLayer": "Een laag kan alleen voor 'Ingedrukt houden' worden ingesteld",
+      "duplicateKey": "Deze toets is al vastgelegd",
+      "emptyList": "Klik hieronder op + om een koppeling voor gelijktijdig indrukken toe te voegen",
+      "emptyOutput": "Stel een uitvoertoets in voor tikken of ingedrukt houden",
+      "held": "Ingedrukt houden",
+      "maxLen": "Er kunnen maximaal vier toetsen worden vastgelegd",
+      "maxList": "Maximaal aantal opgeslagen items overschreden",
+      "minLen": "Leg ten minste twee toetsen vast",
+      "noRow": "Voeg eerst een koppeling toe aan de lijst of selecteer er een",
+      "selectKey": "Selecteer een toets",
+      "tap": "Tikken",
+      "titlePlaceholder": "Voer een titel in"
+    },
+    "tabs": {
+      "assist": "Snelstart",
+      "basic": "Basis",
+      "custom": "Personalisatie",
+      "layers": "Laag",
+      "macro": "Macro",
+      "media": "Media",
+      "modtap": "Ingedrukt houden / Tikken",
+      "mouse": "Muis",
+      "qmk_lighting": "Verlichting",
+      "scroll_wheel": "Scrollwiel",
+      "side_pad": "Zijpaneel",
+      "simultaneous": "simultaneous",
+      "special": "Speciale toets",
+      "touchpad": "Scrollpaneel",
+      "trackball": "trackball",
+      "wt_lighting": "Verlichting"
+    },
+    "touchpad": {
+      "minScrollStep": "Minimale scrollstap",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Gebaar forceren",
+      "forceGestureDesc": "Activeer de bovenstaande gebaren door de trackball te bewegen, zonder de gebarentoets ingedrukt te houden",
+      "forceScroll": "Scrollen forceren",
+      "forceScrollDesc": "Door de trackball te bewegen scrolt u; kan niet tegelijk met 'Gebaar forceren' worden ingeschakeld",
+      "gestureNotConfigured": "Stel eerst gebaren in en sla ze op",
+      "layer": {
+        "distance": "Scrollafstand",
+        "distanceDesc": "Scrollafstand om de laagwisseling te activeren (1-80px)",
+        "distancePlaceholder": "Voer 1-80px in",
+        "idleTime": "Inactiviteitstijd",
+        "idleTimeDesc": "Automatisch herstel na inactiviteit (s)",
+        "idleTimePlaceholder": "Voer 0.1-3s in",
+        "layer": "Doellaag",
+        "layerDesc": "Bij het rollen van de trackball wordt naar deze toetslaag gewisseld",
+        "layerPlaceholder": "Voer 0-{{max}} in",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Standaard herstellen",
+        "tip": "Als u de trackball verder rolt dan de ingestelde afstand, wordt naar de doellaag gewisseld; na de inactiviteitstijd wordt de oorspronkelijke laag automatisch hersteld",
+        "title": "Laagwisseling met trackball"
+      },
+      "maxMods": "U kunt maximaal twee modificatietoetsen selecteren",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Accepteren / Goedkeuren",
+    "capture_hint": "Klik op het gebied hieronder en druk tegelijk op je sneltoetsen.",
+    "choose_tool": "Kies je AI-programmeertool",
+    "choose_tool_desc": "Kies codex, claude of een aangepast profiel om je macropad te verkennen.",
+    "confirm": "Bevestigen",
+    "custom": "Aangepast {{index}}",
+    "custom_shortcut": "Aangepaste sneltoets",
+    "dictation": "Dicteerinstellingen",
+    "dictation_desc": "Gebruik deze toets voor spraakinvoer. Kies een methode:",
+    "dictation_key": "Dicteren",
+    "dictation_title": "Toets {{index}}: Dicteren",
+    "finish": "Voltooien",
+    "got_it": "Begrepen",
+    "guide": "Handleiding",
+    "guide_preview_done": "Handleiding voltooid.",
+    "mac_dictation_image_alt": "Mac-toetsenbordinstellingen: schakel Dicteren in, kies een aangepaste sneltoets en druk op Command en H.",
+    "mac_dictation_step1": "Open Systeeminstellingen › Toetsenbord en schakel Dicteren in.",
+    "mac_dictation_step2": "Kies bij Sneltoets de optie Pas aan…",
+    "mac_dictation_step3": "Druk op",
+    "mac_dictation_title": "Dicteren instellen op de Mac",
+    "mac_setup": "Op de Mac is een eenmalige configuratie vereist.",
+    "main_key": "Hoofdtoets",
+    "manual_hint": "Selecteer de modificatietoetsen en druk daarna op de hoofdtoets.",
+    "manual_select": "Lukt opnemen niet? Handmatig selecteren",
+    "microphone_notice": "Sluit vóór het dicteren een microfoon aan en verleen de toestemmingen die je besturingssysteem vereist.",
+    "modifiers": "Modificatietoetsen",
+    "new_chat_key": "Nieuw gesprek",
+    "next": "Volgende",
+    "open_system_settings": "Open Systeeminstellingen",
+    "previous": "Vorige",
+    "profiles": "Profielen",
+    "profile_keys": "{{profile}} – toetsvoorbeeld",
+    "profile_keys_desc": "Bekijk wat elke toets doet en kies daarna een dicteermethode. Dit zijn voorbeelden van aanbevolen sneltoetsen.",
+    "reject_key": "Weigeren / Pauzeren",
+    "rerecord": "Opnieuw opnemen",
+    "skip_dictation": "Dicteertoets overslaan",
+    "skip_guide": "Handleiding overslaan",
+    "system_dictation": "Systeemdicteren",
+    "view_method": "Instructies bekijken",
+    "waiting_key": "Wachten op toetsen…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Aangepast",
+      "default_layer": "Standaardlaag",
+      "display": "Selecteer weergavelaag",
+      "functional": "Werkelijke functionele laag",
+      "funtional": "Huidig",
+      "warn": "Als de toetsen niet werken, schakel dan de systeemschakelaar om en zet het apparaat opnieuw aan."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": "Wil je wisselen naar...",
+    "connect": {
+      "1": "Verbind uw apparaat met een kabel of 2.4G-ontvanger. \n(sommige modellen ondersteunen alleen bekabelde modus)",
+      "2": "Klik op de knop \"Verbinden\" in de linkerbovenhoek en selecteer het apparaat dat u wilt instellen."
+    },
+    "detectedKeyboardLanguage": "We detecteren dat je toetsenbordtaal ... is",
+    "guide_tip": "Volg de onderstaande uitleg om je apparaat te verbinden",
+    "keepCurrentSetting": "Behoud huidige instellingen",
+    "lang": "Layout taal",
+    "resetSuccessContent": "De toetsenbord indeling is succesvol gereset",
+    "resetSuccessTitle": "Opnieuw instellen gelukt",
+    "select_device": "Selecteer het apparaat dat u wilt verbinden",
+    "switchImmediately": "Schakel nu over"
+  },
+  "light": {
+    "ai": {
+      "generate": "Genereren",
+      "generating": "bezig met genereren",
+      "han_not_allowed": "Voer geldige tekens in.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Voer een letter / cijfer / symbool in",
+      "tip": "Voer een teken in en klik op Genereren. Het teken wordt volgens de huidige toetsenbordindeling gecentreerd in het hoofdtoetsengebied weergegeven."
+    },
+    "brightness": "Helderheid",
+    "color": "Kleur",
+    "common": {
+      "setting_color": "Kleur instellen"
+    },
+    "commonColor": "Veelgekozen kleuren",
+    "customColor": "Definieer kleuren",
+    "decorate_light": {
+      "0": "Geen",
+      "1": "Effen",
+      "2": "Ademend",
+      "3": "Tint circuleren",
+      "4": "Paardenrace"
+    },
+    "effect": "Effect",
+    "effect speed": "Snelheid",
+    "hue": "Tint",
+    "layer2": "RGB-zone",
+    "led": {
+      "sub": {
+        "title": "Tip: selecteer hieronder de LED-strip bij het instellen van de kleur."
+      },
+      "title": "Lichtbalk"
+    },
+    "level": "Niveau",
+    "mix": {
+      "config": "Lichteffect instellingen",
+      "hxxg": {
+        "hue": "Tint",
+        "saturability": "Verzadiging",
+        "speed": "Snelheid"
+      },
+      "rk": "Met deze functie kun je 2 verschillende zones op het toetsenbord instellen met andere effecten. Voor elke zone kun je verschillende tempos instellen voor een herhalend patroon en/of andere kleuren instellen.",
+      "timeLine": {
+        "second_tips": "De secondeninvoer is te groot of te klein",
+        "title": "Tijdlijn"
+      },
+      "verify_duration": {
+        "tip1": "De invoerwaarde moet een getal zijn, en moet groter zijn dan 1 en minder dan 99!",
+        "tip2": "Er kunnen slechts twee decimalen worden ingevoerd",
+        "tip3": "De ingevulde waarde is te groot",
+        "tip4": "De ingevulde waarde is te klein"
+      }
+    },
+    "notSupport": "Dit apparaat ondersteunt geen lichtinstellingen",
+    "perkey": {
+      "effect": "Effect selectie",
+      "effects": {
+        "0": "Algemeen",
+        "1": "Ademen",
+        "2": "Eén-toets reactie",
+        "3": "Aangrenzende toets reactie",
+        "4": "Het volledige toetsenbord"
+      },
+      "redo": "Volgende",
+      "region": "Gebiedsselectie",
+      "region_select": "Selecteer de laag",
+      "region_tip": "Selecteer het gebied in de toetsenbordtoetsen en stel de kleur in. Klik Opslaan om de kleur van het gebied te veranderen.",
+      "rk": "De kleur van elke toets kan individueel worden ingesteld. Verander de kleur door de toets te selecteren, te klikken op het gebied waar de kleur is ingesteld, de kleur aan te passen, en dan op te slaan.",
+      "save_warn": "Te veel RGB zones. Verwijder een paar RGB zones en probeer het opnieuw.",
+      "select_tip": "De geselecteerde knop maakt geen regio",
+      "select_warn": "Selecteer de knop",
+      "undo": "Vorige"
+    },
+    "saturation": "Verzadiging",
+    "settingAllBrightnessArea": "Helderheid van alle zones instellen",
+    "tabs": {
+      "ai_light": "AI-lichteffecten",
+      "decorate_light": "Decoratieve verlichting",
+      "indication": "Indicatielampje",
+      "led_light": "Lichtstripbediening",
+      "mix_rgb": "Meng RGB",
+      "perkey_rgb": "Per-toets RGB",
+      "screen": "Schermaanpassing",
+      "selection": "Achtergrondverlichting",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Helderheid"
+  },
+  "lights": {
+    "0. None": "Geen",
+    "1. Solid Color": "Effen kleur",
+    "10. Cycle Pinwheel": "Circuleer molen",
+    "11. Cycle Spiral": "Circuleer spiraal",
+    "12. Dual Beacon": "Dubbele lichtbron",
+    "13. Rainbow Beacon": "Regenboog lichtbron",
+    "14. Jellybean Raindrops": "Jellybean regendruppels",
+    "15. Pixel Rain": "Pixel regen",
+    "16. Typing Heatmap": "Typ warmtekaart",
+    "17. Digital Rain": "Sneeuw",
+    "18. Reactive Simple": "Reactief Simpel",
+    "19. Reactive Multiwide": "Reactief Multibreed",
+    "2. Breathing": "Ademen",
+    "20. Reactive Multinexus": "Reactieve Multinexus",
+    "21. Splash": "Plons",
+    "22. Solid Splash": "Effen splash",
+    "23. Per Key Rgb": "Per toets RGB",
+    "3. Band Spiral Val": "Golvend",
+    "4. Cycle All": "Volledige cyclus",
+    "5. Cycle Left Right": "Circuleer Links Rechts",
+    "6. Cycle Up Down": "Circuleer Omhoog Omlaag",
+    "7. Rainbow Moving Chevron": "Bewegende regenboog visgraat",
+    "8. Cycle Out In": "Cyclus naar buiten en naar binnen",
+    "9. Cycle Out In Dual": "Circuleer buiten binnen dubbel"
+  },
+  "macro": {
+    "allchar": "Alle Karakters",
+    "anyKey": "Stoppen bij willekeurige toets",
+    "closeDelay": "Vertraging uitzetten",
+    "code": "Code invoer",
+    "common": {
+      "flash": "Flashen",
+      "title": "Om een macro toe te wijzen, selecteert u deze en klikt u vervolgens op een knop op de muis hierboven."
+    },
+    "config": "Configuratie",
+    "delay": "Vertragingen",
+    "delaySet": "Tijdsvertraging",
+    "dynamicDelay": "Dynamische vertraging",
+    "endREC": "Opname stoppen",
+    "enterDown": "Onder invoegen",
+    "enterUp": "Boven invoegen",
+    "fixedDelay": "Vaste vertraging",
+    "hold": "Stoppen bij loslaten",
+    "inputdelay": "Voer vertragingstijd in",
+    "inputtexct": "Vul tekst in",
+    "insertDelay": "Vertraging invoegen",
+    "keydown": "Indrukken",
+    "keyup": "Loslaten",
+    "loopCount": "Herhalingsaantal",
+    "loopCurrentDown": "Stop indrukken",
+    "loopDown": "Willekeurige toets Stop",
+    "loopOne": "Eén keer herhalen",
+    "loopSet": "Herhaalinstellingen",
+    "loopUp": "Stop loslaten",
+    "macroReccord": "Opnemen",
+    "macroSetup": "Macro",
+    "mouse": "Muis",
+    "notEqual": "Niet vrijgegeven toets gedetecteerd. Doorgaan?",
+    "record": "Opnemen",
+    "rename": "Hernoemen",
+    "save": "Opslaan",
+    "setRepeatCount": "Aantal herhalingen",
+    "specialText": "Speciale tekst",
+    "startREC": "Opname starten",
+    "stop": "Stoppen",
+    "text": "Tekst",
+    "texttype": "Alleen Engelse tekens en symbolen worden ondersteund",
+    "tip": {
+      "clickCopy": "Klik om de tekst te kopiëren",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Hier betekend het de vastgestelde vertraging tussen elk evenement.",
+      "keyDelay": "Vertraging: {200}, Eenheid:MS",
+      "keyDown": "Loslaten: {-KC A}",
+      "keyText": "Tekst: ABCDF",
+      "keyUp": "Indrukken: {+KC A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Vul de uit te voeren macro in.",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Stoppen bij opnieuw indrukken"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Magnetisch",
+      "mechanical": "Mechanisch",
+      "tip": "tip",
+      "title": "Switch-statistieken"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Start de kalibratie",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Bepaalde bedieningselementen, zoals de vijfwegknop, hoeven niet te worden gekalibreerd.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Analoog Krommingsprofiel",
+      "save": "Sla kromming op",
+      "title": "Rocker Kromming instellingen"
+    },
+    "directive": {
+      "bottomBack": "Terugkaatsen",
+      "bottomIn": "Binnenkomst vanaf onderaan",
+      "bottomOut": "Bodem bereiken",
+      "trigger": "Starttrigger"
+    },
+    "distance": {
+      "advance_mode": "Geavanceerde modus",
+      "basic_mode": "Basis",
+      "current": "Huidige toetsen",
+      "globalDis": "Selecteer alles",
+      "globalRt": "Alle toetsreacties instellen",
+      "limitTip": "De waarde overschrijdt de limiet. Vul deze opnieuw in.",
+      "magnet_calibrate": "Reactie demo",
+      "magnet_calibrate_point": "Reactiepunt",
+      "magnet_calibrate_tip": "Er kan maar één toets geselecteerd worden voor de reactie demo",
+      "magnet_calibrate_tip_desc": "Selecteer een toets en klik hieronder op de knop 'Start demo' om de activering van de huidige toets te demonsteren.",
+      "magnet_calibrate_tip_empty": "Selecteer een toets",
+      "profile_help": "druk op \"fn\"+ \"p\"+ \"z / x / c\" om snel te wisselen tussen profiel 1 / 2 / 3",
+      "result": "Toetswaardes invoeren",
+      "sensitive": "Gevoeligheid",
+      "setting": "Stel de bedieningsafstand in",
+      "show_mode_dis": "Slagafstand",
+      "show_mode_hide": "Verbergen",
+      "show_mode_rt": "Snelle Trigger",
+      "speed_trigger": "Snelle Trigger",
+      "trigger_distance": "(Druk) reactie afstand",
+      "trigger_distance_reset": "(Loslaat-) Reset afstand",
+      "trigger_distance_twice": "(Druk) reactie afstand"
+    },
+    "dkr": {
+      "desc": "Max trigger count",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Toewijzing wissen",
+      "left_emu": "Links nabootsen",
+      "reflect": {
+        "conflict": "Toets is al ingesteld"
+      },
+      "titles": {
+        "1": "Joystick knopselectie",
+        "2": "Joystick knopinstelling",
+        "4": "Toetsenbordtoetsen in- of uitschakelen",
+        "5": "Zet aan of uit dat je kunt typen wanneer de joystick in gebruik is",
+        "6": "Joystick effect demo",
+        "7": "Controllerherkenningsfunctie",
+        "8": "1.Na uitschakeling wordt het toetsenbord niet langer herkend als controller.",
+        "9": "2.Na het uitvoeren van handelingen met betrekking tot deze functie moet u de kabel loskoppelen en opnieuw aansluiten om de wijzigingen door te voeren.",
+        "10": "Standaardcontroller",
+        "11": "Xbox-controller",
+        "12": "Controllermodus selecteren",
+        "13": "Na het overschakelen naar de controllermodus moet u de kabel loskoppelen en opnieuw aansluiten om de wijziging door te voeren.",
+        "xbox": "1.De wijzigingen worden pas doorgevoerd nadat de kabel opnieuw is losgekoppeld en aangesloten wanneer de Xbox wordt in- of uitgeschakeld.</br>2.De Xbox is niet compatibel met het macOS-systeem."
+      }
+    },
+    "mode": {
+      "default": "Standaard",
+      "gamepad": "Spelcontroller",
+      "gaming": "Gamemodus"
+    },
+    "multi_cmd": {
+      "b": "Bodem In",
+      "fulfilled": "Ruimte vol. Verwijder een bestaande opdracht om een nieuwe in te stellen.",
+      "list": "Lijst met opdrachtbindingen",
+      "setting": "Multi-commandotoets",
+      "test": "Test toetsen"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy ondersteunt alleen toetsen met magnetische switches",
+      "only_support_magnetic": "Er zijn toetsen met mechanische switches geselecteerd. Dit menu ondersteunt alleen toetsen met magnetische switches."
+    },
+    "profile": "Profiel",
+    "rename": "Hernoemen",
+    "simulate": "Simuleren",
+    "snap_tap": {
+      "absolute_priority": "Absolute prioriteit",
+      "AP": "Wijs een hogere triggerprioriteit toe aan een van de twee toetsen wanneer ze tegelijkertijd worden ingedrukt.</br>*Klik op het middenpictogram van de toets om de prioriteit te wisselen.",
+      "cancel_mode": "Neutraal",
+      "CM": "U kunt twee knoppen instellen. Wanneer de twee knoppen tegelijkertijd worden ingedrukt, wordt geen van beide getriggerd.",
+      "create": "Maken",
+      "key_exist": "De configuratiesleutel bestaat al",
+      "last_key_priority": "Laatste toets prioriteit",
+      "LKP": "Kies twee toetsen. Zodra de twee toetsen aan elkaar gekoppeld zijn, is het mogelijk om een actie te activeren door de toets verder in te drukken en los te laten door de toets minder ver los te laten.",
+      "SC": "Je hebt de mogelijkheid om twee toetsen zo in te stellen dat bij gelijktijdige bediening alleen de diepst ingedrukte toets een actie activeert. De andere toets wordt genegeerd.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Weet u zeker dat u wilt overschakelen?",
+    "sure_switch_gamepad_desc": "Na het overschakelen naar de gamecontrollermodus werken sommige knoppen niet meer.",
+    "tab": {
+      "calibration": "Kalibratie",
+      "curve": "Kromming",
+      "distance": "Bedieningsafstand",
+      "exit_calibration": "Kalibratie verlaten",
+      "joystick_reflect": "Analoge gamepad",
+      "multi_cmd": "Eén toets, meerdere acties",
+      "snap_tap": "Klikactie",
+      "toggle": "Lang indrukken schakelaar",
+      "toggle_tip": "Met deze functie kun je een toets meerdere keren snel achter elkaar activeren met één keer drukken.",
+      "turbo": "Turbo",
+      "turbo_tip": "Produceert een continu klikeffect bij het indrukken van een knop"
+    },
+    "toggle": {
+      "drk_guide_tip": "Deze functie zorgt ervoor dat hoe dieper u een toets indrukt, hoe vaker deze wordt geactiveerd.",
+      "keySpeed": {
+        "times": "Max. aantal triggers",
+        "title": "Toetsaanslagsnelheid",
+        "unit": "keer"
+      },
+      "selected": "Geselecteerde toetsen",
+      "set": "Toetsen ingesteld",
+      "title": "Aan"
+    }
+  },
+  "menu": {
+    "addconnect": "Apparaat toevoegen",
+    "assist": "Start",
+    "bluetooth_firmware": "Draadloze Firmware",
+    "disconnect": "Loskoppelen",
+    "expTools": "Uitbreidingstools",
+    "fr_firmware": "Ontvanger bijwerken",
+    "help": "Helpcentrum",
+    "issue": "Bugrapport",
+    "keyboard_advance": "Geavanceerde modus",
+    "keyboard_firmware": "Firmware bijwerken",
+    "keyboard_he": "Magnetische functies",
+    "keyboard_light": "Achtergrondverlichting",
+    "keyboard_macro": "Macro",
+    "keyboard_map": "Toetsenbordindeling",
+    "keyboard_test": "Toetstest",
+    "keyset": "Action",
+    "scroll": "Verbeterd scrollen",
+    "setting": "Instellingen",
+    "switchSetting": "Knop Instelling"
+  },
+  "mouse": {
+    "batteryLife": "batterijduur",
+    "common": {
+      "disableKey": "Weet u zeker dat u deze knop wilt uitschakelen?",
+      "resetAll": "Deze handeling verwijdert alle opgeslagen informatie. Doorgaan?",
+      "resetBtn": "Standaardinstellingen herstellen?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Bekabeld",
+      "customDPITips": "U kunt aangepaste DPI-waarden instellen en aan specifieke knoppen toewijzen; houd de knop ingedrukt om de bijbehorende instelling te activeren.",
+      "dpiTip": "DPI (dots per inch) stelt de cursorgevoeligheid in — een hogere waarde verplaatst de cursor verder bij dezelfde handbeweging.",
+      "gear": "Niveaus",
+      "previousSetting": "Als er geen actie is voor {{tijd}} seconden zal er een automatische bevestiging plaatsvinden. Klik \"Terugdraaien\" om terug te gaan naar de vorige instellingen.",
+      "properties": "Systeemmuisinstellingen",
+      "properties_open": "Systeemmuisinstellingen openen",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Pollingsnelheid",
+      "reportRateDesc": "Ondersteunt tot 8000Hz",
+      "reportTip": "Pas aan hoe vaak het apparaat aan de computer rapporteert",
+      "title": "DPI-instellingen",
+      "wireless": "2.4GHz",
+      "xyTip": "DPI voor de X-as regelt de cursorgevoeligheid in horizontale richting; DPI voor de Y-as regelt de verticale richting.",
+      "xy_split_label": "X/Y-splitsing"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Klassiek",
+      "custom_mode": "Aangepast",
+      "desc": "Past de cursorgevoeligheid dynamisch aan op basis van de actuele bewegingssnelheid van de muis.",
+      "jump_mode": "Sprong",
+      "mode": "Modusselectie",
+      "multiplier": "Uitvoerfactor",
+      "natural_mode": "Geleidelijk",
+      "speed": "Invoersnelheid",
+      "title": "Dynamische DPI"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Diep",
+      "distinguish_key": "Onafhankelijke linker-/rechterknoppen",
+      "gear": "stand",
+      "left_btn": "Linkerknop",
+      "light_blocked": "Optisch pad geblokkeerd",
+      "light_desc": "In rust wordt de lichtstraal geblokkeerd, dus er wordt geen klik geregistreerd. Druk op de knop om het pad vrij te maken — het licht bereikt de sensor en activeert de klik, zonder metalen contacten die na verloop van tijd verslijten of dubbelklikken.",
+      "light_led": "LED",
+      "light_mode": "Optisch",
+      "light_pd": "Lichtsensor",
+      "light_triggered": "Getriggerd",
+      "magnet_desc": "Kies hoe diep u moet indrukken voordat een klik wordt geregistreerd.",
+      "magnet_mode": "Magnetisch",
+      "motor_desc": "Stel de trillingssterkte in.",
+      "motor_tip": "Stel de trillingssterkte in.",
+      "motor_trigger": "Haptische feedback",
+      "off": "OFF",
+      "right_btn": "Rechterknop",
+      "rt_desc": "Stel de afstand in die nodig is om los te laten en opnieuw te activeren.",
+      "rt_tip1": "Rapid Trigger:</br>Nadat de eerste klik is geregistreerd, geldt de knop als losgelaten zodra deze de ingestelde afstand omhoog is gekomen; drukt u hem daarna de ingestelde afstand in, dan volgt een nieuwe klik. U hoeft de knop niet volledig los te laten.</br>De bedieningsafstand bepaalt hoe diep u indrukt voor de eerste klik. Rapid Trigger bepaalt de afstand die nodig is om los te laten en opnieuw te activeren.",
+      "rt_tip2": "Gedeelde slaglimiet: </br>De som van de bedieningsafstand en de Rapid Trigger-afstand mag de totale slag niet overschrijden (als de totale slag bijvoorbeeld 12 standen bedraagt en de bedieningsafstand op 5 standen is ingesteld, kan de Rapid Trigger-afstand op maximaal 7 standen worden ingesteld).",
+      "shared_btn": "Muisknoppen",
+      "title": "Instellingen muisknoptrigger",
+      "travel_easy": "Gemakkelijk te activeren",
+      "travel_easy_tip": "Een lichte druk kan al als klik worden geregistreerd. Als uw vinger op de knop rust, kunnen er onbedoelde klikken ontstaan (bijv. per ongeluk schieten in een game of onbedoeld op een item klikken). Vergroot in dat geval de bedieningsafstand.",
+      "travel_hard": "Moeilijk te activeren",
+      "travel_hard_tip": "Er moet dieper worden ingedrukt voordat een klik wordt geregistreerd. Licht indrukken wordt mogelijk niet geregistreerd (bijv. een schot dat in een game niet wordt afgevuurd, of opnieuw moeten drukken om een item te selecteren). Verklein in dat geval de bedieningsafstand.",
+      "travel_recommend": "aanbevolen",
+      "travel_recommend_tip": "Aanbevolen",
+      "travel_tip": "Gevoelig voor onbedoelde activering",
+      "trigger_point": "Actuatie-instellingen",
+      "trigger_travel": "Bedieningsafstand"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "Klikken: {{count}}",
+      "current_level": "Stand",
+      "hold": "Drukduur",
+      "idle": "Druk op een muisknop om het uit te proberen",
+      "last_hold": "Vorige drukduur",
+      "optical_title": "Optisch signaal",
+      "press_level": "Actuatiepunt: stand {{level}}",
+      "reset": "Klik om te resetten",
+      "travel_title": "Live-indrukdiepte"
+    },
+    "key": {
+      "backward": "Terug",
+      "brightnessDown": "Helderheid omlaag",
+      "brightnessUp": "Helderheid omhoog",
+      "calculate": "Rekenmachine",
+      "colorSwitch": "Lichtkleur wisselen",
+      "copy": "Kopiëren",
+      "customDpi": "Aangepaste DPI",
+      "cut": "Knippen",
+      "default": "Standaard",
+      "dock": "Dock Aan/Uit",
+      "downScroll": "Scroll naar beneden",
+      "dpiLoop": "DPI doorlopen",
+      "email": "E-mail",
+      "fn": "Fn",
+      "forward": "Vooruit",
+      "he": "Optische / magnetische microbeweging",
+      "home": "Bureaublad weergeven",
+      "homePage": "Open homepagina",
+      "launchPad": "Launchpad",
+      "left": "Linkerklik",
+      "leftClick": "Linkerklik",
+      "leftDouble": "Dubbele linkerklik",
+      "leftLock": "Linkerklik vergrendelen",
+      "leftScroll": "Scrol links",
+      "leftScrollSustain": "Continu naar links scrollen",
+      "leftTilt": "Kantel naar links",
+      "left_lock": "Linkerklik vergrendelen",
+      "lickDoubleClick": "Dubbele linkerklik",
+      "light": "Effect",
+      "lightModeSwitch": "Kleurrijke ademhaling doorlopen",
+      "loop": "herhaling",
+      "loopColorfulBreathing": "Kleurrijke ademhaling doorlopen",
+      "loopDpi": "DPI doorlopen",
+      "loopOpticalMagnetic": "Optisch-magnetisch doorlopen",
+      "loopPollingRate": "Polling rate doorlopen",
+      "middle": "Middel Klik",
+      "middleClick": "Middel Klik",
+      "modeToggleAll": "Optisch/magnetisch wisselen",
+      "mute": "Dempen",
+      "myComputer": "Mijn computer",
+      "next": "Volgende",
+      "nextDpi": "Volgende DPI",
+      "nextPollingRate": "Volgende polling rate",
+      "pageDown": "Pagina omlaag",
+      "pageUp": "Pagina omhoog",
+      "paste": "Plakken",
+      "pause": "Afspelen/Pauzeren",
+      "player": "Speler",
+      "prevDpi": "Vorige DPI",
+      "previous": "Vorige",
+      "prevPollingRate": "Vorige Pollingsnelheid",
+      "refresh": "Vernieuwen",
+      "restoreFactory": "Fabrieksreset",
+      "right": "Rechtsklik",
+      "rightClick": "Rechtsklik",
+      "rightScroll": "Scrol rechts",
+      "rightScrollSustain": "Continu naar rechts scrollen",
+      "rightTilt": "Scrol linkerklik",
+      "screenshot": "Schermafbeelding",
+      "scrollLeftClick": "Scrol linkerklik",
+      "scrollRightClick": "Kantel naar links",
+      "sideKey": "Zijknop",
+      "speedSwitch": "Effectsnelheid wisselen",
+      "stop": "Stoppen",
+      "swichLight": "Lichteffectschakeling",
+      "switchApp": "Van toepassing wisselen",
+      "task": "Missiecontrole",
+      "trackballToScroll": "Trackball naar scrollen",
+      "upScroll": "Scrol omhoog",
+      "volumeDown": "Volume omlaag",
+      "volumeUp": "Volume omhoog",
+      "webLessen": "Uitzoomen",
+      "webMagnify": "Inzoomen"
+    },
+    "keyboard": "Toetsenbord",
+    "key_fun": {
+      "basic": "Basisknoppen",
+      "disable": "Knop uitschakelen",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Gamingtoetsen",
+      "game_tip": "Houd de toegewezen toets ingedrukt om geselecteerde toetsaanslagen herhaaldelijk uit te voeren, met aanpasbaar aantal en snelheid.",
+      "keyboard": "Toetscombinaties",
+      "keyboard_tip": "Selecteer een of meer modificatietoetsen en voeg vervolgens een standaardtoets toe. Klik in het veld en druk op een toets, of kies er een aan de rechterkant.",
+      "macro": "Macro",
+      "media": "Multimedia Toetsen",
+      "pollingRate": "Pollingsnelheid",
+      "profile": "Profiel",
+      "sensitive": "Gevoeligheid",
+      "shortCut": "Sneltoets"
+    },
+    "key_game": {
+      "count": "Telling",
+      "infinite": "Ongelimiteerd",
+      "rate": "Snelheid"
+    },
+    "light": {
+      "colorFlowing": "Ambilight",
+      "flashLight": "Knipperde Neonverlichting",
+      "fullColorCycle": "Volledige kleuren ciculatie",
+      "soleBreathe": "Ademen",
+      "soleFlowing": "Paardenraces",
+      "soleLight": "Effen kleur"
+    },
+    "macro": {
+      "isEmpty": "De opname mag niet leeg zijn"
+    },
+    "menu": {
+      "angle": "Hoekaanpassing",
+      "dpi": "DPI-instellingen",
+      "gestures": "Gesture",
+      "he": "MagOptic-modus",
+      "key": "Personaliseren",
+      "light": "Lichteffect instellingen",
+      "macro": "Macro",
+      "poll_rate": "Polling rate",
+      "profile": "Profiel",
+      "sys": "Geavanceerd"
+    },
+    "mouse": "Muis",
+    "polling_rate": {
+      "daily": "Kantoor",
+      "fps20k": "Sensorbemonsteringsmodus",
+      "game": "Gaming",
+      "office_mode": "Standaardmodus",
+      "office_mode_desc": "Soepele werking met stabiele scanning.",
+      "rage_content": "Het stroomverbruik neemt toe wanneer de competitiemodus is ingeschakeld.",
+      "rage_desc": "≥20K sensorscansnelheid voor lagere latentie en hogere precisie. Verbruikt meer stroom.",
+      "rage_mode": "Competitiemodus",
+      "rage_title": "Competitiemodus inschakelen bevestigen?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Verander icoon",
+      "selectMode": "Selecteer Modus"
+    },
+    "scroll": {
+      "acceleration": "Snelheidsversnelling",
+      "consecutive_times": "Aantal keren continu scrollen",
+      "demo": "Scroll-demo",
+      "direction": "Scrollrichting",
+      "duration": "Scrollduur",
+      "interval": "Scrollinterval (ms)",
+      "scroll": "Horizontaal scrollen",
+      "speed": "Scrollsnelheid",
+      "step": "Minimale scrollstap",
+      "tip_acceleration": "Stel de scrollversnelling in op een veelvoud van de huidige waarde.",
+      "tip_consecutive_times": "Na continu scrollen wordt automatisch overgeschakeld naar vloeiend scrollen",
+      "tip_demo": "U kunt hier de verbeterde scrollinstelling uitproberen",
+      "tip_direction": "Wijzig de richting van het muisscrollen",
+      "tip_disconnect": "Voor Verbeterd scrollen moet u Assist downloaden om het te gebruiken",
+      "tip_interval": "Intervaltijd voor continu scrollen",
+      "tip_speed": "Verhoog de scrollsnelheid"
+    },
+    "shortcut_tooltip": {
+      "general": "De volgende functie-instellingen werken alleen op Mac- en Windows-laptops (niet op desktops).",
+      "mac": "Na configuratie worden de volgende functies alleen op Mac toegepast.",
+      "win": "Na configuratie worden de volgende functies alleen op Windows toegepast."
+    },
+    "sys": {
+      "angle": "Hoekaanpassing",
+      "angle_correction_after": "Na aanpassing",
+      "angle_correction_no": "Voor aanpassing",
+      "angle_preview": "Voor & na",
+      "angle_reset_btn": "Reset naar 0°",
+      "backward": "Omgekeerd",
+      "battery_indicator": "Batterij-indicator",
+      "delay": "Debounce tijd",
+      "forward": "Standaard",
+      "funConfig": "Systeemfuncties",
+      "keyResponseTime": "Toetsresponstijd",
+      "leftLock": "Linker klikvergrendeling",
+      "line": "Rechtelijn correctie",
+      "lock": "Vergrendelen",
+      "lod": "Lift-off-afstand",
+      "motion": "Bewegingssynchronisatie",
+      "pairBond": "Koppelingssneltoets",
+      "pairLimit": "Toetsen koppelen ondersteunt maar 1-3 toetsen tegelijkertijd",
+      "power": "Energiebeheer",
+      "respSeconds": "Responstijd",
+      "scroll": "Scrollrichting",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Sensorprestaties",
+      "sleep": "Apparaat slaapstand",
+      "unlock": "Ontgrendel",
+      "wave": "Rimpelcontrole"
+    },
+    "tip": {
+      "leftLock": "Linkerklik configuratie is vergrendeld en kan niet worden geconfigureerd."
+    },
+    "tips": {
+      "advanceDelayDesc": "In de geavanceerde modus kunt u voor elke toets afzonderlijk een onafhankelijke responsvertraging instellen.",
+      "angleDesc": "Pas de hoek van de muissensor aan zodat een muis die licht schuin wordt gehouden nog steeds nauwkeurig op de horizontale as volgt.",
+      "delayDesc": "Stel een vertraging in om valse triggers door snelle muisklikken/jitter te voorkomen.",
+      "factorySetDesc": "Hierop klikken wist de huidige instellingen van uw apparaat en herstelt de fabrieksinstellingen",
+      "fps20kDesc": "De muissensor legt 20.000 frames van het muismatoppervlak per seconde vast, wat nauwkeurige en vertragingsvrije tracking van muisbewegingen levert.",
+      "indicatorDesc": "Deze schakelaar regelt alleen de weergave van het normale batterijniveau en heeft geen invloed op meldingen bij een laag batterijniveau.",
+      "leftLockDesc": "Zolang linkerkliksvergrendeling is ingeschakeld, kan de linkerknop niet opnieuw worden toegewezen.",
+      "lineDesc": "Filtert op intelligente wijze kleine trillingen van de hand om trajectafwijking langs de horizontale en verticale as te verminderen.",
+      "lodCurr": "Huidige lift-off-afstand van de muis",
+      "lodDesc": "De maximale hoogte waarop muisbeweging nog wordt gedetecteerd en gevolgd.",
+      "motionDesc": "Synchroniseert sensorinvoer met systeemrespons om cursorhaperingen of vertraging te verminderen.",
+      "pairBondDesc": "Pas de toetscombinatie aan en houd deze 4 seconden tegelijkertijd ingedrukt om de Bluetooth/2.4G-koppelingsmodus te openen.",
+      "scrollDirDesc": "De richting waarin de inhoud op het scherm beweegt wanneer het muiswiel omhoog of omlaag wordt gescrold",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Verbetert de precisie en stabiliteit van de muis bij het tekenen van lineaire, cirkelvormige en andere trajecten.",
+      "sleepDesc": "Ondersteunt automatische slaapstand wanneer het apparaat in draadloze modus een time-out lang inactief is.",
+      "waveDesc": "Vermindert golvende cursorsporen veroorzaakt door handtrillingen voor soepelere bewegingen."
+    },
+    "wheel": {
+      "adjustTimeout": "Kalibratie time-out",
+      "sensitivity": "Gevoeligheid"
+    }
+  },
+  "notify": {
+    "emptyHid": "Geen HID-apparaat geselecteerd",
+    "fail": "Niet gelukt",
+    "fr_not_connect": "De driver kan niet worden gebruikt nadat het apparaat in de slaapstand gaat; u kunt het apparaat wekken door een van de knoppen aan te raken",
+    "hidAlreadyConnected": "HID-apparaat verbonden",
+    "hidConfNotBrand": "Dit merk wordt momenteel niet ondersteund",
+    "hidConfNotFound": "Geen geldige HID-apparaatconfiguratie gevonden",
+    "hidDeviceNotFount": "HID-apparaat niet aanwezig",
+    "hidUnconnected": "HID-apparaat niet verbonden",
+    "import": {
+      "layout": "De toetsenbord indeling is succesvol geimporteerd",
+      "title": "Importeren succesvol"
+    },
+    "invalid_macro_json": "Ongeldige macro configuratie",
+    "invalid_rgb_json": "Ongeldige configuratie",
+    "keyboard_not_support_wireless": "De toetsenbordfirware ondersteunt geen draadloze verbinding",
+    "keycodeNotFound": "Sleutelcode configuratie fout",
+    "limited": "Maximaal limiet overschreden",
+    "macroSizeLimit": "Macro is groter dan toegestaan",
+    "notSupportHid": "Deze browser ondersteunt geen HID verbinding. Gebruik alsjeblieft Chrome, Edge of Opera om te verbinden",
+    "select_key": "Please select a button first",
+    "sleep": "Apparaat niet verbonden of het apparaat is in slaapmodus",
+    "success": "Succesvol",
+    "success_competitive": "Overschakelen naar competitiemodus",
+    "success_connect": "Verbinding geslaagd",
+    "success_office": "Overschakelen naar standaardmodus",
+    "unknownErr": "Onbekende fout"
+  },
+  "onboarding": {
+    "completed": "Introductie voltooid 🎉",
+    "connect": {
+      "description": "Sluit je toetsenbord met een USB-kabel op je computer aan.",
+      "title": "Sluit je toetsenbord aan"
+    },
+    "entry": "Aan de slag",
+    "flow": {
+      "connect": "Apparaat verbinden",
+      "keymap": "Toetsen opnieuw toewijzen",
+      "light": "Achtergrondverlichtingseffecten"
+    },
+    "hint": "Klik op het gemarkeerde gebied om de actie te voltooien, of sla de rondleiding over.",
+    "keymap": {
+      "select_a": {
+        "description": "Klik op “A” in het functiepaneel hieronder om de spatiebalk opnieuw toe te wijzen.",
+        "title": "Stap 2 · Wijs deze opnieuw toe aan “A”"
+      },
+      "select_space": {
+        "description": "Klik op de spatiebalk onder aan het toetsenbord om deze te selecteren.",
+        "title": "Stap 1 · Selecteer de spatiebalk"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Gebruik de kleurenkiezer rechts om de kleur op groen in te stellen.",
+        "title": "Stap 2 · Stel deze in op groen"
+      },
+      "select_static": {
+        "description": "Selecteer “Effen kleur” uit de lichteffecten hieronder.",
+        "title": "Stap 1 · Selecteer “Effen kleur”"
+      }
+    },
+    "skip": "Rondleiding overslaan",
+    "step": "STAP"
+  },
+  "os_key_switch": {
+    "cancel": "Annuleren",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Huidig besturingssysteem: {{os}}",
+    "desc": {
+      "mac": "Wilt u de Alt- en Win-toetsen wijzigen in Opt en Cmd?",
+      "win": "Wilt u de Opt- en Cmd-toetsen wijzigen in Alt en Win?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Toetsindeling wisselen",
+    "title": {
+      "mac": "macOS gedetecteerd op deze computer",
+      "win": "Windows gedetecteerd op deze computer"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "De afbeeldingsindeling kan alleen PNG, JPG of GIF zijn"
+    },
+    "resolution": {
+      "limit": "De afbeeldingsgrootte mag niet groter zijn dan 240×240"
+    },
+    "size": {
+      "limit": "De bestandsgrootte van de afbeelding mag niet groter zijn dan 300KB"
+    },
+    "upload": {
+      "format": "PNG of JPG (max. 500KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Deze functie kan maximaal {{count}} toetsen selecteren"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Scaninterval"
+    },
+    "file_extra_properties_not_supported": "Het bestand bevat niet-ondersteunde kenmerken",
+    "file_import_failed": "Importeren mislukt",
+    "file_upload_no_config_file": "Het configuratiebestand wordt niet herkend. Probeer het opnieuw.",
+    "info": "Apparaat informatie",
+    "infos": {
+      "bluVersion": "Bluetooth-versie",
+      "deviceDesc": "Firmwareversie",
+      "name": "Naam"
+    },
+    "json_config": "Json-configuratie",
+    "lng": "taal",
+    "log": "Logboek",
+    "onlyview": "De configuratie van dit toetsenbord kan niet worden gewijzigd.",
+    "other": "Overig",
+    "others": {
+      "debounce": {
+        "name": "Toetsvertragingsrespons",
+        "tip": "Na inschakeling kan de minimale vertragingsrespons worden ingesteld op 0ms",
+        "title": "Minimumwaarde aanpassen",
+        "warning": {
+          "title": "Weet u zeker dat u dit wilt inschakelen?"
+        }
+      }
+    },
+    "theme": "Weergave",
+    "updateLog": "Versiegeschiedenis"
+  },
+  "snap": {
+    "list": "Lijst met opdrachtbindingen"
+  },
+  "test": {
+    "btn": {
+      "reset": "Opnieuw testen",
+      "reset_bindings": "Bindingen wissen"
+    },
+    "msg": {
+      "bind_success": "{{count}} toetsen zijn gebonden aan {{audioName}}",
+      "bind_success_single": "Toets {{keyName}} is gebonden aan {{audioName}}",
+      "no_key_selected": "Selecteer eerst de toets die u wilt binden",
+      "reset_success": "Reset geslaagd",
+      "storage_full": "Onvoldoende opslagruimte",
+      "unsupported_format": "Niet-ondersteunde audio-indeling. Gebruik MP3, WAV, OGG of M4A.",
+      "upload_success": "Audio succesvol geüpload"
+    },
+    "per_key_sound": {
+      "desc": "Wijs aan elke toets een uniek geluid toe. Wanneer deze functie is uitgeschakeld, gebruiken alle toetsen standaard het geselecteerde geluid.",
+      "tip": "In een niet-Test Matrix-modus kunt u alleen een uniform toetsresponsgeluid instellen."
+    },
+    "sound": {
+      "tip": "Wanneer de knop aan staat geeft het toetstesten geluidsfeedback en kun je een favoriet geluid uitkiezen."
+    },
+    "sound_btn": {
+      "Balloon": "Ballon",
+      "CarHorn": "Toeter",
+      "Cartoon": "Tekenfilm",
+      "CoinCollecting": "Muntjes verzamelen",
+      "custom": "Aangepast",
+      "default": "Standaard",
+      "DogBarking": "Blaffende hond",
+      "Donkey": "Ezel",
+      "Glass": "Glas",
+      "PartyHorn": "Feesttoeter",
+      "PhoneDial": "Telefoonkiesgeluid",
+      "Punch": "Stomp",
+      "RubberChicken": "Rubberen kip",
+      "RubberToy": "Rubber geluid",
+      "Sneeze": "Nies"
+    },
+    "title": {
+      "custom_sound": "Aangepaste geluidsbibliotheek",
+      "per_key_sound": "Geluidstoewijzing per toets",
+      "reset_custom_bindings": "Weet u zeker dat u de audiobindingen wilt resetten?",
+      "sound": "Geluidseffecten inschakelen",
+      "sound_effect": "Geluidseffect Selectie",
+      "uploaded_sounds": "Geüploade geluiden"
+    },
+    "upload": {
+      "browse": "bladeren om te uploaden",
+      "info": "Ondersteund: MP3, WAV, OGG, M4A  ·  Totale limiet: 25 MB  ·  Aanbevolen audio: 1-2 seconden",
+      "placeholder": "Sleep audiobestanden hierheen, of"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Selecteer eerst een toets."
+    },
+    "key": {
+      "direction": "8-richtingen hoekvergrendeling",
+      "gesture": "Gebarenmodus",
+      "held": "Vasthouden",
+      "scroll": "Scrollen",
+      "scrollLock": "Scrollvergrendeling",
+      "tap": "Tikken"
+    },
+    "keycode": {
+      "key": "toets",
+      "modifiers": "Modificatietoetsen"
+    },
+    "key_fun": {
+      "basic": "Basis",
+      "comb": "Combinatietoets",
+      "feature": "Hoekvergrendeling",
+      "keyCombination": "Toetscombinatie",
+      "layer": "Laag",
+      "macro": "Macro",
+      "simulate": "Tegelijk indrukken",
+      "single": "Tikken / vasthouden",
+      "special": "Speciale toetsen",
+      "trackball": "Trackball"
+    },
+    "onlyOneNormalKey": "U kunt slechts één standaardtoets instellen.",
+    "placeholder": {
+      "selectionKeys": "Selectietoetsen"
+    },
+    "selectInputFirst": "Selecteer eerst een invoerveld.",
+    "slide": {
+      "leftSlide": "Veeg naar links",
+      "rightSlide": "Veeg naar rechts",
+      "underSlide": "Veeg omlaag",
+      "upSlide": "Veeg omhoog"
+    },
+    "tips": {
+      "angleGearsDesc": "Als u bijvoorbeeld \"90°\" toewijst aan toets 4, stelt het klikken op toets 4 de oriëntatie van de huidige laag in op 90° (horizontaal).",
+      "directionDesc": "Bijvoorbeeld: wanneer toets 4 gebonden is aan de functie \"acht-richtingen-navigatie\", zal de trackball bij het klikken op toets 4 met de klok mee 45 graden draaien. Herhaald klikken veroorzaakt telkens een nieuwe rotatie van 45 graden, enzovoort.",
+      "disTapLayer": "De laag kan alleen worden ingesteld door lang indrukken",
+      "disTwoMs": "Er kunnen niet tegelijkertijd twee muisknoppen worden ingesteld",
+      "gestureDesc": "Bijvoorbeeld: wanneer toets 4 is toegewezen aan \"gebarenmodus\" en de gewenste uit te voeren toetswaarde is gebonden in de kolom \"trackball\", dan kan door toets 4 in te drukken en de trackball omhoog, omlaag, naar links of naar rechts te schuiven de ingestelde toetswaarde worden uitgevoerd.",
+      "held": "Terwijl ingedrukt",
+      "heldTerm": "Houd langer dan {{ms}} ms ingedrukt",
+      "knobNotSupportSet": "De knop kan deze functie niet instellen",
+      "layerDesc1": "Ondersteunt lagen 0-7, en de toetsen van elke laag kunnen worden ingesteld om verschillende hoeken en functies te binden.",
+      "layerDesc2": "Toets 4 op laag 0 kan bijvoorbeeld worden gebonden aan \"omhoog en omlaag scrollen\", en toets 4 op laag 1 kan worden gebonden aan \"acht-richtingen-schakeling\".",
+      "layerHeaderDesc": "De standaardlaag is 0. De onderstaande opdrachten worden gebruikt om lagen in en uit te schakelen. Als meerdere lagen tegelijkertijd actief zijn, krijgt de keymap van de laag met het hoogste nummer voorrang. In het algemeen wordt aanbevolen om `MO(n)` te gebruiken voor lagen die u tijdelijk gebruikt, en `TO(n)` voor lagen waarnaar u omschakelt. *Let op: aangezien `TG(n)` vereist dat u de aan/uit-status handmatig beheert, kan een onbedoelde laag actief blijven.",
+      "layerMODesc": "Deze toets activeert de n-de laag alleen wanneer ingedrukt. Laat de toets los en het systeem keert terug naar de oorspronkelijke staat. Deze functie is zeer handig wanneer u tijdelijk een andere laag wilt gebruiken, vergelijkbaar met de Fn-toets.",
+      "layerTGDesc": "Schakelt de aan/uit-status van laag n om. Als laag n uit is, wordt deze ingeschakeld; als deze is ingeschakeld, wordt deze uitgeschakeld. De status blijft ongewijzigd nadat de knop is losgelaten, totdat deze opnieuw wordt ingedrukt. Omdat het nodig is om de aan/uit-status van lagen voortdurend in de gaten te houden, is het gebruik van MO(n) of TO(n) meestal handiger.",
+      "layerTODesc": "Druk eenmaal op deze knop om naar laag n te schakelen. Op dat moment worden alle lagen—behalve de standaardlaag—uitgeschakeld. Deze functie is ideaal wanneer u een specifieke laag als uw primaire werklaag wilt aanwijzen.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "Bijvoorbeeld: wanneer toets 4 is gekoppeld aan \"omhoog en omlaag scrollen\", kan de trackball, wanneer toets 4 wordt ingedrukt, de verticale beweging van het venster besturen.Bijvoorbeeld: wanneer toets 4 is gekoppeld aan \"omhoog en omlaag scrollen\", kan de trackball, wanneer toets 4 wordt ingedrukt, de verticale beweging van het venster besturen.",
+      "selectKey": "Selectietoetsen",
+      "simulateAlreadyAddRow": "Dien eerst de huidige lijstinhoud in voordat u meer toevoegt.",
+      "simulateAlreadyExists": "Deze combinatie van cijfertoetsen bestaat al.",
+      "simulateAntiGhosting": "Deze toetsencombinatie is voor de resetfunctie. Stel andere combinaties in",
+      "simulateMaxLen": "Er kunnen maximaal vier toetsen worden geselecteerd",
+      "simulateMaxList": "Maximale opslaghoeveelheid overschreden",
+      "simulateMinLen": "Selecteer ten minste twee toetsen",
+      "tap": "Bij tikken",
+      "tapTerm": "Laat binnen {{ms}} ms los",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Voer een titel in"
+    },
+    "title": {
+      "advanceFeatures": "Geavanceerde laagbesturing",
+      "basickey": "Basistoetsen",
+      "bindList": "Gekoppelde opdrachten",
+      "defaultFeatures": "Snaphoek",
+      "dpiReturnRate": "DPI / Polling Rate",
+      "gesture": "Trackballgebaar",
+      "modifierKey": "Modificatietoetsen"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "De Launcher vereist de VIA JSON van het geselecteerde apparaat. Klik de knop \"Bevestig\" hieronder en upload het JSON bestand van het geselecteerde apparaat om de launcher te gebruiken. Je kunt het VIA JSON bestand verkrijgen bij de fabrikant van het apparaat.",
+      "title": "VIA JSON bestand Uploaden"
+    }
+  }
+}

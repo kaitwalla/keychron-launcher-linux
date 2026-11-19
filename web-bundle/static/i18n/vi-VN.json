@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Lưu ý: Bạn có thể nhấn video hướng dẫn “Cài driver Toolbox” để hiểu chi tiết quá trình cài driver Toolbox."
+    },
+    "debounce": {
+      "defer_global": "Debounce theo từng bàn phím. Khi có bất kỳ thay đổi trạng thái nào, một bộ đếm toàn cục sẽ được kích hoạt. Khi trong DEBOUNCE mili giây không có thay đổi nào xảy ra, tất cả các thay đổi nhập liệu sẽ được gửi đi. Đây là thuật toán có hiệu suất cao nhất, sử dụng bộ nhớ thấp nhất và chống nhiễu tốt.",
+      "defer_per_key": "Debouncing theo từng phím. Khi có bất kỳ thay đổi trạng thái nào, một bộ hẹn giờ cho từng phím sẽ được đặt. Khi không có thay đổi nào xảy ra trên phím đó trong DEBOUNCE mili giây, thay đổi trạng thái phím sẽ được gửi.",
+      "eager_defer_per_key": "Chống rung riêng cho từng phím. Khi trạng thái phím nhấn thay đổi, phản hồi ngay lập tức, tiếp theo là DEBOUNCE mili giây không có thêm nhập nào cho phím đó. Khi trạng thái phím thả thay đổi, bộ đếm thời gian riêng cho phím được đặt. Khi DEBOUNCE mili giây trôi qua mà không có thay đổi, trạng thái phím thả sẽ được ghi nhận.",
+      "eager_per_key": "Debounce theo từng phím. Khi có bất kỳ thay đổi trạng thái nào, phản hồi sẽ xảy ra ngay lập tức, sau đó chờ DEBOUNCE mili giây không có thêm input nào cho phím đó.",
+      "none": "Không thực hiện xử lý chống rung.",
+      "tip": {
+        "1": "là chế độ debounce được khuyến nghị, khi bạn nhấn một phím, phím sẽ phản hồi ngay lập tức, nhưng tất cả các lần nhập tiếp theo của phím đó sẽ bị bỏ qua trong số giây phản hồi bạn chọn.",
+        "2": "If you want to reduce the response time to less than 10 seconds, please go to Settings - Other to make the adjustment.",
+        "3": "Khi thời gian phản hồi gần 0 ms, có thể xảy ra vấn đề nhấp đôi"
+      }
+    },
+    "macro": {
+      "gesture": "Luôn bật Chế độ Cử chỉ",
+      "gesture_description": "Khi được bật, bạn không cần gán nút cử chỉ.",
+      "gesture_not_configured": "Không thể mở. Vui lòng vào phần cài đặt \"Chức năng nút - Bi lăn\" để đặt giá trị đầu ra trước.",
+      "scroll": "Luôn bật Chế độ Cuộn",
+      "scroll_description": "Sau khi kích hoạt, không cần liên kết với các nút cử chỉ.",
+      "title": "Hành vi cử chỉ (chọn một)"
+    },
+    "nkro": {
+      "desc": "NKRO (N-Key Rollover) là công nghệ bàn phím cho phép nhấn đồng thời số lượng phím không giới hạn mà không xung đột hoặc bỏ tín hiệu. Tắt NKRO có nghĩa là bàn phím chỉ nhận đúng tối đa 6 phím nhấn cùng lúc.",
+      "title": "Cài đặt NKRO"
+    },
+    "performance": {
+      "mode_battery": "Chế độ pin",
+      "mode_high": "Chế độ hiệu năng cao",
+      "mode_normal": "Chế độ mặc định",
+      "title": "Chuyển đổi chế độ hiệu năng"
+    },
+    "poll_rate": "Cài đặt tần số quét",
+    "poll_rate_tip": {
+      "bt": "Chế độ kết nối Bluetooth",
+      "bt_desc": "Trong chế độ kết nối Bluetooth, tốc độ polling cố định ở 125Hz. Cài đặt này không thể thay đổi do giới hạn kết nối.",
+      "fr": "Chế độ kết nối 2.4GHz",
+      "usb": "Chế độ kết nối cáp"
+    },
+    "sleep": {
+      "backlight": "Thời gian bắt đầu tắt đèn nền tự động",
+      "magnet": "Thời gian nhàn rỗi quét ma trận bàn phím",
+      "magnet_range": "Thời gian nhàn rỗi quét ma trận phải lớn hơn trễ tắt đèn nền và nhỏ hơn thời gian chờ chế độ ngủ",
+      "magnet_tip": "Thời gian quét ma trận bàn phím Hall Effect nhàn rỗi phải lớn hơn 60 giây",
+      "time": "Thời gian bắt đầu chế độ ngủ tự động"
+    },
+    "tips": {
+      "keepLayer_close": "2. Nếu tùy chọn này bị tắt, NapePro sẽ chuyển theo Lớp 1 khi bạn vào màn hình chỉnh sửa Lớp 1.",
+      "keepLayer_enable": "1. Nếu tùy chọn này được bật, ví dụ nếu NapePro đang chạy ở \"Lớp 0\", NapePro sẽ giữ ánh xạ phím của \"Lớp 0\" ngay cả khi bạn chuyển sang màn hình chỉnh sửa \"Lớp 1\"."
+    },
+    "title": {
+      "keepLayer": "Chế độ chỉnh sửa lớp"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. Theo mặc định, trackball dùng để điều khiển con trỏ\\n2. Khi bật, lăn trackball theo khoảng cách tùy chỉnh sẽ chuyển lớp; sau một thời gian không thao tác sẽ tự động trở về lớp thông thường\\n    (Tùy chỉnh tại “Snap Action” → Trackball)",
+      "title": "Chuyển lớp bằng trackball"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Đã kết nối thiết bị",
+        "idle": "Chạm để kết nối thiết bị",
+        "pending": "Đang khởi chạy ủy quyền..."
+      },
+      "download_assistant": {
+        "idle": "Nhấp để tải Assistant mới nhất"
+      },
+      "resume_assistant": {
+        "done": "Tiếp tục xử lý",
+        "idle": "Đã bật Assistant",
+        "pending": "Tiếp tục xử lý…",
+        "prompt": "Tôi đã mở nó"
+      },
+      "undo_remap": {
+        "done": "Đã hoàn tác ánh xạ phím",
+        "idle": "Hoàn tác ánh xạ phím này",
+        "pending": "Đang hoàn tác..."
+      }
+    },
+    "clear_tooltip": "Xóa cuộc trò chuyện",
+    "close_tooltip": "đã đóng",
+    "deep_thinking": "Suy nghĩ sâu",
+    "generated_content_notice": "Nội dung do AI tạo có thể chứa lỗi. Vui lòng xác minh.",
+    "input_placeholder": "Hỏi Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Tập trung vào phản hồi nhanh",
+        "label": "Nhanh hơn"
+      },
+      "deepseek-v4-pro": {
+        "description": "Dành cho các tác vụ phức tạp hơn",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Cân bằng",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Thường",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Đã hoàn tất thực thi, nhưng không nhận được phản hồi nào để hiển thị.",
+    "pin": {
+      "tooltip_off": "Bỏ ghim",
+      "tooltip_on": "Ghim cửa sổ trò chuyện"
+    },
+    "pinned_success": "Cửa sổ hộp thoại đã được cố định và không thể kéo.",
+    "quick": {
+      "connect_keyboard": "Ánh xạ lại phím Space thành A",
+      "remap_space": "Đổi hiệu ứng ánh sáng thành Band Spiral Val",
+      "set_light": "Giúp tôi mở Discord"
+    },
+    "result": {
+      "connect_failed": "Kết nối thất bại: {{error}}",
+      "device_connected": "Đã kết nối thiết bị",
+      "no_device_undo": "Không có thiết bị nào được kết nối nên không thể hoàn tác ánh xạ lại.",
+      "no_remap_to_undo": "Không có ánh xạ lại nào để hoàn tác.",
+      "undo_failed": "Hoàn tác ánh xạ lại thất bại: {{error}}",
+      "undo_success": "Đã hoàn tác ánh xạ lại gần nhất và khôi phục {{count}} phím."
+    },
+    "select_model": "Chọn mô hình",
+    "status": {
+      "answering": "Đang trả lời",
+      "executing": "Đang thực thi",
+      "loading": "Đang tải",
+      "thinking": "Đang suy nghĩ",
+      "verifying": "Đang xác minh"
+    },
+    "stopped": "Đã dừng",
+    "title": "Keychron AI",
+    "unpinned_success": "Đã bỏ ghim",
+    "welcome": "Xin chào! \"Keychron AI Assistant\" có thể giúp bạn kết nối thiết bị, ánh xạ lại phím, tùy chỉnh hiệu ứng ánh sáng, tạo macro và nhiều hơn nữa. Cứ thoải mái hỏi tôi bất cứ điều gì!"
+  },
+  "application": {
+    "addr": "Khởi chạy nhanh trang web",
+    "add_addr": "Thêm địa chỉ",
+    "apple_silicon_version": "Tải về cho Apple Silicon (.pkg)",
+    "app_duplicate": "Ứng dụng đã tồn tại, không cần thêm lại",
+    "app_hint": "Bạn có thể thiết lập phím tắt, chọn phần mềm muốn mở nhanh và gán nó vào một phím.",
+    "app_placeholder": "Vui lòng chọn ứng dụng",
+    "clear_all": "Xóa tất cả",
+    "desktop_old_content": "Vui lòng tải xuống và cài đặt phiên bản dịch vụ máy tính để bàn mới nhất để sử dụng tính năng này.",
+    "desktop_old_title": "Đã phát hiện dịch vụ máy tính để bàn đã lỗi thời.",
+    "download_keychron_assistant": "Nếu chưa cài đặt, nhấn để tải về",
+    "download_new_assistant_tip": "Tải Keychron Assistant mới nhất để sử dụng tất cả tính năng.",
+    "download_zip_tip": "Thông báo: Trước khi cài Keychron Assist, bạn cần giải nén tệp đã tải xuống.",
+    "file_not_found": "Tệp không tồn tại",
+    "intel_version": "Tải xuống cho Intel Mac (.dmg)",
+    "keySetting": "Phím này đã có phím tắt!",
+    "key_no_conf": "Chưa có phím tắt nào được thiết lập",
+    "limited": "Vượt quá giới hạn tối đa. Hiện tại, giới hạn khởi chạy nhanh là 5. Chúng tôi dự định tăng số này trong tương lai.",
+    "need_keychron_assistant": "Tính năng này yêu cầu Keychron Assistant đang chạy",
+    "no_key_selected": "Chưa chọn phím",
+    "open_assistant_no_response_tip": "Nếu không có gì xảy ra sau khi nhấp \"Mở\", hãy tải Assistant mới nhất và thử lại.",
+    "open_tip1": "1. Chức năng khởi động nhanh có nghĩa là gán ứng dụng bạn muốn khởi động nhanh vào một nút nào đó, nhấp vào nút để khởi động nhanh.",
+    "open_tip2": "2. Vui lòng tải Assist trước rồi thêm ứng dụng bạn muốn khởi động nhanh. Cuối cùng, quay lại Launcher để gán phím và khởi động.",
+    "select_key_to_bind": "Vui lòng chọn phím trên bàn phím để gán thiết lập này",
+    "soft": "Ứng dụng Khởi động nhanh",
+    "submit_hint": "Vui lòng chọn phần mềm muốn mở nhanh, sau đó nhấn [Gửi]. Sau khi gửi, chức năng mở nhanh có thể sử dụng.",
+    "title_placeholder": "Tiêu đề tùy chỉnh (không bắt buộc)",
+    "unsupported_feature": "Tính năng không được hỗ trợ",
+    "unsupported_feature_download_new_version": "Tính năng này không được hỗ trợ. Vui lòng tải phiên bản mới nhất để thử.",
+    "url": "Mở trang web nhanh",
+    "url_hint": "Bạn có thể thiết lập phím tắt, chọn địa chỉ web muốn mở nhanh, rồi gán vào một phím.",
+    "url_placeholder": "Vui lòng nhập URL hợp lệ"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Tiếp tục",
+      "later": "Để sau",
+      "openSystemPreferences": "Mở Tùy chọn hệ thống",
+      "restartMessage": "Đã cấp quyền trợ năng thành công. Ứng dụng cần được khởi động lại để có hiệu lực.",
+      "restartNow": "Khởi động lại ngay",
+      "restartTitle": "Đã cấp quyền",
+      "step1": "Nhấp nút bên dưới để vào trang quyền trợ năng của hệ thống",
+      "step2": "Tìm và bật công tắc ủy quyền Launcher Assistant",
+      "step3": "Vui lòng nhập mật khẩu của bạn",
+      "step4": "Sau khi ủy quyền, vui lòng thoát ứng dụng và mở lại để có hiệu lực\"",
+      "welcomeTitle": "Chào mừng sử dụng Trợ lý"
+    },
+    "click_no_response_tip": "Mở cài đặt chuột của máy tính để có các tùy chọn con trỏ, cuộn và nhấp.",
+    "common": {
+      "add": "Thêm",
+      "back": "2. Nhấn dấu “+” bên dưới để chọn khởi động nhanh muốn bắt đầu và nhấn “Open Quick Start” để quay lại launcher để gán phím và bắt đầu.",
+      "delete": "Xóa",
+      "info": "Thông tin",
+      "refresh": "Làm mới",
+      "settings": "Cài đặt"
+    },
+    "hint_reset": "Phát hiện thay đổi thiết bị. Do sự khác biệt về bố cục, một số phím có thể không hoạt động như hướng dẫn Khởi động nhanh. Đặt lại cài đặt để khớp với bố cục mới?",
+    "hint_reset_1": "Phát hiện bạn đã chuyển sang thiết bị khác. Bạn có muốn đặt lại cài đặt không?",
+    "hint_reset_2": "(Lưu ý: Do sự khác nhau về bố cục phím giữa các mẫu, màn hình Quick Start có thể không khớp với các chức năng thực tế, dẫn đến một số phím không hoạt động.)",
+    "home": {
+      "addAddress": "Thêm địa chỉ",
+      "addSoftwareDescription": "Thêm phần mềm bạn muốn mở nhanh bên dưới, sau đó nhấp 「Bắt đầu nhanh」 để gán nút trong launcher",
+      "delete": "Xóa",
+      "onceAddedDescription": "Sau khi thêm ứng dụng bên dưới, nhấn nút để quay lại",
+      "quickStartApplication": "Ứng dụng khởi động nhanh",
+      "search": "Tìm kiếm",
+      "setUpQuickStart": "Thiết lập Bắt đầu Nhanh",
+      "tooltipText1": "1. Chức năng khởi động nhanh là gán ứng dụng bạn muốn chạy nhanh vào một phím nhất định, nhấn phím đó để khởi chạy nhanh.",
+      "tooltipText2": "2. Nhấn dấu “+” bên dưới để chọn khởi động nhanh muốn bắt đầu và nhấn “Open Quick Start” để quay lại launcher để gán phím và bắt đầu."
+    },
+    "license": {
+      "agree": "Đồng ý",
+      "disagreeAndWithdraw": "Không đồng ý và rút lại",
+      "userLicenseAgreement": "Thỏa thuận cấp phép người dùng",
+      "welcomeDescription": "Vui lòng đồng ý với…",
+      "welcomeDescriptionEnd": "để chúng tôi phục vụ bạn tốt hơn",
+      "welcomeTitle": "Chào mừng sử dụng Trợ lý"
+    },
+    "open_title": "1. Công việc khởi động nhanh Bạn cần tải Assist để sử dụng",
+    "open_title2": "2. Khuyến nghị tải và cài đặt phiên bản Assist mới nhất do phần mềm được cập nhật.",
+    "settings": {
+      "aikeyUpdate": "Cải tiến AIKey: mẫu có thể tùy chỉnh và kích hoạt nhanh, cải thiện điều phối lệnh và xử lý phản hồi, mang lại độ ổn định và khả năng sử dụng tốt hơn.",
+      "autostart": "Tự động khởi động khi bật máy",
+      "currentLatestVersion": "Phiên bản mới nhất hiện tại",
+      "endUserLicenseAgreement": "Thỏa thuận cấp phép người dùng cuối",
+      "fixedKnownIssues": "Đã sửa các lỗi đã biết",
+      "interfaceOptimization": "Tối ưu giao diện",
+      "language": "Ngôn ngữ",
+      "mosUpdate": "Tối ưu hóa cuộn/tăng tốc MOS: làm lại đường cong tăng tốc và chiến lược lấy mẫu để điều khiển mượt mà, nhất quán hơn ở cả tốc độ thấp và cao, giảm rung và độ trễ.",
+      "nkroDescription1": "Bản quyền © 2025 Keychron Assistant. Thương hiệu Keychron Assistant thuộc sở hữu của Keychron hoặc được đăng ký với các cơ quan liên quan. Tất cả các thương hiệu khác là tài sản của chủ sở hữu tương ứng.",
+      "nkroDescription2": "Tắt NKRO có nghĩa là bàn phím chỉ nhận đúng tối đa 6 phím nhấn cùng lúc.",
+      "selectLanguage": "Chọn ngôn ngữ",
+      "title": "Cài đặt",
+      "updateLog": "Nhật ký cập nhật"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Công tắc từ Gateron Jade",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron switch từ tính Lime-fast",
+    "Lime-fast_Magnetic_Switch": "Công tắc Keychron Quick Lemon",
+    "set_error": "Một số phím không hiệu chuẩn được, vui lòng kiểm tra công tắc bàn phím và cài đặt phím!",
+    "set_successfully": "Cấu hình công tắc đã được thay đổi thành công",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Kiểm tra xem công tắc từ tính thay thế trên bàn phím có phù hợp với tùy chọn công tắc từ tính đã chọn không",
+    "sure_content2": "Nhấn nút “Xác nhận” bên dưới, bạn sẽ vào trang hiệu chuẩn để hiệu chuẩn các phím này.",
+    "sure_title": "Bạn có chắc muốn chuyển đổi switch không?",
+    "switch_type_settings": "Cài đặt loại công tắc",
+    "tip": {
+      "1": "Tính năng này cho phép bạn thiết lập loại switch từ tính cho toàn bộ bàn phím. Sau khi cấu hình, màu viền phím sẽ thay đổi theo loại switch từ tính bạn chọn, thứ tự thiết lập như sau:",
+      "2": "Trước tiên, hãy thay thế tất cả các công tắc từ tính trên bàn phím (toàn bộ bàn phím chỉ hỗ trợ một loại công tắc từ tính) và kiểm tra xem các công tắc đã thay thế có nằm trong danh sách bên dưới không.",
+      "3": "Chọn tùy chọn loại công tắc từ tính bên dưới và nhấn nút “Cấu hình tất cả phím” để hoàn tất",
+      "4": "Hiệu chỉnh lại tất cả các phím để tránh ảnh hưởng do sự khác biệt giữa các loại switch từ tính."
+    },
+    "tip_reset": "Nhấn nút Reset này sẽ xóa tất cả các mục khởi chạy nhanh đã thiết lập trước đó.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC KOM switch từ tính"
+  },
+  "common": {
+    "advance": "Nâng cao",
+    "basic": "Phím Cơ bản",
+    "beta_test_version": "Bản thử nghiệm Beta",
+    "cancel": "Đóng",
+    "cancel_btn": "Hủy",
+    "clear": "Xóa",
+    "close": "Tắt",
+    "connected": "Đã kết nối",
+    "connect_btn": "Kết nối",
+    "connect_tip": "muốn kết nối với thiết bị HID",
+    "create": "Tạo",
+    "delete": "Xóa",
+    "deleteConfirm": "Xác nhận đặt lại dữ liệu này?",
+    "disconnected": "Chưa kết nối",
+    "download": "Tải xuống",
+    "empty": "Trống",
+    "error": "Lỗi",
+    "export": "Xuất",
+    "general": "Chung",
+    "hide": "Ẩn",
+    "iknow": "Đã hiểu",
+    "import": "Nhập",
+    "is": "Đồng ý",
+    "keyboard": "Bàn phím",
+    "key_back": "Khôi phục",
+    "key_confirm": "Xác nhận",
+    "loading": "Đang tải...",
+    "matrix": "Ma trận kiểm tra",
+    "max_string_length": "Văn bản vượt quá giới hạn độ dài tối đa",
+    "min": "Phút",
+    "mouse": "Chuột",
+    "noResult": "Không có kết quả",
+    "not": "Không",
+    "notSubmit": "Dữ liệu chưa gửi. Gửi ngay bây giờ?",
+    "on": "Bật",
+    "open": "Bật",
+    "paired": "Đã ghép đôi",
+    "plugged_in": "Đã cắm",
+    "plug_and_ret": "Vui lòng cắm thiết bị và thử lại.",
+    "plug_and_retry": "Vui lòng cắm thiết bị và thử lại",
+    "recover": "Phục hồi",
+    "reset": "Đặt lại",
+    "resetLayout": "Đặt lại bố cục",
+    "reset_single": "Đặt lại đơn lẻ",
+    "resolution_not_support": "Bản đồ bàn phím không thể hiển thị vì cửa sổ trình duyệt quá nhỏ",
+    "results": "Kết quả",
+    "save": "Lưu",
+    "search": "Tìm kiếm",
+    "select": "Chọn",
+    "selectall": "Chọn tất cả",
+    "status": {
+      "update_success": "Cập nhật thành công"
+    },
+    "submit": "Xác nhận",
+    "timeSync": "Hiệu chỉnh thời gian màn hình",
+    "turnoff": "TẮT",
+    "turnon": "BẬT",
+    "type": "Loại",
+    "upload": "Tải lên",
+    "view": "Xem",
+    "warring": "Cảnh báo",
+    "window_too_small": "Xem trước không thể hiển thị vì cửa sổ quá nhỏ"
+  },
+  "connecting": "Đang kết nối...",
+  "cross": {
+    "btn": {
+      "active": "Bàn phím/Chuột xuyên màn hình",
+      "agree": "Đồng ý",
+      "cancel": "Hủy",
+      "close": "Đóng",
+      "connect": "Kết nối",
+      "disconnect": "Ngắt kết nối",
+      "minimize": "Thu nhỏ",
+      "quick": {
+        "connect": "Kết nối nhanh"
+      },
+      "reject": "Từ chối",
+      "reject_cancel": "cancel",
+      "trust": "Tin cậy thiết bị",
+      "waiting": "Đang chờ..."
+    },
+    "disconnect_confirm": {
+      "content": "Ngắt kết nối sẽ dừng truyền tệp. Các tệp đã bắt đầu truyền sẽ được lưu vào lịch sử, và các tệp đang chờ sẽ bị hủy.",
+      "title": "Đang truyền tệp"
+    },
+    "file_transfer": {
+      "average_speed": "Tốc độ TB",
+      "change": "Thay đổi",
+      "clear": "Xóa",
+      "clear_failed_desc": "Không thể xóa lịch sử truyền cục bộ",
+      "clear_failed_title": "Xóa thất bại",
+      "connected": "Đã kết nối",
+      "delete": "Xóa",
+      "desc": "Mọi loại tệp · Truyền ổn định đến máy tính đã kết nối",
+      "direction": {
+        "receive": "Nhận",
+        "send": "Gửi"
+      },
+      "dir_err_desc": "Không thể sử dụng thư mục nhận đã chọn",
+      "dir_err_title": "Cập nhật thư mục thất bại",
+      "dir_ok_desc": "Các tệp mới sẽ được lưu vào thư mục đã chọn",
+      "dir_ok_title": "Đã cập nhật thư mục lưu",
+      "drop_unavailable_desc": "Vui lòng sử dụng nút \"Chọn\" để chọn tệp này",
+      "drop_unavailable_title": "Không thể đọc đường dẫn tệp",
+      "elapsed_label": "Thời gian đã trôi qua",
+      "enable": "Bật truyền tệp",
+      "file_missing_desc": "Tệp gốc đã bị di chuyển hoặc xóa và không thể gửi lại.",
+      "file_missing_title": "Tệp gốc không tồn tại",
+      "history": "Lịch sử truyền",
+      "no_active": "Không có lượt truyền nào đang hoạt động",
+      "no_history": "Không có lịch sử truyền",
+      "open": "Cài đặt",
+      "open_err_desc": "Không thể mở thư mục nhận",
+      "open_err_title": "Không thể mở thư mục",
+      "open_folder": "Mở",
+      "peer_cancelled": "Thiết bị kia đã hủy lượt truyền",
+      "quick_send": "Gửi nhanh",
+      "quick_send_desc": "Chọn tệp và gửi trực tiếp đến PC đã kết nối",
+      "receive_failed_desc": "Tệp không hoàn chỉnh hoặc không thể lưu cục bộ",
+      "receive_failed_title": "Nhận tệp thất bại",
+      "receiving": "Đang nhận",
+      "receiving_path": "Đường dẫn lưu cục bộ",
+      "resend": "Gửi lại",
+      "select_button": "Chọn tệp",
+      "select_desc": "Chọn các tệp cụ thể để truyền",
+      "select_title": "Nhấp để chọn tệp",
+      "sending": "Đang gửi",
+      "send_failed_desc": "Không thể gửi tệp đã chọn",
+      "send_failed_title": "Truyền tệp thất bại",
+      "send_to": "Gửi đến",
+      "status": {
+        "cancelled": "Đã hủy",
+        "failed": "Thất bại",
+        "received": "Đã nhận",
+        "receive_error": "Lỗi nhận",
+        "sent": "Đã gửi"
+      },
+      "title": "Truyền tệp",
+      "transfer_time": "Thời gian truyền",
+      "transmitting": "Đang truyền",
+      "unsupported_file": "Định dạng tệp không được hỗ trợ để truyền",
+      "waiting": "Đang chờ"
+    },
+    "notification": {
+      "conn_end_t": "Đã ngắt kết nối",
+      "conn_err_t": "Kết nối thất bại",
+      "conn_lost_t": "Mất kết nối",
+      "conn_reject_t": "Yêu cầu kết nối bị từ chối",
+      "conn_req_err": "Gửi yêu cầu kết nối thất bại",
+      "hist_clear_err": "Xóa lịch sử kết nối thất bại",
+      "hist_clear_ok": "Đã xóa lịch sử kết nối",
+      "id_err_t": "Xác minh thất bại",
+      "network_lost": "Mất kết nối mạng. Phiên xuyên màn hình đã kết thúc.",
+      "op_err_t": "Thao tác thất bại",
+      "op_ok_t": "Thành công",
+      "pair_id_err": "Xác minh thiết bị đã ghép nối thất bại",
+      "pair_ok": "Ghép nối thiết bị thành công",
+      "pair_ok_t": "Đã ghép nối",
+      "peer_end": "Thiết bị kia đã kết thúc phiên xuyên màn hình",
+      "peer_reject": "Thiết bị kia đã từ chối yêu cầu",
+      "reconfirm_t": "Cần xác nhận lại",
+      "sync_err_t": "Đồng bộ thất bại",
+      "trust_id_changed": "Danh tính thiết bị tin cậy đã thay đổi. Vui lòng xác nhận lại yêu cầu kết nối.",
+      "trust_id_err": "Xác minh thiết bị tin cậy thất bại",
+      "trust_rm_err": "Gỡ thiết bị tin cậy thất bại",
+      "trust_sync_err": "Thông tin tin cậy chưa được đồng bộ đến thiết bị kia"
+    },
+    "page": {
+      "sub_desc": "Kết nối hai PC · Bàn phím/Chuột xuyên màn hình · Đồng bộ bảng nhớ tạm thủ công · Kéo thả tệp trực tiếp — tự nhiên như một PC",
+      "sub_title": "Xem trước tính năng",
+      "title": "Xuyên màn hình"
+    },
+    "panel": {
+      "desc": "Kết nối tối đa 2 PC (bao gồm cục bộ) · Các tính năng thiết bị khả dụng sau khi ghép nối",
+      "found": "thiết bị được tìm thấy",
+      "history": {
+        "active": "Gửi đi",
+        "passive": "Nhận vào",
+        "subtitle": "Đã kết nối gần đây",
+        "title": "Lịch sử kết nối"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Khác",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Đang quét tất cả PC trên cùng bộ định tuyến Wi-Fi",
+        "start": "Bắt đầu quét",
+        "stop": "Dừng quét",
+        "title": "Đang quét mạng cục bộ.."
+      },
+      "tag_1": "Tin cậy",
+      "title": "Kết nối PC"
+    },
+    "scan": {
+      "incoming_notice": "Sau khi đồng ý, thiết bị kia có thể thiết lập kết nối xuyên màn hình với máy tính này",
+      "incoming_subtitle": "Yêu cầu kết nối đến máy tính này",
+      "incoming_title": "Yêu cầu kết nối đến",
+      "network_changed_cancel": "Để sau",
+      "network_changed_confirm": "Quét lại",
+      "network_changed_desc": "Môi trường mạng đã thay đổi. Quét lại?",
+      "network_changed_title": "Mạng đã thay đổi",
+      "rejected": "Yêu cầu kết nối đã bị thiết bị kia từ chối",
+      "request_confirm": "Đang chờ đối phương xác nhận... Yêu cầu hết hạn sau",
+      "request_tip": "Yêu cầu kết nối đến",
+      "trust": "Tin cậy thiết bị này cho các kết nối sau này.",
+      "unavailable": "Thiết bị kia tạm thời không khả dụng"
+    },
+    "settings": {
+      "automatic_connection": "Tự động kết nối thiết bị",
+      "automatic_connection_help": "Kết nối tự động: Chọn một thiết bị từ máy tính này để tự động kết nối trong lần khởi động sau.",
+      "automatic_connection_hint": "(Cả hai thiết bị phải được thiết lập)",
+      "clear_automatic_device": "Xóa thiết bị tự động kết nối",
+      "close": "Đóng",
+      "confirm": "Xác nhận",
+      "disconnect_shortcut": "Ngắt kết nối xuyên màn hình",
+      "disconnect_shortcut_help": "Nếu tính năng xuyên màn hình ngừng hoạt động, dùng phím tắt này để ngắt kết nối.",
+      "enter_shortcut_key": "Nhập phím tùy chỉnh",
+      "no_trusted_devices": "Không có thiết bị tin cậy",
+      "remove_confirmation": "Ngừng tin cậy {device}?",
+      "remove_device": "Gỡ thiết bị tin cậy",
+      "select_device": "Chọn thiết bị tin cậy",
+      "shortcut_hint": "Supports letters, numbers, and F1–F12; press Backspace or Delete to clear",
+      "shortcut_keys": "Phím tắt",
+      "system_lock_shortcut": "Khóa màn hình",
+      "title": "Tin cậy & Tự động kết nối",
+      "trusted_count": "Thiết bị tin cậy ({count})",
+      "trust_help": "Tin cậy: Thiết bị được tin cậy có thể kết nối lần sau mà không cần xác nhận."
+    },
+    "step": {
+      "collapse": "Thu gọn",
+      "connected": "Đã kết nối",
+      "desc": "Quét và ghép nối một PC khác trong Keychron Assistant · Sau khi kết nối, điều khiển bàn phím và chuột xuyên màn hình, truyền tệp sẽ khả dụng",
+      "desc_1": "Tự động phát hiện các PC trên cùng mạng cục bộ và gửi yêu cầu",
+      "desc_2": "Bên kia nhấp \"Cho phép\" để hoàn tất ghép nối",
+      "desc_3": "Tất cả tính năng xuyên màn hình khả dụng",
+      "expand": "Mở rộng",
+      "local": "Cục bộ",
+      "network_changed_cancel": "Không phải bây giờ",
+      "network_changed_confirm": "Quét lại",
+      "network_changed_desc": "Môi trường mạng đã thay đổi. Quét lại?",
+      "network_changed_title": "Mạng đã thay đổi",
+      "title": "Luồng kết nối",
+      "title_1": "Quét & Yêu cầu",
+      "title_2": "Bên kia xác nhận",
+      "title_3": "Đã kết nối",
+      "trust": "Đã kết nối · Tin cậy",
+      "wait_1": "Đang chờ",
+      "wait_2": "Nhấp \"Cho phép\"",
+      "wait_3": "Đang ghép nối với PC khác"
+    },
+    "tabs": {
+      "file_transfer": "Truyền tệp",
+      "settings": "Cài đặt"
+    },
+    "time": {
+      "ago": "trước",
+      "days": "ngày",
+      "hours": "giờ",
+      "just_now": "vừa xong",
+      "last": "Lần cuối",
+      "last_connection": "Lần kết nối cuối",
+      "minutes": "phút",
+      "months": "tháng",
+      "seconds": "seconds"
+    },
+    "view": {
+      "bottom": "Dưới",
+      "desc": "Khi con trỏ chuột vượt qua cạnh màn hình được chỉ định, bàn phím và chuột của bạn sẽ điều khiển thiết bị đã kết nối.",
+      "left": "Trái",
+      "off": "Tắt",
+      "right": "Phải",
+      "title": "Đặt cạnh xuyên màn hình",
+      "top": "Trên"
+    },
+    "web": {
+      "auto_connect_target": "Mục tiêu tự động kết nối",
+      "center_cursor": "Căn giữa con trỏ",
+      "clipboard": "Bảng nhớ tạm",
+      "clipboard_desc": "Đồng bộ thủ công nội dung đã sao chép giữa các PC",
+      "connect_assistant": "Mở Assistant",
+      "connect_hint": "Chức năng kết nối cần được thực hiện trong Assistant.",
+      "custom_screenshot": "Ảnh chụp màn hình tùy chỉnh",
+      "direction": "Hướng",
+      "drop_box_key": "Phím tắt hộp thả",
+      "exit_application": "Ngắt kết nối",
+      "file_transfer": "Truyền tệp",
+      "file_transfer_desc": "Chọn tệp hoặc nhấn phím tắt để mở hộp thả",
+      "hold_ctrl": "Giữ Ctrl để chuyển màn hình",
+      "in_progress": "tác vụ",
+      "items": "mục",
+      "keyboard_mouse": "Chia sẻ bàn phím / chuột",
+      "keyboard_mouse_desc": "Chuyển điều khiển khi con trỏ vượt qua cạnh màn hình",
+      "loading": "Đang lấy trạng thái xuyên màn hình từ Assistant…",
+      "lock_pc": "Khóa PC",
+      "max": "Tối đa",
+      "not_set": "Không",
+      "off": "Tắt",
+      "on": "Bật",
+      "ongoing": "Đang tiến hành",
+      "read_only": "Chỉ xem · Thay đổi cài đặt trong Keychron Assistant",
+      "recent_items": "Mục gần đây",
+      "save_dir": "Thư mục lưu",
+      "settings": "Cài đặt",
+      "settings_desc": "Thiết bị tin cậy · Tự động kết nối · Phím tắt",
+      "shortcut_mapping": "Ánh xạ phím tắt",
+      "switch_pc": "Chuyển PC",
+      "sync_mode": "Chế độ đồng bộ",
+      "target_device": "Thiết bị mục tiêu",
+      "title": "Trạng thái xuyên màn hình",
+      "trusted_devices": "Thiết bị tin cậy",
+      "trust_auto_connect": "Tin cậy & Tự động kết nối"
+    }
+  },
+  "debounce": {
+    "backlight": "Thời gian chế độ ngủ của đèn nền không được nhỏ hơn 5 giây.",
+    "mode": "Chế độ chống rung",
+    "press": "Số giây nhấn giữ",
+    "release": "Đặt lại giây",
+    "response": "Thời gian phản hồi (giây)",
+    "scan": "Tốc độ quét",
+    "setting": "Keyboard Bouncee Time Settings",
+    "sleep_limit": "Thời gian nghỉ không được nhỏ hơn 1 phút.",
+    "tip": "Thời gian bắt đầu tắt đèn nền tự động phải nhỏ hơn thời gian bắt đầu chế độ ngủ tự động",
+    "warning": {
+      "content": "(Lưu ý: Đặt dưới 10ms có thể gây nguy cơ nhấp đúp. Vui lòng đặt cẩn thận.)",
+      "title": "Bạn có chắc chắn muốn đặt không?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Demo bàn phím",
+    "device_mouse": "Demo chuột",
+    "exit": "Thoát chế độ trình diễn",
+    "keyboard": "Thử không cần bàn phím ",
+    "mode": "Chế độ trình diễn",
+    "mouse": "Thử không cần chuột",
+    "tip": "Xin lưu ý: Đây hiện đang ở chế độ demo và chỉ dùng để trình diễn, không có chức năng thực tế",
+    "title": "Demo"
+  },
+  "device": {
+    "version": "Phiên bản thiết bị"
+  },
+  "device_add": "Kết nối",
+  "device_select": {
+    "notify": "Vui lòng chọn thiết bị từ danh sách để tiếp tục",
+    "select": "Tiếp tục chọn",
+    "un_select": "Chưa chọn thiết bị"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Kiểm tra gõ phím"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Kết nối",
+      "2": "Tiếp theo",
+      "3": "Trước",
+      "6": "Tiếp theo để cập nhật",
+      "enterBootloaderMode": "Vào chế độ nâng cấp",
+      "flash": "Cập nhật firmware",
+      "matchDevice": "Ghép nối thiết bị",
+      "retry": "Thử lại",
+      "startUpgrading": "Bắt đầu nâng cấp"
+    },
+    "description": "Ghi chú phiên bản",
+    "downloadFailed": "Tải xuống tệp firmware thất bại",
+    "error": {
+      "diff_model": "Phiên bản firmware của các thiết bị không đồng nhất",
+      "get_dfu_version": "Không thể lấy phiên bản cập nhật firmware của thiết bị"
+    },
+    "flashError": "Tải firmware thất bại",
+    "flashSuccess": "Cập nhật firmware thành công",
+    "info": {
+      "currentVersion": "Phiên bản hiện tại",
+      "latestVersion": "Phiên bản Mới nhất",
+      "updateSize": "Kích thước firmware",
+      "updateTime": "Chế độ kết nối Bluetooth"
+    },
+    "mouse": {
+      "step1_hid_device": "Nhấn lần lượt các phím K, E, Y trên bàn phím, tiếp tục bước tiếp theo khi xuất hiện thông báo kết nối thiết bị HID."
+    },
+    "notFound": "Không tìm thấy firmware mới nhất của thiết bị",
+    "productNotExist": "Không lấy được thông tin thiết bị",
+    "requestFail": "Không lấy được thiết bị; kiểm tra xem có chương trình khác đang sử dụng không.",
+    "syncQuickStart": "Đồng bộ Quick Start",
+    "tip": {
+      "confirm": "Vui lòng xác nhận",
+      "currentSelect": "Đang chọn"
+    },
+    "tips": {
+      "0": "Không có cập nhật firmware cho thiết bị hiện tại",
+      "4": "Vui lòng làm theo các bước dưới đây nếu bạn sử dụng thiết bị Windows và chưa cài đặt QMK Toolbox Driver. Nếu đã cài đặt, nhấn Tiếp theo.",
+      "5": "Nhấn nút Download Toolbox bên dưới để tải và giải nén Toolbox.",
+      "6": "Sau khi giải nén tệp, nhấp chuột phải vào biểu tượng Toolbox hoặc tìm kiếm “driver” trong thanh tìm kiếm hệ thống, sau đó chọn “Chạy với tư cách quản trị viên” để mở.",
+      "7": "Mở nó và nhấp vào menu 'Công cụ'.",
+      "8": "Nhấp 'Cài đặt Driver', tiếp tục nhấp 'có' để bắt đầu cài Driver firmware và chờ quá trình cài đặt.",
+      "9": "Sau khi cài đặt xong, bạn có thể nhấn Tiếp để bắt đầu quá trình nạp firmware.",
+      "10": "Lưu ý: Bạn có thể nhấn vào",
+      "11": "Làm theo các bước bên dưới.",
+      "12": "Trong trạng thái hiện tại, rút cáp USB bàn phím và để bàn phím ngắt kết nối.",
+      "13": "Khi bàn phím bị ngắt kết nối, nhấn và giữ phím ESC hoặc \"○\" trên bàn phím và đồng thời kết nối bàn phím với máy tính bằng cáp USB. Để bàn phím vào trạng thái chuẩn bị cập nhật firmware.",
+      "15": "Sau khi ghép nối thành công, nút 'Flash Firmware' sẽ xuất hiện, nhấn để bắt đầu cập nhật firmware.",
+      "16": "Không ngắt kết nối thiết bị trong quá trình cập nhật firmware.",
+      "18": "Tải Toolbox",
+      "19": "Video hướng dẫn cài driver Toolbox",
+      "20": "để hiểu quá trình chi tiết cài đặt driver Toolbox.",
+      "22": "Nhấp nút \"Kết nối\" để kết nối thiết bị hiện tại, hệ thống sẽ tự động tìm phiên bản firmware mới nhất cho thiết bị",
+      "23": "Nhấn giữ phím Fn và phím - trên bàn phím ít nhất 5 giây để chuẩn bị cập nhật firmware cho đến khi đèn xanh nhấp nháy.",
+      "24": "Sau khi ghép nối thành công, nút “Flash Firmware” sẽ xuất hiện, nhấn vào để bắt đầu cập nhật firmware.",
+      "25": "Nhấn nút Ghép thiết bị bên dưới, chọn thiết bị bắt đầu với ({{ mode }}) và ghép nối.",
+      "26": "Vui lòng nâng cấp mô-đun Bluetooth ở chế độ USB.",
+      "27": "Nhấp vào nút bên dưới để lấy phiên bản firmware mới nhất.",
+      "28": "Khi bàn phím đang ngắt kết nối, nhấn giữ phím ở góc trên bên trái, rồi kết nối bàn phím với máy tính bằng cáp USB để vào chế độ cập nhật firmware.",
+      "29": "Khi bàn phím đang ngắt kết nối, tháo keycap và tìm lỗ nút reset bên cạnh switch. Dùng kim nhấn nút bên trong lỗ, đồng thời kết nối bàn phím với máy tính bằng cáp USB. Bàn phím sẽ vào chế độ cập nhật firmware.",
+      "bl-exceeded": "Vượt quá số lần thử lại, vui lòng kết nối lại cáp dữ liệu",
+      "clickMatchBtn": "Nhấp vào nút 'Ghép nối thiết bị' bên dưới, chọn thiết bị bắt đầu bằng {{dfuName}} và ghép nối",
+      "currentDongle": "(Vui lòng dùng kết nối có dây để nâng cấp bàn phím/chuột. Trang này hiện đang hiển thị bộ thu.)",
+      "link_wired_content": "Chuột chuyển sang chế độ ngủ trong quá trình cập nhật firmware không dây, khiến chuột không hoạt động",
+      "link_wired_title": "Vui lòng kết nối bằng cáp có dây trước khi nâng cấp",
+      "longPress": "Trước tiên nhấn ESC, sau đó nhấn đồng thời phím Tab trong 3 giây.",
+      "matchErr": "Hiện chưa ghép nối. Vui lòng chọn thủ công thiết bị cần nâng cấp.",
+      "mouseTip2": "2. Nếu liên kết đã được kết nối và ghép nối đã sẵn sàng, nhấn vào Brush firmware để bắt đầu cập nhật.",
+      "mouseTip4": "Nhấn nút Kết nối Thiết bị và chọn Bootloader.",
+      "mouseTip6": "(Không ngắt kết nối đầu thu khỏi máy tính khi đang cập nhật firmware.)",
+      "mouseTip7": "Chờ cập nhật hoàn tất – thông báo thành công sẽ xuất hiện.",
+      "patch": {
+        "1": "Bản cập nhật này là bản vá bảo mật. Vui lòng làm theo các bước bên dưới để cập nhật trước.",
+        "2": "Ở trạng thái hiện tại, rút cáp USB của bàn phím để ngắt kết nối.",
+        "3": "Trong khi bàn phím đang ngắt kết nối, tháo keycap của phím Space và tìm nút kim loại nhỏ bên cạnh switch.",
+        "4": "Giữ nút và kết nối lại bàn phím với máy tính bằng cáp USB.",
+        "5": "Nhấp vào nút Ghép nối thiết bị bên dưới, sau đó chọn thiết bị có nhãn (DFU) và ghép nối.",
+        "6": "Sau khi ghép nối thành công, nút Nạp Firmware sẽ xuất hiện. Nhấp vào đó để bắt đầu cập nhật bản vá bảo mật."
+      },
+      "toFlash": "Sau khi ghép nối thành công, nút \"Nạp Firmware\" sẽ xuất hiện. Nhấp vào đó để bắt đầu cập nhật firmware"
+    },
+    "update": {
+      "dfu_check": "Vui lòng kiểm tra thiết bị DFU đã chọn có đúng không"
+    },
+    "update_available": "Có phiên bản firmware có thể nâng cấp",
+    "update_latest": "Đây là phiên bản firmware mới nhất",
+    "update_success": "Cập nhật thành công, nhấn nút \"Kết nối\" để kết nối thiết bị hiện tại.",
+    "warning": "Vui lòng không tháo thiết bị hoặc làm mới trang để tránh hư hỏng thiết bị",
+    "write": "Trong quá trình ghi firmware"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Hướng dẫn sử dụng thiết bị",
+      "tutorial": "Hướng dẫn",
+      "user_feedback": "Phản hồi của người dùng"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Cách thiết lập chế độ ngủ tự động và thời gian bắt đầu tắt đèn nền trên Launcher?",
+        "set_keyboard_bounce_time": "Cách thiết lập thời gian phản hồi phím trên Launcher?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Cách thiết lập phím đèn nền trên Launcher?",
+        "set_mix_rgb": "Cách thiết lập Mix RGB trên Launcher?",
+        "set_per_key_rgb": "Cách thiết lập RGB cho từng phím trên Launcher?"
+      },
+      "bridge_firmware_update": "Cách nạp firmware cho bộ thu Keychron",
+      "create_mouse_macro": "Cách tạo macro chuột trên Launcher",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Cách khôi phục cài đặt gốc và cập nhật chương trình cơ sở trên Launcher?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Cách quản lý hồ sơ HE của bạn trên Launcher?",
+        "set_gamepad_analog_and_curves": "Cách thiết lập mô phỏng tay cầm và đường cong trên Launcher?",
+        "set_long_press_switch": "Cách thiết lập công tắc nhấn giữ trên Launcher?",
+        "set_one_key_multiple_commands": "Cách thiết lập một phím nhiều lệnh trên Launcher?",
+        "set_snap_click": "Cách thiết lập Snap Click trên Launcher?",
+        "use_he_mode": "Cách sử dụng chế độ HE trên Keychron Launcher?"
+      },
+      "keymap": {
+        "fn_keys_function": "Các phím Fn hoạt động như thế nào trên bàn phím Keychron?",
+        "remap_key": "Cách gán lại phím trên Launcher?",
+        "set_keymap_language": "Cách thiết lập ngôn ngữ sơ đồ phím trên Launcher?",
+        "use_different_function_layers": "Cách sử dụng các lớp chức năng khác nhau?"
+      },
+      "key_test": {
+        "custom_sounds": "Cách tùy chỉnh âm thanh cho bàn phím của bạn?",
+        "perform_keyboard_key_testing": "Cách thực hiện kiểm tra phím bàn phím trên Launcher?"
+      },
+      "macro": {
+        "create_macro": "Cách tạo macro trên Launcher?"
+      },
+      "make_mouse_factory_reset_setting": "Cách thiết lập khôi phục cài đặt gốc cho chuột trên Launcher",
+      "mouse_angle_adjustment": "Cách sử dụng Điều chỉnh góc trên Launcher",
+      "mouse_firmware_update": "Hướng dẫn cập nhật firmware chuột",
+      "mouse_receiver_firmware_update": "Cách nạp firmware cho bộ thu Keychron",
+      "quick_start": {
+        "download_and_install_assistant": "Cách tải xuống và cài đặt Keychron-Assistant?",
+        "set_quick_start": "Cách thiết lập Khởi động nhanh trên Launcher?"
+      },
+      "set_mouse_customize_buttons": "Cách thiết lập nút tùy chỉnh chuột trên Launcher",
+      "set_mouse_debounce_time": "Cách thiết lập thời gian chống dội (debounce) chuột trên Launcher",
+      "set_mouse_dpi_and_polling_rate": "Cách thiết lập DPI và tần số quét của chuột trên Launcher",
+      "set_mouse_system_features_setting": "Cách thiết lập tính năng hệ thống của chuột trên Launcher"
+    },
+    "user_manual": "Hướng dẫn sử dụng"
+  },
+  "issue": {
+    "content": "Nội dung",
+    "device": "Thiết bị",
+    "email": "Email",
+    "tips": {
+      "content": "Nội dung bắt buộc",
+      "device": "Cần thiết bị",
+      "email": "Địa chỉ email không hợp lệ",
+      "input": "Vui lòng nhập nội dung",
+      "send": "Báo cáo đã gửi",
+      "title": "Tiêu đề là bắt buộc"
+    },
+    "type": {
+      "1": "Nút hỏng / không phản hồi",
+      "2": "Sự cố kết nối",
+      "3": "Sự cố phần cứng",
+      "4": "Bố cục/kích thước không phù hợp",
+      "5": "Sự cố trình điều khiển",
+      "6": "Khác",
+      "7": "Chọn loại phản hồi"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Điều chỉnh góc cảm biến trackball của bàn phím để con trỏ vẫn di chuyển chính xác theo trục ngang khi bàn phím hơi nghiêng.",
+    "menu": "Điều chỉnh góc",
+    "preview": "Trước & Sau",
+    "reset": "Đặt lại về 0°",
+    "title": "Điều chỉnh góc"
+  },
+  "keycap": {
+    "character": "Phím chữ cái",
+    "fnc": "Phím chức năng",
+    "general": "Chung",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Phím số",
+    "symbol": "Phím ký hiệu",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": "Giữ = phím trên (phím bổ trợ)  ·  Nhấn = phím dưới"
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Tổ hợp phím",
+      "combo_description": "Phím tắt tùy chỉnh",
+      "launch_app": "Mở ứng dụng",
+      "launch_app_description": "Mở ứng dụng bằng một phím",
+      "launch_web": "Mở trang web",
+      "launch_web_description": "Mở trang web bằng một phím",
+      "macro": "Macro",
+      "macro_description": "Một chuỗi hành động",
+      "remap": "Đổi phím",
+      "remap_description": "Gán phím khác",
+      "title": "Đổi phím {{key}}",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Nhập một tổ hợp phím",
+    "knob_not_support": "Firmware hiện tại không hỗ trợ tùy chỉnh Knob, vui lòng cập nhật Firmware.",
+    "layer": {
+      "1": "1. Nhấn và giữ để tạm thời kích hoạt lớp mục tiêu; giá trị ban đầu được khôi phục khi nhả phím.",
+      "2": "2. Chỉ có hiệu lực khi áp dụng từ lớp thấp hơn lên lớp cao hơn; áp dụng từ lớp cao hơn xuống lớp thấp hơn sẽ không hoạt động.",
+      "3": "1. Nhấp để tắt/kích hoạt lớp mục tiêu; sau khi tắt lớp mục tiêu, lớp đang hoạt động cao nhất sẽ được chọn.",
+      "4": "2. Không thể tắt lớp mặc định; nếu tất cả các lớp đều bị tắt, lớp mặc định sẽ được sử dụng.",
+      "5": "Chức năng nhấn giữ giống với MO; chức năng nhấp 5 lần giống với TG",
+      "6": "1. Nhấp/nhấn giữ để kích hoạt một lớp; chỉ có thể kích hoạt từ cấp thấp hơn lên cấp cao hơn.",
+      "7": "Snap Tap chỉ hỗ trợ các phím công tắc từ (magnetic switch)",
+      "8": "Nhấp để kích hoạt lớp mục tiêu theo một chiều, không phân biệt lớp trên hay dưới.",
+      "9": "Nhấp vào một mục sẽ tạm thời kích hoạt lớp mặc định của mục tiêu, không phân biệt lớp trên hay dưới.",
+      "10": "1. Sau khi bàn phím mất điện, nó trở về lớp mặc định tương ứng với cài đặt công tắc hệ thống (ví dụ: Windows tương ứng với Lớp 2, và macOS tương ứng với Lớp 0).",
+      "11": "2. Một số mẫu bàn phím không có công tắc hệ thống vật lý; chúng thường trở về một lớp mặc định cố định, chẳng hạn như Lớp 0.",
+      "error_info": "Cài đặt hệ thống của bàn phím không khớp với hệ thống máy tính của bạn; chức năng phím bổ trợ có thể thay đổi.",
+      "tip": "mẹo："
+    },
+    "modal": {
+      "combo": {
+        "description": "Chọn một hoặc nhiều phím bổ trợ và một phím chính.",
+        "modifier_keys": "Phím bổ trợ",
+        "press_primary_key": "Nhấn phím chính",
+        "primary_key": "Phím chính",
+        "title": "Tổ hợp phím"
+      },
+      "launch_app": {
+        "app": "Ứng dụng",
+        "description": "Nhấn phím này để mở ứng dụng đã gán.",
+        "no_available_apps": "Không có ứng dụng khả dụng",
+        "search_apps": "Tìm ứng dụng",
+        "title": "Mở ứng dụng"
+      },
+      "launch_web": {
+        "description": "Nhấn phím này để mở trang web đã gán.",
+        "title": "Mở trang web",
+        "web_page_url": "Địa chỉ trang web"
+      },
+      "macro": {
+        "description": "Ghi macro trực tiếp trong ô nhập: các phím bạn nhấn được ghi lại theo thứ tự.",
+        "macro_keys": "Phím macro",
+        "press_key": "Nhấn phím để ghi",
+        "title": "Ghi macro"
+      },
+      "remap": {
+        "description": "Đổi “{{key}}” thành phím gì?",
+        "press_key": "Nhấn phím để gán",
+        "primary_keys": "Phím chính",
+        "title": "Đổi phím"
+      }
+    },
+    "modtap": {
+      "double": "Nhấn đúp",
+      "held": "Giữ",
+      "heldTip": "Khi giữ",
+      "heldUnsupported": "Với firmware hiện tại, Giữ chỉ hỗ trợ phím bổ trợ (hoặc tổ hợp phím bổ trợ) và lớp MO(n)",
+      "noKey": "Vui lòng chọn một phím trên bàn phím trước",
+      "selectKey": "Chọn phím",
+      "tap": "Nhấn",
+      "tapTip": "Khi nhấn"
+    },
+    "reset": {
+      "all": "Xác nhận đặt lại tất cả cài đặt?",
+      "single": "Xác nhận đặt lại cài đặt phím này?",
+      "title": "Bạn có chắc muốn reset không?"
+    },
+    "scrollWheel": {
+      "scroll": "Cuộn trái và phải",
+      "title": "Con lăn",
+      "volume": "Điều chỉnh âm lượng"
+    },
+    "sidePad": {
+      "scroll": "Cuộn lên và xuống",
+      "selectFirst": "Vui lòng chọn một thanh bên của bàn phím trước",
+      "title": "Thanh bên",
+      "volume": "Điều chỉnh âm lượng"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Vui lòng xác nhận nội dung danh sách hiện tại trước khi thêm mục mới",
+      "alreadyExists": "Tổ hợp phím này đã tồn tại",
+      "bindList": "Lệnh đã gán",
+      "disTapLayer": "Lớp chỉ có thể được thiết lập ở chế độ Giữ",
+      "duplicateKey": "Phím này đã được ghi",
+      "emptyList": "Nhấp + bên dưới để thêm một mục gán nhấn đồng thời",
+      "emptyOutput": "Vui lòng thiết lập phím đầu ra cho Nhấn hoặc Giữ",
+      "held": "Giữ",
+      "maxLen": "Chỉ có thể ghi tối đa 4 phím",
+      "maxList": "Đã vượt quá số lượng lưu trữ tối đa",
+      "minLen": "Vui lòng ghi ít nhất 2 phím",
+      "noRow": "Vui lòng thêm hoặc chọn một mục gán trong danh sách trước",
+      "selectKey": "Chọn phím",
+      "tap": "Nhấn",
+      "titlePlaceholder": "Vui lòng nhập tiêu đề"
+    },
+    "tabs": {
+      "assist": "Khởi động nhanh",
+      "basic": "Phím Cơ bản",
+      "custom": "Tùy chỉnh",
+      "layers": "Lớp FN",
+      "macro": "Macro",
+      "media": "Đa phương tiện",
+      "modtap": "Giữ / Nhấn",
+      "mouse": "Chuột",
+      "qmk_lighting": "Ánh sáng",
+      "scroll_wheel": "Con lăn",
+      "side_pad": "Thanh bên",
+      "simultaneous": "simultaneous",
+      "special": "Phím đặc biệt",
+      "touchpad": "Bàn cuộn",
+      "trackball": "trackball",
+      "wt_lighting": "Ánh sáng"
+    },
+    "touchpad": {
+      "minScrollStep": "Bước cuộn tối thiểu",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Cử chỉ bắt buộc",
+      "forceGestureDesc": "Kích hoạt các cử chỉ ở trên bằng cách di chuyển trackball, không cần giữ phím cử chỉ",
+      "forceScroll": "Cuộn bắt buộc",
+      "forceScrollDesc": "Di chuyển trackball sẽ cuộn; không thể bật cùng lúc với Cử chỉ bắt buộc",
+      "gestureNotConfigured": "Vui lòng thiết lập và lưu cử chỉ trước",
+      "layer": {
+        "distance": "Khoảng cách cuộn",
+        "distanceDesc": "Khoảng cách cuộn để kích hoạt chuyển lớp (1-80px)",
+        "distancePlaceholder": "Nhập 1-80px",
+        "idleTime": "Thời gian không hoạt động",
+        "idleTimeDesc": "Tự động khôi phục sau khi không thao tác (giây)",
+        "idleTimePlaceholder": "Nhập 0.1-3s",
+        "layer": "Lớp đích",
+        "layerDesc": "Chuyển sang lớp phím này khi lăn trackball",
+        "layerPlaceholder": "Nhập 0-{{max}}",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Đặt lại về mặc định",
+        "tip": "Lăn trackball vượt quá khoảng cách đã đặt sẽ chuyển sang lớp đích; sau thời gian không hoạt động sẽ tự động khôi phục",
+        "title": "Chuyển lớp bằng trackball"
+      },
+      "maxMods": "Bạn chỉ có thể chọn tối đa hai phím bổ trợ",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Chấp nhận / Phê duyệt",
+    "capture_hint": "Nhấp vào vùng bên dưới và nhấn đồng thời các phím tắt của bạn.",
+    "choose_tool": "Chọn công cụ lập trình AI của bạn",
+    "choose_tool_desc": "Chọn codex, claude hoặc một hồ sơ tùy chỉnh để khám phá macro pad của bạn.",
+    "confirm": "Xác nhận",
+    "custom": "Tùy chỉnh {{index}}",
+    "custom_shortcut": "Phím tắt tùy chỉnh",
+    "dictation": "Cài đặt Đọc chính tả",
+    "dictation_desc": "Dùng phím này để nhập bằng giọng nói. Chọn một phương thức:",
+    "dictation_key": "Đọc chính tả",
+    "dictation_title": "Phím {{index}}: Đọc chính tả",
+    "finish": "Hoàn tất",
+    "got_it": "Đã hiểu",
+    "guide": "Hướng dẫn sử dụng",
+    "guide_preview_done": "Đã hoàn tất hướng dẫn.",
+    "mac_dictation_image_alt": "Cài đặt Bàn phím trên Mac: bật Đọc chính tả, chọn phím tắt tùy chỉnh và nhấn Command và H.",
+    "mac_dictation_step1": "Mở Cài đặt Hệ thống › Bàn phím và bật Đọc chính tả.",
+    "mac_dictation_step2": "Tại Phím tắt, chọn Tùy chỉnh…",
+    "mac_dictation_step3": "Nhấn",
+    "mac_dictation_title": "Thiết lập Đọc chính tả trên Mac",
+    "mac_setup": "Lần đầu trên Mac cần thiết lập một lần.",
+    "main_key": "Phím chính",
+    "manual_hint": "Chọn phím bổ trợ, rồi nhấn phím chính.",
+    "manual_select": "Không ghi được? Chọn thủ công",
+    "microphone_notice": "Trước khi dùng Đọc chính tả, hãy kết nối micrô và cấp các quyền mà hệ điều hành yêu cầu.",
+    "modifiers": "Phím bổ trợ",
+    "new_chat_key": "Cuộc trò chuyện mới",
+    "next": "Tiếp theo",
+    "open_system_settings": "Mở Cài đặt Hệ thống",
+    "previous": "Quay lại",
+    "profiles": "Hồ sơ",
+    "profile_keys": "Xem trước phím {{profile}}",
+    "profile_keys_desc": "Xem chức năng của từng phím, rồi chọn phương thức Đọc chính tả. Đây là các phím tắt gợi ý mẫu.",
+    "reject_key": "Từ chối / Tạm dừng",
+    "rerecord": "Ghi lại",
+    "skip_dictation": "Bỏ qua phím Đọc chính tả",
+    "skip_guide": "Bỏ qua hướng dẫn",
+    "system_dictation": "Đọc chính tả hệ thống",
+    "view_method": "Xem hướng dẫn",
+    "waiting_key": "Đang chờ phím…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Tùy chỉnh",
+      "default_layer": "Lớp mặc định",
+      "display": "Chọn lớp hiển thị",
+      "functional": "Lớp chức năng thực tế",
+      "funtional": "Hiện tại",
+      "warn": "Nếu các nút không hoạt động, vui lòng gạt công tắc hệ thống và bật nguồn lại."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": "Bạn có muốn chuyển sang...",
+    "connect": {
+      "1": "Kết nối thiết bị của bạn bằng cáp hoặc bộ thu 2.4G. \n(một số mẫu chỉ hỗ trợ chế độ có dây)",
+      "2": "Nhấp vào nút \"Kết nối\" ở góc trên bên trái và chọn thiết bị bạn muốn thiết lập."
+    },
+    "detectedKeyboardLanguage": "Chúng tôi phát hiện ngôn ngữ bàn phím của bạn là...",
+    "guide_tip": "Làm theo hướng dẫn dưới đây để kết nối thiết bị của bạn",
+    "keepCurrentSetting": "Giữ cài đặt hiện tại",
+    "lang": "Ngôn ngữ bố cục",
+    "resetSuccessContent": "Bố cục bàn phím của bạn đã được đặt lại thành công",
+    "resetSuccessTitle": "Đặt lại thành công",
+    "select_device": "Vui lòng chọn thiết bị bạn muốn kết nối",
+    "switchImmediately": "Chuyển ngay"
+  },
+  "light": {
+    "ai": {
+      "generate": "Tạo",
+      "generating": "Đang tạo",
+      "han_not_allowed": "Vui lòng nhập ký tự hợp lệ.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Nhập một chữ cái / số / ký hiệu",
+      "tip": "Nhập một ký tự rồi nhấp Tạo. Hình ký tự sẽ được hiển thị ở giữa khu vực phím chính theo bố cục bàn phím hiện tại."
+    },
+    "brightness": "Độ sáng",
+    "color": "Màu sắc",
+    "common": {
+      "setting_color": "Cài màu"
+    },
+    "commonColor": "Màu phổ biến",
+    "customColor": "Tuỳ chỉnh màu sắc",
+    "decorate_light": {
+      "0": "Không",
+      "1": "Cố định",
+      "2": "Hiệu ứng đèn thở",
+      "3": "Vòng lặp màu sắc",
+      "4": "Đua ngựa"
+    },
+    "effect": "Hiệu ứng",
+    "effect speed": "Tốc độ hiệu ứng",
+    "hue": "Độ màu",
+    "layer2": "Vùng RGB",
+    "led": {
+      "sub": {
+        "title": "Mẹo: Vui lòng chọn dải LED bên dưới khi thiết lập màu của nó."
+      },
+      "title": "Dải đèn"
+    },
+    "level": "Cấp độ",
+    "mix": {
+      "config": "Chọn hiệu ứng",
+      "hxxg": {
+        "hue": "Màu sắc",
+        "saturability": "Độ bão hòa",
+        "speed": "Tốc độ hiệu ứng"
+      },
+      "rk": "Tính năng này cho phép bạn thiết lập 2 vùng phím khác nhau trên cùng một bàn phím với các hiệu ứng đèn RGB khác nhau. Với mỗi vùng, bạn có thể thiết lập các khoảng thời gian khác nhau trong vòng lặp, và mỗi khoảng thời gian có thể được cài đặt với các hiệu ứng đèn RGB khác nhau.",
+      "timeLine": {
+        "second_tips": "Giá trị giây nhập quá lớn hoặc quá nhỏ.",
+        "title": "Dòng thời gian"
+      },
+      "verify_duration": {
+        "tip1": "Giá trị nhập phải là một số và lớn hơn 1 nhưng nhỏ hơn 99!",
+        "tip2": "Chỉ được phép nhập tối đa hai chữ số thập phân",
+        "tip3": "Giá trị nhập vào quá lớn",
+        "tip4": "Giá trị nhập quá nhỏ"
+      }
+    },
+    "notSupport": "Thiết bị không hỗ trợ cài đặt ánh sáng",
+    "perkey": {
+      "effect": "Chọn hiệu ứng",
+      "effects": {
+        "0": "Cài đặt chung",
+        "1": "Hiệu ứng nhịp thở",
+        "2": "Phản hồi từng phím",
+        "3": "Phản hồi phím liền kề",
+        "4": "Toàn bộ bàn phím"
+      },
+      "redo": "Làm lại",
+      "region": "Chọn khu vực",
+      "region_select": "Chọn vùng",
+      "region_tip": "Chọn khu vực trên bàn phím và đặt màu. Nhấp Lưu để thay đổi màu của khu vực tương ứng",
+      "rk": "Màu của từng phím có thể được cài đặt riêng. Bạn có thể thay đổi màu phím bằng cách chọn phím, nhấp vào khu vực cài màu, thay đổi màu và lưu lại",
+      "save_warn": "Quá nhiều vùng RGB, vui lòng xóa một số vùng và thử lại.",
+      "select_tip": "Nút được chọn không tạo ra vùng.",
+      "select_warn": "Vui lòng chọn nút",
+      "undo": "Hoàn tác"
+    },
+    "saturation": "Độ bão hòa",
+    "settingAllBrightnessArea": "Cài đặt độ sáng cho tất cả các vùng",
+    "tabs": {
+      "ai_light": "Hiệu ứng đèn AI",
+      "decorate_light": "Đèn trang trí",
+      "indication": "Đèn báo",
+      "led_light": "Điều khiển dải đèn",
+      "mix_rgb": "Trộn RGB",
+      "perkey_rgb": "Đèn RGB từng phím",
+      "screen": "Điều chỉnh màn hình",
+      "selection": "Đèn nền",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Độ sáng"
+  },
+  "lights": {
+    "0. None": "Không có",
+    "1. Solid Color": "Màu cố định",
+    "10. Cycle Pinwheel": "Chu kỳ bánh xe",
+    "11. Cycle Spiral": "Vòng xoắn ốc",
+    "12. Dual Beacon": "Hai đèn tín hiệu",
+    "13. Rainbow Beacon": "Hiệu ứng cầu vồng",
+    "14. Jellybean Raindrops": "Giọt mưa Jellybean",
+    "15. Pixel Rain": "Mưa điểm ảnh",
+    "16. Typing Heatmap": "Bản đồ nhiệt khi gõ phím",
+    "17. Digital Rain": "Mưa số",
+    "18. Reactive Simple": "Phản hồi đơn giản",
+    "19. Reactive Multiwide": "Phản hồi đa vùng",
+    "2. Breathing": "Hiệu ứng Thở",
+    "20. Reactive Multinexus": "Phản hồi Đa liên kết",
+    "21. Splash": "Hiệu ứng khởi động",
+    "22. Solid Splash": "Hiệu ứng bắn màu đặc",
+    "23. Per Key Rgb": "Đèn RGB từng phím",
+    "3. Band Spiral Val": "Giá trị vòng xoắn",
+    "4. Cycle All": "Chu kỳ đầy đủ",
+    "5. Cycle Left Right": "Chuyển trái phải",
+    "6. Cycle Up Down": "Chu kỳ lên xuống",
+    "7. Rainbow Moving Chevron": "Mũi tên cầu vồng di chuyển",
+    "8. Cycle Out In": "Chu kỳ ra ngoài và vào trong",
+    "9. Cycle Out In Dual": "Chu kỳ ra-vào kép"
+  },
+  "macro": {
+    "allchar": "Tất cả ký tự",
+    "anyKey": "Dừng khi nhấn phím bất kỳ",
+    "closeDelay": "Tắt trì hoãn",
+    "code": "Nhập mã",
+    "common": {
+      "flash": "Lưu flash",
+      "title": "Để gán một macro, hãy chọn nó, rồi nhấp vào một nút trên chuột phía trên."
+    },
+    "config": "Cấu hình",
+    "delay": "Độ trễ",
+    "delaySet": "Độ trễ thời gian",
+    "dynamicDelay": "Độ trễ động",
+    "endREC": "Dừng ghi",
+    "enterDown": "Nhấn xuống",
+    "enterUp": "Chèn lên",
+    "fixedDelay": "Độ trễ cố định",
+    "hold": "Dừng khi thả phím",
+    "inputdelay": "Nhập thời gian trễ",
+    "inputtexct": "Nhập văn bản",
+    "insertDelay": "Chèn độ trễ",
+    "keydown": "Giữ",
+    "keyup": "Thả",
+    "loopCount": "Số vòng lặp",
+    "loopCurrentDown": "Nhấn Dừng",
+    "loopDown": "Dừng phím tùy ý",
+    "loopOne": "Lặp một lần",
+    "loopSet": "Cài đặt vòng lặp",
+    "loopUp": "Thả dừng",
+    "macroReccord": "Ghi",
+    "macroSetup": "Macro",
+    "mouse": "Chuột",
+    "notEqual": "Phát hiện phím đang nhấn không thả, tiếp tục?",
+    "record": "Ghi",
+    "rename": "Đổi tên",
+    "save": "Lưu",
+    "setRepeatCount": "Số lần lặp lại",
+    "specialText": "Ký tự đặc biệt",
+    "startREC": "Bắt đầu ghi",
+    "stop": "Dừng",
+    "text": "Văn bản",
+    "texttype": "Chỉ được nhập tiếng Anh, số và các ký tự cơ bản",
+    "tip": {
+      "clickCopy": "Nhấn để sao chép văn bản",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Ở đây, độ trễ cố định có nghĩa là được nhúng trong mỗi sự kiện, và sự kiện bao gồm sự kiện bị trễ.",
+      "keyDelay": "Trễ: {200}, Đơn vị: MS",
+      "keyDown": "Đặt lại: {-KC_A}",
+      "keyText": "Văn bản: ABCDEF",
+      "keyUp": "Nhấn xuống: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Nhập macro bạn muốn thực thi…",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Dừng khi nhấn lại"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Từ tính",
+      "mechanical": "Cơ học",
+      "tip": "mẹo",
+      "title": "Thống kê công tắc"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Bắt đầu hiệu chuẩn",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Một số nút điều khiển, như núm xoay năm hướng, không cần hiệu chuẩn.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Hồ sơ đường cong Analog",
+      "save": "Lưu độ cong",
+      "title": "Cài đặt đường cong Rocker"
+    },
+    "directive": {
+      "bottomBack": "Phản hồi bật lại",
+      "bottomIn": "Trượt vào từ dưới",
+      "bottomOut": "Chạm đáy",
+      "trigger": "Cảm biến khởi động"
+    },
+    "distance": {
+      "advance_mode": "Nâng cao",
+      "basic_mode": "Phím Cơ bản",
+      "current": "Các phím hiện tại",
+      "globalDis": "Đặt hành trình toàn bộ phím",
+      "globalRt": "Thiết lập kích hoạt tất cả các phím",
+      "limitTip": "Giá trị đã vượt quá giới hạn. Vui lòng nhập lại.",
+      "magnet_calibrate": "Kích hoạt demo",
+      "magnet_calibrate_point": "Điểm kích hoạt",
+      "magnet_calibrate_tip": "Thử nghiệm Trigger chỉ hỗ trợ một phím",
+      "magnet_calibrate_tip_desc": "Chọn một phím và bật nút công tắc ở góc trên bên phải để thử kích hoạt phím đã chọn",
+      "magnet_calibrate_tip_empty": "Hãy chọn một phím",
+      "profile_help": "Nhấn fn + p + z/x/c để nhanh chóng chuyển hồ sơ sang profile 1/2/3",
+      "result": "Nhập giá trị phím",
+      "sensitive": "Độ nhạy",
+      "setting": "Cài điểm nhận phím",
+      "show_mode_dis": "Khoảng cách kích hoạt",
+      "show_mode_hide": "Không có dữ liệu",
+      "show_mode_rt": "Kích hoạt nhanh",
+      "speed_trigger": "Kích hoạt nhanh",
+      "trigger_distance": "Khoảng nhận phím (Nhấn)",
+      "trigger_distance_reset": "Điểm reset phím",
+      "trigger_distance_twice": "Khoảng cách kích hoạt (nhấn)"
+    },
+    "dkr": {
+      "desc": "Max trigger count",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Xóa ánh xạ",
+      "left_emu": "Mô phỏng nhấp trái",
+      "reflect": {
+        "conflict": "Phím này đã được thiết lập"
+      },
+      "titles": {
+        "1": "Chọn nút cần điều khiển",
+        "2": "Cài nút cần điều khiển",
+        "4": "Bật hoặc tắt phím trên bàn phím",
+        "5": "Bật nếu bạn có thể gõ khi cần điều khiển joystick giả lập, tắt nếu không thể gõ.",
+        "6": "Thử nghiệm hiệu ứng Joystick",
+        "7": "Tính năng nhận diện tay cầm",
+        "8": "1.Sau khi tắt, bàn phím sẽ không còn được nhận diện là tay cầm.",
+        "9": "2.Sau khi thực hiện bất kỳ thao tác nào liên quan đến tính năng này, bạn phải rút và cắm lại cáp để các thay đổi có hiệu lực.",
+        "10": "Tay cầm tiêu chuẩn",
+        "11": "Tay cầm Xbox",
+        "12": "Chọn chế độ tay cầm",
+        "13": "Sau khi chuyển sang chế độ tay cầm, bạn phải rút và cắm lại cáp để thay đổi có hiệu lực.",
+        "xbox": "1.Các thay đổi sẽ chỉ có hiệu lực sau khi rút và cắm lại cáp khi bật hoặc tắt Xbox.</br>2.Xbox không tương thích với hệ thống macOS."
+      }
+    },
+    "mode": {
+      "default": "Mặc định",
+      "gamepad": "Tay cầm chơi game",
+      "gaming": "Chế độ chơi game"
+    },
+    "multi_cmd": {
+      "b": "Đẩy xuống dưới",
+      "fulfilled": "Bộ nhớ đầy. Xóa lệnh hiện có để thiết lập lệnh mới.",
+      "list": "Danh sách lệnh gán phím",
+      "setting": "Một phím nhiều lệnh",
+      "test": "Kiểm tra các phím"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy chỉ hỗ trợ các phím công tắc từ",
+      "only_support_magnetic": "Đã chọn phím công tắc cơ học. Menu này chỉ hỗ trợ các phím công tắc từ."
+    },
+    "profile": "Hồ sơ",
+    "rename": "Đổi tên",
+    "simulate": "Mô phỏng",
+    "snap_tap": {
+      "absolute_priority": "Ưu tiên tuyệt đối",
+      "AP": "Gán mức ưu tiên kích hoạt cao hơn cho một trong hai phím khi nhấn đồng thời.</br>*Nhấp vào biểu tượng trung tâm của phím để chuyển đổi mức ưu tiên.",
+      "cancel_mode": "Trung tính",
+      "CM": "Bạn có thể thiết lập hai nút. Khi nhấn đồng thời hai nút, cả hai nút đều sẽ không kích hoạt.",
+      "create": "Tạo",
+      "key_exist": "Phím cấu hình đã tồn tại",
+      "last_key_priority": "Ưu tiên phím nhấn cuối",
+      "LKP": "Hai phím có thể được thiết lập sao cho khi nhấn cùng lúc, phím được kích hoạt cuối cùng sẽ kích hoạt trong khi phím còn lại được reset.",
+      "SC": "ạn có thể thiết lập hai phím sao cho khi cả hai phím được nhấn đồng thời, phím nhấn sâu hơn sẽ kích hoạt và phím còn lại sẽ đặt lại.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Bạn có chắc chắn muốn chuyển đổi không?",
+    "sure_switch_gamepad_desc": "Sau khi chuyển sang chế độ tay cầm chơi game, một số nút sẽ không còn hoạt động.",
+    "tab": {
+      "calibration": "Hiệu chỉnh",
+      "curve": "Đường cong",
+      "distance": "Điểm nhận phím",
+      "exit_calibration": "Thoát hiệu chỉnh",
+      "joystick_reflect": "Tay cầm gamepad analog",
+      "multi_cmd": "Một phím nhiều lệnh",
+      "snap_tap": "Hành động bật nhanh",
+      "toggle": "Nhấn giữ công tắc",
+      "toggle_tip": "Tính năng này cho phép bạn kích hoạt một phím liên tiếp nhiều lần chỉ với một lần nhấn.",
+      "turbo": "Tăng tốc (Turbo)",
+      "turbo_tip": "Tạo hiệu ứng nhấp liên tục khi nhấn một nút"
+    },
+    "toggle": {
+      "drk_guide_tip": "Chức năng này khiến bạn nhấn phím càng sâu thì số lần kích hoạt càng nhiều.",
+      "keySpeed": {
+        "times": "Số lần kích hoạt tối đa",
+        "title": "Tốc độ nhấn phím",
+        "unit": "lần"
+      },
+      "selected": "Phím đã chọn",
+      "set": "Bộ phím",
+      "title": "Mở"
+    }
+  },
+  "menu": {
+    "addconnect": "Thêm thiết bị",
+    "assist": "Bắt đầu nhanh",
+    "bluetooth_firmware": "Firmware không dây",
+    "disconnect": "Ngắt kết nối",
+    "expTools": "Công cụ mở rộng",
+    "fr_firmware": "Cập nhật receiver",
+    "help": "Trung tâm trợ giúp",
+    "issue": "Phản hồi của người dùng",
+    "keyboard_advance": "Chế độ nâng cao",
+    "keyboard_firmware": "Cập nhật Firmware",
+    "keyboard_he": "Chức năng từ tính",
+    "keyboard_light": "Đèn nền",
+    "keyboard_macro": "Macro",
+    "keyboard_map": "Bản đồ phím",
+    "keyboard_test": "Kiểm tra phím",
+    "keyset": "Action",
+    "scroll": "Cuộn nâng cao",
+    "setting": "Cài đặt",
+    "switchSetting": "Cài đặt công tắc"
+  },
+  "mouse": {
+    "batteryLife": "Thời lượng pin",
+    "common": {
+      "disableKey": "Bạn có chắc chắn muốn tắt nút này không?",
+      "resetAll": "Thao tác này sẽ xóa tất cả dữ liệu đã lưu. Tiếp tục?",
+      "resetBtn": "Khôi phục cài đặt gốc?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Có dây",
+      "customDPITips": "Có thể thiết lập giá trị DPI tùy chỉnh và gán cho các phím cụ thể; giữ phím đó sẽ kích hoạt thiết lập tương ứng.",
+      "dpiTip": "DPI (số điểm trên mỗi inch) thiết lập độ nhạy con trỏ — giá trị càng cao thì con trỏ di chuyển càng xa với cùng một chuyển động của tay.",
+      "gear": "Cấp độ",
+      "previousSetting": "Nếu không có thao tác trong {{time}} giây, sẽ tự động xác nhận. Nhấn \"Khôi phục\" để quay về cài đặt trước đó.",
+      "properties": "Cài đặt chuột hệ thống",
+      "properties_open": "Mở cài đặt chuột hệ thống",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Tần số quét",
+      "reportRateDesc": "Hỗ trợ lên đến 8000Hz",
+      "reportTip": "Điều chỉnh tần suất thiết bị gửi báo cáo về máy tính.",
+      "title": "Cài đặt DPI",
+      "wireless": "2.4GHz",
+      "xyTip": "DPI trục X điều chỉnh độ nhạy con trỏ theo phương ngang; DPI trục Y điều chỉnh theo phương dọc.",
+      "xy_split_label": "Tách X/Y"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Thông thường",
+      "custom_mode": "Tùy chỉnh",
+      "desc": "Tự động điều chỉnh độ nhạy con trỏ dựa trên tốc độ di chuyển chuột theo thời gian thực.",
+      "jump_mode": "Nhảy vọt",
+      "mode": "Chọn chế độ",
+      "multiplier": "Hệ số đầu ra",
+      "natural_mode": "Tăng dần",
+      "speed": "Tốc độ đầu vào",
+      "title": "DPI động"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Sâu",
+      "distinguish_key": "Nút trái/phải độc lập",
+      "gear": "cấp",
+      "left_btn": "Nút trái",
+      "light_blocked": "Đường quang bị chặn",
+      "light_desc": "Khi ở trạng thái nghỉ, chùm sáng bị chặn nên không ghi nhận nhấp chuột. Nhấn nút để khai thông đường quang — ánh sáng đến cảm biến và kích hoạt nhấp chuột, không có tiếp điểm kim loại nào bị mòn hay gây nhấp đúp theo thời gian.",
+      "light_led": "LED",
+      "light_mode": "Quang học",
+      "light_pd": "Cảm biến quang",
+      "light_triggered": "Đã kích hoạt",
+      "magnet_desc": "Chọn độ sâu cần nhấn trước khi ghi nhận nhấp chuột.",
+      "magnet_mode": "Từ tính",
+      "motor_desc": "Thiết lập cường độ rung.",
+      "motor_tip": "Thiết lập cường độ rung.",
+      "motor_trigger": "Phản hồi xúc giác",
+      "off": "OFF",
+      "right_btn": "Nút phải",
+      "rt_desc": "Thiết lập khoảng di chuyển cần thiết để nhả và kích hoạt lại.",
+      "rt_tip1": "Rapid Trigger:</br>Sau khi lần nhấp đầu tiên được ghi nhận, nhấc nút lên theo khoảng cách đã đặt để nhả, sau đó nhấn xuống theo khoảng cách đã đặt để kích hoạt lần nhấp tiếp theo. Bạn không cần nhả nút hoàn toàn.</br>Điểm kích hoạt quyết định độ sâu cần nhấn cho lần nhấp đầu tiên. Rapid Trigger quyết định khoảng di chuyển cần thiết để nhả và kích hoạt lại.",
+      "rt_tip2": "Giới hạn hành trình dùng chung:</br>Tổng giá trị hành trình kích hoạt và hành trình Rapid Trigger không được vượt quá tổng hành trình (ví dụ: nếu tổng hành trình là 12 cấp và hành trình kích hoạt được đặt là 5 cấp, thì hành trình Rapid Trigger tối đa có thể đặt là 7 cấp).",
+      "shared_btn": "Nút chuột",
+      "title": "Cài đặt kích hoạt nút chuột",
+      "travel_easy": "Dễ kích hoạt",
+      "travel_easy_tip": "Chỉ cần nhấn nhẹ là đã ghi nhận nhấp chuột. Đặt ngón tay trên nút có thể gây nhấp nhầm (ví dụ: vô tình bắn trong game hoặc nhấp nhầm vào một mục). Nếu gặp tình trạng này, hãy tăng khoảng cách kích hoạt.",
+      "travel_hard": "Khó kích hoạt",
+      "travel_hard_tip": "Cần nhấn sâu hơn mới ghi nhận nhấp chuột. Nhấn nhẹ có thể không được ghi nhận (ví dụ: lỡ phát bắn trong game hoặc phải nhấn lại mới chọn được mục). Nếu gặp tình trạng này, hãy giảm khoảng cách kích hoạt.",
+      "travel_recommend": "Khuyến nghị",
+      "travel_recommend_tip": "Khuyến nghị",
+      "travel_tip": "Dễ bị kích hoạt nhầm",
+      "trigger_point": "Cài đặt điểm kích hoạt",
+      "trigger_travel": "Điểm kích hoạt"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "{{count}} lần nhấp",
+      "current_level": "Cấp độ",
+      "hold": "Giữ",
+      "idle": "Nhấn một nút chuột để thử",
+      "last_hold": "Lần giữ trước",
+      "optical_title": "Tín hiệu quang",
+      "press_level": "Điểm kích hoạt: cấp độ {{level}}",
+      "reset": "Nhấn để đặt lại",
+      "travel_title": "Hành trình thời gian thực"
+    },
+    "key": {
+      "backward": "Quay lại",
+      "brightnessDown": "Giảm độ sáng",
+      "brightnessUp": "Tăng độ sáng",
+      "calculate": "Máy tính",
+      "colorSwitch": "Chuyển màu đèn",
+      "copy": "Sao chép",
+      "customDpi": "DPI tùy chỉnh",
+      "cut": "Cắt",
+      "default": "Mặc định",
+      "dock": "Bật/Tắt Dock",
+      "downScroll": "Cuộn Xuống",
+      "dpiLoop": "Chuyển vòng DPI",
+      "email": "Thư",
+      "fn": "Fn",
+      "forward": "Tiến",
+      "he": "Micro quang / từ",
+      "home": "Hiển thị màn hình chính",
+      "homePage": "Mở trang chủ",
+      "launchPad": "Launchpad",
+      "left": "Nhấp chuột trái",
+      "leftClick": "Nhấp trái",
+      "leftDouble": "Nhấp đúp chuột trái",
+      "leftLock": "Khóa chuột trái",
+      "leftScroll": "Cuộn sang trái",
+      "leftScrollSustain": "Cuộn trái liên tục",
+      "leftTilt": "Nghiêng trái",
+      "left_lock": "Khóa nhấp chuột trái",
+      "lickDoubleClick": "Nhấp đúp chuột trái",
+      "light": "Hiệu ứng đèn",
+      "lightModeSwitch": "Luân chuyển nhịp thở đa sắc",
+      "loop": "Lặp",
+      "loopColorfulBreathing": "Luân chuyển nhịp thở đa sắc",
+      "loopDpi": "Chuyển vòng DPI",
+      "loopOpticalMagnetic": "Luân chuyển micro quang từ",
+      "loopPollingRate": "Chuyển vòng tần số quét",
+      "middle": "Nhấp chuột giữa",
+      "middleClick": "Nhấn giữa",
+      "modeToggleAll": "Chuyển vòng quang học/từ tính",
+      "mute": "Tắt tiếng",
+      "myComputer": "Máy tính của tôi",
+      "next": "Tiếp theo",
+      "nextDpi": "DPI tiếp theo",
+      "nextPollingRate": "Tần số quét tiếp theo",
+      "pageDown": "Cuộn xuống trang",
+      "pageUp": "Cuộn lên trang",
+      "paste": "Dán",
+      "pause": "Phát/Tạm dừng",
+      "player": "Trình phát",
+      "prevDpi": "DPI trước",
+      "previous": "Trước",
+      "prevPollingRate": "Tần số quét trước",
+      "refresh": "Làm mới",
+      "restoreFactory": "Khôi phục cài đặt gốc",
+      "right": "Nhấp chuột phải",
+      "rightClick": "Nhấp phải",
+      "rightScroll": "Cuộn sang phải",
+      "rightScrollSustain": "Cuộn phải liên tục",
+      "rightTilt": "Nghiêng sang phải",
+      "screenshot": "Chụp màn hình",
+      "scrollLeftClick": "Nghiêng phải",
+      "scrollRightClick": "Nghiêng trái",
+      "sideKey": "Phím bên",
+      "speedSwitch": "Chuyển tốc độ đèn",
+      "stop": "Dừng",
+      "swichLight": "Chuyển hiệu ứng đèn",
+      "switchApp": "Chuyển ứng dụng",
+      "task": "Quản lý tác vụ",
+      "trackballToScroll": "Trackball để cuộn",
+      "upScroll": "Cuộn lên",
+      "volumeDown": "Giảm âm lượng",
+      "volumeUp": "Tăng âm lượng",
+      "webLessen": "Thu nhỏ",
+      "webMagnify": "Phóng to"
+    },
+    "keyboard": "Bàn phím",
+    "key_fun": {
+      "basic": "Nút cơ bản",
+      "disable": "Tắt nút",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Phím chơi game",
+      "game_tip": "Giữ phím đã ánh xạ để lặp lại xuất các tổ hợp phím đã chọn, với số lần và tốc độ có thể điều chỉnh.",
+      "keyboard": "Tổ hợp phím",
+      "keyboard_tip": "Chọn một hoặc nhiều phím bổ trợ, sau đó thêm một phím tiêu chuẩn. Nhấp vào trường và nhấn một phím, hoặc chọn một phím từ bên phải.",
+      "macro": "Macro",
+      "media": "Phím đa phương tiện",
+      "pollingRate": "Tần số quét (Polling Rate)",
+      "profile": "Hồ sơ",
+      "sensitive": "Độ nhạy",
+      "shortCut": "Phím tắt"
+    },
+    "key_game": {
+      "count": "Đếm",
+      "infinite": "Không giới hạn",
+      "rate": "Tốc độ"
+    },
+    "light": {
+      "colorFlowing": "Warwick Streamer",
+      "flashLight": "Hiệu ứng đèn neon nhấp nháy",
+      "fullColorCycle": "Vòng lặp đầy đủ màu sắc",
+      "soleBreathe": "Hơi thở đơn sắc",
+      "soleFlowing": "Đua ngựa",
+      "soleLight": "Đèn cố định đơn sắc"
+    },
+    "macro": {
+      "isEmpty": "Bản ghi không được để trống"
+    },
+    "menu": {
+      "angle": "Điều chỉnh góc",
+      "dpi": "Cài đặt DPI",
+      "gestures": "Gesture",
+      "he": "Chế độ MagOptic",
+      "key": "Tùy chỉnh",
+      "light": "Ánh sáng",
+      "macro": "Macro",
+      "poll_rate": "Tần số quét",
+      "profile": "Cấu hình",
+      "sys": "Nâng cao"
+    },
+    "mouse": "Chuột",
+    "polling_rate": {
+      "daily": "Văn phòng",
+      "fps20k": "Chế độ lấy mẫu cảm biến",
+      "game": "Chơi game",
+      "office_mode": "Chế độ tiêu chuẩn",
+      "office_mode_desc": "Vận hành mượt mà với quét ổn định.",
+      "rage_content": "Mức tiêu thụ điện sẽ tăng khi bật Chế độ thi đấu.",
+      "rage_desc": "Tần số quét cảm biến ≥20K để giảm độ trễ và tăng độ chính xác. Tiêu thụ nhiều điện hơn.",
+      "rage_mode": "Chế độ thi đấu",
+      "rage_title": "Xác nhận bật Chế độ thi đấu?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Thay đổi biểu tượng",
+      "selectMode": "Chọn chế độ"
+    },
+    "scroll": {
+      "acceleration": "Tăng tốc độ",
+      "consecutive_times": "Số lần cuộn liên tục",
+      "demo": "Bản demo cuộn",
+      "direction": "Hướng cuộn",
+      "duration": "Thời lượng cuộn",
+      "interval": "Khoảng thời gian cuộn (ms)",
+      "scroll": "Cuộn ngang",
+      "speed": "Tốc độ cuộn",
+      "step": "Bước cuộn tối thiểu",
+      "tip_acceleration": "Thiết lập tăng tốc cuộn theo bội số của giá trị hiện tại.",
+      "tip_consecutive_times": "Sau khi cuộn liên tục, nó sẽ tự động chuyển sang cuộn mượt",
+      "tip_demo": "Bạn có thể dùng thử cài đặt sóng nâng cao tại đây",
+      "tip_direction": "Thay đổi hướng cuộn của chuột",
+      "tip_disconnect": "Cuộn nâng cao hoạt động Bạn cần tải xuống Assist để sử dụng",
+      "tip_interval": "Thời gian khoảng cách giữa các lần cuộn liên tục",
+      "tip_speed": "Tăng tốc độ cuộn"
+    },
+    "shortcut_tooltip": {
+      "general": "Các thiết lập chức năng sau chỉ có hiệu lực trên laptop Mac và Windows (không áp dụng cho máy tính để bàn).",
+      "mac": "Sau khi thiết lập, các chức năng sau chỉ áp dụng cho Mac.",
+      "win": "Sau khi thiết lập, các chức năng sau chỉ áp dụng cho Windows."
+    },
+    "sys": {
+      "angle": "Điều chỉnh góc",
+      "angle_correction_after": "Sau khi điều chỉnh",
+      "angle_correction_no": "Trước khi điều chỉnh",
+      "angle_preview": "Trước & Sau",
+      "angle_reset_btn": "Đặt lại về 0°",
+      "backward": "Đảo ngược",
+      "battery_indicator": "Chỉ báo pin",
+      "delay": "Thời gian chống rung",
+      "forward": "Tiêu chuẩn",
+      "funConfig": "Tính năng hệ thống",
+      "keyResponseTime": "Thời gian phản hồi phím",
+      "leftLock": "Khóa nhấn trái",
+      "line": "Góc chụp chính xác",
+      "lock": "Khóa",
+      "lod": "Khoảng cách nhấc chuột",
+      "motion": "Đồng bộ chuyển động",
+      "pairBond": "Phím tắt ghép nối",
+      "pairLimit": "Phím ghép chỉ hỗ trợ 1-3 phím",
+      "power": "Quản lý nguồn",
+      "respSeconds": "Thời gian phản hồi (ms)",
+      "scroll": "Hướng cuộn",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Hiệu năng cảm biến",
+      "sleep": "Chế độ ngủ thiết bị",
+      "unlock": "Mở khóa",
+      "wave": "Điều khiển hiệu ứng gợn sóng"
+    },
+    "tip": {
+      "leftLock": "Cấu hình nhấp chuột trái đã bị khóa và không thể thay đổi."
+    },
+    "tips": {
+      "advanceDelayDesc": "Ở Chế độ nâng cao, bạn có thể thiết lập độ trễ phản hồi độc lập cho từng phím riêng lẻ.",
+      "angleDesc": "Điều chỉnh góc cảm biến chuột để chuột cầm hơi nghiêng vẫn theo dõi chính xác trên trục ngang.",
+      "delayDesc": "Thiết lập độ trễ để tránh kích hoạt sai do nhấp/rung chuột nhanh.",
+      "factorySetDesc": "Nhấp vào đây sẽ xóa các cài đặt hiện tại của thiết bị và khôi phục về cài đặt gốc",
+      "fps20kDesc": "Cảm biến chuột chụp 20.000 khung hình bề mặt pad chuột mỗi giây, mang lại khả năng theo dõi chính xác và không trễ cho chuyển động chuột.",
+      "indicatorDesc": "Công tắc này chỉ điều khiển hiển thị mức pin bình thường và không ảnh hưởng đến cảnh báo pin yếu.",
+      "leftLockDesc": "Khi Khóa nhấp chuột trái đang bật, không thể gán lại nút trái.",
+      "lineDesc": "Lọc thông minh các rung tay nhỏ để giảm sai lệch quỹ đạo dọc theo trục ngang và trục dọc.",
+      "lodCurr": "Khoảng cách nhấc chuột hiện tại",
+      "lodDesc": "Chiều cao tối đa mà chuyển động chuột vẫn được phát hiện và theo dõi.",
+      "motionDesc": "Đồng bộ đầu vào cảm biến với phản hồi hệ thống để giảm giật hoặc trễ con trỏ.",
+      "pairBondDesc": "Tùy chỉnh tổ hợp phím và nhấn đồng thời trong 4 giây để vào chế độ ghép nối Bluetooth/2.4G.",
+      "scrollDirDesc": "Hướng di chuyển của nội dung trên màn hình khi cuộn bánh xe chuột lên hoặc xuống",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Nâng cao độ chính xác và ổn định của chuột khi vẽ các quỹ đạo tuyến tính, tròn và các quỹ đạo khác.",
+      "sleepDesc": "Hỗ trợ tự động ngủ khi thiết bị không hoạt động trong một khoảng thời gian ở chế độ không dây.",
+      "waveDesc": "Giảm vệt con trỏ dạng sóng do rung tay để chuyển động mượt mà hơn."
+    },
+    "wheel": {
+      "adjustTimeout": "Hết thời gian hiệu chuẩn",
+      "sensitivity": "Độ nhạy"
+    }
+  },
+  "notify": {
+    "emptyHid": "Chưa chọn thiết bị HID",
+    "fail": "Thất bại",
+    "fr_not_connect": "Không thể sử dụng driver sau khi thiết bị vào chế độ ngủ; bạn có thể đánh thức thiết bị bằng cách chạm vào bất kỳ nút nào của thiết bị",
+    "hidAlreadyConnected": "Thiết bị HID đã kết nối",
+    "hidConfNotBrand": "Thương hiệu này hiện chưa được hỗ trợ",
+    "hidConfNotFound": "Không tìm thấy cấu hình thiết bị HID hợp lệ",
+    "hidDeviceNotFount": "Thiết bị HID không có sẵn",
+    "hidUnconnected": "Thiết bị HID chưa kết nối",
+    "import": {
+      "layout": "Bố cục bàn phím đã được nhập thành công",
+      "title": "Nhập thành công"
+    },
+    "invalid_macro_json": "Cấu hình không hợp lệ",
+    "invalid_rgb_json": "Cấu hình không hợp lệ",
+    "keyboard_not_support_wireless": "Firmware bàn phím không hỗ trợ kết nối không dây",
+    "keycodeNotFound": "Lỗi cấu hình mã phím",
+    "limited": "Vượt quá giới hạn tối đa",
+    "macroSizeLimit": "Kích thước Macro vượt quá dung lượng khả dụng",
+    "notSupportHid": "Trình duyệt này không hỗ trợ kết nối HID, vui lòng dùng Chrome, Edge hoặc Opera để kết nối",
+    "select_key": "Please select a button first",
+    "sleep": "Không có thiết bị kết nối hoặc thiết bị đang ở chế độ ngủ",
+    "success": "Thành công",
+    "success_competitive": "Chuyển sang Chế độ thi đấu",
+    "success_connect": "Kết nối thành công",
+    "success_office": "Chuyển sang Chế độ tiêu chuẩn",
+    "unknownErr": "Lỗi không xác định"
+  },
+  "onboarding": {
+    "completed": "Đã hoàn thành hướng dẫn 🎉",
+    "connect": {
+      "description": "Kết nối bàn phím với máy tính bằng cáp USB.",
+      "title": "Kết nối bàn phím"
+    },
+    "entry": "Bắt đầu",
+    "flow": {
+      "connect": "Kết nối thiết bị",
+      "keymap": "Đổi phím",
+      "light": "Hiệu ứng đèn nền"
+    },
+    "hint": "Nhấp vào vùng được đánh dấu để hoàn thành thao tác, hoặc bỏ qua hướng dẫn.",
+    "keymap": {
+      "select_a": {
+        "description": "Nhấp “A” trong bảng chức năng bên dưới để đổi phím Space.",
+        "title": "Bước 2 · Đổi thành “A”"
+      },
+      "select_space": {
+        "description": "Nhấp phím Space ở dưới cùng bàn phím để chọn.",
+        "title": "Bước 1 · Chọn phím Space"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Dùng bộ chọn màu bên phải để đặt màu thành xanh lá.",
+        "title": "Bước 2 · Đặt thành xanh lá"
+      },
+      "select_static": {
+        "description": "Chọn “Màu đơn sắc” từ các hiệu ứng đèn bên dưới.",
+        "title": "Bước 1 · Chọn “Màu đơn sắc”"
+      }
+    },
+    "skip": "Bỏ qua hướng dẫn",
+    "step": "BƯỚC"
+  },
+  "os_key_switch": {
+    "cancel": "Hủy",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Hệ điều hành hiện tại: {{os}}",
+    "desc": {
+      "mac": "Bạn có muốn đổi phím Alt và Win thành Opt và Cmd không?",
+      "win": "Bạn có muốn đổi phím Opt và Cmd thành Alt và Win không?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Chuyển đổi keymap",
+    "title": {
+      "mac": "Đã phát hiện macOS trên máy tính này",
+      "win": "Đã phát hiện Windows trên máy tính này"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "Định dạng ảnh chỉ có thể là PNG, JPG hoặc GIF"
+    },
+    "resolution": {
+      "limit": "Kích thước ảnh không được vượt quá 240×240"
+    },
+    "size": {
+      "limit": "Kích thước tệp ảnh không được vượt quá 300KB"
+    },
+    "upload": {
+      "format": "PNG hoặc JPG (tối đa 500KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Tính năng này có thể chọn tối đa {{count}} phím"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Khoảng thời gian quét"
+    },
+    "file_extra_properties_not_supported": "Tệp chứa các thuộc tính không được hỗ trợ",
+    "file_import_failed": "Không thể nhập tệp",
+    "file_upload_no_config_file": "Không tìm thấy file cấu hình. Vui lòng tải lên",
+    "info": "Thông tin thiết bị",
+    "infos": {
+      "bluVersion": "Phiên bản Bluetooth",
+      "deviceDesc": "Phiên bản firmware",
+      "name": "Tên"
+    },
+    "json_config": "Cài đặt Json",
+    "lng": "Ngôn ngữ",
+    "log": "Ghi chú chạy",
+    "onlyview": "Không thể chỉnh sửa cấu hình của bàn phím này.",
+    "other": "Khác",
+    "others": {
+      "debounce": {
+        "name": "Độ trễ phản hồi phím",
+        "tip": "Sau khi bật, độ trễ phản hồi tối thiểu có thể được đặt về 0ms",
+        "title": "Điều chỉnh giá trị tối thiểu",
+        "warning": {
+          "title": "Bạn có chắc chắn muốn bật không?"
+        }
+      }
+    },
+    "theme": "Giao diện",
+    "updateLog": "Lịch sử phiên bản"
+  },
+  "snap": {
+    "list": "Danh sách gán lệnh"
+  },
+  "test": {
+    "btn": {
+      "reset": "Kiểm tra lại",
+      "reset_bindings": "Xóa liên kết"
+    },
+    "msg": {
+      "bind_success": "{{count}} phím đã được liên kết với {{audioName}}",
+      "bind_success_single": "Phím {{keyName}} đã được liên kết với {{audioName}}",
+      "no_key_selected": "Vui lòng chọn phím cần liên kết trước",
+      "reset_success": "Đặt lại thành công",
+      "storage_full": "Dung lượng lưu trữ không đủ",
+      "unsupported_format": "Định dạng âm thanh không được hỗ trợ. Vui lòng dùng MP3, WAV, OGG hoặc M4A.",
+      "upload_success": "Tải âm thanh lên thành công"
+    },
+    "per_key_sound": {
+      "desc": "Gán một âm thanh riêng cho mỗi phím. Khi tính năng này bị tắt, tất cả các phím sẽ dùng âm thanh đã chọn theo mặc định.",
+      "tip": "Ở chế độ không phải Test Matrix, bạn chỉ có thể đặt một âm thanh phản hồi phím thống nhất."
+    },
+    "sound": {
+      "tip": "Khi bật công tắc, kiểm tra phím sẽ có phản hồi âm thanh, bạn có thể chọn âm thanh yêu thích."
+    },
+    "sound_btn": {
+      "Balloon": "Bong bóng",
+      "CarHorn": "Còi xe",
+      "Cartoon": "Hoạt hình",
+      "CoinCollecting": "Thu thập đồng xu",
+      "custom": "Tùy chỉnh",
+      "default": "Mặc định",
+      "DogBarking": "Chó sủa",
+      "Donkey": "Lừa",
+      "Glass": "Thủy tinh",
+      "PartyHorn": "Còi tiệc",
+      "PhoneDial": "Gọi điện thoại",
+      "Punch": "Cú đấm",
+      "RubberChicken": "Gà cao su",
+      "RubberToy": "Đồ chơi cao su",
+      "Sneeze": "Hắt xì"
+    },
+    "title": {
+      "custom_sound": "Thư viện âm thanh tùy chỉnh",
+      "per_key_sound": "Gán âm thanh cho từng phím",
+      "reset_custom_bindings": "Bạn có chắc chắn muốn đặt lại các liên kết âm thanh không?",
+      "sound": "Bật hiệu ứng âm thanh",
+      "sound_effect": "Chọn hiệu ứng âm thanh",
+      "uploaded_sounds": "Âm thanh đã tải lên"
+    },
+    "upload": {
+      "browse": "duyệt để tải lên",
+      "info": "Hỗ trợ: MP3, WAV, OGG, M4A ·  Giới hạn tổng: 25 MB  ·  Âm thanh khuyến nghị: 1-2 giây",
+      "placeholder": "Kéo & thả tệp âm thanh vào đây, hoặc"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Vui lòng chọn một phím trước."
+    },
+    "key": {
+      "direction": "Khóa góc 8 hướng",
+      "gesture": "Chế độ cử chỉ",
+      "held": "Giữ",
+      "scroll": "Cuộn",
+      "scrollLock": "Khóa cuộn",
+      "tap": "Chạm"
+    },
+    "keycode": {
+      "key": "phím",
+      "modifiers": "Phím bổ trợ"
+    },
+    "key_fun": {
+      "basic": "Cơ bản",
+      "comb": "Phím tổ hợp",
+      "feature": "Khóa góc",
+      "keyCombination": "Tổ hợp phím",
+      "layer": "Lớp",
+      "macro": "Macro",
+      "simulate": "Nhấn đồng thời",
+      "single": "Chạm / Giữ",
+      "special": "Phím đặc biệt",
+      "trackball": "Trackball"
+    },
+    "onlyOneNormalKey": "Bạn chỉ có thể thiết lập một phím tiêu chuẩn.",
+    "placeholder": {
+      "selectionKeys": "Phím chọn"
+    },
+    "selectInputFirst": "Vui lòng chọn một trường nhập liệu trước.",
+    "slide": {
+      "leftSlide": "Vuốt sang trái",
+      "rightSlide": "Vuốt sang phải",
+      "underSlide": "Vuốt xuống",
+      "upSlide": "Vuốt lên"
+    },
+    "tips": {
+      "angleGearsDesc": "Ví dụ, nếu bạn gán \"90°\" cho phím 4, nhấp vào phím 4 sẽ đặt hướng của lớp hiện tại thành 90° (nằm ngang).",
+      "directionDesc": "Ví dụ: Khi phím 4 được gán chức năng \"điều hướng tám hướng\", thì khi nhấp phím 4, trackball sẽ xoay theo chiều kim đồng hồ 45 độ. Nhấp lặp lại sẽ khiến nó xoay thêm 45 độ nữa, và cứ thế tiếp tục.",
+      "disTapLayer": "Chỉ có thể thiết lập lớp bằng cách nhấn giữ",
+      "disTwoMs": "Không thể thiết lập đồng thời hai phím chuột",
+      "gestureDesc": "Ví dụ: Khi phím 4 được gán \"chế độ cử chỉ\", và giá trị phím mong muốn xuất ra được liên kết trong cột \"trackball\", thì khi nhấn phím 4 và vuốt trackball lên, xuống, trái hoặc phải, giá trị phím đã thiết lập có thể được xuất ra.",
+      "held": "Trong khi giữ",
+      "heldTerm": "Giữ lâu hơn {{ms}} ms",
+      "knobNotSupportSet": "Núm xoay không thể thiết lập chức năng này",
+      "layerDesc1": "Hỗ trợ 0-7 lớp, và các phím của mỗi lớp có thể được thiết lập để liên kết các góc và chức năng khác nhau.",
+      "layerDesc2": "Ví dụ, phím 4 ở lớp 0 có thể được liên kết với \"cuộn lên xuống\", và phím 4 ở lớp 1 có thể được liên kết với \"chuyển đổi tám hướng\".",
+      "layerHeaderDesc": "Lớp mặc định là 0. Các lệnh liệt kê bên dưới được dùng để bật và tắt các lớp. Nếu nhiều lớp cùng hoạt động đồng thời, keymap của lớp có số cao nhất sẽ được ưu tiên. Theo nguyên tắc chung, nên dùng `MO(n)` cho các lớp dùng tạm thời, và `TO(n)` cho các lớp dùng để chuyển đổi. *Lưu ý: Vì `TG(n)` yêu cầu bạn tự quản lý trạng thái bật/tắt của nó, nên có khả năng một lớp ngoài ý muốn vẫn còn hoạt động.",
+      "layerMODesc": "Phím này chỉ kích hoạt lớp thứ n khi được nhấn. Nhả phím ra, và hệ thống sẽ trở về trạng thái ban đầu. Chức năng này rất hữu ích khi bạn muốn tạm thời sử dụng một lớp khác, tương tự như phím Fn.",
+      "layerTGDesc": "Bật/tắt trạng thái của lớp n. Nếu lớp n đang tắt, hãy bật nó; nếu đang bật, hãy tắt nó. Trạng thái vẫn giữ nguyên sau khi nhả nút cho đến khi được nhấn lại. Vì cần liên tục theo dõi trạng thái bật/tắt của các lớp, việc dùng MO(n) hoặc TO(n) thường tiện hơn.",
+      "layerTODesc": "Nhấn nút này một lần để chuyển sang Lớp n. Tại thời điểm này, tất cả các lớp—ngoại trừ lớp mặc định—sẽ bị tắt. Tính năng này lý tưởng khi bạn muốn chỉ định một lớp cụ thể làm lớp làm việc chính.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "Ví dụ: Khi phím 4 được liên kết với \"cuộn lên xuống\", thì khi nhấn phím 4, trackball có thể điều khiển chuyển động dọc của cửa sổ. Ví dụ: Khi phím 4 được liên kết với \"cuộn lên xuống\", thì khi nhấn phím 4, trackball có thể điều khiển chuyển động dọc của cửa sổ.",
+      "selectKey": "Phím chọn",
+      "simulateAlreadyAddRow": "Vui lòng gửi nội dung danh sách hiện tại trước khi thêm mới.",
+      "simulateAlreadyExists": "Tổ hợp phím số này đã tồn tại.",
+      "simulateAntiGhosting": "Tổ hợp phím này dùng cho chức năng đặt lại. Vui lòng đặt tổ hợp khác",
+      "simulateMaxLen": "Chỉ có thể chọn tối đa bốn phím",
+      "simulateMaxList": "Đã vượt quá số lượng lưu trữ tối đa",
+      "simulateMinLen": "Vui lòng chọn ít nhất hai phím",
+      "tap": "Khi nhấn",
+      "tapTerm": "Thả trong vòng {{ms}} ms",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Vui lòng nhập tiêu đề"
+    },
+    "title": {
+      "advanceFeatures": "Điều khiển lớp nâng cao",
+      "basickey": "Phím cơ bản",
+      "bindList": "Lệnh đã gán",
+      "defaultFeatures": "Góc bắt dính",
+      "dpiReturnRate": "DPI / Tần số quét",
+      "gesture": "Cử chỉ Trackball",
+      "modifierKey": "Phím bổ trợ"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Launcher yêu cầu file VIA json của thiết bị đã chọn. Vui lòng nhấn nút “Xác nhận” bên dưới và tải file json của thiết bị lên để sử dụng launcher. Bạn có thể lấy file VIA json từ nhà cung cấp sản phẩm.",
+      "title": "Tải lên file VIA Json"
+    }
+  }
+}

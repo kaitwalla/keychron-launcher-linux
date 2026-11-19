@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "注意："
+    },
+    "debounce": {
+      "defer_global": "按鍵盤去抖動。任何狀態改變時，都會設定一個全域計時器。當 DEBOUNCE 毫秒內沒有發生任何變化時，所有輸入變化都會被推送。這是性能最高、記憶體佔用最低且抗雜訊的演算法。",
+      "defer_per_key": "每個按鍵都會各自進行去抖動處理。當按鍵狀態發生變化時，會啟動該按鍵的計時器。如果在設定的 DEBOUNCE 毫秒時間內，該按鍵沒有再發生任何變化，就會將這次按鍵狀態的變化送出。",
+      "eager_defer_per_key": "每個按鍵都會獨立進行去抖動處理。當按鍵被按下時，會立即產生反應，接著進入 DEBOUNCE 毫秒的穩定期，在這段時間內若沒有該按鍵的其他輸入，系統就會確認這次按鍵輸入。當按鍵放開時，會啟動該按鍵的計時器；如果在 DEBOUNCE 毫秒內沒有再次發生變化，就會將這次「按鍵放開」的狀態更新送出。",
+      "eager_per_key": "針對每個按鍵進行去抖動處理。在任何狀態改變時，系統會立即反應，接著該按鍵在 DEBOUNCE 毫秒內將不會再接收任何輸入。",
+      "none": "不執行去抖動處理。",
+      "tip": {
+        "1": "“EAGER PER KEY” 是推薦的去抖模式：按下按鍵時立即回應，但在您設定的回應時間內，該按鍵的後續輸入將被忽略。",
+        "2": "如需選擇其他去抖模式，請點擊頂部的 “？” 按鈕，查看其他去抖模式的說明。",
+        "3": "當回應時間接近 0 毫秒 時，可能會出現連擊問題。"
+      }
+    },
+    "macro": {
+      "gesture": "始終保持手勢模式開啟",
+      "gesture_description": "啟用後，你無需指派手勢按鍵。",
+      "gesture_not_configured": "無法開啟。請先前往「按鍵功能 - 軌跡球」設定中設定輸出值。",
+      "scroll": "始終保持捲動模式開啟",
+      "scroll_description": "啟用後，無需與手勢按鍵關聯。",
+      "title": "手勢行為（選擇一項）"
+    },
+    "nkro": {
+      "desc": "全鍵無衝是一種鍵盤輸入技術，支援同時按下任意數量的按鍵而不會產生輸入衝突或信號丟失。禁用全鍵無衝後，鍵盤將僅支援最多6鍵無衝突輸入。",
+      "title": "全鍵無衝設定"
+    },
+    "performance": {
+      "mode_battery": "省電模式",
+      "mode_high": "高性能模式",
+      "mode_normal": "常規模式",
+      "title": "性能模式切換"
+    },
+    "poll_rate": "回報率設定",
+    "poll_rate_tip": {
+      "bt": "藍牙連接模式",
+      "bt_desc": "在藍牙連接模式下，回報率固定為125Hz。由於連接限制，該設定不可更改。",
+      "fr": "2.4G連接模式",
+      "usb": "有線連接模式"
+    },
+    "sleep": {
+      "backlight": "自動熄滅背光時間",
+      "magnet": "磁軸鍵盤矩陣掃描閒置時間",
+      "magnet_range": "矩陣掃描閒置時間必須大於背光熄滅時間且小於睡眠時間",
+      "magnet_tip": "磁軸鍵盤矩陣掃描閒置時間不能小於60秒",
+      "time": "自動睡眠模式時間"
+    },
+    "tips": {
+      "keepLayer_close": "2. 若停用此選項，當你進入 Layer 1 編輯畫面時，NapePro 會隨之切換至 Layer 1。",
+      "keepLayer_enable": "1. 若啟用此選項，例如 NapePro 正在「Layer 0」上運行時，即使你切換至「Layer 1」編輯畫面，NapePro 仍會保留「Layer 0」的按鍵對應。"
+    },
+    "title": {
+      "keepLayer": "圖層編輯模式"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. 軌跡球預設用於控制游標\\n2. 開啟後，滾動軌跡球達到自訂距離即可切換圖層，一段時間無操作後會自動恢復至普通圖層\\n    （可於「Snap Action」→ 軌跡球中自訂）",
+      "title": "軌跡球切換圖層"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "裝置已連接",
+        "idle": "點按以連接裝置",
+        "pending": "正在啟動授權…"
+      },
+      "download_assistant": {
+        "idle": "點按下載最新版 Assistant"
+      },
+      "resume_assistant": {
+        "done": "繼續處理",
+        "idle": "Assistant 已啟用",
+        "pending": "繼續處理中…",
+        "prompt": "我已開啟"
+      },
+      "undo_remap": {
+        "done": "按鍵重新對應已復原",
+        "idle": "復原此次按鍵重新對應",
+        "pending": "正在復原…"
+      }
+    },
+    "clear_tooltip": "清除對話",
+    "close_tooltip": "已關閉",
+    "deep_thinking": "深度思考",
+    "generated_content_notice": "AI 生成的內容可能有誤，請自行核實。",
+    "input_placeholder": "問 Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "專注於快速回應",
+        "label": "更快"
+      },
+      "deepseek-v4-pro": {
+        "description": "適用於更複雜的任務",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "均衡",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "一般",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "執行完成，但未收到可顯示的回應。",
+    "pin": {
+      "tooltip_off": "取消固定",
+      "tooltip_on": "固定聊天視窗"
+    },
+    "pinned_success": "對話視窗已固定，無法拖曳。",
+    "quick": {
+      "connect_keyboard": "將空白鍵重新對應為 A",
+      "remap_space": "將燈效改為 Band Spiral Val",
+      "set_light": "幫我開啟 Discord"
+    },
+    "result": {
+      "connect_failed": "連接失敗：{{error}}",
+      "device_connected": "裝置已連接",
+      "no_device_undo": "未連接裝置，因此無法復原重新對應。",
+      "no_remap_to_undo": "沒有可復原的重新對應。",
+      "undo_failed": "復原重新對應失敗：{{error}}",
+      "undo_success": "已復原上次的重新對應，並還原 {{count}} 個按鍵。"
+    },
+    "select_model": "選擇模型",
+    "status": {
+      "answering": "回覆中",
+      "executing": "執行中",
+      "loading": "載入中",
+      "thinking": "思考中",
+      "verifying": "驗證中"
+    },
+    "stopped": "已停止",
+    "title": "Keychron AI",
+    "unpinned_success": "已取消固定",
+    "welcome": "你好！「Keychron AI 助理」可協助你連接裝置、重新對應按鍵、自訂燈效、建立巨集等。有任何問題都歡迎問我！"
+  },
+  "application": {
+    "addr": "快捷開啟網頁",
+    "add_addr": "地址添加",
+    "apple_silicon_version": "下載Apple晶片版 (.pkg）",
+    "app_duplicate": "該應用已存在，無需重複添加。",
+    "app_hint": "可以設定一個快速鍵, 選擇你想快捷開啟的軟體，然後綁定在一個鍵上。",
+    "app_placeholder": "請選擇應用",
+    "clear_all": "全部清除",
+    "desktop_old_content": "請下載並安裝最新版本的桌面服務以使用此功能。",
+    "desktop_old_title": "偵測到桌面服務版本過舊。",
+    "download_keychron_assistant": "若未下載，請點擊下載安裝",
+    "download_new_assistant_tip": "下載最新版 Keychron Assistant 以使用所有功能。",
+    "download_zip_tip": "注意：安裝Keychron Assist之前，需要解壓下載的檔。",
+    "file_not_found": "檔案不存在",
+    "intel_version": "下載Intel 晶片版 (.dmg)",
+    "keySetting": "此按鍵已有快速鍵！",
+    "key_no_conf": "未設定快捷開啟鍵",
+    "limited": "超出最大限制。 目前，快速啟動次數限制為 5 次。我們計畫在未來增加此數量。",
+    "need_keychron_assistant": "該功能需要先開啟Keychron Assistant應用",
+    "no_key_selected": "\n未選擇任何鍵",
+    "open_assistant_no_response_tip": "若點按「開啟」後沒有反應，請下載最新版 Assistant 後再試一次。",
+    "open_tip1": "1.快速啟動功能是指將你想快速啟動的應用程式綁定到某個按鍵上，點按該按鍵即可快速啟動。",
+    "open_tip2": "2.請先下載 Assist，然後新增你想快速啟動的應用程式。最後返回 Launcher 進行按鍵綁定與啟動。",
+    "select_key_to_bind": "請從鍵盤上選擇按鍵來綁定此設定",
+    "soft": "快捷開啟軟體",
+    "submit_hint": "請選擇你想快捷開啟的軟體，然後點擊【提交】，提交後該快捷開啟才能啟動使用",
+    "title_placeholder": "自訂標題（選填）",
+    "unsupported_feature": "不支援的功能",
+    "unsupported_feature_download_new_version": "不支援此功能。請下載最新版本再試。",
+    "url": "快捷開啟網頁",
+    "url_hint": "可以設定一個快速鍵, 選擇你想快捷開啟的網頁網址，然後綁定在一個鍵上。",
+    "url_placeholder": "請輸入有效的網址"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "繼續",
+      "later": "稍後",
+      "openSystemPreferences": "打開系統偏好設定",
+      "restartMessage": "已成功授予輔助使用權限。應用程式需要重新啟動才能生效。",
+      "restartNow": "立即重新啟動",
+      "restartTitle": "已授予權限",
+      "step1": "點按下方按鈕以進入系統輔助使用權限頁面",
+      "step2": "找到並開啟 Launcher Assistant 的授權開關",
+      "step3": "請輸入你的密碼",
+      "step4": "授權後，請結束應用程式並重新開啟以生效",
+      "welcomeTitle": "歡迎使用助手"
+    },
+    "click_no_response_tip": "開啟電腦的滑鼠設定，可調整指標、捲動與點按選項。",
+    "common": {
+      "add": "添加",
+      "back": "返回",
+      "delete": "刪除",
+      "info": "信息",
+      "refresh": "刷新",
+      "settings": "設定"
+    },
+    "hint_reset": "檢測到設備變更。由於佈局差異，某些按鍵可能無法像“快捷開啟”中所示那樣工作。是否要重置設定以匹配新佈局？",
+    "hint_reset_1": "檢測到您已切換到其他設備。要重置設定嗎？",
+    "hint_reset_2": "（注意：由於型號之間的按鍵佈局存在差異，快速啟動顯示可能與實際功能不匹配，導致按鍵不起作用。）",
+    "home": {
+      "addAddress": "添加地址",
+      "addSoftwareDescription": "在下面添加您想要快速打開的軟體，然後點擊「快速啟動」在啟動器中綁定按鈕",
+      "delete": "刪除",
+      "onceAddedDescription": "添加應用後，點擊按鈕返回",
+      "quickStartApplication": "快速啟動應用",
+      "search": "搜索",
+      "setUpQuickStart": "設定快速啟動",
+      "tooltipText1": "1. 快速啟動功能是指將您想要快速啟動的應用程式綁定在某個按鈕上，點擊按鈕即可快速啟動。",
+      "tooltipText2": "2. 點擊下方的號選擇您想要快速啟動的應用，然後點擊'打開快速啟動'返回啟動器進行按鍵綁定和啟動。"
+    },
+    "license": {
+      "agree": "同意",
+      "disagreeAndWithdraw": "不同意並退出",
+      "userLicenseAgreement": "用戶授權協議",
+      "welcomeDescription": "請同意",
+      "welcomeDescriptionEnd": "以便我們更好地為您服務",
+      "welcomeTitle": "歡迎使用助手"
+    },
+    "open_title": "1.快速啟動功能需下載 Assist 才能使用",
+    "open_title2": "2. 由於軟件更新，建議下載並安裝最新版本的 Assist。",
+    "settings": {
+      "aikeyUpdate": "AIKey 增強功能：可自訂範本與快速觸發，改善指令派發與回應處理，帶來更佳的穩定性與可用性。",
+      "autostart": "開機時自動啟動",
+      "currentLatestVersion": "當前已是最新版本",
+      "endUserLicenseAgreement": "使用者授權協議",
+      "fixedKnownIssues": "修復已知問題",
+      "interfaceOptimization": "介面優化",
+      "language": "語言",
+      "mosUpdate": "MOS 捲動／加速最佳化：重新設計加速曲線與取樣策略，讓低速與高速下的操控都更順暢一致，並降低抖動與延遲。",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. Keychron Assistant 商標歸 Keychron 所有或已向相關機構註冊。所有其他商標均為其各自擁有者的財產。",
+      "nkroDescription2": "停用 NKRO意味著鍵盤在同時按下多個鍵時，最多只能正確識別 6 個按鍵。",
+      "selectLanguage": "選擇語言",
+      "title": "設定",
+      "updateLog": "更新日誌"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "佳達隆磁玉Gaming軸",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron 高特青檸軸",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "某個按鍵校準失敗，請檢查鍵盤上的軸體和該按鍵的設定",
+    "set_successfully": "磁軸配置已成功更改。",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "檢查鍵盤上更換的磁軸是否與所選的磁軸選項一致。",
+    "sure_content2": "點擊下方的“確認”按鈕，就會進入校準頁面，對這些按鍵進行校準。",
+    "sure_title": "您確定要更改磁軸類型嗎？",
+    "switch_type_settings": "軸體類型設定",
+    "tip": {
+      "1": "此功能允許您設定整個鍵盤的磁軸類型。配置完成後，按鍵邊框顏色將根據您選擇的磁軸類型而變化，設定順序如下：",
+      "2": "首先更換鍵盤上的磁軸（整個鍵盤只能支援一種磁軸），並檢查更換的磁軸是否在下面的列表中。",
+      "3": "選擇下方的磁軸選項，點擊“設定所有按鍵”按鈕完成配置。",
+      "4": "重新校準所有按鍵，以避免磁軸差異的影響。"
+    },
+    "tip_reset": "點擊此重設按鈕後，將會清除所有先前設定的快速啟動項目。",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC 萬磁王軸"
+  },
+  "common": {
+    "advance": "高級",
+    "basic": "基礎",
+    "beta_test_version": "Beta 測試",
+    "cancel": "關閉",
+    "cancel_btn": "取消",
+    "clear": "清空",
+    "close": "關閉",
+    "connected": "已連接",
+    "connect_btn": "連接",
+    "connect_tip": "想連接到 HID 設備",
+    "create": "新建",
+    "delete": "刪除",
+    "deleteConfirm": "確認重置該資料?",
+    "disconnected": "未連接",
+    "download": "下載",
+    "empty": "暫無",
+    "error": "異常",
+    "export": "匯出",
+    "general": "通用",
+    "hide": "隱藏",
+    "iknow": "已知悉",
+    "import": "導入",
+    "is": "是",
+    "keyboard": "鍵盤",
+    "key_back": "恢復",
+    "key_confirm": "確認",
+    "loading": "資源載入中...",
+    "matrix": "矩陣測試",
+    "max_string_length": "文字超出最大長度限制",
+    "min": "分鐘",
+    "mouse": "滑鼠",
+    "noResult": "無結果",
+    "not": "否",
+    "notSubmit": "有未提交的資料,是否提交",
+    "on": "開",
+    "open": "開啟",
+    "paired": "已配對",
+    "plugged_in": "已插入",
+    "plug_and_ret": "請插入裝置後再試一次。",
+    "plug_and_retry": "請插入裝置後再試一次",
+    "recover": "恢復",
+    "reset": "重置",
+    "resetLayout": "重置",
+    "reset_single": "單項重設",
+    "resolution_not_support": "因視窗太小無法顯示鍵盤預覽",
+    "results": "個結果",
+    "save": "保存",
+    "search": "搜索",
+    "select": "選擇",
+    "selectall": "選擇所有",
+    "status": {
+      "update_success": "更新成功"
+    },
+    "submit": "確認",
+    "timeSync": "校準螢幕時間",
+    "turnoff": "關閉",
+    "turnon": "開啟",
+    "type": "類型",
+    "upload": "上傳",
+    "view": "查看",
+    "warring": "異常提醒",
+    "window_too_small": "因視窗太小，預覽圖無法顯示"
+  },
+  "connecting": "連接中...",
+  "cross": {
+    "btn": {
+      "active": "鍵盤／滑鼠跨螢幕",
+      "agree": "同意",
+      "cancel": "取消",
+      "close": "關閉",
+      "connect": "連接",
+      "disconnect": "中斷連接",
+      "minimize": "最小化",
+      "quick": {
+        "connect": "快速連接"
+      },
+      "reject": "拒絕",
+      "reject_cancel": "cancel",
+      "trust": "信任裝置",
+      "waiting": "等待中…"
+    },
+    "disconnect_confirm": {
+      "content": "中斷連接將停止檔案傳輸。已開始的傳輸將儲存至歷史記錄，等待中的檔案將被捨棄。",
+      "title": "檔案傳輸進行中"
+    },
+    "file_transfer": {
+      "average_speed": "平均速度",
+      "change": "變更",
+      "clear": "清除",
+      "clear_failed_desc": "無法清除本機傳輸歷史記錄",
+      "clear_failed_title": "清除失敗",
+      "connected": "已連接",
+      "delete": "刪除",
+      "desc": "任何檔案類型 · 穩定傳輸至已連接的電腦",
+      "direction": {
+        "receive": "接收",
+        "send": "傳送"
+      },
+      "dir_err_desc": "所選的接收資料夾無法使用",
+      "dir_err_title": "資料夾更新失敗",
+      "dir_ok_desc": "新檔案將儲存至所選的資料夾",
+      "dir_ok_title": "儲存資料夾已更新",
+      "drop_unavailable_desc": "請使用「選擇」按鈕挑選此檔案",
+      "drop_unavailable_title": "無法讀取檔案路徑",
+      "elapsed_label": "已耗時間",
+      "enable": "啟用檔案傳輸",
+      "file_missing_desc": "原始檔案已被移動或刪除，無法重新傳送。",
+      "file_missing_title": "原始檔案不存在",
+      "history": "傳輸歷史記錄",
+      "no_active": "沒有進行中的傳輸",
+      "no_history": "沒有傳輸歷史記錄",
+      "open": "設定",
+      "open_err_desc": "無法開啟接收資料夾",
+      "open_err_title": "無法開啟資料夾",
+      "open_folder": "開啟",
+      "peer_cancelled": "對方裝置已取消傳輸",
+      "quick_send": "快速傳送",
+      "quick_send_desc": "選擇檔案並直接傳送至已連接的 PC",
+      "receive_failed_desc": "檔案不完整或無法儲存至本機",
+      "receive_failed_title": "檔案接收失敗",
+      "receiving": "接收中",
+      "receiving_path": "本機儲存路徑",
+      "resend": "重新傳送",
+      "select_button": "選擇檔案",
+      "select_desc": "選擇特定檔案進行傳輸",
+      "select_title": "點按以選擇檔案",
+      "sending": "傳送中",
+      "send_failed_desc": "無法傳送所選的檔案",
+      "send_failed_title": "檔案傳輸失敗",
+      "send_to": "傳送至",
+      "status": {
+        "cancelled": "已取消",
+        "failed": "失敗",
+        "received": "已接收",
+        "receive_error": "接收錯誤",
+        "sent": "已傳送"
+      },
+      "title": "檔案傳輸",
+      "transfer_time": "傳輸時間",
+      "transmitting": "傳輸中",
+      "unsupported_file": "此檔案格式不支援傳輸",
+      "waiting": "等待中"
+    },
+    "notification": {
+      "conn_end_t": "已中斷連接",
+      "conn_err_t": "連接失敗",
+      "conn_lost_t": "連接中斷",
+      "conn_reject_t": "連接請求已被拒絕",
+      "conn_req_err": "傳送連接請求失敗",
+      "hist_clear_err": "清除連接歷史記錄失敗",
+      "hist_clear_ok": "連接歷史記錄已清除",
+      "id_err_t": "驗證失敗",
+      "network_lost": "網絡連接中斷。跨螢幕工作階段已結束。",
+      "op_err_t": "操作失敗",
+      "op_ok_t": "成功",
+      "pair_id_err": "已配對裝置驗證失敗",
+      "pair_ok": "裝置配對成功",
+      "pair_ok_t": "已配對",
+      "peer_end": "對方裝置已結束跨螢幕工作階段",
+      "peer_reject": "對方裝置已拒絕請求",
+      "reconfirm_t": "需要重新確認",
+      "sync_err_t": "同步失敗",
+      "trust_id_changed": "受信任裝置的身份已變更。請重新確認連接請求。",
+      "trust_id_err": "受信任裝置驗證失敗",
+      "trust_rm_err": "移除受信任裝置失敗",
+      "trust_sync_err": "信任憑證未同步至對方裝置"
+    },
+    "page": {
+      "sub_desc": "連接兩台 PC · 鍵盤／滑鼠跨螢幕 · 剪貼簿手動同步 · 直接拖曳檔案 — 自然如同一台 PC",
+      "sub_title": "功能預覽",
+      "title": "跨螢幕"
+    },
+    "panel": {
+      "desc": "最多連接 2 台 PC（含本機）· 配對後即可使用裝置功能",
+      "found": "找到的裝置",
+      "history": {
+        "active": "傳出",
+        "passive": "傳入",
+        "subtitle": "最近連接",
+        "title": "連接歷史記錄"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "其他",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "掃描同一 Wi-Fi 路由器下的所有 PC",
+        "start": "開始掃描",
+        "stop": "停止掃描",
+        "title": "正在掃描本機網絡…"
+      },
+      "tag_1": "受信任",
+      "title": "連接 PC"
+    },
+    "scan": {
+      "incoming_notice": "同意後，對方即可與此電腦建立跨螢幕連接",
+      "incoming_subtitle": "連接至此電腦的請求",
+      "incoming_title": "傳入的連接請求",
+      "network_changed_cancel": "暫不",
+      "network_changed_confirm": "重新掃描",
+      "network_changed_desc": "網絡環境已變更，是否重新掃描？",
+      "network_changed_title": "網絡已變更",
+      "rejected": "連接請求已被對方裝置拒絕",
+      "request_confirm": "等待對方確認中… 請求將於以下時間後逾期",
+      "request_tip": "請求連接至",
+      "trust": "信任此裝置以供日後連接。",
+      "unavailable": "對方裝置暫時無法使用"
+    },
+    "settings": {
+      "automatic_connection": "自動連接裝置",
+      "automatic_connection_help": "自動連接：從此電腦選擇一部裝置，下次啟動時自動連接。",
+      "automatic_connection_hint": "（兩台裝置皆須設定）",
+      "clear_automatic_device": "清除自動連接裝置",
+      "close": "關閉",
+      "confirm": "確認",
+      "disconnect_shortcut": "中斷跨螢幕連接",
+      "disconnect_shortcut_help": "若跨螢幕失效，可用此快速鍵中斷連接。",
+      "enter_shortcut_key": "輸入自訂按鍵",
+      "no_trusted_devices": "沒有受信任裝置",
+      "remove_confirmation": "停止信任 {device}？",
+      "remove_device": "移除受信任裝置",
+      "select_device": "選擇受信任裝置",
+      "shortcut_hint": "Supports letters, numbers, and F1–F12; press Backspace or Delete to clear",
+      "shortcut_keys": "快速鍵",
+      "system_lock_shortcut": "鎖定螢幕",
+      "title": "信任與自動連接",
+      "trusted_count": "受信任裝置（{count}）",
+      "trust_help": "信任：受信任的裝置下次連接時無需確認。"
+    },
+    "step": {
+      "collapse": "收合",
+      "connected": "已連接",
+      "desc": "在 Keychron Assistant 中掃描並配對另一台 PC · 連接後即可使用跨螢幕鍵盤滑鼠操控與檔案傳輸",
+      "desc_1": "自動探索同一區域網絡下的 PC 並傳送請求",
+      "desc_2": "對方點按「允許」以完成配對",
+      "desc_3": "所有跨螢幕功能皆可使用",
+      "expand": "展開",
+      "local": "本機",
+      "network_changed_cancel": "暫不",
+      "network_changed_confirm": "重新掃描",
+      "network_changed_desc": "網絡環境已變更。是否重新掃描？",
+      "network_changed_title": "網絡已變更",
+      "title": "連接流程",
+      "title_1": "掃描並請求",
+      "title_2": "對方確認",
+      "title_3": "已連接",
+      "trust": "已連接 · 受信任",
+      "wait_1": "等待",
+      "wait_2": "點按「允許」",
+      "wait_3": "與另一台 PC 配對中"
+    },
+    "tabs": {
+      "file_transfer": "檔案傳輸",
+      "settings": "設定"
+    },
+    "time": {
+      "ago": "前",
+      "days": "天",
+      "hours": "小時",
+      "just_now": "剛剛",
+      "last": "上次",
+      "last_connection": "上次連接",
+      "minutes": "分鐘",
+      "months": "個月",
+      "seconds": "seconds"
+    },
+    "view": {
+      "bottom": "底部",
+      "desc": "當滑鼠游標越過指定的螢幕邊緣時，你的鍵盤與滑鼠將操控已連接的裝置。",
+      "left": "左側",
+      "off": "關閉",
+      "right": "右側",
+      "title": "設定跨螢幕邊緣",
+      "top": "頂部"
+    },
+    "web": {
+      "auto_connect_target": "自動連接目標",
+      "center_cursor": "置中游標",
+      "clipboard": "剪貼簿",
+      "clipboard_desc": "在 PC 之間手動同步已複製的內容",
+      "connect_assistant": "開啟 Assistant",
+      "connect_hint": "連接功能需在 Assistant 內完成。",
+      "custom_screenshot": "自訂截圖",
+      "direction": "方向",
+      "drop_box_key": "投遞箱快速鍵",
+      "exit_application": "中斷連接",
+      "file_transfer": "檔案傳輸",
+      "file_transfer_desc": "選擇檔案或按下快速鍵以開啟投遞箱",
+      "hold_ctrl": "按住 Ctrl 以跨螢幕",
+      "in_progress": "項任務",
+      "items": "項",
+      "keyboard_mouse": "鍵盤／滑鼠共享",
+      "keyboard_mouse_desc": "當游標越過螢幕邊緣時切換操控",
+      "loading": "正在從 Assistant 取得跨螢幕狀態…",
+      "lock_pc": "鎖定 PC",
+      "max": "最大",
+      "not_set": "否",
+      "off": "關閉",
+      "on": "開啟",
+      "ongoing": "進行中",
+      "read_only": "僅供檢視 · 請在 Keychron Assistant 中變更設定",
+      "recent_items": "最近項目",
+      "save_dir": "儲存資料夾",
+      "settings": "設定",
+      "settings_desc": "受信任裝置 · 自動連接 · 快速鍵",
+      "shortcut_mapping": "快速鍵對應",
+      "switch_pc": "切換 PC",
+      "sync_mode": "同步模式",
+      "target_device": "目標裝置",
+      "title": "跨螢幕狀態",
+      "trusted_devices": "受信任裝置",
+      "trust_auto_connect": "信任與自動連接"
+    }
+  },
+  "debounce": {
+    "backlight": "背光睡眠時間不得小於5秒",
+    "mode": "模式",
+    "press": "按下秒數",
+    "release": "抬起秒數",
+    "response": "回應秒數",
+    "scan": "掃描率",
+    "setting": "鍵盤按鍵延時回應設定",
+    "sleep_limit": "睡眠時間不得小於1分鐘",
+    "tip": "背光關閉時間不得大於睡眠時間",
+    "warning": {
+      "content": "（注意：設定低於 10ms 可能有雙擊風險，請謹慎設定。）",
+      "title": "確定要進行設定嗎？"
+    }
+  },
+  "demo": {
+    "device_keyboard": "鍵盤演示",
+    "device_mouse": "滑鼠演示",
+    "exit": "退出演示",
+    "keyboard": "無需鍵盤試用 ",
+    "mode": "演示模式",
+    "mouse": "無需滑鼠試用",
+    "tip": "請注意：目前為演示模式，僅作展示用途，並無實際功能",
+    "title": "演示"
+  },
+  "device": {
+    "version": "設備版本"
+  },
+  "device_add": "連接",
+  "device_select": {
+    "notify": "請從設備清單中選擇一個以繼續操作",
+    "select": "繼續",
+    "un_select": "未選擇設備"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "打字測試"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "連接",
+      "2": "下一步",
+      "3": "上一步",
+      "6": "前往更新",
+      "enterBootloaderMode": "進入升級模式",
+      "flash": "刷入韌體",
+      "matchDevice": "匹配設備",
+      "retry": "重試",
+      "startUpgrading": "開始升級"
+    },
+    "description": "更新說明",
+    "downloadFailed": "韌體檔案下載失敗",
+    "error": {
+      "diff_model": "設備韌體型號不一致",
+      "get_dfu_version": "設備韌體更新版本獲取失敗"
+    },
+    "flashError": "韌體更新失敗",
+    "flashSuccess": "韌體更新成功",
+    "info": {
+      "currentVersion": "目前版本",
+      "latestVersion": "最新版本",
+      "updateSize": "韌體大小",
+      "updateTime": "更新時間"
+    },
+    "mouse": {
+      "step1_hid_device": "按順序依次按下鍵盤上的 K、E、Y 三個字母鍵，待出現 HID 設備連接提示後，繼續進行下一步操作。"
+    },
+    "notFound": "未查到該設備的最新韌體",
+    "productNotExist": "未獲取到設備資訊",
+    "requestFail": "獲取設備失敗，請檢查設備是否被其他程式佔用",
+    "syncQuickStart": "同步快速啟動",
+    "tip": {
+      "confirm": "請確認",
+      "currentSelect": "目前已選擇"
+    },
+    "tips": {
+      "0": "當前設備並無韌體可更新。",
+      "4": "如果在使用Windows的設備，且沒有安裝過QMK Toolbox Driver, 請按以下步驟操作。已經安裝過QMK Toolbox Driver的，請點擊下一步。",
+      "5": "點擊下方，“下載Toolbox”按鈕，下載並解壓Toolbox。",
+      "6": "解壓縮完成後，右鍵點擊Toolbox圖示，並點擊“以管理員身份執行”打開。解壓後，右鍵點擊 Toolbox 圖示，或在系統搜尋列中搜尋「driver」，然後選擇「以系統管理員身分執行」開啟。",
+      "7": "打開後點擊菜單“Tool”",
+      "8": "點擊”Install Drivers”,繼續點擊“yes”開始安裝韌體Drivers，並等待安裝。",
+      "9": "安裝完成後，可以點擊下一步，開始刷入韌體流程。",
+      "10": "注：可以點擊",
+      "11": "請依照以下步驟操作。",
+      "12": "在目前的狀態下，拔掉鍵盤USB線，讓鍵盤斷聯。",
+      "13": "在鍵盤斷聯的情況下，按住鍵盤ESC或空格下的輕觸開關，並同時用USB線讓鍵盤與電腦連接，讓鍵盤進入準備跟新韌體的狀態。",
+      "15": "匹配成功後，會出現＂刷入韌體＂按鈕，點擊即可開始更新韌體。",
+      "16": "韌體更新期間請勿中斷裝置連線。",
+      "18": "下載ToolBox",
+      "19": "安裝Toolbox Driver教學影片",
+      "20": "，瞭解安裝Toolbox Driver詳細流程。",
+      "22": "點擊【連接】按鈕，連接當前設備，系統將自動查找該設備的最新版本韌體",
+      "23": "按住鍵盤 Fn 和 - 鍵至少5秒，讓鍵盤進入準備更新韌體的狀態，直到藍色指示燈亮起",
+      "24": "匹配成功後，會出現“刷入韌體“按鈕，點擊可開始跟新韌體。",
+      "25": "點擊下方匹配設備按鈕，並選擇開頭為({{ mode }})的設備並匹配。",
+      "26": "請在 USB 模式下升級 Bluetooth 模組。",
+      "27": "點擊下方按鈕以取得最新韌體版本。",
+      "28": "在鍵盤未連接的狀態下，按住鍵盤左上角的按鍵，同時以 USB 線將鍵盤連接至電腦，即可進入固件更新模式。",
+      "29": "在鍵盤中斷連線的狀態下，取下鍵帽，找到軸體旁的重置開關孔。用針按住孔內的開關，同時使用 USB 線將鍵盤連接至電腦，鍵盤即會進入韌體更新模式。",
+      "bl-exceeded": "超出重試次數，請重新連接數據線",
+      "clickMatchBtn": "點擊下方的「配對裝置」按鈕，選擇以 {{dfuName}} 開頭的裝置並進行配對",
+      "currentDongle": "（請使用有線連接升級您的鍵盤／滑鼠。本頁目前顯示的是接收器。）",
+      "link_wired_content": "無線韌體更新期間滑鼠會進入睡眠模式而無法操作",
+      "link_wired_title": "升級前請使用有線連接",
+      "longPress": "先按住 ESC，再同時按住 Tab 鍵 3 秒。",
+      "matchErr": "目前尚未配對。請手動選擇要升級的裝置。",
+      "mouseTip2": "2.如果已經連結，且已經匹配。則點擊刷入韌體，開始刷入。",
+      "mouseTip4": "點擊`連接設備`按鈕，選擇Bootloader",
+      "mouseTip6": "韌體升級時請勿斷開電腦與設備的連接",
+      "mouseTip7": "升級完成時將會提示成功資訊",
+      "patch": {
+        "1": "本次更新為安全性修補程式。請先依照以下步驟進行更新。",
+        "2": "在目前狀態下，拔除鍵盤的 USB 線以中斷連線。",
+        "3": "在鍵盤中斷連線的狀態下，取下 Space 鍵的鍵帽，找到軸體旁的小金屬按鈕。",
+        "4": "按住該按鈕，並使用 USB 線將鍵盤重新連接至電腦。",
+        "5": "點擊下方的「配對裝置」按鈕，然後選擇標示為 (DFU) 的裝置並進行配對。",
+        "6": "配對成功後，會出現「刷入韌體」按鈕。點擊該按鈕即可開始更新安全性修補程式。"
+      },
+      "toFlash": "配對成功後，會出現「刷入韌體」按鈕。點擊即可開始更新韌體"
+    },
+    "update": {
+      "dfu_check": "請檢查選擇的 DFU 裝置是否正確"
+    },
+    "update_available": "有可升級的韌體版本",
+    "update_latest": "已是最新版本韌體",
+    "update_success": "更新成功，點擊“連接”按鈕連接當前設備。",
+    "warning": "請不要移除設備或刷新頁面，以免對設備造成任何潛在的損壞。",
+    "write": "寫入中"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "設備手冊",
+      "tutorial": "教程",
+      "user_feedback": "用戶反饋"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "如何在 Launcher 上設置自動睡眠模式和背光關閉啟動時間？",
+        "set_keyboard_bounce_time": "如何在 Launcher 上設置鍵盤反彈時間？"
+      },
+      "backlight": {
+        "set_backlight_keys": "如何在 Launcher 上設置背光按鍵？",
+        "set_mix_rgb": "如何在 Launcher 上設置混合 RGB？",
+        "set_per_key_rgb": "如何在 Launcher 上設置逐鍵 RGB？"
+      },
+      "bridge_firmware_update": "如何為 Keychron 接收器刷入韌體",
+      "create_mouse_macro": "如何在 Launcher 上建立滑鼠巨集",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "如何在 Launcher 上恢復出廠設置並更新韌體？"
+      },
+      "he_mode": {
+        "manage_he_profile": "如何在 Launcher 上管理您的 HE 配置檔？",
+        "set_gamepad_analog_and_curves": "如何在 Launcher 上設置手柄模擬和曲線？",
+        "set_long_press_switch": "如何在 Launcher 上設置長按開關？",
+        "set_one_key_multiple_commands": "如何在 Launcher 上設置一鍵多指令？",
+        "set_snap_click": "如何在 Launcher 上設置 Snap Click？",
+        "use_he_mode": "如何在 Keychron Launcher 上使用 HE 模式？"
+      },
+      "keymap": {
+        "fn_keys_function": "Keychron 鍵盤上的 Fn 鍵如何發揮作用？",
+        "remap_key": "如何在 Launcher 上改鍵？",
+        "set_keymap_language": "如何在 Launcher 上設置按鍵語言？",
+        "use_different_function_layers": "如何使用不同的功能層？"
+      },
+      "key_test": {
+        "custom_sounds": "如何自訂鍵盤的音效？",
+        "perform_keyboard_key_testing": "如何在 Launcher 上進行鍵盤按鍵測試？"
+      },
+      "macro": {
+        "create_macro": "如何在 Launcher 上建立巨集？"
+      },
+      "make_mouse_factory_reset_setting": "如何在 Launcher 上進行滑鼠恢復原廠設定",
+      "mouse_angle_adjustment": "如何在 Launcher 上使用角度校正",
+      "mouse_firmware_update": "滑鼠韌體更新教學",
+      "mouse_receiver_firmware_update": "如何為 Keychron 接收器刷入韌體",
+      "quick_start": {
+        "download_and_install_assistant": "如何下載並安裝 Keychron-Assistant？",
+        "set_quick_start": "如何在 Launcher 上設置快速啟動？"
+      },
+      "set_mouse_customize_buttons": "如何在 Launcher 上設定滑鼠自訂按鍵",
+      "set_mouse_debounce_time": "如何在 Launcher 上設定滑鼠去抖動時間",
+      "set_mouse_dpi_and_polling_rate": "如何在 Launcher 上設定滑鼠 DPI 與回報率",
+      "set_mouse_system_features_setting": "如何在 Launcher 上進行滑鼠系統功能設定"
+    },
+    "user_manual": "用戶手冊"
+  },
+  "issue": {
+    "content": "內容",
+    "device": "型號",
+    "email": "郵箱",
+    "tips": {
+      "content": "內容不能為空",
+      "device": "設備型號不能為空",
+      "email": "請輸入正確的郵箱",
+      "input": "請輸入",
+      "send": "您的問題已提交，後續將會更新修復",
+      "title": "標題不能為空"
+    },
+    "type": {
+      "1": "按鍵失靈/無回應",
+      "2": "連接問題",
+      "3": "硬體故障",
+      "4": "佈局/尺寸不合適",
+      "5": "驅動問題",
+      "6": "其他",
+      "7": "請選擇回饋類型"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "調整鍵盤軌跡球感應器角度，即使稍微傾斜握持，仍能在水平方向精準移動。",
+    "menu": "角度校正",
+    "preview": "調整前後對比",
+    "reset": "重置為 0°",
+    "title": "角度校正"
+  },
+  "keycap": {
+    "character": "字母鍵",
+    "fnc": "功能鍵",
+    "general": "一般",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "數字鍵",
+    "symbol": "符號鍵",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": "長按 = 上方按鍵（修飾鍵） · 點按 = 下方按鍵"
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "組合鍵",
+      "combo_description": "自訂組合鍵",
+      "launch_app": "快捷開啟 App",
+      "launch_app_description": "一鍵開啟應用程式",
+      "launch_web": "快捷開啟網頁",
+      "launch_web_description": "一鍵開啟網頁",
+      "macro": "巨集",
+      "macro_description": "一系列動作",
+      "remap": "改鍵",
+      "remap_description": "指定其他按鍵",
+      "title": "改鍵 {{key}}",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "輸入按鍵",
+    "knob_not_support": "當前韌體不支持修改旋鈕,請更新韌體驅動",
+    "layer": {
+      "1": "1. 按住可暫時啟用目標圖層；放開按鍵後即恢復原本的按鍵值。",
+      "2": "2. 僅在由較低圖層套用至較高圖層時才生效；由較高圖層套用至較低圖層則無效。",
+      "3": "1. 點擊可關閉／啟用目標圖層；關閉目標圖層後，將選取最高的已啟用圖層。",
+      "4": "2. 預設圖層無法關閉；若所有圖層都關閉，則使用預設圖層。",
+      "5": "長按功能與 MO 相同；連點 5 下功能與 TG 相同",
+      "6": "1. 點擊／長按可啟用圖層；僅能由較低層級啟用至較高層級。",
+      "7": "Snap Tap 僅支援磁軸按鍵",
+      "8": "點擊以單向方式啟用目標圖層，不區分上下圖層。",
+      "9": "單點可暫時啟用目標的預設圖層，不區分上下圖層。",
+      "10": "1. 鍵盤斷電後，會恢復至系統切換設定所對應的預設圖層（例如 Windows 對應圖層 2，macOS 對應圖層 0）。",
+      "11": "2. 部分鍵盤型號沒有實體系統切換開關；通常會恢復至固定的預設圖層，例如圖層 0。",
+      "error_info": "您的鍵盤系統設定與電腦系統不相符；修飾鍵功能可能會改變。",
+      "tip": "提示："
+    },
+    "modal": {
+      "combo": {
+        "description": "選擇一個或多個修飾鍵及一個主鍵。",
+        "modifier_keys": "修飾鍵",
+        "press_primary_key": "按下主鍵",
+        "primary_key": "主鍵",
+        "title": "組合鍵"
+      },
+      "launch_app": {
+        "app": "應用程式",
+        "description": "按下此鍵開啟指定的應用程式。",
+        "no_available_apps": "沒有可用的應用程式",
+        "search_apps": "搜尋應用程式",
+        "title": "快捷開啟 App"
+      },
+      "launch_web": {
+        "description": "按下此鍵開啟指定的網頁。",
+        "title": "快捷開啟網頁",
+        "web_page_url": "網頁網址"
+      },
+      "macro": {
+        "description": "直接在輸入框中錄製巨集：您按下的按鍵會依序記錄。",
+        "macro_keys": "巨集按鍵",
+        "press_key": "按下要錄製的按鍵",
+        "title": "錄製巨集"
+      },
+      "remap": {
+        "description": "將「{{key}}」改為？",
+        "press_key": "按下要指定的按鍵",
+        "primary_keys": "主鍵",
+        "title": "改鍵"
+      }
+    },
+    "modtap": {
+      "double": "雙擊",
+      "held": "長按",
+      "heldTip": "按住時",
+      "heldUnsupported": "目前韌體的長按僅支援修飾鍵（或修飾鍵組合）及 MO(n) 層",
+      "noKey": "請先在鍵盤上選擇一個按鍵",
+      "selectKey": "選擇按鍵",
+      "tap": "點按",
+      "tapTip": "點按時"
+    },
+    "reset": {
+      "all": "確認重置所有設定嗎？",
+      "single": "確認重置此鍵的設定嗎？",
+      "title": "您確定要重置嗎？"
+    },
+    "scrollWheel": {
+      "scroll": "左右滾動",
+      "title": "滾輪",
+      "volume": "音量調節"
+    },
+    "sidePad": {
+      "scroll": "上下滾動",
+      "selectFirst": "請先在鍵盤上選擇側邊欄",
+      "title": "側邊欄",
+      "volume": "音量調節"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "請先提交目前列表內容，再新增",
+      "alreadyExists": "此按鍵組合已存在",
+      "bindList": "已綁定指令",
+      "disTapLayer": "層只能設定於長按",
+      "duplicateKey": "此按鍵已錄入",
+      "emptyList": "點擊下方 + 新增同時按壓綁定",
+      "emptyOutput": "請設定點按或長按的輸出按鍵",
+      "held": "長按",
+      "maxLen": "最多只能錄入 4 個按鍵",
+      "maxList": "已超出最大儲存數量",
+      "minLen": "請錄入至少 2 個按鍵",
+      "noRow": "請先在列表中新增或選擇一條綁定",
+      "selectKey": "選擇按鍵",
+      "tap": "點按",
+      "titlePlaceholder": "請輸入標題"
+    },
+    "tabs": {
+      "assist": "快捷啟動",
+      "basic": "基本",
+      "custom": "自訂",
+      "layers": "層",
+      "macro": "巨集",
+      "media": "媒體",
+      "modtap": "長按 / 點按",
+      "mouse": "滑鼠",
+      "qmk_lighting": "燈光",
+      "scroll_wheel": "滾輪",
+      "side_pad": "側邊欄",
+      "simultaneous": "simultaneous",
+      "special": "特殊鍵",
+      "touchpad": "滾動板",
+      "trackball": "trackball",
+      "wt_lighting": "燈光"
+    },
+    "touchpad": {
+      "minScrollStep": "最小滾動步長",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "強制手勢",
+      "forceGestureDesc": "無需按住手勢鍵，撥動軌跡球即可觸發上方手勢",
+      "forceScroll": "強制滾動",
+      "forceScrollDesc": "撥動軌跡球即為滾動，不可與強制手勢同時開啟",
+      "gestureNotConfigured": "請先設定並保存手勢",
+      "layer": {
+        "distance": "滾動距離",
+        "distanceDesc": "觸發切換圖層的滾動距離（1-80px）",
+        "distancePlaceholder": "請輸入 1-80px",
+        "idleTime": "閒置時間",
+        "idleTimeDesc": "無操作後自動恢復的時間（秒）",
+        "idleTimePlaceholder": "請輸入 0.1-3s",
+        "layer": "目標圖層",
+        "layerDesc": "滾動軌跡球時切換至此按鍵圖層",
+        "layerPlaceholder": "請輸入 0-{{max}}",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "恢復預設",
+        "tip": "軌跡球累計滾動達到設定距離後切換至目標圖層，停止操作超過閒置時間後自動恢復",
+        "title": "軌跡球切換圖層"
+      },
+      "maxMods": "最多只能選擇兩個修飾鍵",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "接受 / 核准",
+    "capture_hint": "點按下方區域，並同時按下快速鍵。",
+    "choose_tool": "選擇你的 AI 編程工具",
+    "choose_tool_desc": "選擇 codex、claude 或自訂設定檔，探索你的巨集鍵盤。",
+    "confirm": "確認",
+    "custom": "自訂 {{index}}",
+    "custom_shortcut": "自訂快速鍵",
+    "dictation": "聽寫設定",
+    "dictation_desc": "用這個鍵進行語音輸入，請選擇一種方式：",
+    "dictation_key": "聽寫",
+    "dictation_title": "{{index}} 號鍵：聽寫",
+    "finish": "完成",
+    "got_it": "知道了",
+    "guide": "使用指南",
+    "guide_preview_done": "引導完成。",
+    "mac_dictation_image_alt": "Mac 鍵盤設定：開啟聽寫、選擇自訂快速鍵，然後按下 Command 和 H。",
+    "mac_dictation_step1": "前往「系統設定 › 鍵盤」並開啟「聽寫」。",
+    "mac_dictation_step2": "在「快速鍵」中選擇「自訂…」。",
+    "mac_dictation_step3": "按下",
+    "mac_dictation_title": "在 Mac 上設定聽寫",
+    "mac_setup": "Mac 首次使用需設定一次。",
+    "main_key": "主鍵",
+    "manual_hint": "先選擇修飾鍵，再按下主鍵。",
+    "manual_select": "無法錄製？手動選擇",
+    "microphone_notice": "使用聽寫前，請先連接麥克風並授予作業系統所需的權限。",
+    "modifiers": "修飾鍵",
+    "new_chat_key": "新增對話",
+    "next": "下一步",
+    "open_system_settings": "打開系統設定",
+    "previous": "上一步",
+    "profiles": "設定檔",
+    "profile_keys": "{{profile}} 鍵位預覽",
+    "profile_keys_desc": "了解每個按鍵的功能，然後選擇聽寫方式。以下為建議快速鍵的範例。",
+    "reject_key": "拒絕 / 暫停",
+    "rerecord": "重新錄製",
+    "skip_dictation": "略過聽寫鍵",
+    "skip_guide": "略過引導",
+    "system_dictation": "系統聽寫",
+    "view_method": "查看說明",
+    "waiting_key": "等待按鍵…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "自訂",
+      "default_layer": "預設圖層",
+      "display": "選擇顯示圖層",
+      "functional": "實際功能圖層",
+      "funtional": "目前",
+      "warn": "若按鍵無法作用，請切換系統切換開關並重新開機。"
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": "。是否切換到",
+    "connect": {
+      "1": "使用線纜或 2.4G 接收器連接您的裝置。\n（部分型號僅支援有線模式）",
+      "2": "點擊左上角的「連接」按鈕，選擇您要設定的裝置。"
+    },
+    "detectedKeyboardLanguage": "我們檢測到您的鍵盤語言為",
+    "guide_tip": "按照下面的指南連接您的設備",
+    "keepCurrentSetting": "保持當前設定",
+    "lang": "Layout語言",
+    "resetSuccessContent": "你的鍵盤配置已被重置",
+    "resetSuccessTitle": "重置成功",
+    "select_device": "請選擇您要連接的裝置",
+    "switchImmediately": "立即切換"
+  },
+  "light": {
+    "ai": {
+      "generate": "生成",
+      "generating": "生成中",
+      "han_not_allowed": "請輸入有效字元。",
+      "no_layout": "Setting not supported",
+      "placeholder": "輸入一個字母 / 數字 / 符號",
+      "tip": "輸入字元後點擊「生成」，字形會按目前鍵盤佈局在主鍵區置中顯示。"
+    },
+    "brightness": "燈效亮度",
+    "color": "顏色",
+    "common": {
+      "setting_color": "設定顏色"
+    },
+    "commonColor": "常用顏色選擇",
+    "customColor": "自訂顏色",
+    "decorate_light": {
+      "0": "無",
+      "1": "單色燈效",
+      "2": "呼吸燈效",
+      "3": "循環燈效",
+      "4": "跑馬燈效"
+    },
+    "effect": "燈效",
+    "effect speed": "速度",
+    "hue": "色相",
+    "layer2": "選區",
+    "led": {
+      "sub": {
+        "title": "提示：設定顏色時，請在下方選擇 LED 燈條。"
+      },
+      "title": "燈條"
+    },
+    "level": "等級",
+    "mix": {
+      "config": "燈效設定",
+      "hxxg": {
+        "hue": "色相",
+        "saturability": "飽和度",
+        "speed": "速度"
+      },
+      "rk": "此功能可以讓你在同一個鍵盤上，設定2塊不同的鍵區，實現不同的燈效。每個區域，可以在一個循環設定不同時間段，每個時間段可以設定不同的燈效。",
+      "timeLine": {
+        "second_tips": "秒數輸入過大或者過小",
+        "title": "時間線"
+      },
+      "verify_duration": {
+        "tip1": "輸入的值應該是數字,且應該大於1,小於99！",
+        "tip2": "只能夠輸入兩位小數",
+        "tip3": "輸入的值過大",
+        "tip4": "輸入的值過小"
+      }
+    },
+    "notSupport": "該設備不支援燈光設定",
+    "perkey": {
+      "effect": "效果選擇",
+      "effects": {
+        "0": "常規",
+        "1": "呼吸",
+        "2": "單鍵回應",
+        "3": "鄰近按鍵回應",
+        "4": "整個鍵盤回應"
+      },
+      "redo": "下一步",
+      "region": "區域選擇",
+      "region_select": "選擇區域",
+      "region_tip": "在鍵盤按鍵中選擇區域，並設定顏色。點擊保存，可以把相應區域改色。",
+      "rk": "可以單獨設定每一顆按鍵的顏色。選擇相應按鍵，點擊設定顏色的區域，更改顏色，並且保存，就能更改相應按鍵的顏色。",
+      "save_warn": "選區過多，請刪除選區後再試",
+      "select_tip": "選澤的按鍵未建立區域",
+      "select_warn": "請選擇按鍵",
+      "undo": "上一步"
+    },
+    "saturation": "飽和度",
+    "settingAllBrightnessArea": "設定所有燈層亮度",
+    "tabs": {
+      "ai_light": "AI 燈效",
+      "decorate_light": "裝飾燈",
+      "indication": "指示燈",
+      "led_light": "燈條控制",
+      "mix_rgb": "混合 RGB",
+      "perkey_rgb": "單鍵 RGB",
+      "screen": "螢幕調整",
+      "selection": "燈效選擇",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "亮度"
+  },
+  "lights": {
+    "0. None": "無",
+    "1. Solid Color": "單色常亮",
+    "10. Cycle Pinwheel": "旋轉齒輪",
+    "11. Cycle Spiral": "光譜螺旋",
+    "12. Dual Beacon": "雙燈標",
+    "13. Rainbow Beacon": "光譜燈標",
+    "14. Jellybean Raindrops": "繁星點點",
+    "15. Pixel Rain": "繁星點點2",
+    "16. Typing Heatmap": "打字熱圖",
+    "17. Digital Rain": "漫天飛雪",
+    "18. Reactive Simple": "踏雪無痕",
+    "19. Reactive Multiwide": "踏雪無痕2",
+    "2. Breathing": "單色呼吸",
+    "20. Reactive Multinexus": "一石二鳥",
+    "21. Splash": "川流不息2",
+    "22. Solid Splash": "川流不息3",
+    "23. Per Key Rgb": "單鍵RGB",
+    "3. Band Spiral Val": "正旋波",
+    "4. Cycle All": "光譜循環",
+    "5. Cycle Left Right": "隨波逐流",
+    "6. Cycle Up Down": "碧波蕩漾",
+    "7. Rainbow Moving Chevron": "川流不息",
+    "8. Cycle Out In": "重巒疊嶂",
+    "9. Cycle Out In Dual": "雙重旋波"
+  },
+  "macro": {
+    "allchar": "字元",
+    "anyKey": "直到按任意鍵",
+    "closeDelay": "關閉延時",
+    "code": "巨集文本",
+    "common": {
+      "flash": "閃存記憶體",
+      "title": "若要指派巨集，請先選取巨集，再點擊上方设备上的按鍵。"
+    },
+    "config": "配置",
+    "delay": "延時",
+    "delaySet": "延時設定",
+    "dynamicDelay": "動態延時",
+    "endREC": "停止錄製",
+    "enterDown": "向下插入",
+    "enterUp": "向上插入",
+    "fixedDelay": "固定延時",
+    "hold": "直到放開",
+    "inputdelay": "請輸入延遲時間",
+    "inputtexct": "輸入文本",
+    "insertDelay": "插入延時",
+    "keydown": "按下",
+    "keyup": "抬起",
+    "loopCount": "循環次數",
+    "loopCurrentDown": "直到再次按下",
+    "loopDown": "直到按任意鍵",
+    "loopOne": "單次循環",
+    "loopSet": "循環設定",
+    "loopUp": "直到放開",
+    "macroReccord": "巨集記錄",
+    "macroSetup": "巨集設定",
+    "mouse": "滑鼠",
+    "notEqual": "檢測到以下按鍵未抬起,是否繼續保存？",
+    "record": "錄製",
+    "rename": "重命名",
+    "save": "儲存",
+    "setRepeatCount": "重複次數",
+    "specialText": "特殊文本",
+    "startREC": "開始錄製",
+    "stop": "停止",
+    "text": "文本",
+    "texttype": "僅支援英文字元和符號",
+    "tip": {
+      "clickCopy": "點擊即可複製文本",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "此處固定延時表示在每個事件中嵌入，事件包含延遲事件",
+      "keyDelay": "延時: {200},單位MS",
+      "keyDown": "鍵位抬起: {-KC_A}",
+      "keyText": "純文字: ABCDEF",
+      "keyUp": "鍵位按下: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "請輸入需要執行的巨集文本",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "直到再次按下"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "磁軸",
+      "mechanical": "機械軸",
+      "tip": "提示",
+      "title": "軸體統計"
+    },
+    "calibration": {
+      "1": "開始校準後，所有按鍵將統一顯示為紅色。依序將每個按鍵按壓至底部，即可完成對應按鍵的磁軸校準。",
+      "2": "開始校準",
+      "3": "校準成功後，按鍵及驅動程式介面中的對應按鍵將變為綠色。",
+      "4": "待所有按鍵皆完成校準後，系統將自動退出校準模式。",
+      "5": "部分按鍵（如五向旋鈕）無需校準。",
+      "6": "部分按鍵（如五向旋鈕）無需校準。",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "曲線預設模式",
+      "save": "保存曲率",
+      "title": "搖杆曲線設定"
+    },
+    "directive": {
+      "bottomBack": "回彈、反彈復位",
+      "bottomIn": "底部劃入、底部入場、從下方切入",
+      "bottomOut": "觸底、到底、降至最低點",
+      "trigger": "啟動觸發、起始觸發、觸發起點"
+    },
+    "distance": {
+      "advance_mode": "高級模式",
+      "basic_mode": "基礎模式",
+      "current": "當前按鍵",
+      "globalDis": "選擇所有",
+      "globalRt": "設定全域靈敏度",
+      "limitTip": "數值已超出上限。請重新填寫。",
+      "magnet_calibrate": "演示磁軸",
+      "magnet_calibrate_point": "觸發點",
+      "magnet_calibrate_tip": "只可選擇一個鍵位演示行程",
+      "magnet_calibrate_tip_desc": "選擇一個按鍵，並點擊下方'開始演示'按鈕，可以演示當前按鍵的觸發",
+      "magnet_calibrate_tip_empty": "請選擇一個鍵位",
+      "profile_help": "按下\"fn\" + \"p\" + \"z/x/c\"能夠快速切換配置1/2/3",
+      "result": "輸入值",
+      "sensitive": "靈敏度",
+      "setting": "觸發行程設定",
+      "show_mode_dis": "行程",
+      "show_mode_hide": "隱藏",
+      "show_mode_rt": "快速觸發",
+      "speed_trigger": "快速觸發設定",
+      "trigger_distance": "(按下) 觸發距離",
+      "trigger_distance_reset": "(鬆開) 重置距離",
+      "trigger_distance_twice": "(按下) 觸發距離"
+    },
+    "dkr": {
+      "desc": "Max trigger count",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "清除對應",
+      "left_emu": "左搖杆模擬",
+      "reflect": {
+        "conflict": "該按鍵已設定"
+      },
+      "titles": {
+        "1": "手柄按鍵選擇",
+        "2": "手柄按鍵設定",
+        "4": "鍵盤按鍵是否啟用",
+        "5": "在模擬手柄的時候可以打字則選擇開啟，模擬手柄的時候不能打字選擇關閉",
+        "6": "手柄效果演示",
+        "7": "手把辨識功能",
+        "8": "1. 停用後，鍵盤將不再被辨識為手把。",
+        "9": "2. 執行與此功能相關的任何操作後，必須拔除並重新插入線纜才能生效。",
+        "10": "標準手把",
+        "11": "Xbox 手把",
+        "12": "手把模式選擇",
+        "13": "切換至手把模式後，必須拔除並重新插入線纜才能生效。",
+        "xbox": "1. 開啟或關閉 Xbox 時，須拔除並重新插入線纜後變更才會生效。</br>2. Xbox 不相容於 macOS 系統。"
+      }
+    },
+    "mode": {
+      "default": "預設模式",
+      "gamepad": "遊戲手柄",
+      "gaming": "電競模式"
+    },
+    "multi_cmd": {
+      "b": "下行觸底",
+      "fulfilled": "指令空間已滿，請先刪除現有指令之後，再設定",
+      "list": "指令清單",
+      "setting": "一鍵多指令設定",
+      "test": "測試按鍵"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy 僅支援磁軸按鍵",
+      "only_support_magnetic": "已選取機械軸按鍵。此選單僅支援磁軸按鍵。"
+    },
+    "profile": "配置",
+    "rename": "重命名",
+    "simulate": "曲線演示",
+    "snap_tap": {
+      "absolute_priority": "絕對優先",
+      "AP": "當兩鍵同時按下時，指派其中一鍵較高的觸發優先權。</br>*點擊按鍵中央圖示可切換優先權。",
+      "cancel_mode": "中和",
+      "CM": "您可設定兩個按鍵。當兩鍵同時按下時，兩個按鍵均不會觸發。",
+      "create": "創建",
+      "key_exist": "與當前存在的按鍵衝突",
+      "last_key_priority": "後鍵優先",
+      "LKP": "可以設定兩個按鍵，兩個鍵在同時按下的時候，最後一個觸發的按鍵觸發的同時，另外一個鍵釋放。",
+      "SC": "可以設定兩個按鍵，兩個按鍵同時按下的時候，可以讓按得更深的一個觸發，另外一個按鍵釋放。",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "確定要切換嗎？",
+    "sure_switch_gamepad_desc": "切換至遊戲手把模式後，部分按鍵將無法作用。",
+    "tab": {
+      "calibration": "校準",
+      "curve": "曲線",
+      "distance": "行程設定",
+      "exit_calibration": "退出校準",
+      "joystick_reflect": "手柄模擬",
+      "multi_cmd": "一鍵多指令",
+      "snap_tap": "增強按鍵",
+      "toggle": "長按開關",
+      "toggle_tip": "這個功能可以讓你只按一次，就能快速連續觸發某個按鍵。",
+      "turbo": "連發",
+      "turbo_tip": "按下按鍵時產生連續點擊效果"
+    },
+    "toggle": {
+      "drk_guide_tip": "這個功能允許你按一個鍵越深，它觸發的次數就越多。",
+      "keySpeed": {
+        "times": "最大觸發次數",
+        "title": "按鍵速度",
+        "unit": "次"
+      },
+      "selected": "已選取按鍵",
+      "set": "已設定按鍵",
+      "title": "開啟"
+    }
+  },
+  "menu": {
+    "addconnect": "新增裝置",
+    "assist": "快捷開啟",
+    "bluetooth_firmware": "無線更新",
+    "disconnect": "斷開連接",
+    "expTools": "拓展工具",
+    "fr_firmware": "接收器更新",
+    "help": "幫助中心",
+    "issue": "用戶回饋",
+    "keyboard_advance": "高級模式",
+    "keyboard_firmware": "韌體更新",
+    "keyboard_he": "磁軸功能",
+    "keyboard_light": "按鍵背光",
+    "keyboard_macro": "鍵盤巨集",
+    "keyboard_map": "鍵盤鍵位",
+    "keyboard_test": "鍵盤測試",
+    "keyset": "Action",
+    "scroll": "增強滾動",
+    "setting": "設定",
+    "switchSetting": "軸體設定"
+  },
+  "mouse": {
+    "batteryLife": "續航時間",
+    "common": {
+      "disableKey": "確定要停用此按鍵嗎？",
+      "resetAll": "該操作會刪除所有已經保存的資料,是否繼續?",
+      "resetBtn": "是否恢復成默認設定?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "有線",
+      "customDPITips": "可自訂 DPI 值並指派至特定按鍵；按住該按鍵即會觸發對應的設定。",
+      "dpiTip": "DPI（每英吋點數）用於設定游標靈敏度——數值越高，相同手部移動下游標移動越遠。",
+      "gear": "檔位數",
+      "previousSetting": "如果{{time}}秒內沒有操作，它將自動確認。點擊“恢復”可恢復到之前的設定。",
+      "properties": "系統滑鼠設定",
+      "properties_open": "開啟系統滑鼠設定",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "回報率",
+      "reportRateDesc": "最高支援 8000Hz",
+      "reportTip": "調整設備向電腦回送報告的頻率。",
+      "title": "DPI 設定",
+      "wireless": "2.4GHz",
+      "xyTip": "X 軸 DPI 控制游標在水平方向的靈敏度；Y 軸 DPI 控制垂直方向。",
+      "xy_split_label": "X/Y 分離"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "經典",
+      "custom_mode": "自訂",
+      "desc": "根據滑鼠即時移動速度，動態調整游標靈敏度。",
+      "jump_mode": "跳躍",
+      "mode": "模式選擇",
+      "multiplier": "輸出倍率",
+      "natural_mode": "自然",
+      "speed": "輸入速度",
+      "title": "動態 DPI"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "深",
+      "distinguish_key": "左右鍵獨立",
+      "gear": "檔位",
+      "left_btn": "左鍵",
+      "light_blocked": "光路遮斷",
+      "light_desc": "靜止時光束被遮斷，因此不會觸發點擊。按下按鍵即可讓光路暢通——光線抵達感測器並觸發點擊，沒有金屬觸點，長期使用不會磨損或出現連點。",
+      "light_led": "LED 光源",
+      "light_mode": "光學",
+      "light_pd": "感光元件",
+      "light_triggered": "已觸發",
+      "magnet_desc": "選擇按壓多深才觸發點擊。",
+      "magnet_mode": "磁感",
+      "motor_desc": "設定震動強度。",
+      "motor_tip": "設定震動強度。",
+      "motor_trigger": "觸感回饋",
+      "off": "OFF",
+      "right_btn": "右鍵",
+      "rt_desc": "設定釋放並重新觸發所需的移動距離。",
+      "rt_tip1": "快速觸發（RT）：</br>首次點擊觸發後，抬起設定的距離即判定為放開，再向下按壓設定的距離即可再次觸發，無需完全放開按鍵。</br>觸發行程決定首次點擊需要按下多深；快速觸發決定之後釋放及再次觸發所需的移動距離。",
+      "rt_tip2": "共用行程限制：</br>觸發行程與快速觸發行程兩項設定之和不能超過總行程（例如，總行程為 12 檔時，若觸發行程設為 5 檔，快速觸發行程最高可設為 7 檔）。",
+      "shared_btn": "滑鼠按鍵",
+      "title": "滑鼠按鍵觸發設定",
+      "travel_easy": "易於觸發",
+      "travel_easy_tip": "輕按即可觸發點擊。手指放在按鍵上可能會導致誤觸（例如遊戲中意外開火或誤點項目）。如出現此情況，請增大觸發行程。",
+      "travel_hard": "難以觸發",
+      "travel_hard_tip": "需要按得更深才能觸發點擊。輕按可能無法觸發（例如遊戲中未能開火，或需再按一次才能選取項目）。如出現此情況，請減小觸發行程。",
+      "travel_recommend": "推薦",
+      "travel_recommend_tip": "推薦",
+      "travel_tip": "容易誤觸",
+      "trigger_point": "觸發設定",
+      "trigger_travel": "觸發行程"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "點擊 {{count}} 次",
+      "current_level": "當前檔位",
+      "hold": "按住",
+      "idle": "按一下滑鼠按鍵試試",
+      "last_hold": "上次按住",
+      "optical_title": "光路信號",
+      "press_level": "觸發點：第 {{level}} 檔",
+      "reset": "點擊歸零",
+      "travel_title": "即時行程"
+    },
+    "key": {
+      "backward": "上一頁",
+      "brightnessDown": "降低亮度",
+      "brightnessUp": "提高亮度",
+      "calculate": "計算機",
+      "colorSwitch": "燈效顏色切換",
+      "copy": "複製",
+      "customDpi": "自訂 DPI",
+      "cut": "剪切",
+      "default": "預設層",
+      "dock": "Dock 開/關",
+      "downScroll": "下滾",
+      "dpiLoop": "循環 DPI",
+      "email": "郵件",
+      "fn": "Fn",
+      "forward": "下一頁",
+      "he": "光 / 磁微動",
+      "home": "顯示桌面",
+      "homePage": "打開主頁",
+      "launchPad": "Launchpad",
+      "left": "左鍵",
+      "leftClick": "左鍵",
+      "leftDouble": "左鍵雙擊",
+      "leftLock": "左鍵鎖定",
+      "leftScroll": "向左滾動",
+      "leftScrollSustain": "持續向左滾動",
+      "leftTilt": "左傾",
+      "left_lock": "左鍵鎖定",
+      "lickDoubleClick": "左鍵雙擊",
+      "light": "燈效",
+      "lightModeSwitch": "七彩呼吸循環",
+      "loop": "循環",
+      "loopColorfulBreathing": "七彩呼吸循環",
+      "loopDpi": "循環 DPI",
+      "loopOpticalMagnetic": "光磁微動循環",
+      "loopPollingRate": "循環回報率",
+      "middle": "中鍵",
+      "middleClick": "中鍵",
+      "modeToggleAll": "光磁微動循環",
+      "mute": "靜音",
+      "myComputer": "我的電腦",
+      "next": "下一曲",
+      "nextDpi": "下一檔 DPI",
+      "nextPollingRate": "下一個回報率",
+      "pageDown": "向下翻頁",
+      "pageUp": "向上翻頁",
+      "paste": "貼上",
+      "pause": "播放/暫停",
+      "player": "播放器",
+      "prevDpi": "上一檔 DPI",
+      "previous": "上一曲",
+      "prevPollingRate": "上一檔回報率",
+      "refresh": "刷新",
+      "restoreFactory": "恢復原廠設定",
+      "right": "右鍵",
+      "rightClick": "右鍵",
+      "rightScroll": "向右滾動",
+      "rightScrollSustain": "持續向右滾動",
+      "rightTilt": "右傾",
+      "screenshot": "截圖",
+      "scrollLeftClick": "右傾",
+      "scrollRightClick": "左傾",
+      "sideKey": "側鍵",
+      "speedSwitch": "燈效速度切換",
+      "stop": "停止",
+      "swichLight": "燈效切換",
+      "switchApp": "切換應用",
+      "task": "調度中心",
+      "trackballToScroll": "軌跡球轉滾動",
+      "upScroll": "向上滾動",
+      "volumeDown": "降低音量",
+      "volumeUp": "提高音量",
+      "webLessen": "縮小",
+      "webMagnify": "放大"
+    },
+    "keyboard": "鍵盤",
+    "key_fun": {
+      "basic": "基本按鍵",
+      "disable": "停用按鍵",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "遊戲按鍵",
+      "game_tip": "按住對應的按鍵可重複輸出所選按鍵，次數與速率可調整。",
+      "keyboard": "組合鍵",
+      "keyboard_tip": "選擇一個或多個修飾鍵，再新增一個標準鍵。點擊欄位並按下按鍵，或從右側選擇一個。",
+      "macro": "巨集",
+      "media": "多媒體鍵",
+      "pollingRate": "回報率",
+      "profile": "設定檔",
+      "sensitive": "靈敏度",
+      "shortCut": "快速鍵"
+    },
+    "key_game": {
+      "count": "次數",
+      "infinite": "無限",
+      "rate": "速率"
+    },
+    "light": {
+      "colorFlowing": "流光溢彩",
+      "flashLight": "霓虹閃爍",
+      "fullColorCycle": "全彩循環",
+      "soleBreathe": "單色呼吸",
+      "soleFlowing": "單色跑馬",
+      "soleLight": "單色常亮"
+    },
+    "macro": {
+      "isEmpty": "記錄不能為空"
+    },
+    "menu": {
+      "angle": "角度校正",
+      "dpi": "DPI 設定",
+      "gestures": "Gesture",
+      "he": "光磁微動",
+      "key": "按鍵功能",
+      "light": "燈效設定",
+      "macro": "巨集設定",
+      "poll_rate": "回報率",
+      "profile": "設定檔",
+      "sys": "高級功能"
+    },
+    "mouse": "滑鼠",
+    "polling_rate": {
+      "daily": "辦公",
+      "fps20k": "感測器取樣模式",
+      "game": "遊戲",
+      "office_mode": "標準模式",
+      "office_mode_desc": "運作流暢，掃描穩定。",
+      "rage_content": "啟用競技模式後功耗會增加。",
+      "rage_desc": "感測器掃描率 ≥20K，延遲更低、精準度更高。功耗更大。",
+      "rage_mode": "競技模式",
+      "rage_title": "確定要啟用競技模式嗎？"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "要塞英雄",
+      "m004": "特戰英豪",
+      "m005": "漫威爭鋒",
+      "m006": "鬥陣特攻",
+      "m007": "絕地求生",
+      "m008": "決勝時刻",
+      "m009": "戰地風雲",
+      "m010": "DOTA2",
+      "m011": "英雄聯盟",
+      "m012": "三角洲行動"
+    },
+    "profile_tab": {
+      "changeIcon": "變更圖示",
+      "selectMode": "選擇模式"
+    },
+    "scroll": {
+      "acceleration": "速度加速",
+      "consecutive_times": "連續滾動次數",
+      "demo": "滾動示範",
+      "direction": "滾動方向",
+      "duration": "滾動持續時間",
+      "interval": "滾動間隔（ms）",
+      "scroll": "水平滾動",
+      "speed": "滾動速度",
+      "step": "最小滾動步進",
+      "tip_acceleration": "將滾動加速設定為目前數值的倍數。",
+      "tip_consecutive_times": "連續滾動後，會自動切換為平滑滾動",
+      "tip_demo": "您可以在此試用增強滾動設定",
+      "tip_direction": "變更滑鼠滾動的方向",
+      "tip_disconnect": "增強滾動功能需下載 Assist 才能使用",
+      "tip_interval": "連續滾動的間隔時間",
+      "tip_speed": "提高滾動速度"
+    },
+    "shortcut_tooltip": {
+      "general": "以下功能設定後，僅在 Mac 和 Windows 筆記型電腦上生效（桌上型電腦無法生效）。",
+      "mac": "以下功能設定後，僅在Mac系統能生效",
+      "win": "以下功能設定後，僅在Windows系統能生效"
+    },
+    "sys": {
+      "angle": "角度校正",
+      "angle_correction_after": "校正後",
+      "angle_correction_no": "校正前",
+      "angle_preview": "校正前後",
+      "angle_reset_btn": "重置為 0°",
+      "backward": "反向",
+      "battery_indicator": "電量指示",
+      "delay": "按鍵延遲回應",
+      "forward": "標準",
+      "funConfig": "系統功能",
+      "keyResponseTime": "按鍵回應時間",
+      "leftLock": "滑鼠左鍵鎖定",
+      "line": "直線修正",
+      "lock": "鎖定",
+      "lod": "抬升距離",
+      "motion": "Motion Sync",
+      "pairBond": "配對快捷鍵",
+      "pairLimit": "配對鍵僅支持1-3個鍵",
+      "power": "電源管理",
+      "respSeconds": "響應秒數（毫秒）",
+      "scroll": "滾動方向",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Sensor畫線性能",
+      "sleep": "裝置睡眠",
+      "unlock": "解鎖",
+      "wave": "波紋控制"
+    },
+    "tip": {
+      "leftLock": "左鍵配置已鎖定，無法配置。"
+    },
+    "tips": {
+      "advanceDelayDesc": "在進階模式下，您可為每個按鍵個別設定獨立的回應延遲。",
+      "angleDesc": "調整滑鼠感測器角度，讓略微傾斜握持的滑鼠仍能在水平軸上精準追蹤。",
+      "delayDesc": "設定延遲以避免因滑鼠快速點擊／抖動造成的誤觸。",
+      "factorySetDesc": "點擊此項將清除裝置目前的設定並恢復原廠預設值",
+      "fps20kDesc": "滑鼠感測器每秒擷取 20,000 幀滑鼠墊表面影像，為滑鼠移動提供精準且無延遲的追蹤。",
+      "indicatorDesc": "此開關僅控制正常電量的顯示，不影響低電量提醒。",
+      "leftLockDesc": "左鍵鎖定開啟時，左鍵無法重新對應。",
+      "lineDesc": "智慧過濾細微的手部抖動，減少水平與垂直軸向的軌跡偏差。",
+      "lodCurr": "目前的滑鼠抬升距離",
+      "lodDesc": "仍能偵測並追蹤滑鼠移動的最大抬升高度。",
+      "motionDesc": "同步感測器輸入與系統回應，減少游標卡頓或延遲。",
+      "pairBondDesc": "自訂組合鍵，同時按住 4 秒即可進入 Bluetooth／2.4G 配對模式。",
+      "scrollDirDesc": "滾動滑鼠滾輪向上或向下時，畫面內容移動的方向",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "提升滑鼠在繪製直線、圓形等軌跡時的精準度與穩定性。",
+      "sleepDesc": "支援在無線模式下裝置閒置逾時後自動睡眠。",
+      "waveDesc": "減少因手部顫抖造成的波浪狀游標軌跡，讓移動更平順。"
+    },
+    "wheel": {
+      "adjustTimeout": "校準超時",
+      "sensitivity": "靈敏度"
+    }
+  },
+  "notify": {
+    "emptyHid": "未選擇任何HID設備",
+    "fail": "操作失敗",
+    "fr_not_connect": "裝置進入睡眠模式後將無法使用驅動；您可觸碰裝置的任一按鍵將其喚醒",
+    "hidAlreadyConnected": "HID設備已連接",
+    "hidConfNotBrand": "目前不支援此品牌",
+    "hidConfNotFound": "未發現有效的HID設備配置",
+    "hidDeviceNotFount": "HID設備不存在",
+    "hidUnconnected": "HID設備未連接",
+    "import": {
+      "layout": "您的鍵盤配置已導入成功",
+      "title": "導入成功"
+    },
+    "invalid_macro_json": "無效的巨集設定",
+    "invalid_rgb_json": "無效的配置",
+    "keyboard_not_support_wireless": "鍵盤韌體暫不支援無線",
+    "keycodeNotFound": "按鍵代碼設定錯誤",
+    "limited": "已超過最大限制",
+    "macroSizeLimit": "巨集大小超過可用大小",
+    "notSupportHid": "該設備不支援HID服務",
+    "select_key": "Please select a button first",
+    "sleep": "無連結設備或設備已休眠",
+    "success": "操作成功",
+    "success_competitive": "切換至競技模式",
+    "success_connect": "連接成功",
+    "success_office": "切換至標準模式",
+    "unknownErr": "未知錯誤"
+  },
+  "onboarding": {
+    "completed": "引導完成 🎉",
+    "connect": {
+      "description": "用 USB 線將鍵盤連接到電腦。",
+      "title": "連接你的鍵盤"
+    },
+    "entry": "新手引導",
+    "flow": {
+      "connect": "連接裝置",
+      "keymap": "改鍵",
+      "light": "背光燈效"
+    },
+    "hint": "點擊高亮區域完成操作，或跳過引導。",
+    "keymap": {
+      "select_a": {
+        "description": "點擊下方功能面板中的「A」，為空白鍵改鍵。",
+        "title": "第 2 步 · 改為「A」"
+      },
+      "select_space": {
+        "description": "點擊鍵盤底部的空白鍵將其選中。",
+        "title": "第 1 步 · 選擇空白鍵"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "使用右側的取色器將顏色設為綠色。",
+        "title": "第 2 步 · 設為綠色"
+      },
+      "select_static": {
+        "description": "從下方的燈效中選擇「純色」。",
+        "title": "第 1 步 · 選擇「純色」"
+      }
+    },
+    "skip": "跳過引導",
+    "step": "步驟"
+  },
+  "os_key_switch": {
+    "cancel": "取消",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "目前系統：{{os}}",
+    "desc": {
+      "mac": "是否將 Alt 和 Win 鍵改為 Opt 和 Cmd？",
+      "win": "是否將 Opt 和 Cmd 鍵改為 Alt 和 Win？"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "系統鍵位切換",
+    "title": {
+      "mac": "檢測到目前電腦為 macOS 系統",
+      "win": "檢測到目前電腦為 Windows 系統"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "圖片格式僅可為 PNG、JPG 或 GIF"
+    },
+    "resolution": {
+      "limit": "圖片尺寸不可超過 240×240"
+    },
+    "size": {
+      "limit": "圖片檔案大小不可超過 300KB"
+    },
+    "upload": {
+      "format": "PNG 或 JPG（最大 500KB）"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "該功能最多可選擇 {{count}} 個鍵位"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "掃描間隔"
+    },
+    "file_extra_properties_not_supported": "檔案中有額外不被支援的屬性內容",
+    "file_import_failed": "導入檔失敗",
+    "file_upload_no_config_file": "未識別到設定檔，請上傳",
+    "info": "設備資訊",
+    "infos": {
+      "bluVersion": "藍牙版本",
+      "deviceDesc": "韌體版本",
+      "name": "產品名"
+    },
+    "json_config": "Json配置",
+    "lng": "語言",
+    "log": "運行日誌",
+    "onlyview": "此鍵盤無法修改設定。",
+    "other": "其他",
+    "others": {
+      "debounce": {
+        "name": "按鍵延遲回應",
+        "tip": "啟用後，最小延遲回應可設定為 0ms",
+        "title": "調整最小值",
+        "warning": {
+          "title": "確定要啟用嗎？"
+        }
+      }
+    },
+    "theme": "外觀",
+    "updateLog": "版本歷史"
+  },
+  "snap": {
+    "list": "增強按鍵清單"
+  },
+  "test": {
+    "btn": {
+      "reset": "重新測試",
+      "reset_bindings": "清除綁定"
+    },
+    "msg": {
+      "bind_success": "已將 {{count}} 個按鍵綁定至 {{audioName}}",
+      "bind_success_single": "已將 {{keyName}} 鍵綁定至 {{audioName}}",
+      "no_key_selected": "請先選擇要綁定的按鍵",
+      "reset_success": "重置成功",
+      "storage_full": "儲存空間不足",
+      "unsupported_format": "不支援的音訊格式。請使用 MP3、WAV、OGG 或 M4A。",
+      "upload_success": "音訊上傳成功"
+    },
+    "per_key_sound": {
+      "desc": "為每個按鍵指派專屬音效。停用此功能時，所有按鍵將預設使用所選音效。",
+      "tip": "在非測試矩陣模式下，您僅能設定統一的按鍵回應音效。"
+    },
+    "sound": {
+      "tip": "當開關打開時，按鍵測試會有聲音回饋，你可以選擇自己喜歡的聲音。"
+    },
+    "sound_btn": {
+      "Balloon": "氣球",
+      "CarHorn": "汽車喇叭",
+      "Cartoon": "卡通",
+      "CoinCollecting": "吃金幣",
+      "custom": "自訂",
+      "default": "默認",
+      "DogBarking": "狗叫聲",
+      "Donkey": "驢子叫",
+      "Glass": "玻璃",
+      "PartyHorn": "派對喇叭",
+      "PhoneDial": "撥打電話",
+      "Punch": "爆揍",
+      "RubberChicken": "尖叫雞",
+      "RubberToy": "橡膠玩具",
+      "Sneeze": "打噴嚏"
+    },
+    "title": {
+      "custom_sound": "自訂音效庫",
+      "per_key_sound": "單鍵音效指派",
+      "reset_custom_bindings": "確定要重置音訊綁定嗎？",
+      "sound": "啟用聲音效果",
+      "sound_effect": "音效選擇",
+      "uploaded_sounds": "已上傳的音效"
+    },
+    "upload": {
+      "browse": "瀏覽以上傳",
+      "info": "支援：MP3、WAV、OGG、M4A · 總容量上限：25 MB · 建議音訊：1-2 秒",
+      "placeholder": "將音訊檔案拖放至此，或"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "請先選擇一個按鍵。"
+    },
+    "key": {
+      "direction": "八方向角度吸附",
+      "gesture": "手勢模式",
+      "held": "按住",
+      "scroll": "滾動",
+      "scrollLock": "滾動鎖定",
+      "tap": "點擊"
+    },
+    "keycode": {
+      "key": "按鍵",
+      "modifiers": "修飾鍵"
+    },
+    "key_fun": {
+      "basic": "基本",
+      "comb": "組合鍵",
+      "feature": "角度",
+      "keyCombination": "組合鍵",
+      "layer": "圖層",
+      "macro": "巨集",
+      "simulate": "同時按鍵",
+      "single": "點按 / 長按",
+      "special": "特殊鍵",
+      "trackball": "軌跡球"
+    },
+    "onlyOneNormalKey": "您僅能設定一個標準鍵。",
+    "placeholder": {
+      "selectionKeys": "選擇按鍵"
+    },
+    "selectInputFirst": "請先選擇一個輸入欄位。",
+    "slide": {
+      "leftSlide": "向左滑動",
+      "rightSlide": "向右滑動",
+      "underSlide": "向下滑動",
+      "upSlide": "向上滑動"
+    },
+    "tips": {
+      "angleGearsDesc": "例如，若您將「90°」指派給按鍵 4，點擊按鍵 4 便會將目前圖層的方向設定為 90°（水平）。",
+      "directionDesc": "例如：當按鍵 4 綁定「八方向導航」功能時，點擊按鍵 4，軌跡球將順時針旋轉 45 度。重複點擊會再旋轉 45 度，以此類推。",
+      "disTapLayer": "僅能透過長按設定圖層",
+      "disTwoMs": "無法同時設定兩個滑鼠按鍵",
+      "gestureDesc": "例如：當按鍵 4 指派為「手勢模式」，並在「軌跡球」欄位中綁定想要輸出的按鍵值後，按住按鍵 4 並向上、下、左、右滑動軌跡球，即可輸出所設定的按鍵值。",
+      "held": "按住時",
+      "heldTerm": "按住超過 {{ms}} ms",
+      "knobNotSupportSet": "旋鈕無法設定此功能",
+      "layerDesc1": "支援 0-7 層，每一層的按鍵皆可設定綁定不同的角度與功能。",
+      "layerDesc2": "例如，圖層 0 的按鍵 4 可綁定「上下滾動」，而圖層 1 的按鍵 4 可綁定「八方向切換」。",
+      "layerHeaderDesc": "預設圖層為 0。以下列出的指令用於啟用及停用圖層。若多個圖層同時啟用，編號最高的圖層鍵盤映射優先。一般原則是，供暫時使用的圖層建議使用 `MO(n)`，供切換使用的圖層建議使用 `TO(n)`。*注意：由於 `TG(n)` 需要您手動管理其開／關狀態，因此可能會出現非預期的圖層維持啟用的情況。",
+      "layerMODesc": "此按鍵僅在按下時啟用第 n 層。放開按鍵後，系統會恢復至初始狀態。當您想暫時使用不同圖層時，此功能非常實用，類似於 Fn 鍵。",
+      "layerTGDesc": "切換第 n 層的開／關狀態。若第 n 層為關閉，則啟用它；若已啟用，則停用它。放開按鍵後狀態維持不變，直到再次按下。由於需要持續監控圖層的開／關狀態，使用 MO(n) 或 TO(n) 通常更方便。",
+      "layerTODesc": "按下此按鍵一次即可切換至第 n 層。此時除預設圖層外的所有圖層都會被停用。當您希望將某個特定圖層指定為主要工作圖層時，此功能非常理想。",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "例如：當按鍵 4 綁定「上下滾動」時，按下按鍵 4，軌跡球即可控制視窗的垂直移動。例如：當按鍵 4 綁定「上下滾動」時，按下按鍵 4，軌跡球即可控制視窗的垂直移動。",
+      "selectKey": "選擇按鍵",
+      "simulateAlreadyAddRow": "請先送出目前的清單內容，再新增更多。",
+      "simulateAlreadyExists": "此數字鍵組合已存在。",
+      "simulateAntiGhosting": "此組合鍵為重置功能。請設定其他組合",
+      "simulateMaxLen": "最多可選擇四個按鍵",
+      "simulateMaxList": "已超出最大儲存數量",
+      "simulateMinLen": "請至少選擇兩個按鍵",
+      "tap": "點擊時",
+      "tapTerm": "於 {{ms}} ms 內放開",
+      "title_placehokder": "自訂標題（選填）",
+      "title_placeholder": "請輸入標題"
+    },
+    "title": {
+      "advanceFeatures": "進階圖層控制",
+      "basickey": "基礎按鍵",
+      "bindList": "已綁定指令",
+      "defaultFeatures": "角度吸附",
+      "dpiReturnRate": "DPI / 回報率",
+      "gesture": "軌跡球手勢",
+      "modifierKey": "修飾鍵"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Launcher需要所選設備的 VIA json 檔。請點擊下方的“確認”按鈕，並上傳所選設備的 json 檔以使用Launcher。您可以從產品服務提供者處獲取 VIA json 檔。",
+      "title": "VIA Json文件上傳"
+    }
+  }
+}

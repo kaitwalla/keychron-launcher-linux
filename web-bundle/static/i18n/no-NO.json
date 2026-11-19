@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Merk:"
+    },
+    "debounce": {
+      "defer_global": "Debouncing per tastatur. Ved enhver tilstandsendring settes en global tidtaker. Når det har gått DEBOUNCE millisekunder uten endringer, sendes alle inndataendringer. Dette er algoritmen med høyest ytelse og lavest minnebruk, og den er støyresistent.",
+      "defer_per_key": "Debouncing per tast. Ved enhver tilstandsendring settes en tidtaker for tasten. Når det har gått DEBOUNCE millisekunder uten endringer på den tasten, sendes tastens statusendring.",
+      "eager_defer_per_key": "Debouncing per tast. Ved en nedtrykk-tilstandsendring er responsen umiddelbar, etterfulgt av DEBOUNCE millisekunder uten videre inndata for den tasten. Ved en opp-tilstandsendring settes en tidtaker for tasten. Når det har gått DEBOUNCE millisekunder uten endringer på den tasten, sendes opp-statusendringen.",
+      "eager_per_key": "Debouncing per tast. Ved enhver tilstandsendring er responsen umiddelbar, etterfulgt av DEBOUNCE millisekunder uten videre inndata for den tasten.",
+      "none": "Ingen debounce-behandling utføres.",
+      "tip": {
+        "1": "«Eager Per Key» er den anbefalte debounce-modusen: når du trykker på en tast, reagerer den umiddelbart, men alle videre inndata for den tasten ignoreres i det antallet sekunder du velger.",
+        "2": "Hvis du vil redusere responstiden til under 10 ms, gå til Innstillinger – Annet for å gjøre justeringen.",
+        "3": "Når responstiden er nær 0 ms, kan dobbeltklikk-problemet oppstå."
+      }
+    },
+    "macro": {
+      "gesture": "Hold alltid bevegelsesmodus på",
+      "gesture_description": "Når dette er aktivert, trenger du ikke å tildele en bevegelsesknapp.",
+      "gesture_not_configured": "Den kan ikke åpnes. Gå til innstillingen «Knappefunksjon – Styrekule» for å angi utverdien først.",
+      "scroll": "Hold alltid rullemodus på",
+      "scroll_description": "Etter aktivering er det ikke nødvendig å knytte den til bevegelsesknappene.",
+      "title": "Bevegelsesatferd (velg én)"
+    },
+    "nkro": {
+      "desc": "NKRO (N-Key Rollover) er en tastaturinndatateknologi som tillater samtidig trykk på et ubegrenset antall taster uten inndatakonflikter eller tapte signaler. Å deaktivere NKRO betyr at tastaturet korrekt registrerer opptil 6 samtidige tastetrykk.",
+      "title": "NKRO-innstilling"
+    },
+    "performance": {
+      "mode_battery": "Batterimodus",
+      "mode_high": "Ytelsesmodus",
+      "mode_normal": "Standardmodus",
+      "title": "Bytte av ytelsesmodus"
+    },
+    "poll_rate": "Innstillinger for pollingfrekvens",
+    "poll_rate_tip": {
+      "bt": "Bluetooth-tilkoblingsmodus",
+      "bt_desc": "I Bluetooth-tilkoblingsmodus er pollingfrekvensen fast på 125 Hz. Denne innstillingen kan ikke endres på grunn av tilkoblingsbegrensninger.",
+      "fr": "2,4 GHz-tilkoblingsmodus",
+      "usb": "Kablet modus"
+    },
+    "sleep": {
+      "backlight": "Tidsavbrudd for automatisk bakgrunnslys av",
+      "magnet": "Inaktiv tid for tastaturmatrise-skanning",
+      "magnet_range": "Inaktiv tid for matriseskanning må være større enn forsinkelsen for bakgrunnslys av og mindre enn tidsavbruddet for hvilemodus.",
+      "magnet_tip": "Inaktiv tid for matriseskanning på Hall Effect-tastatur må være mer enn 60 sekunder",
+      "time": "Tidsavbrudd for automatisk hvilemodus"
+    },
+    "tips": {
+      "keepLayer_close": "2. Hvis dette alternativet er deaktivert, vil NapePro bytte sammen med Lag 1 når du går til redigeringsskjermen for Lag 1.",
+      "keepLayer_enable": "1. Hvis dette alternativet er aktivert, vil for eksempel NapePro, hvis den kjører på «Lag 0», beholde tastetilordningen for «Lag 0» selv om du bytter til redigeringsskjermen for «Lag 1»."
+    },
+    "title": {
+      "keepLayer": "Lagredigeringsmodus"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. Som standard styrer trackballen markøren\\n2. Når funksjonen er aktivert, bytter du lag ved å rulle trackballen en tilpasset avstand; etter en periode uten aktivitet byttes det automatisk tilbake til det normale laget\\n    (Tilpass dette under «Snap Action» → Trackball)",
+      "title": "Lagbytte med trackball"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Enhet tilkoblet",
+        "idle": "Trykk for å koble til enheten",
+        "pending": "Starter autorisasjon …"
+      },
+      "download_assistant": {
+        "idle": "Klikk for å laste ned nyeste Assistant"
+      },
+      "resume_assistant": {
+        "done": "Fortsett behandling",
+        "idle": "Assistant aktivert",
+        "pending": "Behandlingen fortsetter …",
+        "prompt": "Jeg har åpnet den"
+      },
+      "undo_remap": {
+        "done": "Tastetilordning angret",
+        "idle": "Angre denne tastetilordningen",
+        "pending": "Angrer …"
+      }
+    },
+    "clear_tooltip": "Tøm samtale",
+    "close_tooltip": "lukket",
+    "deep_thinking": "Dyp tenkning",
+    "generated_content_notice": "Det AI-genererte innholdet kan inneholde feil. Vennligst verifiser.",
+    "input_placeholder": "Spør Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Fokus på rask respons",
+        "label": "Raskere"
+      },
+      "deepseek-v4-pro": {
+        "description": "For mer komplekse oppgaver",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Balansert",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Normal",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Utførelse fullført, men ingen visbar respons ble mottatt.",
+    "pin": {
+      "tooltip_off": "Løsne",
+      "tooltip_on": "Fest chatvinduet"
+    },
+    "pinned_success": "Dialogvinduet er festet og kan ikke dras.",
+    "quick": {
+      "connect_keyboard": "Tilordne mellomromstasten til A",
+      "remap_space": "Endre lyseffekten til Band Spiral Val",
+      "set_light": "Hjelp meg med å åpne Discord"
+    },
+    "result": {
+      "connect_failed": "Kunne ikke koble til: {{error}}",
+      "device_connected": "Enhet tilkoblet",
+      "no_device_undo": "Ingen enhet er tilkoblet, så tilordningen kan ikke angres.",
+      "no_remap_to_undo": "Det finnes ingen tilordning å angre.",
+      "undo_failed": "Kunne ikke angre tilordningen: {{error}}",
+      "undo_success": "Angret siste tilordning og gjenopprettet {{count}} tast(er)."
+    },
+    "select_model": "Velg modell",
+    "status": {
+      "answering": "Svarer",
+      "executing": "Utfører",
+      "loading": "Laster",
+      "thinking": "Tenker",
+      "verifying": "Verifiserer"
+    },
+    "stopped": "Stoppet",
+    "title": "Keychron AI",
+    "unpinned_success": "Løsnet",
+    "welcome": "Hei! «Keychron AI Assistant» kan hjelpe deg med å koble til enheter, tilordne taster på nytt, tilpasse lyseffekter, lage makroer og mer. Spør meg gjerne om hva som helst!"
+  },
+  "application": {
+    "addr": "Hurtigstart nettside",
+    "add_addr": "Legg til adresse",
+    "apple_silicon_version": "Last ned for Apple Silicon (.pkg)",
+    "app_duplicate": "Applikasjonen finnes allerede, du trenger ikke å legge den til på nytt.",
+    "app_hint": "Du kan angi en hurtigtast, velge programvaren du vil åpne raskt, og deretter binde den til en tast.",
+    "app_placeholder": "Velg en applikasjon",
+    "clear_all": "Tøm alt",
+    "desktop_old_content": "Last ned og installer den nyeste versjonen av skrivebordstjenesten for å bruke denne funksjonen.",
+    "desktop_old_title": "Oppdaget en utdatert skrivebordstjeneste.",
+    "download_keychron_assistant": "Hvis den ikke er installert ennå, klikk for å laste den ned.",
+    "download_new_assistant_tip": "Last ned nyeste Keychron Assistant for å bruke alle funksjoner.",
+    "download_zip_tip": "Merk: Før du installerer Keychron Assist, må du pakke ut den nedlastede filen.",
+    "file_not_found": "Filen finnes ikke",
+    "intel_version": "Last ned for Intel-Macer (.dmg)",
+    "keySetting": "Denne tasten har allerede en hurtigtast!",
+    "key_no_conf": "Ingen hurtigtaster er angitt",
+    "limited": "Maksimumsgrensen er overskredet. For øyeblikket er grensen for hurtigstarter 5. Vi planlegger å øke dette antallet i fremtiden.",
+    "need_keychron_assistant": "Denne funksjonen krever at Keychron Assistant kjører.",
+    "no_key_selected": "Ingen tast valgt",
+    "open_assistant_no_response_tip": "Hvis ingenting skjer etter at du klikker «Åpne», last ned nyeste Assistant og prøv igjen.",
+    "open_tip1": "1. Hurtigstartfunksjonen refererer til å binde applikasjonen du vil starte raskt til en bestemt knapp, og klikke på knappen for å starte raskt.",
+    "open_tip2": "2. Last ned Assist først, og legg deretter til applikasjonen du vil starte raskt. Til slutt går du tilbake til Launcher for å binde tast og starte.",
+    "select_key_to_bind": "Velg taster fra tastaturet for å binde denne innstillingen",
+    "soft": "Hurtigstart applikasjon",
+    "submit_hint": "Velg programvaren du vil åpne raskt, og klikk deretter [Send inn]. Etter innsending kan hurtigåpningen aktiveres og brukes.",
+    "title_placeholder": "Egendefinert tittel (valgfritt)",
+    "unsupported_feature": "Funksjon som ikke støttes",
+    "unsupported_feature_download_new_version": "Denne funksjonen støttes ikke. Last ned nyeste versjon for å prøve den.",
+    "url": "Åpne en nettside raskt",
+    "url_hint": "Du kan angi en hurtigtast, velge nettadressen du vil åpne raskt, og deretter binde den til en tast.",
+    "url_placeholder": "Skriv inn en gyldig URL"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Fortsett",
+      "later": "Senere",
+      "openSystemPreferences": "Åpne Systemvalg",
+      "restartMessage": "Tilgjengelighetstillatelse er gitt. Appen må startes på nytt for at endringen skal tre i kraft.",
+      "restartNow": "Start på nytt nå",
+      "restartTitle": "Tillatelse gitt",
+      "step1": "Klikk på knappen nedenfor for å gå til systemets side for tilgjengelighetstillatelse",
+      "step2": "Finn og slå på autorisasjonsbryteren for Launcher Assistant",
+      "step3": "Skriv inn passordet ditt",
+      "step4": "Etter autorisasjon, avslutt appen og åpne den på nytt for at endringen skal tre i kraft\"",
+      "welcomeTitle": "Velkommen til å bruke Assistant"
+    },
+    "click_no_response_tip": "Åpne datamaskinens museinnstillinger for alternativer for peker, rulling og klikk.",
+    "common": {
+      "add": "Legg til",
+      "back": "Tilbake",
+      "delete": "Slett",
+      "info": "Info",
+      "refresh": "Oppdater",
+      "settings": "Innstillinger"
+    },
+    "hint_reset": "Enhetsendring oppdaget. På grunn av layoutforskjeller er det mulig at noen taster ikke fungerer som vist i Hurtigstart. Vil du tilbakestille innstillingene for å samsvare med den nye layouten?",
+    "hint_reset_1": "Oppdaget at du har byttet til en annen enhet. Vil du tilbakestille innstillingene dine?",
+    "hint_reset_2": "(Merk: På grunn av forskjeller i tastelayout mellom modeller, kan det hende at Hurtigstart-visningen ikke samsvarer med de faktiske funksjonene, noe som resulterer i taster som ikke fungerer.)",
+    "home": {
+      "addAddress": "Legg til adresse",
+      "addSoftwareDescription": "Legg til programvaren du vil åpne raskt nedenfor, og klikk deretter «Hurtigstart» for å binde knappen i Launcher",
+      "delete": "slett",
+      "onceAddedDescription": "Når du har lagt til appen din nedenfor, klikk på knappen for å gå tilbake",
+      "quickStartApplication": "Hurtigstart applikasjon",
+      "search": "Søk",
+      "setUpQuickStart": "Sett opp Hurtigstart",
+      "tooltipText1": "1. Hurtigstartfunksjonen refererer til å binde applikasjonen du vil starte raskt til en bestemt knapp, og klikke på knappen for å starte raskt.",
+      "tooltipText2": "2. Klikk på «+»-tegnet nedenfor for å velge hurtigstarten du vil starte, og klikk «Åpne Hurtigstart» for å gå tilbake til Launcher for å binde tast og starte."
+    },
+    "license": {
+      "agree": "Godta",
+      "disagreeAndWithdraw": "Avslå og trekk tilbake",
+      "userLicenseAgreement": "Brukerlisensavtale",
+      "welcomeDescription": "Vennligst godta",
+      "welcomeDescriptionEnd": "slik at vi kan betjene deg bedre",
+      "welcomeTitle": "Velkommen til å bruke Assistant"
+    },
+    "open_title": "1. For at hurtigstart skal fungere må du laste ned Assist for å bruke det",
+    "open_title2": "2. Det anbefales å laste ned og installere den nyeste versjonen av Assist på grunn av programvareoppdateringen.",
+    "settings": {
+      "aikeyUpdate": "AIKey-forbedringer: tilpassbare maler og hurtigutløser, forbedret kommandodistribusjon og responshåndtering, som gir bedre stabilitet og brukervennlighet.",
+      "autostart": "Start automatisk ved oppstart",
+      "currentLatestVersion": "gjeldende nyeste versjon",
+      "endUserLicenseAgreement": "Sluttbrukerlisensavtale",
+      "fixedKnownIssues": "Rettet kjente feil",
+      "interfaceOptimization": "Grensesnittoptimalisering",
+      "language": "språk",
+      "mosUpdate": "MOS rulling/akselerasjonsoptimalisering: omarbeidet akselerasjonskurve og samplingsstrategi for jevnere, mer konsistent kontroll ved både lav og høy hastighet, med redusert skjelving og latens.",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. Varemerket Keychron Assistant eies av Keychron eller er registrert hos relevante myndigheter. Alle andre varemerker tilhører sine respektive eiere.",
+      "nkroDescription2": "Å deaktivere NKRO betyr at tastaturet korrekt registrerer opptil 6 samtidige tastetrykk.",
+      "selectLanguage": "velg språk",
+      "title": "Innstillinger",
+      "updateLog": "Oppdateringslogg"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Gateron Jade Magnetic Switch",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Lime-fast Magnetic Switc",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Noen taster kunne ikke kalibreres. Kontroller bryteren på tastaturet og tastens innstilling!",
+    "set_successfully": "Bryterkonfigurasjonen er endret.",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Kontroller om den utskiftede magnetbryteren på tastaturet samsvarer med det valgte magnetbryteralternativet.",
+    "sure_content2": "Klikk på «Bekreft»-knappen nedenfor, så går du til kalibreringssiden for å kalibrere disse tastene.",
+    "sure_title": "Er du sikker på at du vil endre brytertype?",
+    "switch_type_settings": "Innstillinger for brytertype",
+    "tip": {
+      "1": "Denne funksjonen lar deg angi magnetbrytertype for hele tastaturet. Etter konfigurering endres tastens kantfarge i henhold til magnetbrytertypen du velger. Trinnene er som følger:",
+      "2": "Bytt ut alle magnetbryterne på tastaturet først (hele tastaturet kan kun støtte én magnetbrytertype), og kontroller om de utskiftede bryterne vises i listen nedenfor.",
+      "3": "Velg magnetbrytertype-alternativet nedenfor og klikk på knappen «Angi alle taster» for å fullføre konfigurasjonen.",
+      "4": "Rekalibrer alle taster for å unngå påvirkning fra forskjeller i magnetbrytertyper."
+    },
+    "tip_reset": "Ved å klikke på denne tilbakestillingsknappen tømmes alle tidligere konfigurerte hurtigstartelementer.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC KOM Magnetic Switch"
+  },
+  "common": {
+    "advance": "Avansert",
+    "basic": "Grunnleggende",
+    "beta_test_version": "Betatest",
+    "cancel": "Lukk",
+    "cancel_btn": "Avbryt",
+    "clear": "Tøm",
+    "close": "Av",
+    "connected": "Tilkoblet",
+    "connect_btn": "Koble til",
+    "connect_tip": "vil koble til en HID-enhet",
+    "create": "Opprett",
+    "delete": "Slett",
+    "deleteConfirm": "Vil du tilbakestille disse dataene?",
+    "disconnected": "Ikke tilkoblet",
+    "download": "Last ned",
+    "empty": "Tom",
+    "error": "Feil",
+    "export": "Eksporter",
+    "general": "Generelt",
+    "hide": "Skjul",
+    "iknow": "Bekreftet",
+    "import": "Importer",
+    "is": "Ja",
+    "keyboard": "Tastatur",
+    "key_back": "Tilbakestill",
+    "key_confirm": "Bekreft",
+    "loading": "Laster …",
+    "matrix": "Testmatrise",
+    "max_string_length": "Teksten overskrider maksimal lengdegrense",
+    "min": "Minutt",
+    "mouse": "Mus",
+    "noResult": "Ingen resultater",
+    "not": "Nei",
+    "notSubmit": "Ikke-innsendte data. Sende inn nå?",
+    "on": "På",
+    "open": "Åpne",
+    "paired": "paret",
+    "plugged_in": "Tilkoblet",
+    "plug_and_ret": "Koble til enheten og prøv igjen.",
+    "plug_and_retry": "Vennligst koble til enheten og prøv igjen",
+    "recover": "Gjenopprett",
+    "reset": "Tilbakestill",
+    "resetLayout": "Tilbakestill layout",
+    "reset_single": "Enkel tilbakestilling",
+    "resolution_not_support": "Tastaturkartet kan ikke vises fordi nettleservinduet er for lite.",
+    "results": "Resultater",
+    "save": "Lagre",
+    "search": "Søk",
+    "select": "Velg",
+    "selectall": "Velg alle",
+    "status": {
+      "update_success": "Oppdatert"
+    },
+    "submit": "Bekreft",
+    "timeSync": "Kalibrer skjermtid",
+    "turnoff": "SLÅ AV",
+    "turnon": "SLÅ PÅ",
+    "type": "Type",
+    "upload": "Bekreft opplasting",
+    "view": "Vis",
+    "warring": "Advarsel",
+    "window_too_small": "Forhåndsvisningen kan ikke vises fordi vinduet er for lite"
+  },
+  "connecting": "Kobler til",
+  "cross": {
+    "btn": {
+      "active": "Tastatur/mus på tvers av skjermer",
+      "agree": "Godta",
+      "cancel": "Avbryt",
+      "close": "Lukk",
+      "connect": "Koble til",
+      "disconnect": "Koble fra",
+      "minimize": "Minimer",
+      "quick": {
+        "connect": "Hurtigtilkobling"
+      },
+      "reject": "Avvis",
+      "reject_cancel": "Avbryt",
+      "trust": "Stol på enhet",
+      "waiting": "Venter …"
+    },
+    "disconnect_confirm": {
+      "content": "Frakobling stopper filoverføringer. Påbegynte overføringer lagres i historikken, og ventende filer forkastes.",
+      "title": "Filoverføring pågår"
+    },
+    "file_transfer": {
+      "average_speed": "Gj.snittshastighet",
+      "change": "Endre",
+      "clear": "Tøm",
+      "clear_failed_desc": "Kan ikke tømme lokal overføringshistorikk",
+      "clear_failed_title": "Tømming mislyktes",
+      "connected": "Tilkoblet",
+      "delete": "Slett",
+      "desc": "Alle filtyper · Stabil overføring til tilkoblede datamaskiner",
+      "direction": {
+        "receive": "Motta",
+        "send": "Send"
+      },
+      "dir_err_desc": "Den valgte mottaksmappen kan ikke brukes",
+      "dir_err_title": "Oppdatering av mappe mislyktes",
+      "dir_ok_desc": "Nye filer lagres i den valgte mappen",
+      "dir_ok_title": "Lagringsmappe oppdatert",
+      "drop_unavailable_desc": "Bruk «Velg»-knappen for å velge denne filen",
+      "drop_unavailable_title": "Kan ikke lese filbanen",
+      "elapsed_label": "Medgått tid",
+      "enable": "Aktiver filoverføring",
+      "file_missing_desc": "Originalfilen er flyttet eller slettet og kan ikke sendes på nytt.",
+      "file_missing_title": "Originalfilen finnes ikke",
+      "history": "Overføringshistorikk",
+      "no_active": "Ingen aktive overføringer",
+      "no_history": "Ingen overføringshistorikk",
+      "open": "Innstillinger",
+      "open_err_desc": "Kan ikke åpne mottaksmappen",
+      "open_err_title": "Kan ikke åpne mappen",
+      "open_folder": "Åpne",
+      "peer_cancelled": "Den andre enheten avbrøt overføringen",
+      "quick_send": "Hurtigsend",
+      "quick_send_desc": "Velg filer og send direkte til tilkoblet PC",
+      "receive_failed_desc": "Filen er ufullstendig eller kunne ikke lagres lokalt",
+      "receive_failed_title": "Filmottak mislyktes",
+      "receiving": "Mottar",
+      "receiving_path": "Lokal lagringsbane",
+      "resend": "Send på nytt",
+      "select_button": "Velg filer",
+      "select_desc": "Velg bestemte filer å overføre",
+      "select_title": "Klikk for å velge filer",
+      "sending": "Sender",
+      "send_failed_desc": "Kan ikke sende den valgte filen",
+      "send_failed_title": "Filoverføring mislyktes",
+      "send_to": "Send til",
+      "status": {
+        "cancelled": "Avbrutt",
+        "failed": "Mislyktes",
+        "received": "Mottatt",
+        "receive_error": "Mottaksfeil",
+        "sent": "Sendt"
+      },
+      "title": "Filoverføring",
+      "transfer_time": "Overføringstid",
+      "transmitting": "Overfører",
+      "unsupported_file": "Filformatet støttes ikke for overføring",
+      "waiting": "Venter"
+    },
+    "notification": {
+      "conn_end_t": "Frakoblet",
+      "conn_err_t": "Tilkobling mislyktes",
+      "conn_lost_t": "Tilkobling tapt",
+      "conn_reject_t": "Tilkoblingsforespørsel avvist",
+      "conn_req_err": "Kunne ikke sende tilkoblingsforespørsel",
+      "hist_clear_err": "Kunne ikke tømme tilkoblingsloggen",
+      "hist_clear_ok": "Tilkoblingsloggen er tømt",
+      "id_err_t": "Verifisering mislyktes",
+      "network_lost": "Nettverkstilkoblingen ble tapt. Skjermdelingsøkten er avsluttet.",
+      "op_err_t": "Handlingen mislyktes",
+      "op_ok_t": "Fullført",
+      "pair_id_err": "Verifisering av paret enhet mislyktes",
+      "pair_ok": "Enheten er paret",
+      "pair_ok_t": "Paret",
+      "peer_end": "Den andre enheten avsluttet skjermdelingsøkten",
+      "peer_reject": "Den andre enheten avviste forespørselen",
+      "reconfirm_t": "Ny bekreftelse kreves",
+      "sync_err_t": "Synkronisering mislyktes",
+      "trust_id_changed": "Identiteten til den klarerte enheten er endret. Bekreft tilkoblingsforespørselen på nytt.",
+      "trust_id_err": "Verifisering av klarert enhet mislyktes",
+      "trust_rm_err": "Kunne ikke fjerne klarert enhet",
+      "trust_sync_err": "Klareringsopplysninger ble ikke synkronisert til den andre enheten"
+    },
+    "page": {
+      "sub_desc": "Koble til to PC-er · Tastatur/mus på tvers av skjermer · Manuell utklippstavlesynkronisering · Dra filer direkte — like naturlig som på én PC",
+      "sub_title": "Forhåndsvisning av funksjon",
+      "title": "På tvers av skjermer"
+    },
+    "panel": {
+      "desc": "Opptil 2 PC-er tilkoblet (inkl. lokal) · Enhetsfunksjoner tilgjengelige etter paring",
+      "found": "enheter funnet",
+      "history": {
+        "active": "Utgående",
+        "passive": "Innkommende",
+        "subtitle": "Nylig tilkoblet",
+        "title": "Tilkoblingslogg"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Annet",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Skanner alle PC-er på samme Wi-Fi-ruter",
+        "start": "Start skanning",
+        "stop": "Stopp skanning",
+        "title": "Skanner lokalt nettverk.."
+      },
+      "tag_1": "Klarert",
+      "title": "Koble til PC"
+    },
+    "scan": {
+      "incoming_notice": "Etter godkjenning kan den andre parten opprette en tverrskjermtilkobling til denne datamaskinen.",
+      "incoming_subtitle": "Forespørsler om å koble til denne datamaskinen",
+      "incoming_title": "Innkommende tilkoblingsforespørsel",
+      "network_changed_cancel": "Ikke nå",
+      "network_changed_confirm": "Skann på nytt",
+      "network_changed_desc": "Nettverksmiljøet har endret seg. Skanne på nytt?",
+      "network_changed_title": "Nettverk endret",
+      "rejected": "Tilkoblingsforespørselen ble avvist av den andre enheten",
+      "request_confirm": "Venter på bekreftelse fra den andre enheten ... Forespørselen utløper om",
+      "request_tip": "Be om tilkobling til",
+      "trust": "Klarer denne enheten for fremtidige tilkoblinger.",
+      "unavailable": "Den andre enheten er midlertidig utilgjengelig"
+    },
+    "settings": {
+      "automatic_connection": "Koble til enhet automatisk",
+      "automatic_connection_help": "Automatisk tilkobling: Velg en enhet fra denne datamaskinen for å koble til automatisk ved neste oppstart.",
+      "automatic_connection_hint": "(Begge enheter må være konfigurert)",
+      "clear_automatic_device": "Fjern enhet for automatisk tilkobling",
+      "close": "Lukk",
+      "confirm": "Bekreft",
+      "disconnect_shortcut": "Koble fra skjermdeling",
+      "disconnect_shortcut_help": "Hvis tverrskjerm slutter å virke, kan du bruke denne hurtigtasten for å koble fra.",
+      "enter_shortcut_key": "Angi egendefinert tast",
+      "no_trusted_devices": "Ingen klarerte enheter",
+      "remove_confirmation": "Slutte å klarere {device}?",
+      "remove_device": "Fjern klarert enhet",
+      "select_device": "Velg klarert enhet",
+      "shortcut_hint": "（Støtter bokstaver, tall og F1–F12; trykk Backspace eller Delete for å tømme）",
+      "shortcut_keys": "Hurtigtaster",
+      "system_lock_shortcut": "Lås skjerm",
+      "title": "Klarering og automatisk tilkobling",
+      "trusted_count": "Klarerte enheter ({count})",
+      "trust_help": "Klarert: En klarert enhet kan koble til neste gang uten bekreftelse."
+    },
+    "step": {
+      "collapse": "Skjul",
+      "connected": "Tilkoblet",
+      "desc": "Skann og par en annen PC i Keychron Assistant · Når tilkoblingen er opprettet, blir tastatur- og musstyring på tvers av skjermer og filoverføring tilgjengelig",
+      "desc_1": "Oppdag PC-er automatisk på samme lokalnettverk og send forespørsel",
+      "desc_2": "Den andre siden klikker «Tillat» for å fullføre paringen",
+      "desc_3": "Alle funksjoner på tvers av skjermer er tilgjengelige",
+      "expand": "Utvid",
+      "local": "Lokal",
+      "network_changed_cancel": "Ikke nå",
+      "network_changed_confirm": "Skann på nytt",
+      "network_changed_desc": "Nettverksmiljøet er endret. Skanne på nytt?",
+      "network_changed_title": "Nettverk endret",
+      "title": "Tilkoblingsflyt",
+      "title_1": "Skann og be om",
+      "title_2": "Den andre siden bekrefter",
+      "title_3": "Tilkoblet",
+      "trust": "Tilkoblet · Klarert",
+      "wait_1": "Venter på",
+      "wait_2": "at «Tillat» klikkes",
+      "wait_3": "Parer med en annen PC"
+    },
+    "tabs": {
+      "file_transfer": "Filoverføring",
+      "settings": "Innstillinger"
+    },
+    "time": {
+      "ago": "siden",
+      "days": "dager",
+      "hours": "timer",
+      "just_now": "akkurat nå",
+      "last": "Siste",
+      "last_connection": "Siste tilkobling",
+      "minutes": "minutter",
+      "months": "måneder",
+      "seconds": "s"
+    },
+    "view": {
+      "bottom": "Nederst",
+      "desc": "Når musepekeren krysser den angitte skjermkanten, styrer tastaturet og musen den tilkoblede enheten.",
+      "left": "Venstre",
+      "off": "Av",
+      "right": "Høyre",
+      "title": "Angi skjermkant for kryssing",
+      "top": "Øverst"
+    },
+    "web": {
+      "auto_connect_target": "Mål for automatisk tilkobling",
+      "center_cursor": "Sentrer peker",
+      "clipboard": "Utklippstavle",
+      "clipboard_desc": "Synkroniser kopiert innhold mellom PC-er manuelt",
+      "connect_assistant": "Åpne Assistant",
+      "connect_hint": "Tilkoblingsfunksjonen må utføres i Assistant.",
+      "custom_screenshot": "Egendefinert skjermbilde",
+      "direction": "Retning",
+      "drop_box_key": "Hurtigtast for slippboks",
+      "exit_application": "Koble fra",
+      "file_transfer": "Filoverføring",
+      "file_transfer_desc": "Velg filer eller trykk hurtigtasten for å åpne slippboksen",
+      "hold_ctrl": "Hold Ctrl for å krysse skjermer",
+      "in_progress": "oppgaver",
+      "items": "elementer",
+      "keyboard_mouse": "Deling av tastatur/mus",
+      "keyboard_mouse_desc": "Bytt styring når pekeren krysser skjermkanten",
+      "loading": "Henter skjermdelingsstatus fra Assistant …",
+      "lock_pc": "Lås PC",
+      "max": "Maks",
+      "not_set": "Nei",
+      "off": "Av",
+      "on": "På",
+      "ongoing": "Pågår",
+      "read_only": "Kun visning · Endre innstillinger i Keychron Assistant",
+      "recent_items": "Nylige elementer",
+      "save_dir": "Lagringsmappe",
+      "settings": "Innstillinger",
+      "settings_desc": "Klarerte enheter · Automatisk tilkobling · Hurtigtaster",
+      "shortcut_mapping": "Hurtigtasttilordning",
+      "switch_pc": "Bytt PC",
+      "sync_mode": "Synkroniseringsmodus",
+      "target_device": "Målenhet",
+      "title": "Skjermdelingsstatus",
+      "trusted_devices": "Klarerte enheter",
+      "trust_auto_connect": "Klarering og automatisk tilkobling"
+    }
+  },
+  "debounce": {
+    "backlight": "Hviletiden for bakgrunnslyset kan ikke være mindre enn 5 sekunder.",
+    "mode": "Debounce-modus",
+    "press": "Nedtrykk sekunder",
+    "release": "Tilbakestill sekunder",
+    "response": "Responstid",
+    "scan": "Skannefrekvens",
+    "setting": "Innstillinger for tastaturets debounce-tid",
+    "sleep_limit": "Hviletiden kan ikke være mindre enn 1 minutt.",
+    "tip": "Starttidspunktet for automatisk avslåing av bakgrunnslys må være tidligere enn starttidspunktet for automatisk hvilemodus.",
+    "warning": {
+      "content": "(Merk: Innstillinger under 10 ms kan medføre risiko for dobbeltklikk. Vær forsiktig ved innstilling.)",
+      "title": "Er du sikker på at du vil angi det?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Tastaturdemo",
+    "device_mouse": "Musdemo",
+    "exit": "Avslutt demomodus",
+    "keyboard": "Prøv uten tastatur",
+    "mode": "Demomodus",
+    "mouse": "Prøv uten mus",
+    "tip": "Merk: Dette er for øyeblikket i demomodus og fungerer kun som en demonstrasjon uten faktisk funksjonalitet",
+    "title": "Demo"
+  },
+  "device": {
+    "version": "Enhetsversjon"
+  },
+  "device_add": "Koble til",
+  "device_select": {
+    "notify": "Velg en enhet fra listen for å fortsette.",
+    "select": "Fortsett",
+    "un_select": "Ingen enhet valgt"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Skrivetest"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Koble til",
+      "2": "Neste",
+      "3": "Forrige",
+      "6": "Neste for å oppdatere",
+      "enterBootloaderMode": "Gå inn i oppdateringsmodus",
+      "flash": "Flash fastvare",
+      "matchDevice": "Match enhet",
+      "retry": "Prøv igjen",
+      "startUpgrading": "Start oppgradering"
+    },
+    "description": "Beskrivelse",
+    "downloadFailed": "Nedlastingen av fastvarefilen mislyktes",
+    "error": {
+      "diff_model": "Fastvaremodellene til enhetene stemmer ikke overens",
+      "get_dfu_version": "Kunne ikke hente enhetens fastvareoppdateringsversjon"
+    },
+    "flashError": "Fastvareoppgraderingen mislyktes",
+    "flashSuccess": "Fastvaren ble oppdatert",
+    "info": {
+      "currentVersion": "Gjeldende versjon",
+      "latestVersion": "Nyeste versjon",
+      "updateSize": "Fastvarestørrelse",
+      "updateTime": "Sist oppdatert"
+    },
+    "mouse": {
+      "step1_hid_device": "Trykk på tastene K, E, Y på tastaturet i rekkefølge, og fortsett til neste trinn når meldingen om HID-enhetstilkobling vises."
+    },
+    "notFound": "Enhetens nyeste fastvare ble ikke funnet",
+    "productNotExist": "Enhetsinformasjon ble ikke hentet",
+    "requestFail": "Kunne ikke hente enheten; sjekk om den er i bruk av andre programmer.",
+    "syncQuickStart": "Synkroniser hurtigstart",
+    "tip": {
+      "confirm": "Bekreft",
+      "currentSelect": "Valgt for øyeblikket"
+    },
+    "tips": {
+      "0": "Ingen fastvareoppdatering er tilgjengelig for denne enheten.",
+      "4": "Følg trinnene nedenfor hvis du bruker en Windows-enhet og ikke har installert Toolbox-driveren. Hvis du allerede har installert Toolbox-driveren, klikker du Neste.",
+      "5": "Klikk på «Last ned Toolbox»-knappen nedenfor for å laste ned og pakke ut Toolbox.",
+      "6": "Etter at Toolbox er pakket ut, høyreklikker du på Toolbox-ikonet og klikker «Kjør som administrator» for å åpne det.",
+      "7": "Åpne det og klikk på menyen «Tool».",
+      "8": "Klikk «Install Drivers», fortsett å klikke «yes» for å begynne å installere fastvaredrivere, og vent på installasjonen.",
+      "9": "Når installasjonen er fullført, kan du klikke Neste for å starte prosessen med å flashe fastvaren.",
+      "10": "Merk: Du kan klikke",
+      "11": "Følg trinnene nedenfor.",
+      "12": "I gjeldende tilstand kobler du fra tastaturets USB-kabel og lar tastaturet koble seg fra.",
+      "13": "Mens tastaturet er frakoblet, trykker og holder du ESC eller «○» på tastaturet og kobler samtidig tastaturet til datamaskinen med USB-kabelen. La tastaturet gå inn i tilstanden for klargjøring til fastvareoppdatering.",
+      "15": "Etter vellykket matching vises «Flash fastvare»-knappen. Klikk på den for å begynne å oppdatere fastvaren.",
+      "16": "Ikke koble fra enheten under fastvareoppdateringen.",
+      "18": "Last ned Toolbox",
+      "19": "Instruksjonsvideo for installasjon av Toolbox-driver",
+      "20": "for å forstå den detaljerte prosessen med å installere Toolbox-driveren.",
+      "22": "Klikk på «Koble til»-knappen for å koble til gjeldende enhet, så finner systemet automatisk den nyeste fastvareversjonen for enheten",
+      "23": "Trykk og hold tastaturets Fn- og «-»-tast i minst 5 sekunder for å gjøre tastaturet klart til fastvareoppdatering, helt til den blå indikatoren lyser.",
+      "24": "Etter vellykket matching vises «Flash fastvare»-knappen. Klikk for å begynne å oppdatere fastvaren.",
+      "25": "Klikk på Match enhet-knappen nedenfor, velg enheten som begynner med ({{ mode }}), og match den.",
+      "26": "Oppgrader Bluetooth-modulen i USB-modus.",
+      "27": "Klikk på knappen nedenfor for å hente den nyeste fastvareversjonen.",
+      "28": "Mens tastaturet er frakoblet, hold inne tasten øverst til venstre, og koble deretter tastaturet til datamaskinen med en USB-kabel for å gå inn i fastvareoppdateringsmodus.",
+      "29": "Mens tastaturet er frakoblet, fjerner du keycappen og finner hullet til tilbakestillingsknappen ved siden av bryteren. Bruk en nål til å trykke på knappen inne i hullet mens du kobler tastaturet til datamaskinen via USB. Tastaturet går da inn i fastvareoppdateringsmodus.",
+      "bl-exceeded": "Antall forsøk er overskredet. Koble til datakabelen på nytt.",
+      "clickMatchBtn": "Klikk på «Match enhet»-knappen nedenfor, velg enheten som begynner med {{dfuName}}, og match den",
+      "currentDongle": "(Bruk en kablet tilkobling for å oppgradere tastaturet/musen. Denne siden viser for øyeblikket mottakeren.)",
+      "link_wired_content": "Musen går i hvilemodus under trådløs fastvareoppdatering, noe som gjør den ubrukelig",
+      "link_wired_title": "Koble til via en kablet tilkobling før oppgradering",
+      "longPress": "Trykk først ESC, og trykk deretter Tab-tasten samtidig i 3 sekunder.",
+      "matchErr": "Ikke paret for øyeblikket. Velg enheten som skal oppgraderes, manuelt.",
+      "mouseTip2": "2. Hvis linken allerede er koblet og matchen allerede er tilgjengelig, klikker du på Flash fastvare for å starte flashingen.",
+      "mouseTip4": "Klikk på «Koble til»-knappen nedenfor, velg «Bootloader-enheten», og koble til.",
+      "mouseTip6": "(Ikke koble mottakeren fra datamaskinen mens fastvaren flashes.)",
+      "mouseTip7": "Vent til oppdateringen er fullført – en bekreftelsesmelding vil vises.",
+      "patch": {
+        "1": "Denne oppdateringen er en sikkerhetsoppdatering. Følg trinnene nedenfor for å oppdatere først.",
+        "2": "I gjeldende tilstand kobler du fra tastaturets USB-kabel for å koble det fra.",
+        "3": "Mens tastaturet er frakoblet, fjerner du keycappen på mellomromstasten og finner den lille metallknappen ved siden av bryteren.",
+        "4": "Hold knappen inne og koble tastaturet til datamaskinen igjen med USB-kabelen.",
+        "5": "Klikk på Match enhet-knappen nedenfor, velg deretter enheten merket (DFU) og par den.",
+        "6": "Etter vellykket paring vises en Flash fastvare-knapp. Klikk på den for å begynne å oppdatere sikkerhetsoppdateringen."
+      },
+      "toFlash": "Etter vellykket matching vises en «Flash fastvare»-knapp. Klikk på den for å begynne å oppdatere fastvaren"
+    },
+    "update": {
+      "dfu_check": "Kontroller at den valgte DFU-enheten er riktig."
+    },
+    "update_available": "Det finnes en oppgraderbar fastvareversjon",
+    "update_latest": "Dette er den nyeste fastvareversjonen",
+    "update_success": "Oppdatering fullført. Klikk på «Koble til»-knappen for å koble til gjeldende enhet.",
+    "warning": "Ikke fjern enheten eller oppdater siden for å unngå potensiell skade på enheten.",
+    "write": "Under skriving av fastvare"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Enhetshåndbok",
+      "tutorial": "Veiledning",
+      "user_feedback": "Tilbakemelding fra brukere"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Hvordan angi automatisk hvilemodus og starttid for avslåing av bakgrunnslys i Launcher?",
+        "set_keyboard_bounce_time": "Hvordan angi tastaturets debounce-tid i Launcher?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Hvordan angi bakgrunnslys-taster i Launcher?",
+        "set_mix_rgb": "Hvordan angi Mix RGB i Launcher?",
+        "set_per_key_rgb": "Hvordan angi RGB per tast i Launcher?"
+      },
+      "bridge_firmware_update": "Hvordan flashe fastvaren for Keychron-mottakeren",
+      "create_mouse_macro": "Hvordan opprette en musmakro i Launcher",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Hvordan gjenopprette fabrikkinnstillinger og oppdatere fastvaren i Launcher?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Hvordan administrere HE-profilen din i Launcher?",
+        "set_gamepad_analog_and_curves": "Hvordan angi Gamepad Analog og Gamepad-kurver i Launcher?",
+        "set_long_press_switch": "Hvordan angi langtrykk-bryter i Launcher?",
+        "set_one_key_multiple_commands": "Hvordan tilordne flere kommandoer til én tast?",
+        "set_snap_click": "Hvordan angi Snap Click i Launcher?",
+        "use_he_mode": "Hvordan bruke HE-modus i Keychron Launcher?"
+      },
+      "keymap": {
+        "fn_keys_function": "Hvordan fungerer Fn-tastkombinasjoner på Keychron-tastaturer?",
+        "remap_key": "Hvordan tilordne en tast på nytt i Launcher?",
+        "set_keymap_language": "Hvordan angi tastaturoppsettspråk i Launcher?",
+        "use_different_function_layers": "Bytte og veksle mellom lag: Effektiv tastaturtilpasning?"
+      },
+      "key_test": {
+        "custom_sounds": "Hvordan tilpasse lyden på tastaturet ditt?",
+        "perform_keyboard_key_testing": "Hvordan utføre tastaturtasttesting i Launcher?"
+      },
+      "macro": {
+        "create_macro": "Hvordan opprette en makro i Launcher?"
+      },
+      "make_mouse_factory_reset_setting": "Hvordan tilbakestille musen til fabrikkinnstillinger i Launcher",
+      "mouse_angle_adjustment": "Hvordan bruke vinkeljustering i Launcher",
+      "mouse_firmware_update": "Veiledning for oppdatering av musfastvare",
+      "mouse_receiver_firmware_update": "Hvordan flashe fastvaren for Keychron-mottakeren",
+      "quick_start": {
+        "download_and_install_assistant": "Hvordan laste ned og installere Keychron Assist?",
+        "set_quick_start": "Hvordan bruke hurtigstart i Launcher?"
+      },
+      "set_mouse_customize_buttons": "Hvordan angi egendefinerte musknapper i Launcher",
+      "set_mouse_debounce_time": "Hvordan angi musens debounce-tid i Launcher",
+      "set_mouse_dpi_and_polling_rate": "Hvordan angi musens DPI og pollingfrekvens i Launcher",
+      "set_mouse_system_features_setting": "Hvordan angi musens systemfunksjonsinnstilling i Launcher"
+    },
+    "user_manual": "Brukerhåndbok"
+  },
+  "issue": {
+    "content": "Innhold",
+    "device": "Enhet",
+    "email": "E-post",
+    "tips": {
+      "content": "Innhold er påkrevd",
+      "device": "Enhet er påkrevd",
+      "email": "Ugyldig e-postadresse",
+      "input": "Skriv inn innhold",
+      "send": "Rapport sendt",
+      "title": "Tittel er påkrevd"
+    },
+    "type": {
+      "1": "Tastfeil / ingen respons",
+      "2": "Tilkoblingsproblemer",
+      "3": "Maskinvarefeil",
+      "4": "Oppsett/dimensjon er uegnet",
+      "5": "Driverproblem",
+      "6": "Annet",
+      "7": "Velg spørsmålstype"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Juster vinkelen på tastaturets trackballsensor slik at den fortsatt sporer presist langs den horisontale aksen når den holdes litt på skrå.",
+    "menu": "Vinkeljustering",
+    "preview": "Før og etter",
+    "reset": "Tilbakestill til 0°",
+    "title": "Vinkeljustering"
+  },
+  "keycap": {
+    "character": "Bokstavtaster",
+    "fnc": "Funksjonstaster",
+    "general": "Generelt",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Talltaster",
+    "symbol": "Symboltaster",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": " Hold = øvre tast (modifikator)  ·  Trykk = nedre tast "
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Tastekombinasjon",
+      "combo_description": "Egendefinert hurtigtast",
+      "launch_app": "Åpne app",
+      "launch_app_description": "Åpne app med ett klikk",
+      "launch_web": "Åpne nettside",
+      "launch_web_description": "Åpne nettside med ett klikk",
+      "macro": "Makro",
+      "macro_description": "En rekke handlinger",
+      "remap": "Endre tast",
+      "remap_description": "Tilordne en annen tast",
+      "title": "Endre tasten {{key}}",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Angi et tastetrykk",
+    "knob_not_support": "Gjeldende fastvare støtter ikke tilpasning av dreieknapp. Oppdater fastvaren.",
+    "layer": {
+      "1": "1. Trykk og hold for midlertidig å aktivere mållaget; den opprinnelige verdien gjenopprettes når tasten slippes.",
+      "2": "2. Det virker bare når det brukes fra et lavere lag til et høyere lag; å bruke det fra et høyere lag til et lavere lag vil ikke fungere.",
+      "3": "1. Klikk for å slå av/aktivere mållaget; etter at mållaget er slått av, velges det høyeste aktive laget.",
+      "4": "2. Standardlaget kan ikke slås av; hvis alle lag er slått av, brukes standardlaget.",
+      "5": "Langtrykk-funksjonen er den samme som MO; 5-klikk-funksjonen er den samme som TG",
+      "6": "1. Klikk/hold inne for å aktivere et lag; aktivering er kun mulig fra et lavere nivå til et høyere nivå.",
+      "7": "Snap Tap støtter kun magnetiske brytertaster",
+      "8": "Klikk for å aktivere mållaget enveis, uten å skille mellom øvre og nedre lag.",
+      "9": "Å klikke på et enkelt element aktiverer midlertidig målets standardlag, uten å skille mellom øvre og nedre lag.",
+      "10": "1. Etter at tastaturet mister strøm, går det tilbake til standardlaget som svarer til systembryterinnstillingen (f.eks. tilsvarer Windows lag 2, og macOS tilsvarer lag 0).",
+      "11": "2. Enkelte tastaturmodeller mangler en fysisk systembryter; de går vanligvis tilbake til et fast standardlag, som lag 0.",
+      "error_info": "Tastaturets systeminnstilling samsvarer ikke med datamaskinens system; funksjonene til modifikatortastene kan endres.",
+      "tip": "Tips:"
+    },
+    "modal": {
+      "combo": {
+        "description": "Velg én eller flere modifikatortaster og én hovedtast.",
+        "modifier_keys": "Modifikatortaster",
+        "press_primary_key": "Trykk på hovedtasten",
+        "primary_key": "Hovedtast",
+        "title": "Tastekombinasjon"
+      },
+      "launch_app": {
+        "app": "App",
+        "description": "Trykk på denne tasten for å åpne den tilordnede appen.",
+        "no_available_apps": "Ingen tilgjengelige apper",
+        "search_apps": "Søk i apper",
+        "title": "Åpne app"
+      },
+      "launch_web": {
+        "description": "Trykk på denne tasten for å åpne den tilordnede nettsiden.",
+        "title": "Åpne nettside",
+        "web_page_url": "Nettadresse"
+      },
+      "macro": {
+        "description": "Ta opp en makro direkte i inndatafeltet: tastene du trykker på, registreres i rekkefølge.",
+        "macro_keys": "Makrotaster",
+        "press_key": "Trykk på tasten du vil ta opp",
+        "title": "Ta opp makro"
+      },
+      "remap": {
+        "description": "Hva skal «{{key}}» endres til?",
+        "press_key": "Trykk på tasten du vil tilordne",
+        "primary_keys": "Hovedtaster",
+        "title": "Endre taster"
+      }
+    },
+    "modtap": {
+      "double": "Dobbelttrykk",
+      "held": "Hold",
+      "heldTip": "Mens den holdes inne",
+      "heldUnsupported": "Med gjeldende fastvare støtter Hold kun modifikatortaster (eller en kombinasjon av modifikatortaster) og MO(n)-lag",
+      "noKey": "Velg først en tast på tastaturet",
+      "selectKey": "Velg en tast",
+      "tap": "Trykk",
+      "tapTip": "Ved trykk"
+    },
+    "reset": {
+      "all": "Bekreft for å tilbakestille alle innstillinger?",
+      "single": "Bekreft for å tilbakestille innstillingene for denne tasten?",
+      "title": "Er du sikker på at du vil tilbakestille?"
+    },
+    "scrollWheel": {
+      "scroll": "Rull til venstre og høyre",
+      "title": "Rullehjul",
+      "volume": "Volumjustering"
+    },
+    "sidePad": {
+      "scroll": "Rull opp og ned",
+      "selectFirst": "Velg først et sidepanel på tastaturet",
+      "title": "Sidepanel",
+      "volume": "Volumjustering"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Send inn gjeldende listeinnhold før du legger til flere",
+      "alreadyExists": "Denne tastekombinasjonen finnes allerede",
+      "bindList": "Kommandobindinger",
+      "disTapLayer": "Lag kan bare angis for Hold",
+      "duplicateKey": "Denne tasten er allerede registrert",
+      "emptyList": "Klikk på + nedenfor for å legge til en binding for samtidig trykk",
+      "emptyOutput": "Angi en utdatatast for Trykk eller Hold",
+      "held": "Hold",
+      "maxLen": "Maksimalt fire taster kan registreres",
+      "maxList": "Maksimalt antall som kan lagres, er overskredet",
+      "minLen": "Registrer minst to taster",
+      "noRow": "Legg til eller velg en binding i listen først",
+      "selectKey": "Velg en tast",
+      "tap": "Trykk",
+      "titlePlaceholder": "Skriv inn en tittel"
+    },
+    "tabs": {
+      "assist": "Hurtigstart",
+      "basic": "Grunnleggende",
+      "custom": "Egendefinert",
+      "layers": "Lag",
+      "macro": "Makro",
+      "media": "Media",
+      "modtap": "Hold / Trykk",
+      "mouse": "Mus",
+      "qmk_lighting": "Belysning",
+      "scroll_wheel": "Rullehjul",
+      "side_pad": "Sidepanel",
+      "simultaneous": "simultaneous",
+      "special": "Spesialtaster",
+      "touchpad": "Rulleplate",
+      "trackball": "trackball",
+      "wt_lighting": "Belysning"
+    },
+    "touchpad": {
+      "minScrollStep": "Minste rulletrinn",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Tving gest",
+      "forceGestureDesc": "Utløs gestene ovenfor ved å bevege trackballen, uten å holde inne gestetasten",
+      "forceScroll": "Tving rulling",
+      "forceScrollDesc": "Trackballbevegelser gir rulling; kan ikke aktiveres samtidig med Tving gest",
+      "gestureNotConfigured": "Angi og lagre gester først",
+      "layer": {
+        "distance": "Rulleavstand",
+        "distanceDesc": "Rulleavstand som utløser lagbytte (1-80px)",
+        "distancePlaceholder": "Angi 1-80px",
+        "idleTime": "Inaktivitetstid",
+        "idleTimeDesc": "Gjenopprettes automatisk etter inaktivitet (s)",
+        "idleTimePlaceholder": "Angi 0.1-3s",
+        "layer": "Mållag",
+        "layerDesc": "Bytter til dette tastelaget når trackballen rulles",
+        "layerPlaceholder": "Angi 0-{{max}}",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Tilbakestill til standard",
+        "tip": "Når trackballen rulles forbi den angitte avstanden, byttes det til mållaget; etter inaktivitetstiden byttes det automatisk tilbake",
+        "title": "Lagbytte med trackball"
+      },
+      "maxMods": "Du kan velge maksimalt to modifikatortaster",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Godta / Godkjenn",
+    "capture_hint": "Klikk på området nedenfor, og trykk på snarveistastene samtidig.",
+    "choose_tool": "Velg AI-kodeverktøyet ditt",
+    "choose_tool_desc": "Velg codex, claude eller en tilpasset profil for å utforske makropaden din.",
+    "confirm": "Bekreft",
+    "custom": "Tilpasset {{index}}",
+    "custom_shortcut": "Tilpasset snarvei",
+    "dictation": "Dikteringsinnstillinger",
+    "dictation_desc": "Bruk denne tasten til taleinndata. Velg en metode:",
+    "dictation_key": "Diktering",
+    "dictation_title": "Tast {{index}}: Diktering",
+    "finish": "Fullfør",
+    "got_it": "Forstått",
+    "guide": "Brukerveiledning",
+    "guide_preview_done": "Veiledningen er fullført.",
+    "mac_dictation_image_alt": "Tastaturinnstillinger på Mac: slå på Diktering, velg en tilpasset snarvei, og trykk på Command og H.",
+    "mac_dictation_step1": "Åpne Systeminnstillinger › Tastatur, og slå på Diktering.",
+    "mac_dictation_step2": "Velg Tilpass… under Snarvei.",
+    "mac_dictation_step3": "Trykk på",
+    "mac_dictation_title": "Konfigurer diktering på Mac",
+    "mac_setup": "På Mac kreves det et engangsoppsett.",
+    "main_key": "Hovedtast",
+    "manual_hint": "Velg modifikatortastene, og trykk deretter på hovedtasten.",
+    "manual_select": "Får du ikke tatt opp? Velg manuelt",
+    "microphone_notice": "Før du bruker diktering, må du koble til en mikrofon og gi tillatelsene operativsystemet krever.",
+    "modifiers": "Modifikatortaster",
+    "new_chat_key": "Ny samtale",
+    "next": "Neste",
+    "open_system_settings": "Åpne Systeminnstillinger",
+    "previous": "Forrige",
+    "profiles": "Profiler",
+    "profile_keys": "{{profile}} – tastoversikt",
+    "profile_keys_desc": "Se hva hver tast gjør, og velg deretter en dikteringsmetode. Dette er eksempler på anbefalte snarveier.",
+    "reject_key": "Avvis / Pause",
+    "rerecord": "Ta opp på nytt",
+    "skip_dictation": "Hopp over dikteringstasten",
+    "skip_guide": "Hopp over veiledningen",
+    "system_dictation": "Systemdiktering",
+    "view_method": "Vis fremgangsmåte",
+    "waiting_key": "Venter på taster…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Egendefinert",
+      "default_layer": "Standardlag",
+      "display": "Velg visningslag",
+      "functional": "Faktisk funksjonslag",
+      "funtional": "Gjeldende",
+      "warn": "Hvis tastene ikke fungerer, bytt systembryteren og slå på igjen."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": ".Vil du bytte til...",
+    "connect": {
+      "1": "Koble til enheten din med en kabel eller 2.4G-mottaker. \n(noen modeller støtter kun kablet modus)",
+      "2": "Klikk på «Koble til»-knappen øverst til venstre og velg enheten du vil sette opp."
+    },
+    "detectedKeyboardLanguage": "Vi oppdaget at tastaturspråket ditt er...",
+    "guide_tip": "Følg veiledningen nedenfor for å koble til enheten din",
+    "keepCurrentSetting": "Behold gjeldende innstillinger",
+    "lang": "Oppsettspråk",
+    "resetSuccessContent": "Tastaturoppsettet ditt er tilbakestilt",
+    "resetSuccessTitle": "Tilbakestilt",
+    "select_device": "Velg enheten du vil koble til",
+    "switchImmediately": "Bytt nå"
+  },
+  "light": {
+    "ai": {
+      "generate": "Generer",
+      "generating": "Genererer…",
+      "han_not_allowed": "Skriv inn gyldige tegn.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Skriv inn en bokstav / et tall / et symbol",
+      "tip": "Skriv inn et tegn og klikk på Generer. Tegnet sentreres i hovedtasteområdet i henhold til gjeldende tastaturoppsett."
+    },
+    "brightness": "Lysstyrke",
+    "color": "Farge",
+    "common": {
+      "setting_color": "Angi farge"
+    },
+    "commonColor": "Vanlige farger",
+    "customColor": "Definer farger",
+    "decorate_light": {
+      "0": "Ingen",
+      "1": "Fast",
+      "2": "Pusting",
+      "3": "Fargesyklus",
+      "4": "Løpende lys"
+    },
+    "effect": "Effekt",
+    "effect speed": "Hastighet",
+    "hue": "Fargetone",
+    "layer2": "RGB-sone",
+    "led": {
+      "sub": {
+        "title": "Tips: Velg LED-stripen nedenfor når du angir fargen."
+      },
+      "title": "Lysstripe"
+    },
+    "level": "Nivå",
+    "mix": {
+      "config": "Innstillinger for lyseffekt",
+      "hxxg": {
+        "hue": "Fargetone",
+        "saturability": "Metning",
+        "speed": "Hastighet"
+      },
+      "rk": "Denne funksjonen lar deg sette opp 2 forskjellige tastesoner på samme tastatur for ulike RGB-lyseffekter. For hver sone kan du angi ulike tidsperioder i en løkke, og hver tidsperiode kan settes med forskjellige RGB-lyseffekter.",
+      "timeLine": {
+        "second_tips": "Verdien for sekunder er for stor eller for liten.",
+        "title": "Tidslinje"
+      },
+      "verify_duration": {
+        "tip1": "Den angitte verdien må være et tall og må være større enn 1 og mindre enn 99!",
+        "tip2": "Kun to desimaler kan angis",
+        "tip3": "Den angitte verdien er for stor",
+        "tip4": "Den angitte verdien er for liten"
+      }
+    },
+    "notSupport": "Enheten støtter ikke lysinnstillinger",
+    "perkey": {
+      "effect": "Effektvalg",
+      "effects": {
+        "0": "Generell",
+        "1": "Pusting",
+        "2": "Enkelttastrespons",
+        "3": "Nabotastrespons",
+        "4": "Hele tastaturet"
+      },
+      "redo": "gjør om",
+      "region": "Områdevalg",
+      "region_select": "Velg område",
+      "region_tip": "Velg området i tastaturtastene og angi fargen. Klikk Lagre for å endre fargen på det tilsvarende området.",
+      "rk": "Fargen på hver tast kan angis individuelt. Du kan endre fargen på tasten ved å velge den, klikke på området der fargen angis, endre fargen og lagre den.",
+      "save_warn": "For mange RGB-soner, slett noen RGB-soner og prøv igjen.",
+      "select_tip": "Den valgte tasten oppretter ikke et område",
+      "select_warn": "Velg en tast",
+      "undo": "angre"
+    },
+    "saturation": "Metning",
+    "settingAllBrightnessArea": "Angir lysstyrken for alle soner",
+    "tabs": {
+      "ai_light": "AI-lyseffekter",
+      "decorate_light": "Dekorasjonslys",
+      "indication": "Indikatorlys",
+      "led_light": "Lysstripekontroll",
+      "mix_rgb": "Bland RGB",
+      "perkey_rgb": "RGB per tast",
+      "screen": "Skjermjustering",
+      "selection": "Baklys",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Lysstyrke"
+  },
+  "lights": {
+    "0. None": "Ingen",
+    "1. Solid Color": "Ensfarget",
+    "10. Cycle Pinwheel": "Syklus vindmølle",
+    "11. Cycle Spiral": "Syklus spiral",
+    "12. Dual Beacon": "Dobbelt fyrtårn",
+    "13. Rainbow Beacon": "Regnbuefyrtårn",
+    "14. Jellybean Raindrops": "Geléregndråper",
+    "15. Pixel Rain": "Pikselregn",
+    "16. Typing Heatmap": "Skrive-varmekart",
+    "17. Digital Rain": "Digitalt regn",
+    "18. Reactive Simple": "Reaktiv enkel",
+    "19. Reactive Multiwide": "Reaktiv flerbred",
+    "2. Breathing": "Pusting",
+    "20. Reactive Multinexus": "Reaktiv multinexus",
+    "21. Splash": "Sprut",
+    "22. Solid Splash": "Fast sprut",
+    "23. Per Key Rgb": "RGB per tast",
+    "3. Band Spiral Val": "Bånd spiral val",
+    "4. Cycle All": "Syklus alle",
+    "5. Cycle Left Right": "Syklus venstre høyre",
+    "6. Cycle Up Down": "Syklus opp ned",
+    "7. Rainbow Moving Chevron": "Regnbue bevegende chevron",
+    "8. Cycle Out In": "Syklus ut inn",
+    "9. Cycle Out In Dual": "Syklus ut inn dobbel"
+  },
+  "macro": {
+    "allchar": "Alle tegn",
+    "anyKey": "Stopp ved hvilken som helst tast",
+    "closeDelay": "Deaktiver forsinkelse",
+    "code": "Kodeinndata",
+    "common": {
+      "flash": "Blink",
+      "title": "For å tildele en makro, velg den og klikk deretter på en knapp på musen ovenfor."
+    },
+    "config": "Konfigurasjon",
+    "delay": "Forsinkelser",
+    "delaySet": "Tidsforsinkelse",
+    "dynamicDelay": "Dynamisk forsinkelse",
+    "endREC": "Stopp opptak",
+    "enterDown": "Sett inn nedtrykk",
+    "enterUp": "Sett inn slipp",
+    "fixedDelay": "Fast forsinkelse",
+    "hold": "Stopp ved slipp",
+    "inputdelay": "Angi forsinkelsestid",
+    "inputtexct": "Angi tekst",
+    "insertDelay": "Sett inn forsinkelse",
+    "keydown": "Trykk ned",
+    "keyup": "Slipp",
+    "loopCount": "Antall løkker",
+    "loopCurrentDown": "Stopp ved trykk",
+    "loopDown": "Stopp ved hvilken som helst tast",
+    "loopOne": "Løkke én gang",
+    "loopSet": "Løkkeinnstillinger",
+    "loopUp": "Stopp ved slipp",
+    "macroReccord": "Ta opp",
+    "macroSetup": "Makro",
+    "mouse": "Mus",
+    "notEqual": "Den aktive tasten er ikke sluppet. Vil du fortsette?",
+    "record": "Ta opp",
+    "rename": "Gi nytt navn",
+    "save": "Lagre",
+    "setRepeatCount": "Antall gjentakelser",
+    "specialText": "Tekstspesifisitet",
+    "startREC": "Start opptak",
+    "stop": "Stopp",
+    "text": "Tekst",
+    "texttype": "Kun engelsk, tall og grunnleggende symboler kan angis.",
+    "tip": {
+      "clickCopy": "Klikk for å kopiere teksten",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Her betyr den faste forsinkelsen at den er innebygd i hver hendelse, og hendelsen inneholder den forsinkede hendelsen.",
+      "keyDelay": "Forsinkelse: {200}, Enhet: MS",
+      "keyDown": "Tilbakestill: {-KC_A}",
+      "keyText": "Tekst: ABCDEF",
+      "keyUp": "Trykk ned: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Angi makroen du vil kjøre..",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Stopp ved nytt trykk"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Magnetisk",
+      "mechanical": "Mekanisk",
+      "tip": "tips",
+      "title": "Bryterstatistikk"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Start kalibrering",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Enkelte kontroller, for eksempel femveisknotten, trenger ikke kalibrering.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Analog kurveprofil",
+      "save": "Lagre kurve",
+      "title": "Innstillinger for spakkurve"
+    },
+    "directive": {
+      "bottomBack": "Tilbakespretting",
+      "bottomIn": "Bunn inn",
+      "bottomOut": "Bunn ut",
+      "trigger": "Startutløser"
+    },
+    "distance": {
+      "advance_mode": "Avansert",
+      "basic_mode": "Grunnleggende",
+      "current": "Gjeldende taster",
+      "globalDis": "Velg alle",
+      "globalRt": "Angi utløsere for alle taster",
+      "limitTip": "Verdien har overskredet grensen. Fyll inn på nytt.",
+      "magnet_calibrate": "Utløserdemo",
+      "magnet_calibrate_point": "Utløserpunkt",
+      "magnet_calibrate_tip": "Utløserdemo støtter kun én enkelt tast",
+      "magnet_calibrate_tip_desc": "Velg en tast og slå på bryterknappen øverst til høyre for å demonstrere utløsingen av den valgte tasten.",
+      "magnet_calibrate_tip_empty": "Velg en tast",
+      "profile_help": "trykk «fn» + «p» + «z / x / c», så kan du raskt bytte profilen til profil 1 / 2 / 3",
+      "result": "Angi tasteverdier",
+      "sensitive": "Følsomhet",
+      "setting": "Angi aktiveringsavstand",
+      "show_mode_dis": "Aktiveringsavstand",
+      "show_mode_hide": "Ingen data",
+      "show_mode_rt": "Rapid Trigger",
+      "speed_trigger": "Rapid Trigger",
+      "trigger_distance": "(Trykk) Utløseravstand",
+      "trigger_distance_reset": "(Slipp) Tilbakestill avstand",
+      "trigger_distance_twice": "(Trykk) Utløseravstand"
+    },
+    "dkr": {
+      "desc": "Maks antall utløsere:(6-100)",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Fjern tilordning",
+      "left_emu": "Emuler venstre",
+      "reflect": {
+        "conflict": "Denne tasten er allerede angitt"
+      },
+      "titles": {
+        "1": "Valg av joystickknapp",
+        "2": "Innstilling av joystickknapp",
+        "4": "Aktiver eller deaktiver tastaturtaster",
+        "5": "Aktiver hvis du kan skrive mens joysticken simuleres, deaktiver hvis du ikke kan skrive mens joysticken simuleres.",
+        "6": "Demo av joystickeffekt",
+        "7": "Funksjon for kontrollergjenkjenning",
+        "8": "1. Når deaktivert, gjenkjennes ikke lenger tastaturet som en kontroller.",
+        "9": "2. Etter at du har utført operasjoner knyttet til denne funksjonen, må du koble fra og koble til kabelen igjen for at endringene skal tre i kraft.",
+        "10": "Standard kontroller",
+        "11": "Xbox-kontroller",
+        "12": "Valg av kontrollermodus",
+        "13": "Etter at du har byttet til kontrollermodus, må du koble fra og koble til kabelen igjen for at endringen skal tre i kraft.",
+        "xbox": "1. Endringene trer i kraft først etter at kabelen er koblet fra og koblet til igjen når Xbox slås på eller av.</br>2. Xbox er ikke kompatibel med macOS-systemet."
+      }
+    },
+    "mode": {
+      "default": "Standard",
+      "gamepad": "Gamepad",
+      "gaming": "Gaming"
+    },
+    "multi_cmd": {
+      "b": "Bunn inn",
+      "fulfilled": "Plassen er full. Slett en eksisterende kommando for å angi en ny.",
+      "list": "Bundne kommandoer",
+      "setting": "Én tast flere kommandoer",
+      "test": "Test taster"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy støtter kun magnetiske brytertaster",
+      "only_support_magnetic": "Mekaniske brytertaster er valgt. Denne menyen støtter kun magnetiske brytertaster."
+    },
+    "profile": "Profil",
+    "rename": "Gi nytt navn",
+    "simulate": "Simuler",
+    "snap_tap": {
+      "absolute_priority": "Absolutt prioritet",
+      "AP": "Tildel høyere utløserprioritet til én av de to tastene når de trykkes samtidig.</br>*Klikk på tastens midtikon for å bytte prioritet.",
+      "cancel_mode": "Nøytral",
+      "CM": "Du kan angi to taster. Når de to tastene trykkes samtidig, utløses ingen av de to tastene.",
+      "create": "opprett",
+      "key_exist": "Konfigurasjonstasten finnes allerede",
+      "last_key_priority": "Prioritet for siste tast",
+      "LKP": "To taster kan settes opp slik at når begge tastene trykkes samtidig, utløses den sist utløste tasten samtidig som den andre tasten tilbakestilles.",
+      "SC": "Du kan sette opp to taster slik at når begge tastene trykkes samtidig, kan du la den som trykkes dypere utløses og den andre tilbakestilles.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Er du sikker på at du vil bytte?",
+    "sure_switch_gamepad_desc": "Etter at du har byttet til spillkontrollermodus, vil enkelte knapper ikke lenger fungere.",
+    "tab": {
+      "calibration": "Kalibrering",
+      "curve": "Kurve",
+      "distance": "Aktiveringsavstand",
+      "exit_calibration": "Avslutt kalibrering",
+      "joystick_reflect": "Gamepad analog",
+      "multi_cmd": "Én tast flere kommandoer",
+      "snap_tap": "SOCD",
+      "toggle": "Langtrykk-bryter",
+      "toggle_tip": "Denne funksjonen lar deg utløse en tast i rask rekkefølge med ett trykk.",
+      "turbo": "Turboladet",
+      "turbo_tip": "Gir en kontinuerlig klikkeffekt når du trykker på en knapp"
+    },
+    "toggle": {
+      "drk_guide_tip": "Denne funksjonen lar deg trykke en tast dypere, jo flere ganger den utløses.",
+      "keySpeed": {
+        "times": "Maks antall utløsere",
+        "title": "Tastetrykkhastighet",
+        "unit": "ganger"
+      },
+      "selected": "Valgte taster",
+      "set": "Taster angitt",
+      "title": "Åpne"
+    }
+  },
+  "menu": {
+    "addconnect": "Legg til enhet",
+    "assist": "Hurtigstart",
+    "bluetooth_firmware": "Trådløs fastvare",
+    "disconnect": "Koble fra",
+    "expTools": "Utvidelsesverktøy",
+    "fr_firmware": "Mottakeroppdatering",
+    "help": "Hjelpesenter",
+    "issue": "Tilbakemelding",
+    "keyboard_advance": "Avansert modus",
+    "keyboard_firmware": "Fastvareoppdatering",
+    "keyboard_he": "HE-modus",
+    "keyboard_light": "Baklys",
+    "keyboard_macro": "Makro",
+    "keyboard_map": "Tastekart",
+    "keyboard_test": "Tastetest",
+    "keyset": "Action",
+    "scroll": "Forbedret rulling",
+    "setting": "Innstillinger",
+    "switchSetting": "Bytt innstillinger"
+  },
+  "mouse": {
+    "batteryLife": "Batteritid",
+    "common": {
+      "disableKey": "Er du sikker på at du vil deaktivere denne knappen?",
+      "resetAll": "Denne handlingen vil slette alle lagrede data. Fortsette?",
+      "resetBtn": "Gjenopprette til standardinnstillinger?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Kablet",
+      "customDPITips": "Du kan angi egendefinerte DPI-verdier og tilordne dem til bestemte knapper; når du holder knappen inne, aktiveres den tilsvarende innstillingen.",
+      "dpiTip": "DPI (punkter per tomme) angir markørfølsomheten – en høyere verdi flytter markøren lenger for samme håndbevegelse.",
+      "gear": "Nivåer",
+      "previousSetting": "Hvis det ikke er noen handling på {{time}} sekunder, bekreftes det automatisk. Klikk «Tilbakestill» for å gå tilbake til de forrige innstillingene.",
+      "properties": "Systemets musinnstillinger",
+      "properties_open": "Åpne systemets musinnstillinger",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Pollingfrekvens",
+      "reportRateDesc": "Støtter opptil 8000Hz",
+      "reportTip": "Juster hvor ofte enheten sender rapporter tilbake til datamaskinen.",
+      "title": "DPI-innstillinger",
+      "wireless": "2.4GHz",
+      "xyTip": "DPI for X-aksen styrer markørens følsomhet i horisontal retning; DPI for Y-aksen styrer vertikal retning.",
+      "xy_split_label": "X/Y-deling"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Klassisk",
+      "custom_mode": "Egendefinert",
+      "desc": "Justerer markørfølsomheten dynamisk basert på musens bevegelseshastighet i sanntid.",
+      "jump_mode": "Hopp",
+      "mode": "Modusvalg",
+      "multiplier": "Utdatamultiplikator",
+      "natural_mode": "Gradvis",
+      "speed": "Inndatahastighet",
+      "title": "Dynamisk DPI"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Dyp",
+      "distinguish_key": "Uavhengige venstre/høyre-knapper",
+      "gear": "trinn",
+      "left_btn": "Venstre knapp",
+      "light_blocked": "Optisk bane blokkert",
+      "light_desc": "I hvilemodus er lysstrålen blokkert, så ingen klikk registreres. Trykk på knappen for å frigjøre banen – lyset når sensoren og utløser klikket, uten metallkontakter som slites ut eller dobbeltklikker over tid.",
+      "light_led": "LED",
+      "light_mode": "Optisk",
+      "light_pd": "Lyssensor",
+      "light_triggered": "Utløst",
+      "magnet_desc": "Velg hvor langt du må trykke før et klikk registreres.",
+      "magnet_mode": "Magnetisk",
+      "motor_desc": "Angi vibrasjonsstyrken.",
+      "motor_tip": "Angi vibrasjonsstyrken.",
+      "motor_trigger": "Haptisk tilbakemelding",
+      "off": "OFF",
+      "right_btn": "Høyre knapp",
+      "rt_desc": "Angi hvor langt knappen må bevege seg for å slippes og utløses på nytt.",
+      "rt_tip1": "Rapid Trigger:</br>Når det første klikket er registrert, slippes knappen så snart den har beveget seg opp den angitte avstanden, og når du deretter trykker knappen ned den angitte avstanden, utløses et nytt klikk. Du trenger ikke å slippe knappen helt.</br>Aktiveringsavstanden bestemmer hvor dypt du trykker for det første klikket. Rapid Trigger bestemmer hvor langt knappen må bevege seg for å slippes og utløses på nytt.",
+      "rt_tip2": "Felles vandringsgrense: </br>Summen av aktiveringsavstanden og Rapid Trigger-avstanden kan ikke overstige den totale vandringen (hvis den totale vandringen for eksempel er 12 trinn og aktiveringsavstanden er satt til 5 trinn, kan Rapid Trigger-avstanden settes til maksimalt 7 trinn).",
+      "shared_btn": "Museknapper",
+      "title": "Innstillinger for museknapputløsning",
+      "travel_easy": "Lett å utløse",
+      "travel_easy_tip": "Et lett trykk kan registreres som et klikk. Hvis du hviler fingeren på knappen, kan det føre til utilsiktede klikk (f.eks. at du skyter utilsiktet i et spill eller klikker på et element ved en feil). Hvis dette skjer, øker du aktiveringsavstanden.",
+      "travel_hard": "Vanskelig å utløse",
+      "travel_hard_tip": "Det kreves et dypere trykk for at et klikk skal registreres. Lette trykk blir kanskje ikke registrert (f.eks. at et skudd ikke avfyres i et spill, eller at du må trykke på nytt for å velge et element). Hvis dette skjer, reduserer du aktiveringsavstanden.",
+      "travel_recommend": "Anbefalt",
+      "travel_recommend_tip": "Anbefalt",
+      "travel_tip": "Risiko for utilsiktet aktivering",
+      "trigger_point": "Aktiveringsinnstillinger",
+      "trigger_travel": "Aktiveringsavstand"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "{{count}} klikk",
+      "current_level": "Trinn",
+      "hold": "Holdetid",
+      "idle": "Trykk på en museknapp for å prøve",
+      "last_hold": "Forrige holdetid",
+      "optical_title": "Optisk signal",
+      "press_level": "Aktiveringspunkt: trinn {{level}}",
+      "reset": "Klikk for å nullstille",
+      "travel_title": "Live-trykkdybde"
+    },
+    "key": {
+      "backward": "Tilbake",
+      "brightnessDown": "Lysstyrke ned",
+      "brightnessUp": "Lysstyrke opp",
+      "calculate": "Kalkulator",
+      "colorSwitch": "Bytt lysfarge",
+      "copy": "Kopier",
+      "customDpi": "Egendefinert DPI",
+      "cut": "Klipp ut",
+      "default": "Standard",
+      "dock": "Dock på/av",
+      "downScroll": "Rull ned",
+      "dpiLoop": "Bla gjennom DPI",
+      "email": "E-post",
+      "fn": "Fn",
+      "forward": "Fremover",
+      "he": "Optisk/magnetisk mikrobryter",
+      "home": "Vis skrivebord",
+      "homePage": "Åpne startside",
+      "launchPad": "Launchpad",
+      "left": "Venstreklikk",
+      "leftClick": "Venstreklikk",
+      "leftDouble": "Dobbelt venstreklikk",
+      "leftLock": "Venstreklikklås",
+      "leftScroll": "Rull til venstre",
+      "leftScrollSustain": "Kontinuerlig rulling til venstre",
+      "leftTilt": "Vipp til venstre",
+      "left_lock": "Venstreklikklås",
+      "lickDoubleClick": "Dobbelt venstreklikk",
+      "light": "Lyseffekt",
+      "lightModeSwitch": "Bla gjennom fargerik pusteeffekt",
+      "loop": "Løkke",
+      "loopColorfulBreathing": "Bla gjennom fargerik pusteeffekt",
+      "loopDpi": "Bla gjennom DPI",
+      "loopOpticalMagnetic": "Bla gjennom optisk/magnetisk",
+      "loopPollingRate": "Bla gjennom pollingfrekvens",
+      "middle": "Midtklikk",
+      "middleClick": "Midtklikk",
+      "modeToggleAll": "Veksle optisk/magnetisk",
+      "mute": "Demp",
+      "myComputer": "Min datamaskin",
+      "next": "Neste",
+      "nextDpi": "Neste DPI",
+      "nextPollingRate": "Neste pollingfrekvens",
+      "pageDown": "Side ned",
+      "pageUp": "Side opp",
+      "paste": "Lim inn",
+      "pause": "Spill av / pause",
+      "player": "spiller",
+      "prevDpi": "Forrige DPI",
+      "previous": "Forrige",
+      "prevPollingRate": "Forrige pollingfrekvens",
+      "refresh": "Oppdater",
+      "restoreFactory": "Tilbakestill til fabrikkinnstillinger",
+      "right": "Høyreklikk",
+      "rightClick": "Høyreklikk",
+      "rightScroll": "Rull til høyre",
+      "rightScrollSustain": "Kontinuerlig rulling til høyre",
+      "rightTilt": "Vipp til høyre",
+      "screenshot": "Skjermbilde",
+      "scrollLeftClick": "Vipp til høyre",
+      "scrollRightClick": "Vipp til venstre",
+      "sideKey": "Sideknapp",
+      "speedSwitch": "Bytt lyseffekthastighet",
+      "stop": "Stopp",
+      "swichLight": "Bytt lyseffekt",
+      "switchApp": "Bytt program",
+      "task": "Mission Control",
+      "trackballToScroll": "Trackball til rulling",
+      "upScroll": "Rull opp",
+      "volumeDown": "Volum ned",
+      "volumeUp": "Volum opp",
+      "webLessen": "Zoom ut",
+      "webMagnify": "Zoom inn"
+    },
+    "keyboard": "Tastatur",
+    "key_fun": {
+      "basic": "Grunnleggende knapper",
+      "disable": "Deaktiver knapp",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Spilltaster",
+      "game_tip": "Hold den tilordnede tasten for å gjenta valgte tastetrykk, med justerbart antall og frekvens.",
+      "keyboard": "Tastekombinasjoner",
+      "keyboard_tip": "Velg én eller flere modifikatortaster, og legg deretter til en standardtast. Klikk i feltet og trykk en tast, eller velg en fra høyre.",
+      "macro": "Makro",
+      "media": "Multimedietaster",
+      "pollingRate": "Pollingfrekvens",
+      "profile": "Profil",
+      "sensitive": "Følsomhet",
+      "shortCut": "Snarveistaster"
+    },
+    "key_game": {
+      "count": "Antall",
+      "infinite": "Ubegrenset",
+      "rate": "Frekvens"
+    },
+    "light": {
+      "colorFlowing": "Warwick-strøm",
+      "flashLight": "Blinkende neonlys",
+      "fullColorCycle": "Fullfargesyklus",
+      "soleBreathe": "Ensfarget pusting",
+      "soleFlowing": "Løpende lys",
+      "soleLight": "Ensfarget fast lys"
+    },
+    "macro": {
+      "isEmpty": "Opptaket kan ikke være tomt"
+    },
+    "menu": {
+      "angle": "Vinkeljustering",
+      "dpi": "DPI-innstillinger",
+      "gestures": "Gesture",
+      "he": "MagOptic-modus",
+      "key": "Tilpass",
+      "light": "Lys",
+      "macro": "Makro",
+      "poll_rate": "Pollingfrekvens",
+      "profile": "Profil",
+      "sys": "Avansert"
+    },
+    "mouse": "Mus",
+    "polling_rate": {
+      "daily": "Kontor",
+      "fps20k": "Sensorprøvetakingsmodus",
+      "game": "Spill",
+      "office_mode": "Standardmodus",
+      "office_mode_desc": "Jevn drift med stabil skanning.",
+      "rage_content": "Strømforbruket øker når konkurransemodus er aktivert.",
+      "rage_desc": "≥20K sensorskannefrekvens for lavere latens og høyere presisjon. Bruker mer strøm.",
+      "rage_mode": "Konkurransemodus",
+      "rage_title": "Vil du aktivere konkurransemodus?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Endre ikon",
+      "selectMode": "Velg modus"
+    },
+    "scroll": {
+      "acceleration": "Hastighetsakselerasjon",
+      "consecutive_times": "Antall kontinuerlige rullinger",
+      "demo": "Rulledemo",
+      "direction": "Rulleretning",
+      "duration": "Rullevarighet",
+      "interval": "Rulleintervall (ms)",
+      "scroll": "Horisontal rulling",
+      "speed": "Rullehastighet",
+      "step": "Minste rullesteg",
+      "tip_acceleration": "Sett rulleakselerasjon til et multiplum av gjeldende verdi.",
+      "tip_consecutive_times": "Etter kontinuerlig rulling byttes det automatisk til jevn rulling",
+      "tip_demo": "Du kan prøve ut den forbedrede bølgeinnstillingen her",
+      "tip_direction": "Endre retningen for musrulling",
+      "tip_disconnect": "Forbedret rulling krever at du laster ned Assist for å bruke den",
+      "tip_interval": "Intervalltid for kontinuerlig rulling",
+      "tip_speed": "Øk rullehastigheten"
+    },
+    "shortcut_tooltip": {
+      "general": "Følgende funksjonsinnstillinger fungerer bare på bærbare Mac- og Windows-datamaskiner (ikke på stasjonære datamaskiner).",
+      "mac": "De følgende funksjonsinnstillingene trer bare i kraft på Mac-systemet",
+      "win": "De følgende funksjonsinnstillingene trer bare i kraft på Windows-systemet"
+    },
+    "sys": {
+      "angle": "Vinkeljustering",
+      "angle_correction_after": "Etter justering",
+      "angle_correction_no": "Før justering",
+      "angle_preview": "Før og etter",
+      "angle_reset_btn": "Tilbakestill til 0°",
+      "backward": "Omvendt",
+      "battery_indicator": "Batteriindikator",
+      "delay": "Debounce-tid",
+      "forward": "Standard",
+      "funConfig": "Systemfunksjoner",
+      "keyResponseTime": "Tasteresponstid",
+      "leftLock": "Venstreklikklås",
+      "line": "Vinkelfeste",
+      "lock": "Lås",
+      "lod": "Løftedistanse",
+      "motion": "Motion Sync",
+      "pairBond": "Paringssnarvei",
+      "pairLimit": "Paringstaster støtter bare 1–3 taster",
+      "power": "Strømstyring",
+      "respSeconds": "Responstid (ms)",
+      "scroll": "Rulleretning",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Sensorytelse",
+      "sleep": "Enhetsdvale",
+      "unlock": "Lås opp",
+      "wave": "Krusningskontroll"
+    },
+    "tip": {
+      "leftLock": "Venstreklikkonfigurasjonen er låst og kan ikke konfigureres."
+    },
+    "tips": {
+      "advanceDelayDesc": "I avansert modus kan du sette en uavhengig responsforsinkelse for hver enkelt tast.",
+      "angleDesc": "Juster musesensorvinkelen slik at en mus som holdes litt skrått fortsatt sporer presist på den horisontale aksen.",
+      "delayDesc": "Sett forsinkelse for å unngå falske utløsninger fra raske museklikk / vibrasjoner.",
+      "factorySetDesc": "Ved å klikke på dette slettes de gjeldende innstillingene på enheten og den tilbakestilles til fabrikkinnstillinger",
+      "fps20kDesc": "Musesensoren fanger 20 000 bilder av musematteoverflaten per sekund, og gir nøyaktig og forsinkelsesfri sporing av musebevegelser.",
+      "indicatorDesc": "Denne bryteren styrer bare visningen av normalt batterinivå og påvirker ikke varsler om lavt batteri.",
+      "leftLockDesc": "Mens venstreklikklås er på, kan ikke venstreknappen tilordnes på nytt.",
+      "lineDesc": "Filtrerer intelligent bort mindre håndvibrasjoner for å redusere baneavvik langs de horisontale og vertikale aksene.",
+      "lodCurr": "Gjeldende løftedistanse for musen",
+      "lodDesc": "Den maksimale høyden der musebevegelse fortsatt registreres og spores.",
+      "motionDesc": "Synkroniserer sensorinngang med systemrespons for å redusere hakking eller forsinkelse på markøren.",
+      "pairBondDesc": "Tilpass tastekombinasjonen, og trykk den samtidig i 4 sekunder for å gå inn i Bluetooth/2.4G-paringsmodus.",
+      "scrollDirDesc": "Retningen skjerminnholdet beveger seg i når musehjulet rulles opp eller ned",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Forbedrer presisjonen og stabiliteten til musen ved tegning av lineære, sirkulære og andre baner.",
+      "sleepDesc": "Støtter automatisk dvale når enheten er inaktiv over en tidsgrense i trådløs modus.",
+      "waveDesc": "Reduserer bølgete markørspor forårsaket av håndskjelvinger for jevnere bevegelse."
+    },
+    "wheel": {
+      "adjustTimeout": "Kalibreringstidsavbrudd",
+      "sensitivity": "Følsomhet"
+    }
+  },
+  "notify": {
+    "emptyHid": "Ingen HID-enhet valgt",
+    "fail": "Mislyktes",
+    "fr_not_connect": "Driveren kan ikke brukes etter at enheten går i dvalemodus; du kan vekke enheten ved å berøre en av knappene",
+    "hidAlreadyConnected": "HID-enhet tilkoblet",
+    "hidConfNotBrand": "Dette merket støttes for øyeblikket ikke",
+    "hidConfNotFound": "Ingen gyldig HID-enhetskonfigurasjon funnet",
+    "hidDeviceNotFount": "HID-enhet ikke til stede",
+    "hidUnconnected": "HID-enhet ikke tilkoblet",
+    "import": {
+      "layout": "Tastaturoppsettet ditt er importert",
+      "title": "Import vellykket"
+    },
+    "invalid_macro_json": "Ugyldig makrokonfigurasjon",
+    "invalid_rgb_json": "Ugyldig konfigurasjon",
+    "keyboard_not_support_wireless": "Tastaturets fastvare støtter ikke trådløs",
+    "keycodeNotFound": "Feil i tastekodekonfigurasjon",
+    "limited": "Maksgrense overskredet",
+    "macroSizeLimit": "Makrostørrelsen overskrider tilgjengelig størrelse",
+    "notSupportHid": "Denne nettleseren støtter ikke HID-tilkobling. Bruk Chrome, Edge eller Opera for å koble til",
+    "select_key": "Please select a button first",
+    "sleep": "Ingen tilkoblet enhet eller enheten er i dvalemodus",
+    "success": "Vellykket",
+    "success_competitive": "Bytt til konkurransemodus",
+    "success_connect": "Tilkobling vellykket",
+    "success_office": "Bytt til standardmodus",
+    "unknownErr": "Ukjent feil"
+  },
+  "onboarding": {
+    "completed": "Veiledning fullført 🎉",
+    "connect": {
+      "description": "Koble tastaturet til datamaskinen med en USB-kabel.",
+      "title": "Koble til tastaturet"
+    },
+    "entry": "Kom i gang",
+    "flow": {
+      "connect": "Koble til enhet",
+      "keymap": "Endre taster",
+      "light": "Bakgrunnslyseffekter"
+    },
+    "hint": "Klikk på det uthevede området for å fullføre handlingen, eller hopp over omvisningen.",
+    "keymap": {
+      "select_a": {
+        "description": "Klikk på «A» i funksjonspanelet nedenfor for å endre mellomromstasten.",
+        "title": "Trinn 2 · Endre den til «A»"
+      },
+      "select_space": {
+        "description": "Klikk på mellomromstasten nederst på tastaturet for å velge den.",
+        "title": "Trinn 1 · Velg mellomromstasten"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Bruk fargevelgeren til høyre for å angi fargen til grønn.",
+        "title": "Trinn 2 · Angi den til grønn"
+      },
+      "select_static": {
+        "description": "Velg «Ensfarget» blant lyseffektene nedenfor.",
+        "title": "Trinn 1 · Velg «Ensfarget»"
+      }
+    },
+    "skip": "Hopp over omvisning",
+    "step": "TRINN"
+  },
+  "os_key_switch": {
+    "cancel": "Avbryt",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Gjeldende operativsystem: {{os}}",
+    "desc": {
+      "mac": "Vil du endre Alt- og Win-tastene til Opt og Cmd?",
+      "win": "Vil du endre Opt- og Cmd-tastene til Alt og Win?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Bytt tastaturoppsett",
+    "title": {
+      "mac": "macOS er oppdaget på denne datamaskinen",
+      "win": "Windows er oppdaget på denne datamaskinen"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "Bildeformatet kan bare være PNG, JPG eller GIF"
+    },
+    "resolution": {
+      "limit": "Bildestørrelsen kan ikke overstige 240×240"
+    },
+    "size": {
+      "limit": "Bildefilstørrelsen kan ikke overstige 300KB"
+    },
+    "upload": {
+      "format": "PNG eller JPG (maks. 500KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Denne funksjonen kan velge maksimalt {{count}} taster"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Skanneintervall"
+    },
+    "file_extra_properties_not_supported": "Filen inneholder attributter som ikke støttes",
+    "file_import_failed": "Kunne ikke importere fil",
+    "file_upload_no_config_file": "Konfigurasjonsfil ikke oppdaget. Last opp",
+    "info": "Enhetsinfo",
+    "infos": {
+      "bluVersion": "Bluetooth-versjon",
+      "deviceDesc": "Fastvareversjon",
+      "name": "Navn"
+    },
+    "json_config": "JSON-innstilling",
+    "lng": "Språk",
+    "log": "Versjonsmerknader",
+    "onlyview": "Dette tastaturets konfigurasjon kan ikke endres.",
+    "other": "Annet",
+    "others": {
+      "debounce": {
+        "name": "Tasteforsinkelsesrespons",
+        "tip": "Etter aktivering kan minste responsforsinkelse settes til 0ms",
+        "title": "Juster minimumsverdi",
+        "warning": {
+          "title": "Er du sikker på at du vil aktivere det?"
+        }
+      }
+    },
+    "theme": "Utseende",
+    "updateLog": "Versjonshistorikk"
+  },
+  "snap": {
+    "list": "Bundne kommandoer"
+  },
+  "test": {
+    "btn": {
+      "reset": "Test på nytt",
+      "reset_bindings": "Fjern bindinger"
+    },
+    "msg": {
+      "bind_success": "{{count}} taster er bundet til {{audioName}}",
+      "bind_success_single": "{{keyName}}-tasten er bundet til {{audioName}}",
+      "no_key_selected": "Velg tasten som skal bindes først",
+      "reset_success": "Tilbakestilling vellykket",
+      "storage_full": "Utilstrekkelig lagringsplass",
+      "unsupported_format": "Lydformatet støttes ikke. Bruk MP3, WAV, OGG eller M4A.",
+      "upload_success": "Lyd lastet opp"
+    },
+    "per_key_sound": {
+      "desc": "Tilordne en unik lyd til hver tast. Når denne funksjonen er deaktivert, bruker alle taster den valgte lyden som standard.",
+      "tip": "I ikke-testmatrise-modus kan du bare stille inn én felles tasteresponslyd."
+    },
+    "sound": {
+      "tip": "Når bryteren er på, gir tastetesting lydtilbakemelding, og du kan velge foretrukket lyd."
+    },
+    "sound_btn": {
+      "Balloon": "Ballong",
+      "CarHorn": "Bilhorn",
+      "Cartoon": "Tegneserie",
+      "CoinCollecting": "Myntinnsamling",
+      "custom": "Egendefinert",
+      "default": "Standard",
+      "DogBarking": "Hundebjeff",
+      "Donkey": "Esel",
+      "Glass": "Glass",
+      "PartyHorn": "Festfløyte",
+      "PhoneDial": "Telefonoppringning",
+      "Punch": "Slag",
+      "RubberChicken": "Gummikylling",
+      "RubberToy": "Gummileke",
+      "Sneeze": "Nys"
+    },
+    "title": {
+      "custom_sound": "Egendefinert lydbibliotek",
+      "per_key_sound": "Lydtilordning per tast",
+      "reset_custom_bindings": "Er du sikker på at du vil tilbakestille lydbindingene?",
+      "sound": "Aktiver lydeffekter",
+      "sound_effect": "Valg av lydeffekt",
+      "uploaded_sounds": "Opplastede lyder"
+    },
+    "upload": {
+      "browse": "bla for å laste opp",
+      "info": "Støttet: MP3, WAV, OGG, M4A ·  Total grense: 25 MB  ·  Anbefalt lyd: 1–2 sekunder",
+      "placeholder": "Dra og slipp lydfiler her, eller"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Velg en tast først."
+    },
+    "key": {
+      "direction": "8-veis vinkelfeste",
+      "gesture": "Bevegelsesmodus",
+      "held": "Hold",
+      "scroll": "Rull",
+      "scrollLock": "Rullelås",
+      "tap": "Trykk"
+    },
+    "keycode": {
+      "key": "tast",
+      "modifiers": "Modifikatorer"
+    },
+    "key_fun": {
+      "basic": "Grunnleggende",
+      "comb": "Kombinasjonstast",
+      "feature": "Vinkelfeste",
+      "keyCombination": "Tastekombinasjon",
+      "layer": "Lag",
+      "macro": "Makro",
+      "simulate": "Trykk samtidig",
+      "single": "Trykk / hold",
+      "special": "Spesialtaster",
+      "trackball": "Trackball"
+    },
+    "onlyOneNormalKey": "Du kan bare stille inn én standardtast.",
+    "placeholder": {
+      "selectionKeys": "Valgtaster"
+    },
+    "selectInputFirst": "Velg et inndatafelt først.",
+    "slide": {
+      "leftSlide": "Sveip til venstre",
+      "rightSlide": "Sveip til høyre",
+      "underSlide": "Sveip ned",
+      "upSlide": "Sveip opp"
+    },
+    "tips": {
+      "angleGearsDesc": "Hvis du for eksempel tilordner «90°» til tast 4, vil et klikk på tast 4 sette orienteringen for det gjeldende laget til 90° (horisontalt).",
+      "directionDesc": "For eksempel: Når tast 4 er bundet til «åtteveis navigasjon»-funksjonen, vil trackballen rotere 45 grader med klokken når tast 4 klikkes. Gjentatte klikk gir en ny 45-graders rotasjon, og så videre.",
+      "disTapLayer": "Laget kan bare stilles inn med et langt trykk",
+      "disTwoMs": "To museknapper kan ikke stilles inn samtidig",
+      "gestureDesc": "For eksempel: Når tast 4 er tilordnet «bevegelsesmodus», og ønsket tasteverdi som skal sendes ut er bundet i «trackball»-kolonnen, kan den angitte tasteverdien sendes ut ved å trykke tast 4 og skyve trackballen opp, ned, til venstre eller høyre.",
+      "held": "Mens den holdes",
+      "heldTerm": "Hold inne i mer enn {{ms}} ms",
+      "knobNotSupportSet": "Knotten kan ikke stille inn denne funksjonen",
+      "layerDesc1": "Støtter 0–7 lag, og hvert lags taster kan stilles inn til å binde ulike vinkler og funksjoner.",
+      "layerDesc2": "For eksempel kan tast 4 på lag 0 bindes til «rull opp og ned», og tast 4 på lag 1 kan bindes til «åtteretnings-bytte».",
+      "layerHeaderDesc": "Standardlaget er 0. Kommandoene nedenfor brukes til å aktivere og deaktivere lag. Hvis flere lag er aktive samtidig, har tastaturoppsettet for laget med høyest nummer forrang. Som en generell regel anbefales det å bruke `MO(n)` for lag som er ment for midlertidig bruk, og `TO(n)` for lag som er ment for bytting. *Merk: Siden `TG(n)` krever at du manuelt håndterer på/av-tilstanden, er det en mulighet for at et utilsiktet lag forblir aktivt.",
+      "layerMODesc": "Denne tasten aktiverer det n-te laget bare mens den holdes nede. Slipp tasten, og systemet går tilbake til utgangstilstanden. Denne funksjonen er svært nyttig når du ønsker å bruke et annet lag midlertidig, likt Fn-tasten.",
+      "layerTGDesc": "Veksle på/av-tilstanden for lag n. Hvis lag n er av, aktiveres det; hvis det er aktivt, deaktiveres det. Tilstanden forblir uendret etter at knappen slippes, til den trykkes igjen. Siden det er nødvendig å kontinuerlig overvåke lagenes på/av-tilstand, er det vanligvis mer praktisk å bruke MO(n) eller TO(n).",
+      "layerTODesc": "Trykk denne knappen én gang for å bytte til lag n. Da deaktiveres alle lag – bortsett fra standardlaget. Denne funksjonen er ideell når du ønsker å angi et bestemt lag som ditt primære arbeidslag.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "For eksempel: Når tast 4 er bundet til «rull opp og ned», kan trackballen styre vertikal bevegelse av vinduet når tast 4 trykkes. For eksempel: Når tast 4 er bundet til «rull opp og ned», kan trackballen styre vertikal bevegelse av vinduet når tast 4 trykkes.",
+      "selectKey": "Valgtaster",
+      "simulateAlreadyAddRow": "Send inn det gjeldende listeinnholdet før du legger til mer.",
+      "simulateAlreadyExists": "Denne kombinasjonen av taltaster finnes allerede.",
+      "simulateAntiGhosting": "Denne tastekombinasjonen er for tilbakestillingsfunksjonen. Velg andre kombinasjoner",
+      "simulateMaxLen": "Maksimalt fire taster kan velges",
+      "simulateMaxList": "Overskred maksimalt antall lagringer",
+      "simulateMinLen": "Velg minst to taster",
+      "tap": "Ved trykk",
+      "tapTerm": "Slipp innen {{ms}} ms",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Skriv inn en tittel"
+    },
+    "title": {
+      "advanceFeatures": "Avanserte lagkontroller",
+      "basickey": "Grunnleggende taster",
+      "bindList": "Bundne kommandoer",
+      "defaultFeatures": "Snap-vinkel",
+      "dpiReturnRate": "DPI / pollingfrekvens",
+      "gesture": "Trackball-bevegelse",
+      "modifierKey": "Modifikatorer"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Launcher krever VIA-json-filen for den valgte enheten. Klikk på knappen «Bekreft» nedenfor og last opp json-filen for den valgte enheten for å bruke Launcher. Du kan få VIA-json-filen fra produktleverandøren.",
+      "title": "Opplasting av VIA-json-fil"
+    }
+  }
+}

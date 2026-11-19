@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Meddelande:"
+    },
+    "debounce": {
+      "defer_global": "Debouncing per tangentbord. Vid varje tillståndsförändring startas en global timer. När DEBOUNCE millisekunder har passerat utan några förändringar, skickas alla inmatningsförändringar. Detta är den mest högpresterande algoritmen med lägst minnesanvändning och är motståndskraftig mot brus.",
+      "defer_per_key": "Debouncing per tangent. Vid varje tillståndsförändring startas en timer för den enskilda tangenten. När DEBOUNCE millisekunder har passerat utan ytterligare förändringar för den tangenten, registreras och skickas tangentens statusförändring.",
+      "eager_defer_per_key": "Debouncing per tangent. Vid en nedtryckning registreras åtgärden omedelbart, följt av DEBOUNCE millisekunder utan ytterligare inmatning för den tangenten. Vid en uppsläppning startas en timer för den specifika tangenten. När DEBOUNCE millisekunder har passerat utan ytterligare förändringar, registreras och skickas uppsläppningen för tangenten.",
+      "eager_per_key": "Debouncing per tangent. Vid varje tillståndsförändring sker reaktionen omedelbart, följt av DEBOUNCE millisekunder utan ytterligare inmatning för den tangenten.",
+      "none": "Ingen debounce behandling utförs.",
+      "tip": {
+        "1": "”EAGER PER KEY” är det rekommenderade debounceläget där tangenten svarar omedelbart vid nedtryckning, men ytterligare inmatningar på den tangenten ignoreras under den valda svarstiden.",
+        "2": "Om du vill välja andra debouncelägen, klicka på ”?”-knappen högst upp för att få en förklaring av de andra debounce lägena.",
+        "3": "När svarstiden är nära 0 ms kan problem med dubbelklick uppstå."
+      }
+    },
+    "macro": {
+      "gesture": "Håll alltid gestläge på",
+      "gesture_description": "När det är aktiverat behöver du inte tilldela en gestknapp.",
+      "gesture_not_configured": "Det går inte att öppna. Gå först till inställningen \"Knappfunktion – Styrkula\" för att ställa in utdatavärdet.",
+      "scroll": "Håll alltid rullningsläge på",
+      "scroll_description": "Efter aktivering behöver du inte koppla till gestknapparna.",
+      "title": "Gestbeteende (välj ett)"
+    },
+    "nkro": {
+      "desc": "NKRO (N-Key Rollover) är en tangentbordsinmatningsteknik som möjliggör samtidig nedtryckning av ett obegränsat antal tangenter utan några inmatningskonflikter eller tappade signaler. Att inaktivera NKRO innebär att tangentbordet korrekt registrerar upp till 6 samtidiga tangenttryckningar.",
+      "title": "NKRO-inställning"
+    },
+    "performance": {
+      "mode_battery": "Batteriläge",
+      "mode_high": "Högprestandaläge",
+      "mode_normal": "Standardläge",
+      "title": "Växla prestandaläge"
+    },
+    "poll_rate": "Polling Rate Inställning",
+    "poll_rate_tip": {
+      "bt": "Bluetooth-anslutningsläge",
+      "bt_desc": "I Bluetooth-anslutningsläge är avsökningsfrekvensen fast på 125Hz. Denna inställning kan inte ändras på grund av begränsningar i anslutningen.",
+      "fr": "2,4 GHz-anslutningsläge",
+      "usb": "Kabelanslutningsläge"
+    },
+    "sleep": {
+      "backlight": "Starttid för automatisk avstängning av bakgrundsbelysning",
+      "magnet": "Tangentbordsmatrisens vilotid",
+      "magnet_range": "Matrisens vilotid måste vara längre än tiden för att bakgrundsbelysningen ska stängas av och kortare än vilolägets timeout.",
+      "magnet_tip": "Hall-effekt-tangentbordets matrisavläsning kräver att vilotiden är mer än 60 sekunder",
+      "time": "Starttid för automatiskt viloläge"
+    },
+    "tips": {
+      "keepLayer_close": "2. Om det här alternativet är inaktiverat växlar NapePro tillsammans med lager 1 när du går till redigeringsskärmen för lager 1.",
+      "keepLayer_enable": "1. Om det här alternativet är aktiverat, till exempel om NapePro körs på \"Lager 0\", behåller NapePro tangentmappningen för \"Lager 0\" även om du växlar till redigeringsskärmen för \"Lager 1\"."
+    },
+    "title": {
+      "keepLayer": "Lagerredigeringsläge"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. Som standard används styrkulan för att flytta markören\\n2. När funktionen är aktiverad växlar du lager genom att rulla styrkulan en anpassad sträcka; efter en stunds inaktivitet växlas det automatiskt tillbaka till det normala lagret\\n    (Anpassa detta under ”Snap Action” → Styrkula)",
+      "title": "Lagerväxling med styrkula"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Enhet ansluten",
+        "idle": "Tryck för att ansluta enheten",
+        "pending": "Startar auktorisering..."
+      },
+      "download_assistant": {
+        "idle": "Klicka för att ladda ner den senaste Assistant"
+      },
+      "resume_assistant": {
+        "done": "Fortsätt bearbetning",
+        "idle": "Assistant aktiverad",
+        "pending": "Bearbetningen fortsätter…",
+        "prompt": "Jag har öppnat den"
+      },
+      "undo_remap": {
+        "done": "Tangentmappning ångrad",
+        "idle": "Ångra den här tangentmappningen",
+        "pending": "Ångrar..."
+      }
+    },
+    "clear_tooltip": "Rensa konversation",
+    "close_tooltip": "stängd",
+    "deep_thinking": "Djuptänkande",
+    "generated_content_notice": "Det AI-genererade innehållet kan innehålla fel. Verifiera det.",
+    "input_placeholder": "Fråga Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Fokus på snabbt svar",
+        "label": "Snabbare"
+      },
+      "deepseek-v4-pro": {
+        "description": "För mer komplexa uppgifter",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Balanserad",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Normal",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Körningen slutförd, men inget visningsbart svar mottogs.",
+    "pin": {
+      "tooltip_off": "Lossa",
+      "tooltip_on": "Fäst chattfönstret"
+    },
+    "pinned_success": "Dialogfönstret har fästs och kan inte dras.",
+    "quick": {
+      "connect_keyboard": "Mappa om mellanslagstangenten till A",
+      "remap_space": "Ändra ljuseffekten till Band Spiral Val",
+      "set_light": "Hjälp mig att öppna Discord"
+    },
+    "result": {
+      "connect_failed": "Anslutningen misslyckades: {{error}}",
+      "device_connected": "Enhet ansluten",
+      "no_device_undo": "Ingen enhet är ansluten, så mappningen kan inte ångras.",
+      "no_remap_to_undo": "Det finns ingen mappning att ångra.",
+      "undo_failed": "Det gick inte att ångra mappningen: {{error}}",
+      "undo_success": "Ångrade den senaste mappningen och återställde {{count}} tangent(er)."
+    },
+    "select_model": "Välj modell",
+    "status": {
+      "answering": "Svarar",
+      "executing": "Kör",
+      "loading": "Läser in",
+      "thinking": "Tänker",
+      "verifying": "Verifierar"
+    },
+    "stopped": "Stoppad",
+    "title": "Keychron AI",
+    "unpinned_success": "Lossad",
+    "welcome": "Hej! \"Keychron AI Assistant\" kan hjälpa dig att ansluta enheter, mappa om tangenter, anpassa ljuseffekter, skapa makron med mera. Fråga mig gärna vad som helst!"
+  },
+  "application": {
+    "addr": "Snabbstart av webbsida",
+    "add_addr": "Lägg till adress",
+    "apple_silicon_version": "Ladda ner för Apple Silicon (.pkg)",
+    "app_duplicate": "Applikationen finns redan, det är inte nödvändigt att lägga till den igen.",
+    "app_hint": "Du kan ställa in en snabbkommando-tangent, välja programvaran du vill öppna snabbt och sedan binda den till en tangent.",
+    "app_placeholder": "Vänligen välj en applikation",
+    "clear_all": "Rensa allt",
+    "desktop_old_content": "Ladda ner och installera den senaste versionen av skrivbordstjänsten för att använda den här funktionen.",
+    "desktop_old_title": "Upptäckte en föråldrad skrivbordstjänst.",
+    "download_keychron_assistant": "Om det inte är installerat, klicka för att ladda ner",
+    "download_new_assistant_tip": "Ladda ner den senaste Keychron Assistant för att använda alla funktioner.",
+    "download_zip_tip": "Meddelande: Innan du installerar Keychron Assist måste du packa upp den nedladdade filen.",
+    "file_not_found": "Filen finns inte",
+    "intel_version": "Ladda ner för Intel Macs (.dmg)",
+    "keySetting": "Den här tangenten har redan en genväg!",
+    "key_no_conf": "Inga snabbkommandon har ställts in",
+    "limited": "Maxgräns överskriden. För närvarande är gränsen för snabbstarter 5. Vi planerar att öka detta antal i framtiden.",
+    "need_keychron_assistant": "Denna funktion kräver att Keychron Assistant är igång",
+    "no_key_selected": "Ingen tangent vald",
+    "open_assistant_no_response_tip": "Om inget händer efter att du klickat på \"Öppna\", ladda ner den senaste Assistant och försök igen.",
+    "open_tip1": "1. Snabbstartsfunktionen innebär att binda appen du vill starta snabbt till en viss knapp; klicka på knappen för att starta snabbt.",
+    "open_tip2": "2. Ladda först ner Assist och lägg sedan till appen du vill starta snabbt. Återgå slutligen till Launcher för tangentbindning och start.",
+    "select_key_to_bind": "Välj tangenter från tangentbordet för att binda denna inställning",
+    "soft": "Snabbstart-applikation",
+    "submit_hint": "Välj den programvara du vill öppna snabbt och klicka sedan på [Submit]. Efter inskickning kan snabböppning aktiveras och användas.",
+    "title_placeholder": "Anpassad titel (valfritt)",
+    "unsupported_feature": "Funktion stöds inte",
+    "unsupported_feature_download_new_version": "Den här funktionen stöds inte. Ladda ner den senaste versionen för att prova den.",
+    "url": "Öppna en webbsida snabbt",
+    "url_hint": "Du kan ställa in en snabbkommando-tangent, välja den webbadress du vill öppna snabbt och sedan binda den till en tangent.",
+    "url_placeholder": "Vänligen ange en giltig URL"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Fortsätt",
+      "later": "Senare",
+      "openSystemPreferences": "Öppna Systeminställningar",
+      "restartMessage": "Behörighet för hjälpmedel har beviljats. Appen behöver startas om för att träda i kraft.",
+      "restartNow": "Starta om nu",
+      "restartTitle": "Behörighet beviljad",
+      "step1": "Klicka på knappen nedan för att gå till systemets behörighetssida för hjälpmedel",
+      "step2": "Hitta och aktivera behörighetsomkopplaren för Launcher Assistant",
+      "step3": "Ange ditt lösenord",
+      "step4": "Efter auktorisering, avsluta appen och öppna den igen för att den ska träda i kraft\"",
+      "welcomeTitle": "Välkommen till Assistant"
+    },
+    "click_no_response_tip": "Öppna datorns musinställningar för alternativ för pekare, rullning och klick.",
+    "common": {
+      "add": "Lägg till",
+      "back": "Tillbaka",
+      "delete": "Ta bort",
+      "info": "Info",
+      "refresh": "Uppdatera",
+      "settings": "Inställningar"
+    },
+    "hint_reset": "Enhetsbyte upptäckt. På grund av skillnader i layout kanske vissa tangenter inte fungerar som visas i Snabbstart. Vill du återställa inställningarna för att matcha den nya layouten?",
+    "hint_reset_1": "Upptäckte att du har bytt till en annan enhet. Vill du återställa dina inställningar?",
+    "hint_reset_2": "(Obs: På grund av skillnader i layout mellan modeller kan Snabbstart-vyn avvika från de faktiska funktionerna, vilket kan leda till att vissa tangenter inte fungerar.)",
+    "home": {
+      "addAddress": "Lägg till adress",
+      "addSoftwareDescription": "Lägg till programvaran du vill öppna snabbt nedan och klicka sedan på 「Quick Start」 för att binda knappen i startprogrammet",
+      "delete": "radera",
+      "onceAddedDescription": "När du har lagt till din app nedan, klicka på knappen för att gå tillbaka",
+      "quickStartApplication": "Snabbstart-applikation",
+      "search": "Sök",
+      "setUpQuickStart": "Konfigurera snabbstart",
+      "tooltipText1": "1. Snabbstartsfunktionen innebär att du binder den applikation du vill starta snabbt till en viss knapp. Klicka på knappen för att starta direkt.",
+      "tooltipText2": "2. Klicka på \\\"+\\\" tecknet nedan för att välja den snabbstart du vill starta och klicka på \\\"Open Quick Start\\\" för att återgå till startprogrammet för att binda och starta."
+    },
+    "license": {
+      "agree": "Acceptera",
+      "disagreeAndWithdraw": "Avböj och återkalla",
+      "userLicenseAgreement": "Slutanvändarlicensavtal",
+      "welcomeDescription": "Vänligen godkänn",
+      "welcomeDescriptionEnd": "så att vi kan ge dig bättre service",
+      "welcomeTitle": "Välkommen till Assistant"
+    },
+    "open_title": "1. För snabbstartsarbete behöver du ladda ner Assist för att använda det",
+    "open_title2": "2. Vi rekommenderar att du laddar ner och installerar den senaste versionen av Assist på grund av programuppdateringen.",
+    "settings": {
+      "aikeyUpdate": "AIKey-förbättringar: anpassningsbara mallar och snabbutlösare, förbättrad kommandodistribution och svarshantering, vilket ger bättre stabilitet och användbarhet.",
+      "autostart": "Starta automatiskt vid uppstart",
+      "currentLatestVersion": "Senaste tillgängliga versionen",
+      "endUserLicenseAgreement": "Slutanvändarlicensavtal",
+      "fixedKnownIssues": "Fixade kända problem",
+      "interfaceOptimization": "Gränssnittsoptimering",
+      "language": "språk",
+      "mosUpdate": "Optimering av MOS-rullning/acceleration: omarbetad accelerationskurva och samplingsstrategi för smidigare, mer konsekvent kontroll vid både låga och höga hastigheter, med minskat skakande och latens.",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. Varumärket Keychron Assistant ägs av Keychron eller är registrerat hos berörda myndigheter. Alla andra varumärken tillhör sina respektive ägare.",
+      "nkroDescription2": "Att inaktivera NKRO innebär att tangentbordet korrekt registrerar upp till 6 samtidiga tangenttryckningar.",
+      "selectLanguage": "VäljSpråk",
+      "title": "Inställningar",
+      "updateLog": "Uppdateringslogg"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Gateron Jade Magnetisk Brytare",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Lime-fast Magnetisk Brytare",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Vissa tangenter kunde inte kalibreras, kontrollera brytaren på tangentbordet och tangentens inställning!",
+    "set_successfully": "Växlingskonfigurationen har ändrats framgångsrikt.",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Kontrollera att den utbytta magnetiska brytaren på tangentbordet överensstämmer med det valda alternativet för magnetisk brytare.",
+    "sure_content2": "Klicka på knappen ”Bekräfta” nedan så kommer du till kalibreringssidan för att kalibrera dessa tangenter.",
+    "sure_title": "Är du säker på att du vill ändra brytartyp?",
+    "switch_type_settings": "Inställningar för brytartyp",
+    "tip": {
+      "1": "Denna funktion gör det möjligt att ställa in hela tangentbordets magnetiska brytartyp. När det är konfigurerat ändras tangenternas kantfärg beroende på den valda brytartypen. Inställningsordningen är följande:",
+      "2": "Byt först ut alla magnetiska brytare på tangentbordet (hela tangentbordet kan endast stödja en typ av magnetisk brytare) och kontrollera om de utbytta brytarna finns med i listan nedan.",
+      "3": "Välj typen av magnetisk brytare nedan och klicka på knappen ”Ställ in alla tangenter” för att slutföra konfigurationen.",
+      "4": "Kalibrera om alla tangenter för att undvika påverkan av olika typer av magnetiska brytare."
+    },
+    "tip_reset": "Om du klickar på denna återställningsknapp raderas alla tidigare konfigurerade snabbstartsalternativ.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC KOM Magnetisk Brytare"
+  },
+  "common": {
+    "advance": "Avancerat",
+    "basic": "Grundläggande",
+    "beta_test_version": "Betatest",
+    "cancel": "Stäng",
+    "cancel_btn": "Avbryt",
+    "clear": "Rensa",
+    "close": "Av",
+    "connected": "Ansluten",
+    "connect_btn": "Anslut",
+    "connect_tip": "vill ansluta till en HID-enhet",
+    "create": "Skapa",
+    "delete": "Radera",
+    "deleteConfirm": "Bekräfta återställning av denna data?",
+    "disconnected": "Ej ansluten",
+    "download": "Ladda ner",
+    "empty": "Tom",
+    "error": "Fel",
+    "export": "Exportera",
+    "general": "Allmänt",
+    "hide": "Dölj",
+    "iknow": "Bekräftat",
+    "import": "Importera",
+    "is": "Ja",
+    "keyboard": "Tangentbord",
+    "key_back": "Återställ",
+    "key_confirm": "Bekräfta",
+    "loading": "Laddar...",
+    "matrix": "Testmatris",
+    "max_string_length": "Texten överskrider gränsen för maximal längd",
+    "min": "Minuter",
+    "mouse": "Mus",
+    "noResult": "Inga resultat",
+    "not": "Nej",
+    "notSubmit": "Ej inskickad data. Skicka nu?",
+    "on": "på",
+    "open": "På",
+    "paired": "parade",
+    "plugged_in": "Ansluten",
+    "plug_and_ret": "Anslut enheten och försök igen.",
+    "plug_and_retry": "Anslut enheten och försök igen",
+    "recover": "Återställ",
+    "reset": "Återställ",
+    "resetLayout": "Återställ layout",
+    "reset_single": "Enskild återställning",
+    "resolution_not_support": "Tangentbordskartan kan inte visas eftersom webbläsarfönstret är för litet",
+    "results": "Resultat",
+    "save": "Spara",
+    "search": "Sök",
+    "select": "Välj",
+    "selectall": "Markera allt",
+    "status": {
+      "update_success": "Uppdaterad framgångsrikt"
+    },
+    "submit": "Bekräfta",
+    "timeSync": "Kalibrera skärmtid",
+    "turnoff": "STÄNG AV",
+    "turnon": "SLÅ PÅ",
+    "type": "Typ",
+    "upload": "Ladda upp",
+    "view": "Visa",
+    "warring": "Varning",
+    "window_too_small": "Förhandsvisning kan inte visas eftersom fönstret är för litet"
+  },
+  "connecting": "Ansluter",
+  "cross": {
+    "btn": {
+      "active": "Tangentbord/mus över skärmar",
+      "agree": "Godkänn",
+      "cancel": "Avbryt",
+      "close": "Stäng",
+      "connect": "Anslut",
+      "disconnect": "Koppla från",
+      "minimize": "Minimera",
+      "quick": {
+        "connect": "Snabbanslut"
+      },
+      "reject": "Avvisa",
+      "reject_cancel": "cancel",
+      "trust": "Lita på enhet",
+      "waiting": "Väntar..."
+    },
+    "disconnect_confirm": {
+      "content": "Om du kopplar från stoppas filöverföringar. Påbörjade överföringar sparas i historiken och väntande filer kasseras.",
+      "title": "Filöverföring pågår"
+    },
+    "file_transfer": {
+      "average_speed": "Genomsn. hastighet",
+      "change": "Ändra",
+      "clear": "Rensa",
+      "clear_failed_desc": "Det gick inte att rensa lokal överföringshistorik",
+      "clear_failed_title": "Rensning misslyckades",
+      "connected": "Ansluten",
+      "delete": "Ta bort",
+      "desc": "Alla filtyper · Stabil överföring till anslutna datorer",
+      "direction": {
+        "receive": "Ta emot",
+        "send": "Skicka"
+      },
+      "dir_err_desc": "Den valda mottagningsmappen kan inte användas",
+      "dir_err_title": "Mappuppdatering misslyckades",
+      "dir_ok_desc": "Nya filer sparas i den valda mappen",
+      "dir_ok_title": "Sparmapp uppdaterad",
+      "drop_unavailable_desc": "Använd knappen \"Välj\" för att välja den här filen",
+      "drop_unavailable_title": "Det gick inte att läsa filsökvägen",
+      "elapsed_label": "Förfluten tid",
+      "enable": "Aktivera filöverföring",
+      "file_missing_desc": "Originalfilen har flyttats eller tagits bort och kan inte skickas igen.",
+      "file_missing_title": "Originalfilen finns inte",
+      "history": "Överföringshistorik",
+      "no_active": "Inga aktiva överföringar",
+      "no_history": "Ingen överföringshistorik",
+      "open": "Inställningar",
+      "open_err_desc": "Det gick inte att öppna mottagningsmappen",
+      "open_err_title": "Det gick inte att öppna mappen",
+      "open_folder": "Öppna",
+      "peer_cancelled": "Den andra enheten avbröt överföringen",
+      "quick_send": "Snabbsändning",
+      "quick_send_desc": "Välj filer och skicka direkt till den anslutna datorn",
+      "receive_failed_desc": "Filen är ofullständig eller kunde inte sparas lokalt",
+      "receive_failed_title": "Filmottagning misslyckades",
+      "receiving": "Tar emot",
+      "receiving_path": "Lokal sparsökväg",
+      "resend": "Skicka igen",
+      "select_button": "Välj filer",
+      "select_desc": "Välj specifika filer att överföra",
+      "select_title": "Klicka för att välja filer",
+      "sending": "Skickar",
+      "send_failed_desc": "Det gick inte att skicka den valda filen",
+      "send_failed_title": "Filöverföring misslyckades",
+      "send_to": "Skicka till",
+      "status": {
+        "cancelled": "Avbruten",
+        "failed": "Misslyckades",
+        "received": "Mottagen",
+        "receive_error": "Mottagningsfel",
+        "sent": "Skickad"
+      },
+      "title": "Filöverföring",
+      "transfer_time": "Överföringstid",
+      "transmitting": "Överför",
+      "unsupported_file": "Filformatet stöds inte för överföring",
+      "waiting": "Väntar"
+    },
+    "notification": {
+      "conn_end_t": "Frånkopplad",
+      "conn_err_t": "Anslutningen misslyckades",
+      "conn_lost_t": "Anslutning förlorad",
+      "conn_reject_t": "Anslutningsbegäran avvisad",
+      "conn_req_err": "Det gick inte att skicka anslutningsbegäran",
+      "hist_clear_err": "Det gick inte att rensa anslutningshistoriken",
+      "hist_clear_ok": "Anslutningshistoriken rensad",
+      "id_err_t": "Verifiering misslyckades",
+      "network_lost": "Nätverksanslutningen förlorad. Skärmöverskridande session avslutad.",
+      "op_err_t": "Åtgärden misslyckades",
+      "op_ok_t": "Klart",
+      "pair_id_err": "Verifiering av parkopplad enhet misslyckades",
+      "pair_ok": "Enheten parkopplades",
+      "pair_ok_t": "Parkopplad",
+      "peer_end": "Den andra enheten avslutade den skärmöverskridande sessionen",
+      "peer_reject": "Den andra enheten avvisade begäran",
+      "reconfirm_t": "Bekräftelse krävs igen",
+      "sync_err_t": "Synkfel",
+      "trust_id_changed": "Den betrodda enhetens identitet ändrades. Bekräfta anslutningsbegäran igen.",
+      "trust_id_err": "Verifiering av betrodd enhet misslyckades",
+      "trust_rm_err": "Det gick inte att ta bort betrodd enhet",
+      "trust_sync_err": "Förtroendeuppgifter synkroniserades inte till den andra enheten"
+    },
+    "page": {
+      "sub_desc": "Anslut två datorer · Tangentbord/mus över skärmar · Manuell synkronisering av urklipp · Direkt fildragning — naturligt som en dator",
+      "sub_title": "Förhandsvisning av funktion",
+      "title": "Över skärmar"
+    },
+    "panel": {
+      "desc": "Upp till 2 datorer anslutna (inkl. lokal) · Enhetsfunktioner tillgängliga efter parkoppling",
+      "found": "enheter hittade",
+      "history": {
+        "active": "Utgående",
+        "passive": "Inkommande",
+        "subtitle": "Nyligen anslutna",
+        "title": "Anslutningshistorik"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Övrigt",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Söker efter alla datorer på samma Wi-Fi-router",
+        "start": "Börja söka",
+        "stop": "Sluta söka",
+        "title": "Söker i lokalt nätverk.."
+      },
+      "tag_1": "Betrodd",
+      "title": "Anslut dator"
+    },
+    "scan": {
+      "incoming_notice": "Efter godkännande kan den andra enheten upprätta en skärmövergripande anslutning till den här datorn",
+      "incoming_subtitle": "Begäranden om att ansluta till den här datorn",
+      "incoming_title": "Inkommande anslutningsbegäran",
+      "network_changed_cancel": "Inte nu",
+      "network_changed_confirm": "Skanna igen",
+      "network_changed_desc": "Nätverksmiljön har ändrats. Skanna igen?",
+      "network_changed_title": "Nätverket har ändrats",
+      "rejected": "Anslutningsbegäran avvisades av den andra enheten",
+      "request_confirm": "Väntar på bekräftelse från motparten... Begäran upphör om",
+      "request_tip": "Begär anslutning till",
+      "trust": "Lita på den här enheten för framtida anslutningar.",
+      "unavailable": "Den andra enheten är tillfälligt otillgänglig"
+    },
+    "settings": {
+      "automatic_connection": "Anslut enhet automatiskt",
+      "automatic_connection_help": "Automatisk anslutning: Välj en enhet på den här datorn för att ansluta automatiskt vid nästa start.",
+      "automatic_connection_hint": "(Båda enheterna måste konfigureras)",
+      "clear_automatic_device": "Rensa enhet för automatisk anslutning",
+      "close": "Stäng",
+      "confirm": "Bekräfta",
+      "disconnect_shortcut": "Koppla från över skärmar",
+      "disconnect_shortcut_help": "Om den skärmövergripande funktionen slutar fungera kan du använda det här kortkommandot för att koppla från.",
+      "enter_shortcut_key": "Ange anpassad tangent",
+      "no_trusted_devices": "Inga betrodda enheter",
+      "remove_confirmation": "Sluta lita på {device}?",
+      "remove_device": "Ta bort betrodd enhet",
+      "select_device": "Välj betrodd enhet",
+      "shortcut_hint": "Supports letters, numbers, and F1–F12; press Backspace or Delete to clear",
+      "shortcut_keys": "Genvägar",
+      "system_lock_shortcut": "Lås skärm",
+      "title": "Förtroende och automatisk anslutning",
+      "trusted_count": "Betrodda enheter ({count})",
+      "trust_help": "Betrodd: En betrodd enhet kan ansluta nästa gång utan bekräftelse."
+    },
+    "step": {
+      "collapse": "Fäll ihop",
+      "connected": "Ansluten",
+      "desc": "Sök och parkoppla en annan dator i Keychron Assistant · När den är ansluten blir skärmöverskridande tangentbords- och muskontroll samt filöverföring tillgängliga",
+      "desc_1": "Upptäck automatiskt datorer på samma lokala nätverk och skicka begäran",
+      "desc_2": "Den andra sidan klickar på \"Tillåt\" för att slutföra parkopplingen",
+      "desc_3": "Alla skärmöverskridande funktioner tillgängliga",
+      "expand": "Expandera",
+      "local": "Lokal",
+      "network_changed_cancel": "Inte nu",
+      "network_changed_confirm": "Sök igen",
+      "network_changed_desc": "Nätverksmiljön har ändrats. Söka igen?",
+      "network_changed_title": "Nätverk ändrat",
+      "title": "Anslutningsflöde",
+      "title_1": "Sök och begär",
+      "title_2": "Den andra sidan bekräftar",
+      "title_3": "Ansluten",
+      "trust": "Ansluten · Betrodd",
+      "wait_1": "Väntar på",
+      "wait_2": "Att klicka på \"Tillåt\"",
+      "wait_3": "Parkopplar med en annan dator"
+    },
+    "tabs": {
+      "file_transfer": "Filöverföring",
+      "settings": "Inställningar"
+    },
+    "time": {
+      "ago": "sedan",
+      "days": "dagar",
+      "hours": "timmar",
+      "just_now": "just nu",
+      "last": "Senaste",
+      "last_connection": "Senaste anslutning",
+      "minutes": "minuter",
+      "months": "månader",
+      "seconds": "seconds"
+    },
+    "view": {
+      "bottom": "Nederkant",
+      "desc": "När muspekaren korsar den angivna skärmkanten styr ditt tangentbord och din mus den anslutna enheten.",
+      "left": "Vänster",
+      "off": "Av",
+      "right": "Höger",
+      "title": "Ställ in skärmöverskridande kant",
+      "top": "Överkant"
+    },
+    "web": {
+      "auto_connect_target": "Mål för automatisk anslutning",
+      "center_cursor": "Centrera pekaren",
+      "clipboard": "Urklipp",
+      "clipboard_desc": "Synkronisera kopierat innehåll manuellt mellan datorer",
+      "connect_assistant": "Öppna Assistant",
+      "connect_hint": "Anslutningsfunktionen måste utföras i Assistant.",
+      "custom_screenshot": "Anpassad skärmdump",
+      "direction": "Riktning",
+      "drop_box_key": "Genväg för släpplåda",
+      "exit_application": "Koppla från",
+      "file_transfer": "Filöverföring",
+      "file_transfer_desc": "Välj filer eller tryck på genvägen för att öppna släpplådan",
+      "hold_ctrl": "Håll ned Ctrl för att korsa skärmar",
+      "in_progress": "uppgifter",
+      "items": "objekt",
+      "keyboard_mouse": "Delning av tangentbord/mus",
+      "keyboard_mouse_desc": "Växla kontroll när pekaren korsar skärmkanten",
+      "loading": "Hämtar skärmöverskridande status från Assistant…",
+      "lock_pc": "Lås dator",
+      "max": "Max",
+      "not_set": "Nej",
+      "off": "Av",
+      "on": "På",
+      "ongoing": "Pågår",
+      "read_only": "Endast visning · Ändra inställningar i Keychron Assistant",
+      "recent_items": "Senaste objekt",
+      "save_dir": "Sparmapp",
+      "settings": "Inställningar",
+      "settings_desc": "Betrodda enheter · Automatisk anslutning · Genvägar",
+      "shortcut_mapping": "Genvägsmappning",
+      "switch_pc": "Byt dator",
+      "sync_mode": "Synkroniseringsläge",
+      "target_device": "Målenhet",
+      "title": "Skärmöverskridande status",
+      "trusted_devices": "Betrodda enheter",
+      "trust_auto_connect": "Förtroende och automatisk anslutning"
+    }
+  },
+  "debounce": {
+    "backlight": "Bakgrundsbelysningens vilotid kan inte vara kortare än 5 sekunder.",
+    "mode": "Antistuds-läge",
+    "press": "Nedtryckt tid i sekunder",
+    "release": "Återställningstid i sekunder",
+    "response": "Svarstid i sekunder",
+    "scan": "Sökhastighet",
+    "setting": "Tangentbord Studstid-inställningar",
+    "sleep_limit": "Sömntiden kan inte vara kortare än 1 minut.",
+    "tip": "Starttiden för automatisk bakgrundsbelysning avstängning måste vara tidigare än starttiden för viloläget.",
+    "warning": {
+      "content": "(Obs! Att ställa in under 10 ms kan medföra risk för dubbelklick. Ställ in med försiktighet.)",
+      "title": "Är du säker på att du vill ställa in det?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Tangentbordsdemo",
+    "device_mouse": "Musdemo",
+    "exit": "Avsluta demoläge",
+    "keyboard": "Prova utan tangentbord ",
+    "mode": "Demoläge",
+    "mouse": "Prova utan mus",
+    "tip": "Observera: Detta är för närvarande i demoläge och fungerar endast som en demonstration utan faktisk funktionalitet",
+    "title": "Demo"
+  },
+  "device": {
+    "version": "Enhetsversion"
+  },
+  "device_add": "Anslut",
+  "device_select": {
+    "notify": "Välj en enhet från listan för att fortsätta.",
+    "select": "Fortsätt",
+    "un_select": "Ingen enhet vald"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Skrivtest"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Återanslut",
+      "2": "Nästa",
+      "3": "Föregående",
+      "6": "Nästa att uppdateras",
+      "enterBootloaderMode": "Gå till uppdateringsläge",
+      "flash": "Flasha firmware",
+      "matchDevice": "Matcha enhet",
+      "retry": "Försök igen",
+      "startUpgrading": "Börja uppgradera"
+    },
+    "description": "Versionsanteckningar",
+    "downloadFailed": "Nedladdningen av den fasta programvaran misslyckades",
+    "error": {
+      "diff_model": "Enheternas modeller för fast programvara stämmer inte överens",
+      "get_dfu_version": "Det gick inte att hämta enhetens uppdateringsversion för fast programvara"
+    },
+    "flashError": "Nedladdning av firmware misslyckades",
+    "flashSuccess": "Firmware uppdaterad framgångsrikt",
+    "info": {
+      "currentVersion": "Aktuell version",
+      "latestVersion": "Senaste version",
+      "updateSize": "Storlek på fast programvara",
+      "updateTime": "Senaste uppdatering"
+    },
+    "mouse": {
+      "step1_hid_device": "Tryck på tangenterna K, E, Y på tangentbordet i ordning och fortsätt till nästa steg när HID-enhetsanslutningsmeddelandet visas."
+    },
+    "notFound": "Den senaste firmware-versionen för enheten hittades inte",
+    "productNotExist": "Enhetsinformation ej hämtad",
+    "requestFail": "Misslyckades med att hitta enheten; kontrollera om den används av andra program.",
+    "syncQuickStart": "Synkronisera snabbstart",
+    "tip": {
+      "confirm": "Bekräfta",
+      "currentSelect": "Aktuellt vald"
+    },
+    "tips": {
+      "0": "Ingen firmwareuppdatering tillgänglig för nuvarande enhet.",
+      "4": "Följ stegen nedan om du använder en Windows-enhet och inte har installerat QMK Toolbox Driver-drivrutinen. Om du redan har installerat QMK Toolbox Driver-drivrutinen, klicka på Nästa.",
+      "5": "Klicka på knappen \"Ladda ner Toolbox\" nedan för att ladda ner och packa upp Toolbox.",
+      "6": "När du har packat upp filerna högerklickar du på Toolbox-ikonen eller söker efter ”driver” i systemets sökfält och väljer sedan ”Kör som administratör” för att öppna det.",
+      "7": "Öppna Toolbox och klicka på menyn \"Verktyg\".",
+      "8": "Klicka på \"Installera drivrutiner\", klicka sedan på \"Ja\" för att starta installationen av firmware-drivrutinerna och vänta tills installationen är klar.",
+      "9": "När installationen är klar, kan du klicka på Nästa för att starta processen för att flasha firmware.",
+      "10": "Notering: Du kan klicka",
+      "11": "Följ stegen nedan.",
+      "12": "Koppla ur tangentbordets USB-kabel och låt tangentbordet kopplas bort.",
+      "13": "När tangentbordet är frånkopplat, håll ned ESC på tangentbordet och anslut tangentbordet till datorn med USB-kabeln. Låt tangentbordet komma i förberedelsestillstånd för firmwareuppdatering.",
+      "15": "Efter en lyckad matchning kommer knappen \"Flasha firmware\" att visas, klicka på den för att börja uppdatera firmware.",
+      "16": "Koppla inte från enheten under uppdateringen av den fasta programvaran.",
+      "18": "Ladda ned Toolbox",
+      "19": "Installera Toolbox Driver instruktionsvideo",
+      "20": "för att förstå den detaljerade processen för att installera Toolbox-drivrutinen.",
+      "22": "Klicka på knappen ”Anslut” för att ansluta den aktuella enheten. Systemet söker automatiskt efter den senaste firmware-versionen för enheten.",
+      "23": "Håll ned tangentbordets Fn- och -tangent i minst 5 sekunder för att förbereda tangentbordet för uppdatering av firmware, tills den blå indikatorn tänds.",
+      "24": "När matchningen lyckats visas knappen ”Flash Firmware”, klicka för att starta uppdateringen av firmware.",
+      "25": "Klicka på knappen ”Matcha enhet” nedan, välj enheten som börjar med ({{ mode }}) och matcha den.",
+      "26": "Uppgradera Bluetooth-modulen i USB-läge.",
+      "27": "Klicka på knappen nedan för att hämta den senaste versionen av den fasta programvaran.",
+      "28": "Håll ned tangenten längst upp till vänster medan tangentbordet är frånkopplat och anslut sedan tangentbordet till datorn med en USB-kabel för att gå in i firmwareuppdateringsläget.",
+      "29": "Medan tangentbordet är frånkopplat tar du bort tangentkåpan och letar upp hålet för återställningsknappen bredvid brytaren. Tryck med en nål på knappen i hålet samtidigt som du ansluter tangentbordet till datorn via USB. Tangentbordet går då in i firmwareuppdateringsläget.",
+      "bl-exceeded": "Antalet återförsök har överskridits, anslut datakabeln igen",
+      "clickMatchBtn": "Klicka på knappen \"Matcha enhet\" nedan och välj enheten som börjar med {{dfuName}} och matcha den",
+      "currentDongle": "(Använd en trådbunden anslutning för att uppgradera tangentbordet/musen. Den här sidan visar för närvarande mottagaren.)",
+      "link_wired_content": "Musen går in i viloläge under den trådlösa uppdateringen av den fasta programvaran, vilket gör den obrukbar",
+      "link_wired_title": "Anslut via en trådbunden anslutning innan du uppgraderar",
+      "longPress": "Tryck först på ESC och tryck sedan på Tab-tangenten samtidigt i 3 sekunder.",
+      "matchErr": "För närvarande oparad. Välj manuellt enheten som ska uppgraderas.",
+      "mouseTip2": "2. Om länken redan är kopplad och matchningen är redan tillgänglig. Klicka på Borsta firmware för att starta borsten.",
+      "mouseTip4": "Klicka på knappen Anslut enhet och välj Bootloader.",
+      "mouseTip6": "(Koppla inte bort mottagaren från datorn medan firmware uppdateras.)",
+      "mouseTip7": "Vänta tills uppdateringen är klar – ett meddelande om lyckad uppdatering visas.",
+      "patch": {
+        "1": "Den här uppdateringen är en säkerhetsuppdatering. Följ stegen nedan för att uppdatera först.",
+        "2": "I det aktuella läget kopplar du bort tangentbordet genom att dra ut USB-kabeln.",
+        "3": "Medan tangentbordet är frånkopplat tar du bort tangentkåpan från mellanslagstangenten och letar upp den lilla metallknappen bredvid brytaren.",
+        "4": "Håll knappen nedtryckt och anslut tangentbordet till datorn igen med USB-kabeln.",
+        "5": "Klicka på knappen Matcha enhet nedan och välj sedan enheten märkt (DFU) och para ihop den.",
+        "6": "Efter en lyckad ihopparning visas knappen Skriv fast programvara. Klicka på den för att börja uppdatera säkerhetsuppdateringen."
+      },
+      "toFlash": "Efter en lyckad matchning visas knappen \"Skriv fast programvara\". Klicka på den för att börja uppdatera den fasta programvaran"
+    },
+    "update": {
+      "dfu_check": "Kontrollera om den valda DFU-enheten är korrekt"
+    },
+    "update_available": "Det finns en uppgraderingsbar firmware-version",
+    "update_latest": "Detta är den senaste firmware-versionen",
+    "update_success": "Uppdateringen lyckades. Klicka på knappen ”Anslut” för att ansluta den aktuella enheten.",
+    "warning": "Ta inte bort enheten eller uppdatera sidan under firmware-skrivprocessen för att förhindra eventuell skada på enheten.",
+    "write": "Skriver"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Enhetsmanual",
+      "tutorial": "Handledning",
+      "user_feedback": "Användarfeedback"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Hur ställer man in automatiskt viloläge och starttid för avstängning av bakgrundsbelysning i Launcher?",
+        "set_keyboard_bounce_time": "Hur ställer man in tangentbordets studstid i Launcher?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Hur ställer man in bakgrundsbelysta tangenter i Launcher?",
+        "set_mix_rgb": "Hur ställer man in Mix RGB i Launcher?",
+        "set_per_key_rgb": "Hur ställer man in RGB per tangent i Launcher?"
+      },
+      "bridge_firmware_update": "Så här skriver du den fasta programvaran för Keychron-mottagaren",
+      "create_mouse_macro": "Så här skapar du ett musmakro i Launcher",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Hur återställer man fabriksinställningar och uppdaterar firmware i Launcher?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Hur hanterar du din HE-profil på Launcher?",
+        "set_gamepad_analog_and_curves": "Hur ställer man in Gamepad Analog och kurvor i Launcher?",
+        "set_long_press_switch": "Hur ställer man in långtrycksbrytare i Launcher?",
+        "set_one_key_multiple_commands": "Hur ställer man in flera kommandon på en tangent i Launcher?",
+        "set_snap_click": "Hur ställer man in Snap Click i Launcher?",
+        "use_he_mode": "Hur använder man HE-läge på Keychron Launcher?"
+      },
+      "keymap": {
+        "fn_keys_function": "Hur fungerar Fn-tangenterna på Keychron-tangentbord?",
+        "remap_key": "Hur mappar man om en tangent i Launcher?",
+        "set_keymap_language": "Hur ställer man in språk för tangentbordsmappning i Launcher?",
+        "use_different_function_layers": "Hur använder man de olika funktionslagren?"
+      },
+      "key_test": {
+        "custom_sounds": "Hur anpassar du ljudet på tangentbordet?",
+        "perform_keyboard_key_testing": "Hur utför man tangentbordstest i Launcher?"
+      },
+      "macro": {
+        "create_macro": "Hur skapar man ett makro i Launcher?"
+      },
+      "make_mouse_factory_reset_setting": "Så här gör du fabriksåterställning av musen i Launcher",
+      "mouse_angle_adjustment": "Så här använder du vinkeljusteringen i Launcher",
+      "mouse_firmware_update": "Handledning för uppdatering av musens fasta programvara",
+      "mouse_receiver_firmware_update": "Så här skriver du den fasta programvaran för Keychron-mottagaren",
+      "quick_start": {
+        "download_and_install_assistant": "Hur laddar man ner och installerar Keychron-Assistant?",
+        "set_quick_start": "Hur ställer man in snabbstart i Launcher?"
+      },
+      "set_mouse_customize_buttons": "Så här anpassar du musens knappar i Launcher",
+      "set_mouse_debounce_time": "Så här ställer du in musens studstid i Launcher",
+      "set_mouse_dpi_and_polling_rate": "Så här ställer du in musens DPI och avläsningsfrekvens i Launcher",
+      "set_mouse_system_features_setting": "Så här ställer du in musens systemfunktioner i Launcher"
+    },
+    "user_manual": "Användarmanual"
+  },
+  "issue": {
+    "content": "Innehåll",
+    "device": "Enhet",
+    "email": "E-post",
+    "tips": {
+      "content": "Innehåll krävs",
+      "device": "Enhet krävs",
+      "email": "Ogiltig e-postadress",
+      "input": "Ange ett innehåll",
+      "send": "Rapport skickad",
+      "title": "Titel krävs"
+    },
+    "type": {
+      "1": "Knappfel/ingen respons",
+      "2": "Anslutningsproblem",
+      "3": "Maskinvarufel",
+      "4": "Layout/dimension är olämplig",
+      "5": "Problem med drivrutinen",
+      "6": "Övrigt",
+      "7": "Välj typ av fråga"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Justera vinkeln på tangentbordets trackballsensor så att den fortfarande spårar exakt längs den horisontella axeln när den hålls något lutad.",
+    "menu": "Vinkeljustering",
+    "preview": "Före och efter",
+    "reset": "Återställ till 0°",
+    "title": "Vinkeljustering"
+  },
+  "keycap": {
+    "character": "Bokstavstangenter",
+    "fnc": "Funktionstangenter",
+    "general": "Allmänt",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Sifferknappar",
+    "symbol": "Symboltangenter",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": " Håll = den övre tangenten (modifierare)  ·  Tryck = den nedre tangenten "
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Tangentkombination",
+      "combo_description": "Anpassat kortkommando",
+      "launch_app": "Öppna app",
+      "launch_app_description": "Öppna app med ett klick",
+      "launch_web": "Öppna webbsida",
+      "launch_web_description": "Öppna webbsida med ett klick",
+      "macro": "Makro",
+      "macro_description": "En serie åtgärder",
+      "remap": "Ändra tangent",
+      "remap_description": "Tilldela en annan tangent",
+      "title": "Ändra {{key}}",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Ange en tangenttryckning",
+    "knob_not_support": "Den nuvarande firmware-versionen stöder inte rattanpassning, uppdatera firmware.",
+    "layer": {
+      "1": "1. Tryck och håll ned för att tillfälligt aktivera mållagret; det ursprungliga värdet återställs när tangenten släpps.",
+      "2": "2. Det får endast effekt när det tillämpas från ett lägre lager till ett högre lager; att tillämpa det från ett högre lager till ett lägre lager fungerar inte.",
+      "3": "1. Klicka för att stänga av/aktivera mållagret; efter att mållagret har stängts av väljs det högsta aktiva lagret.",
+      "4": "2. Standardlagret kan inte stängas av; om alla lager stängs av används standardlagret.",
+      "5": "Funktionen för långt tryck är samma som MO; funktionen för 5 klick är samma som TG",
+      "6": "1. Klicka/tryck länge för att aktivera ett lager; aktivering är endast möjlig från en lägre nivå till en högre nivå.",
+      "7": "Snap Tap stöder endast tangenter med magnetbrytare",
+      "8": "Klicka för att aktivera mållagret enkelriktat, utan att skilja mellan övre och nedre lager.",
+      "9": "Att klicka på ett enskilt objekt aktiverar tillfälligt målets standardlager, utan att skilja mellan övre och nedre lager.",
+      "10": "1. När tangentbordet förlorar strömmen återgår det till standardlagret som motsvarar systemväxelinställningen (t.ex. Windows motsvarar Lager 2 och macOS motsvarar Lager 0).",
+      "11": "2. Vissa tangentbordsmodeller saknar en fysisk systemväxel; de återgår vanligtvis till ett fast standardlager, till exempel Lager 0.",
+      "error_info": "Ditt tangentbords systeminställning matchar inte ditt datorsystem; funktionerna för modifierartangenterna kan ändras.",
+      "tip": "tips:"
+    },
+    "modal": {
+      "combo": {
+        "description": "Välj en eller flera modifierartangenter och en primär tangent.",
+        "modifier_keys": "Modifierartangenter",
+        "press_primary_key": "Tryck på den primära tangenten",
+        "primary_key": "Primär tangent",
+        "title": "Tangentkombination"
+      },
+      "launch_app": {
+        "app": "App",
+        "description": "Tryck på den här knappen för att öppna den tilldelade appen.",
+        "no_available_apps": "Inga tillgängliga appar",
+        "search_apps": "Sök appar",
+        "title": "Öppna app"
+      },
+      "launch_web": {
+        "description": "Tryck på den här knappen för att öppna den tilldelade webbsidan.",
+        "title": "Öppna webbsida",
+        "web_page_url": "Webbsidans URL"
+      },
+      "macro": {
+        "description": "Spela in ett makro direkt i inmatningsfältet: tangenterna du trycker på spelas in i tur och ordning.",
+        "macro_keys": "Makrotangenter",
+        "press_key": "Tryck på tangenten för att spela in",
+        "title": "Spela in makro"
+      },
+      "remap": {
+        "description": "Vad ska ”{{key}}” bli?",
+        "press_key": "Tryck på tangenten för att tilldela",
+        "primary_keys": "Primära tangenter",
+        "title": "Ändra tangenter"
+      }
+    },
+    "modtap": {
+      "double": "Dubbeltryck",
+      "held": "Håll",
+      "heldTip": "När den hålls ned",
+      "heldUnsupported": "Med nuvarande firmware stöder Håll endast modifieringstangenter (eller en kombination av modifieringstangenter) och MO(n)-lager",
+      "noKey": "Välj först en tangent på tangentbordet",
+      "selectKey": "Välj en tangent",
+      "tap": "Tryck",
+      "tapTip": "Vid tryck"
+    },
+    "reset": {
+      "all": "Bekräfta att du vill återställa alla inställningar?",
+      "single": "Bekräfta att du vill återställa denna tangents inställningar?",
+      "title": "Är du säker på att du vill återställa?"
+    },
+    "scrollWheel": {
+      "scroll": "Rulla åt vänster och höger",
+      "title": "Rullhjul",
+      "volume": "Volymjustering"
+    },
+    "sidePad": {
+      "scroll": "Rulla uppåt och nedåt",
+      "selectFirst": "Välj först en sidopanel på tangentbordet",
+      "title": "Sidopanel",
+      "volume": "Volymjustering"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Skicka först in det aktuella listinnehållet innan du lägger till fler",
+      "alreadyExists": "Den här tangentkombinationen finns redan",
+      "bindList": "Kommandobindningar",
+      "disTapLayer": "Lager kan endast ställas in för Håll",
+      "duplicateKey": "Den här tangenten är redan inspelad",
+      "emptyList": "Klicka på + nedan för att lägga till en bindning för samtidig tryckning",
+      "emptyOutput": "Ange en utdatatangent för Tryck eller Håll",
+      "held": "Håll",
+      "maxLen": "Högst fyra tangenter kan spelas in",
+      "maxList": "Det maximala antalet som kan sparas har överskridits",
+      "minLen": "Spela in minst två tangenter",
+      "noRow": "Lägg först till eller välj en bindning i listan",
+      "selectKey": "Välj en tangent",
+      "tap": "Tryck",
+      "titlePlaceholder": "Ange en titel"
+    },
+    "tabs": {
+      "assist": "Snabbstart",
+      "basic": "Grundläggande",
+      "custom": "Anpassad",
+      "layers": "Lager",
+      "macro": "Makro",
+      "media": "Media",
+      "modtap": "Håll / Tryck",
+      "mouse": "Mus",
+      "qmk_lighting": "Belysning",
+      "scroll_wheel": "Rullhjul",
+      "side_pad": "Sidopanel",
+      "simultaneous": "simultaneous",
+      "special": "Special",
+      "touchpad": "Rullpanel",
+      "trackball": "trackball",
+      "wt_lighting": "Belysning"
+    },
+    "touchpad": {
+      "minScrollStep": "Minsta rullningssteg",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Tvinga gest",
+      "forceGestureDesc": "Utlös gesterna ovan genom att röra på trackballen, utan att hålla ned gesttangenten",
+      "forceScroll": "Tvinga rullning",
+      "forceScrollDesc": "Trackballrörelser ger rullning; kan inte aktiveras samtidigt med Tvinga gest",
+      "gestureNotConfigured": "Ställ in och spara gester först",
+      "layer": {
+        "distance": "Rullningsavstånd",
+        "distanceDesc": "Rullningsavstånd som utlöser lagerväxling (1-80px)",
+        "distancePlaceholder": "Ange 1-80px",
+        "idleTime": "Inaktivitetstid",
+        "idleTimeDesc": "Återställs automatiskt efter inaktivitet (s)",
+        "idleTimePlaceholder": "Ange 0.1-3s",
+        "layer": "Mållager",
+        "layerDesc": "Växlar till det här tangentlagret när du rullar styrkulan",
+        "layerPlaceholder": "Ange 0-{{max}}",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Återställ till standard",
+        "tip": "Om du rullar styrkulan längre än det inställda avståndet växlar du till mållagret; efter inaktivitetstiden växlas det automatiskt tillbaka",
+        "title": "Lagerväxling med styrkula"
+      },
+      "maxMods": "Du kan välja högst två modifieringstangenter",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Acceptera / Godkänn",
+    "capture_hint": "Klicka på området nedan och tryck på kortkommandotangenterna samtidigt.",
+    "choose_tool": "Välj ditt AI-kodningsverktyg",
+    "choose_tool_desc": "Välj codex, claude eller en anpassad profil för att utforska din makroplatta.",
+    "confirm": "Bekräfta",
+    "custom": "Anpassad {{index}}",
+    "custom_shortcut": "Anpassat kortkommando",
+    "dictation": "Dikteringsinställningar",
+    "dictation_desc": "Använd den här tangenten för röstinmatning. Välj en metod:",
+    "dictation_key": "Diktering",
+    "dictation_title": "Tangent {{index}}: Diktering",
+    "finish": "Slutför",
+    "got_it": "Uppfattat",
+    "guide": "Användarguide",
+    "guide_preview_done": "Guiden är klar.",
+    "mac_dictation_image_alt": "Tangentbordsinställningar på Mac: aktivera Diktering, välj ett anpassat kortkommando och tryck på Command och H.",
+    "mac_dictation_step1": "Öppna Systeminställningar › Tangentbord och aktivera Diktering.",
+    "mac_dictation_step2": "Välj Anpassa… under Kortkommando.",
+    "mac_dictation_step3": "Tryck på",
+    "mac_dictation_title": "Ställ in diktering på Mac",
+    "mac_setup": "På Mac krävs en engångsinställning.",
+    "main_key": "Huvudtangent",
+    "manual_hint": "Välj modifieringstangenterna och tryck sedan på huvudtangenten.",
+    "manual_select": "Kan du inte spela in? Välj manuellt",
+    "microphone_notice": "Innan du använder diktering ansluter du en mikrofon och ger de behörigheter som operativsystemet kräver.",
+    "modifiers": "Modifieringstangenter",
+    "new_chat_key": "Ny konversation",
+    "next": "Nästa",
+    "open_system_settings": "Öppna Systeminställningar",
+    "previous": "Föregående",
+    "profiles": "Profiler",
+    "profile_keys": "{{profile}} – tangentöversikt",
+    "profile_keys_desc": "Se vad varje tangent gör och välj sedan en dikteringsmetod. Det här är exempel på rekommenderade kortkommandon.",
+    "reject_key": "Avvisa / Pausa",
+    "rerecord": "Spela in igen",
+    "skip_dictation": "Hoppa över dikteringstangenten",
+    "skip_guide": "Hoppa över guiden",
+    "system_dictation": "Systemdiktering",
+    "view_method": "Visa anvisningar",
+    "waiting_key": "Väntar på tangenter…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Anpassad",
+      "default_layer": "Standardlager",
+      "display": "Välj visningslager",
+      "functional": "Faktiskt funktionslager",
+      "funtional": "Aktuell",
+      "warn": "Om knapparna inte fungerar, växla systemväxeln och slå på strömmen igen."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": ".Vill du byta till...",
+    "connect": {
+      "1": "Anslut din enhet med en kabel eller 2.4G-mottagare. \n(vissa modeller stöder endast trådbundet läge)",
+      "2": "Klicka på knappen \"Anslut\" i det övre vänstra hörnet och välj enheten du vill ställa in."
+    },
+    "detectedKeyboardLanguage": "Vi upptäckte att tangentbordets språk är...",
+    "guide_tip": "Följ guiden nedan för att ansluta din enhet",
+    "keepCurrentSetting": "Behåll nuvarande inställningar",
+    "lang": "Layoutspråk",
+    "resetSuccessContent": "Din tangentbordslayout har återställts framgångsrikt",
+    "resetSuccessTitle": "Återställning lyckades",
+    "select_device": "Välj enheten du vill ansluta",
+    "switchImmediately": "Byt nu"
+  },
+  "light": {
+    "ai": {
+      "generate": "Generera",
+      "generating": "Genererar…",
+      "han_not_allowed": "Ange giltiga tecken.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Ange en bokstav / siffra / symbol",
+      "tip": "Ange ett tecken och klicka på Generera. Tecknet centreras i huvudtangentområdet enligt den aktuella tangentbordslayouten."
+    },
+    "brightness": "Ljusstyrka",
+    "color": "Färg",
+    "common": {
+      "setting_color": "Färginställning"
+    },
+    "commonColor": "Vanliga färger",
+    "customColor": "Definiera färger",
+    "decorate_light": {
+      "0": "Ingen",
+      "1": "Fast",
+      "2": "Andning (ljuseffekt)",
+      "3": "Cykla genom nyanser (Hue)",
+      "4": "Hästkapplöpning"
+    },
+    "effect": "Effekt",
+    "effect speed": "Hastighet",
+    "hue": "Kromaticitet",
+    "layer2": "RGB-zon",
+    "led": {
+      "sub": {
+        "title": "Tips: Välj LED-remsan nedan när du ställer in dess färg."
+      },
+      "title": "Ljusramp"
+    },
+    "level": "Nivå",
+    "mix": {
+      "config": "Ljuseffektinställningar",
+      "hxxg": {
+        "hue": "Nyans",
+        "saturability": "Mättnad",
+        "speed": "Hastighet"
+      },
+      "rk": "Denna funktion gör det möjligt att skapa två olika tangentzoner på samma tangentbord för olika RGB-ljuseffekter. För varje zon kan du ställa in olika tidsperioder i en loop, och varje period kan ha olika RGB-effekter.",
+      "timeLine": {
+        "second_tips": "Inmatningen för sekunder är för stor eller för liten.",
+        "title": "Tidslinje"
+      },
+      "verify_duration": {
+        "tip1": "Indatavärdet måste vara ett tal och ska vara större än 1 och mindre än 99!",
+        "tip2": "Endast två decimaler kan anges",
+        "tip3": "Det angivna värdet är för stort",
+        "tip4": "Det angivna värdet är för litet"
+      }
+    },
+    "notSupport": "Enheten stöder inte ljusinställningar",
+    "perkey": {
+      "effect": "Effektval",
+      "effects": {
+        "0": "Allmän",
+        "1": "Andas",
+        "2": "Enkla nyckelsvar",
+        "3": "Närliggande nyckelsvar",
+        "4": "Hela tangentbordet"
+      },
+      "redo": "Gör om",
+      "region": "Områdesval",
+      "region_select": "Välj Område",
+      "region_tip": "Välj området i tangentbordstangenterna och ställ in färgen. Klicka på Spara för att ändra färgen på motsvarande område.",
+      "rk": "Färgen på varje tangent kan ställas in individuellt. Du kan ändra färgen genom att välja tangenten, klicka i färginställningsområdet, ändra färg och spara.",
+      "save_warn": "För många RGB-zoner, vänligen ta bort några och försök igen.",
+      "select_tip": "Den valda knappen skapar inte någon region",
+      "select_warn": "Välj knapp",
+      "undo": "Ångra"
+    },
+    "saturation": "Mättnad",
+    "settingAllBrightnessArea": "Justera ljusstyrkan för alla zoner",
+    "tabs": {
+      "ai_light": "AI-ljuseffekter",
+      "decorate_light": "Dekorativ belysning",
+      "indication": "Indikatorlampa",
+      "led_light": "Ljusrampskontroll",
+      "mix_rgb": "Blandad ljuseffekt",
+      "perkey_rgb": "Per-tangent ljuseffekt",
+      "screen": "Skärmjustering",
+      "selection": "Bakgrundsbelysning",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Ljusstyrka"
+  },
+  "lights": {
+    "0. None": "Ingen",
+    "1. Solid Color": "Solid färg",
+    "10. Cycle Pinwheel": "Cykla Väderkvarn",
+    "11. Cycle Spiral": "Cykla Spiral",
+    "12. Dual Beacon": "Dubbelfyr",
+    "13. Rainbow Beacon": "Regnbågsfyr",
+    "14. Jellybean Raindrops": "Jellybean Droppar",
+    "15. Pixel Rain": "Pixelregn",
+    "16. Typing Heatmap": "Skrivvärmekarta",
+    "17. Digital Rain": "Digitalt Regn",
+    "18. Reactive Simple": "Reaktiv Enkel",
+    "19. Reactive Multiwide": "Reaktiv Bred",
+    "2. Breathing": "Andas",
+    "20. Reactive Multinexus": "Reaktiv Multi-nexus",
+    "21. Splash": "Stänk",
+    "22. Solid Splash": "Solid Stänk",
+    "23. Per Key Rgb": "Per Tangent RGB",
+    "3. Band Spiral Val": "Bandspiral Val",
+    "4. Cycle All": "Fullständig cykel",
+    "5. Cycle Left Right": "Cykla vänster höger",
+    "6. Cycle Up Down": "Cykla upp ner",
+    "7. Rainbow Moving Chevron": "Regnbågseffekt Rörlig Chevron",
+    "8. Cycle Out In": "Cykel utåt och inåt",
+    "9. Cycle Out In Dual": "Cykla Ut In Dubbel"
+  },
+  "macro": {
+    "allchar": "Alla tecken",
+    "anyKey": "Stoppa med valfri tangent",
+    "closeDelay": "Inaktivera fördröjning",
+    "code": "Kodindata",
+    "common": {
+      "flash": "Skriv",
+      "title": "För att tilldela ett makro, välj det och klicka sedan på en knapp på musen ovan."
+    },
+    "config": "Konfiguration",
+    "delay": "Fördröjning",
+    "delaySet": "Tidsfördröjning",
+    "dynamicDelay": "Dynamisk fördröjning",
+    "endREC": "Stoppa inspelning",
+    "enterDown": "Infoga ner",
+    "enterUp": "Infoga upp",
+    "fixedDelay": "Fast fördröjning",
+    "hold": "Släpp för att stoppa",
+    "inputdelay": "Ange fördröjningstid",
+    "inputtexct": "Ange text",
+    "insertDelay": "Infoga fördröjning",
+    "keydown": "Tryck ned",
+    "keyup": "Släpp",
+    "loopCount": "Antal loopar",
+    "loopCurrentDown": "Tryck för att stoppa",
+    "loopDown": "Valfri tangent stopp",
+    "loopOne": "Loopa en gång",
+    "loopSet": "Loopinställningar",
+    "loopUp": "Släpp för att stoppa",
+    "macroReccord": "Spelning",
+    "macroSetup": "Makroinställningar",
+    "mouse": "Mus",
+    "notEqual": "Identifiera flytande tangent inte släppt, fortsätt?",
+    "record": "Inspelning",
+    "rename": "Byt namn",
+    "save": "Spara",
+    "setRepeatCount": "Antal upprepningar",
+    "specialText": "Textspecifikation",
+    "startREC": "Börja spela in",
+    "stop": "Stoppa",
+    "text": "Infoga text",
+    "texttype": "Endast engelska, siffror och grundläggande symboler kan anges.",
+    "tip": {
+      "clickCopy": "Klicka för att kopiera texten",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Här innebär fast fördröjning att den är inbäddad i varje händelse, och händelsen innehåller den fördröjda åtgärden.",
+      "keyDelay": "Fördröjning: {200}, Enhet",
+      "keyDown": "Återställ: {-KC_A}",
+      "keyText": "Text: ABCDEF",
+      "keyUp": "Tryck ned: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Ange makrot du vill köra..",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Tryck igen för att stoppa"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Magnetisk",
+      "mechanical": "Mekanisk",
+      "tip": "tips",
+      "title": "Brytarstatistik"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Starta kalibrering",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Vissa kontroller, till exempel femvägsratten, behöver inte kalibreras.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Analog kurvprofil",
+      "save": "Spara krökning",
+      "title": "Rocker-kurvinställningar"
+    },
+    "directive": {
+      "bottomBack": "Studsa tillbaka",
+      "bottomIn": "Infällning från underkant",
+      "bottomOut": "Nå botten",
+      "trigger": "Startutlösare"
+    },
+    "distance": {
+      "advance_mode": "Avancerat",
+      "basic_mode": "Grundläggande",
+      "current": "Nuvarande tangenter",
+      "globalDis": "Ange alla arbetsavstånd",
+      "globalRt": "Ange alla tangenttriggers",
+      "limitTip": "Värdet har överskridit gränsen. Fyll i på nytt.",
+      "magnet_calibrate": "Trigger-demo",
+      "magnet_calibrate_point": "Triggerpunkt",
+      "magnet_calibrate_tip": "Trigger-demonstrationen stöder endast en tangent",
+      "magnet_calibrate_tip_desc": "Välj en tangent och slå på switchknappen uppe till höger för att demonstrera utlösningen av vald tangent.",
+      "magnet_calibrate_tip_empty": "Vänligen välj en tangent",
+      "profile_help": "tryck på \"fn\" + \"p\" + \"z / x / c\", kan du snabbt växla profilen till profil 1 / 2 / 3",
+      "result": "Inmatade tangentvärden",
+      "sensitive": "Känslighet",
+      "setting": "Ange aktiveringsavstånd",
+      "show_mode_dis": "Aktiveringsavstånd",
+      "show_mode_hide": "Inga data",
+      "show_mode_rt": "Rapid Trigger",
+      "speed_trigger": "Rapid trigger",
+      "trigger_distance": "(Tryck) Trigger-avstånd",
+      "trigger_distance_reset": "(Släpp) Återställningsavstånd",
+      "trigger_distance_twice": "(Tryck) Trigger-avstånd"
+    },
+    "dkr": {
+      "desc": "Max trigger count",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Rensa mappning",
+      "left_emu": "Emulera vänster",
+      "reflect": {
+        "conflict": "Den här tangenten är redan inställd"
+      },
+      "titles": {
+        "1": "Joystick-knappval",
+        "2": "Joystick-knappinställning",
+        "4": "Aktivera eller inaktivera tangentbordstangenter",
+        "5": "Aktivera om du kan skriva medan joysticken simuleras, inaktivera om du inte kan skriva medan joysticken simuleras.",
+        "6": "Joystick-effektdemo",
+        "7": "Funktion för styrhandtagsidentifiering",
+        "8": "1.När den är inaktiverad känns tangentbordet inte längre igen som ett styrhandtag.",
+        "9": "2.Efter att ha utfört någon åtgärd relaterad till den här funktionen måste du koppla ur och koppla in kabeln igen för att ändringarna ska träda i kraft.",
+        "10": "Standardstyrhandtag",
+        "11": "Xbox-styrhandtag",
+        "12": "Val av styrhandtagsläge",
+        "13": "Efter att ha växlat till styrhandtagsläge måste du koppla ur och koppla in kabeln igen för att ändringen ska träda i kraft.",
+        "xbox": "1.Ändringarna träder i kraft först efter att kabeln har kopplats ur och kopplats in igen när Xbox slås på eller av.</br>2.Xbox är inte kompatibel med macOS-systemet."
+      }
+    },
+    "mode": {
+      "default": "Standard",
+      "gamepad": "Styrhandtag",
+      "gaming": "Spel"
+    },
+    "multi_cmd": {
+      "b": "Botten in",
+      "fulfilled": "Utrymmet fullt. Radera befintligt kommando för att ange ett nytt.",
+      "list": "Kommandolista",
+      "setting": "En tangent flera kommandon",
+      "test": "Testa tangenter"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy stöder endast tangenter med magnetbrytare",
+      "only_support_magnetic": "Tangenter med mekanisk brytare är valda. Den här menyn stöder endast tangenter med magnetbrytare."
+    },
+    "profile": "Profil",
+    "rename": "Byt namn",
+    "simulate": "Simulera",
+    "snap_tap": {
+      "absolute_priority": "Absolut prioritet",
+      "AP": "Tilldela en högre utlösningsprioritet till en av de två tangenterna när de trycks ned samtidigt.</br>*Klicka på tangentens mittikon för att växla prioritet.",
+      "cancel_mode": "Neutral",
+      "CM": "Du kan ställa in två knappar. När de två knapparna trycks ned samtidigt kommer ingen av de två knapparna att utlösas.",
+      "create": "Skapa",
+      "key_exist": "Konfignyckeln existerar redan",
+      "last_key_priority": "Prioritet för senaste tangent",
+      "LKP": "Två tangenter kan ställas in så att när båda tangenterna trycks ner samtidigt, aktiveras den sist utlösta tangenten samtidigt som den andra återställs.\n\nVid val av två tangenter binds dessa så att den sist utlösta tangenten förblir aktiverad medan den andra återställs.",
+      "SC": "Du kan ställa in två tangenter så att när båda tangenterna trycks samtidigt, kan den som trycks djupare utlösa och den andra återställs.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Är du säker på att du vill växla?",
+    "sure_switch_gamepad_desc": "Efter att ha växlat till styrhandtagsläget fungerar vissa knappar inte längre.",
+    "tab": {
+      "calibration": "Kalibrering",
+      "curve": "Kurva",
+      "distance": "Aktiveringsavstånd",
+      "exit_calibration": "Avsluta kalibrering",
+      "joystick_reflect": "Analog styrspak",
+      "multi_cmd": "En tangent flera kommandon",
+      "snap_tap": "Snap-funktion",
+      "toggle": "Långtryck för att växla",
+      "toggle_tip": "Den här funktionen låter dig utlösa en tangent i snabb följd med en tryckning.",
+      "turbo": "Turboladdad",
+      "turbo_tip": "Skapar en kontinuerlig klickeffekt när en knapp trycks ned"
+    },
+    "toggle": {
+      "drk_guide_tip": "Den här funktionen låter dig trycka en tangent djupare, ju fler gånger den utlöses.",
+      "keySpeed": {
+        "times": "Max antal utlösningar",
+        "title": "Tangenttryckningshastighet",
+        "unit": "gånger"
+      },
+      "selected": "Valda tangenter",
+      "set": "Tangenter inställda",
+      "title": "Öppna"
+    }
+  },
+  "menu": {
+    "addconnect": "Lägg till enhet",
+    "assist": "Snabbstart",
+    "bluetooth_firmware": "Trådlös firmware",
+    "disconnect": "Koppla från",
+    "expTools": "Utökningsverktyg",
+    "fr_firmware": "Mottagaruppdatering",
+    "help": "Hjälpcenter",
+    "issue": "Buggrapport",
+    "keyboard_advance": "Avancerat läge",
+    "keyboard_firmware": "Firmware-uppdatering",
+    "keyboard_he": "Magnetiska funktioner",
+    "keyboard_light": "Bakgrundsbelysning",
+    "keyboard_macro": "Tangentbordsmakron",
+    "keyboard_map": "Tangentbordskarta",
+    "keyboard_test": "Tangentest",
+    "keyset": "Action",
+    "scroll": "Förbättrad rullning",
+    "setting": "Inställningar",
+    "switchSetting": "Inställning för växling"
+  },
+  "mouse": {
+    "batteryLife": "Batteritid",
+    "common": {
+      "disableKey": "Är du säker på att du vill inaktivera den här knappen?",
+      "resetAll": "Denna operation kommer att radera alla sparade data. Fortsätt?",
+      "resetBtn": "Återställ till standardinställningar?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Trådbunden",
+      "customDPITips": "Du kan ställa in anpassade DPI-värden och tilldela dem till specifika knappar; när du håller ned knappen aktiveras motsvarande inställning.",
+      "dpiTip": "DPI (punkter per tum) ställer in markörens känslighet – ett högre värde flyttar markören längre för samma handrörelse.",
+      "gear": "Nivåer",
+      "previousSetting": "Om ingen åtgärd vidtas inom {{time}} sekunder bekräftas det automatiskt. Klicka på \"Ångra\" för att återgå till de tidigare inställningarna.",
+      "properties": "Systemets musinställningar",
+      "properties_open": "Öppna systemets musinställningar",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Rapporteringshastighet",
+      "reportRateDesc": "Stöder upp till 8000Hz",
+      "reportTip": "Justera hur ofta enheten skickar rapporter till datorn.",
+      "title": "DPI-inställningar",
+      "wireless": "2.4GHz",
+      "xyTip": "DPI för X-axeln styr markörens känslighet i horisontell riktning; DPI för Y-axeln styr den vertikala riktningen.",
+      "xy_split_label": "X/Y-uppdelning"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Klassisk",
+      "custom_mode": "Anpassad",
+      "desc": "Justerar markörens känslighet dynamiskt utifrån musens rörelsehastighet i realtid.",
+      "jump_mode": "Hopp",
+      "mode": "Lägesval",
+      "multiplier": "Utdatamultiplikator",
+      "natural_mode": "Gradvis",
+      "speed": "Indatahastighet",
+      "title": "Dynamisk DPI"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Djup",
+      "distinguish_key": "Oberoende vänster/höger knappar",
+      "gear": "steg",
+      "left_btn": "Vänster knapp",
+      "light_blocked": "Optisk bana blockerad",
+      "light_desc": "I viloläge är ljusstrålen blockerad, så inget klick registreras. Tryck på knappen för att öppna banan – ljuset når sensorn och utlöser klicket, utan metallkontakter som slits ut eller dubbelklickar med tiden.",
+      "light_led": "LED",
+      "light_mode": "Optisk",
+      "light_pd": "Ljussensor",
+      "light_triggered": "Utlöst",
+      "magnet_desc": "Välj hur djupt du behöver trycka innan ett klick registreras.",
+      "magnet_mode": "Magnetisk",
+      "motor_desc": "Ställ in vibrationsstyrkan.",
+      "motor_tip": "Ställ in vibrationsstyrkan.",
+      "motor_trigger": "Haptisk återkoppling",
+      "off": "OFF",
+      "right_btn": "Höger knapp",
+      "rt_desc": "Ange hur långt knappen måste röra sig för att släppas och utlösas igen.",
+      "rt_tip1": "Rapid Trigger:</br>När det första klicket har registrerats släpps knappen så fort den har gått upp det inställda avståndet, och när du sedan trycker ned knappen det inställda avståndet utlöses ett nytt klick. Du behöver inte släppa knappen helt.</br>Aktiveringsavståndet anger hur djupt du trycker för det första klicket. Rapid Trigger anger hur långt knappen måste röra sig för att släppas och utlösas igen.",
+      "rt_tip2": "Gemensam vandringsgräns: </br>Summan av aktiveringsavståndet och Rapid Trigger-avståndet får inte överstiga den totala vandringen (om den totala vandringen till exempel är 12 steg och aktiveringsavståndet är inställt på 5 steg, kan Rapid Trigger-avståndet ställas in på högst 7 steg).",
+      "shared_btn": "Musknappar",
+      "title": "Inställningar för utlösning av musknapp",
+      "travel_easy": "Lätt att utlösa",
+      "travel_easy_tip": "Ett lätt tryck kan registreras som ett klick. Om du vilar fingret på knappen kan oavsiktliga klick uppstå (t.ex. att du skjuter oavsiktligt i ett spel eller klickar på ett objekt av misstag). Öka i så fall aktiveringsavståndet.",
+      "travel_hard": "Svårt att utlösa",
+      "travel_hard_tip": "Ett djupare tryck krävs för att ett klick ska registreras. Lätta tryck registreras kanske inte (t.ex. att ett skott inte avfyras i ett spel eller att du måste trycka igen för att välja ett objekt). Minska i så fall aktiveringsavståndet.",
+      "travel_recommend": "Rekommenderat",
+      "travel_recommend_tip": "Rekommenderat",
+      "travel_tip": "Risk för oavsiktlig aktivering",
+      "trigger_point": "Aktiveringsinställningar",
+      "trigger_travel": "Aktiveringsavstånd"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "{{count}} klick",
+      "current_level": "Steg",
+      "hold": "Hålltid",
+      "idle": "Tryck på en musknapp för att prova",
+      "last_hold": "Senaste hålltid",
+      "optical_title": "Optisk signal",
+      "press_level": "Aktiveringspunkt: steg {{level}}",
+      "reset": "Klicka för att nollställa",
+      "travel_title": "Live-tryckdjup"
+    },
+    "key": {
+      "backward": "Bakåt",
+      "brightnessDown": "Sänk ljusstyrka",
+      "brightnessUp": "Öka ljusstyrka",
+      "calculate": "Kalkylator",
+      "colorSwitch": "Växla ljusfärg",
+      "copy": "Kopiera",
+      "customDpi": "Anpassad DPI",
+      "cut": "Klipp ut",
+      "default": "Standard",
+      "dock": "Dock På/Av",
+      "downScroll": "Rulla nedåt",
+      "dpiLoop": "Växla DPI",
+      "email": "E-post",
+      "fn": "Fn",
+      "forward": "Framåt",
+      "he": "Optisk/magnetisk mikrorörelse",
+      "home": "Visa skrivbord",
+      "homePage": "Öppna startsida",
+      "launchPad": "Launchpad",
+      "left": "Vänsterklick",
+      "leftClick": "Vänsterklicka",
+      "leftDouble": "Vänster dubbelklick",
+      "leftLock": "Lås vänsterklick",
+      "leftScroll": "Scrolla åt vänster",
+      "leftScrollSustain": "Kontinuerlig rullning vänster",
+      "leftTilt": "Luta åt vänster",
+      "left_lock": "Lås vänsterklick",
+      "lickDoubleClick": "Vänster dubbelklick",
+      "light": "Lampeffekt",
+      "lightModeSwitch": "Växla färgglad andning",
+      "loop": "Loop",
+      "loopColorfulBreathing": "Växla färgglad andning",
+      "loopDpi": "Växla DPI",
+      "loopOpticalMagnetic": "Växla optisk/magnetisk",
+      "loopPollingRate": "Växla avläsningsfrekvens",
+      "middle": "Mittenklick",
+      "middleClick": "Mittenklicka",
+      "modeToggleAll": "Växla optisk/magnetisk",
+      "mute": "Tyst",
+      "myComputer": "Min dator",
+      "next": "Nästa",
+      "nextDpi": "Nästa DPI",
+      "nextPollingRate": "Nästa avläsningsfrekvens",
+      "pageDown": "Sida ner",
+      "pageUp": "Sida upp",
+      "paste": "Klistra in",
+      "pause": "Spela/Pausa",
+      "player": "Spelare",
+      "prevDpi": "Föregående DPI",
+      "previous": "Föregående",
+      "prevPollingRate": "Föregående Polling Rate",
+      "refresh": "Uppdatera",
+      "restoreFactory": "Fabriksåterställning",
+      "right": "Högerklick",
+      "rightClick": "Högerklicka",
+      "rightScroll": "Scrolla åt höger",
+      "rightScrollSustain": "Kontinuerlig rullning höger",
+      "rightTilt": "Luta åt höger",
+      "screenshot": "Skärmdump",
+      "scrollLeftClick": "Rulla vänster klick",
+      "scrollRightClick": "Rulla höger klick",
+      "sideKey": "Sidoknapp",
+      "speedSwitch": "Växla ljuseffektens hastighet",
+      "stop": "Stopp",
+      "swichLight": "Växla ljuseffekt",
+      "switchApp": "Byt applikation",
+      "task": "Mission Control",
+      "trackballToScroll": "Trackball till rullning",
+      "upScroll": "Rulla uppåt",
+      "volumeDown": "Sänk volym",
+      "volumeUp": "Höj volym",
+      "webLessen": "Zooma ut",
+      "webMagnify": "Zooma in"
+    },
+    "keyboard": "Tangentbord",
+    "key_fun": {
+      "basic": "Grundläggande knappar",
+      "disable": "Inaktivera knapp",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Speltangenter",
+      "game_tip": "Håll den mappade tangenten nedtryckt för att upprepade gånger mata ut valda tangenttryckningar, med justerbart antal och hastighet.",
+      "keyboard": "Tangentkombinationer",
+      "keyboard_tip": "Välj en eller flera modifierartangenter och lägg sedan till en standardtangent. Klicka i fältet och tryck på en tangent, eller välj en från höger.",
+      "macro": "Makro",
+      "media": "Multimediatangenter",
+      "pollingRate": "Avläsningsfrekvens",
+      "profile": "Profil",
+      "sensitive": "Känslighet",
+      "shortCut": "Snabbkommandon"
+    },
+    "key_game": {
+      "count": "Räkna",
+      "infinite": "Obegränsat",
+      "rate": "Hastighet"
+    },
+    "light": {
+      "colorFlowing": "Warwick Streamer",
+      "flashLight": "Av blinkande neonljus",
+      "fullColorCycle": "Full färgcykel",
+      "soleBreathe": "Andas",
+      "soleFlowing": "Hästkapplöpning",
+      "soleLight": "Solid färg"
+    },
+    "macro": {
+      "isEmpty": "Inspelningen får inte vara tom"
+    },
+    "menu": {
+      "angle": "Vinkeljustering",
+      "dpi": "DPI-inställningar",
+      "gestures": "Gesture",
+      "he": "MagOptic-läge",
+      "key": "Anpassa",
+      "light": "Ljus",
+      "macro": "Makroinställningar",
+      "poll_rate": "Avläsningsfrekvens",
+      "profile": "Profil",
+      "sys": "Avancerat"
+    },
+    "mouse": "Mus",
+    "polling_rate": {
+      "daily": "Kontor",
+      "fps20k": "Sensoravläsningsläge",
+      "game": "Spel",
+      "office_mode": "Standardläge",
+      "office_mode_desc": "Smidig drift med stabil avläsning.",
+      "rage_content": "Strömförbrukningen ökar när Tävlingsläge är aktiverat.",
+      "rage_desc": "≥20K sensoravläsningsfrekvens för lägre latens och högre precision. Använder mer ström.",
+      "rage_mode": "Tävlingsläge",
+      "rage_title": "Bekräfta aktivering av Tävlingsläge?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Byt Ikon",
+      "selectMode": "Välj läge"
+    },
+    "scroll": {
+      "acceleration": "Hastighetsacceleration",
+      "consecutive_times": "Antal kontinuerliga rullningar",
+      "demo": "Rullningsdemo",
+      "direction": "Rullningsriktning",
+      "duration": "Rullningslängd",
+      "interval": "Rullningsintervall (ms)",
+      "scroll": "Horisontell rullning",
+      "speed": "Rullningshastighet",
+      "step": "Minsta rullningssteg",
+      "tip_acceleration": "Ställ in rullningsaccelerationen till en multipel av det aktuella värdet.",
+      "tip_consecutive_times": "Efter kontinuerlig rullning växlar den automatiskt till mjuk rullning",
+      "tip_demo": "Du kan prova den förbättrade våginställningen här",
+      "tip_direction": "Ändra riktningen för musrullning",
+      "tip_disconnect": "För att Förbättrad rullning ska fungera måste du ladda ned Assist för att använda den",
+      "tip_interval": "Intervalltid för kontinuerlig rullning",
+      "tip_speed": "Öka rullningshastigheten"
+    },
+    "shortcut_tooltip": {
+      "general": "Följande funktionsinställningar fungerar endast på bärbara Mac- och Windows-datorer (inte på stationära datorer).",
+      "mac": "Följande funktionsinställningar får endast effekt på Mac-systemet",
+      "win": "Följande funktionsinställningar får endast effekt på Windows-systemet"
+    },
+    "sys": {
+      "angle": "Vinkeljustering",
+      "angle_correction_after": "Efter justering",
+      "angle_correction_no": "Före justering",
+      "angle_preview": "Före och efter",
+      "angle_reset_btn": "Återställ till 0°",
+      "backward": "Omvänd",
+      "battery_indicator": "Batteriindikator",
+      "delay": "Antistudstid",
+      "forward": "Standard",
+      "funConfig": "Systemfunktioner",
+      "keyResponseTime": "Knappens svarstid",
+      "leftLock": "Vänsterklick lås",
+      "line": "Vinkeljustering",
+      "lock": "Lås",
+      "lod": "Lyftavstånd",
+      "motion": "Rörelsesynk",
+      "pairBond": "Kortkommando för ihopparning",
+      "pairLimit": "Parning av tangenter stöder endast 1–3 tangenter",
+      "power": "Strömhantering",
+      "respSeconds": "Svarstid (millisekunder)",
+      "scroll": "Rullningsriktning",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Sensorprestanda",
+      "sleep": "Enhetsviloläge",
+      "unlock": "Lås upp",
+      "wave": "Ripple-kontroll"
+    },
+    "tip": {
+      "leftLock": "Vänsterklick-konfiguration är låst och kan inte konfigureras."
+    },
+    "tips": {
+      "advanceDelayDesc": "I Avancerat läge kan du ställa in en oberoende svarsfördröjning för varje tangent individuellt.",
+      "angleDesc": "Justera musens sensorvinkel så att en mus som hålls med en lätt lutning ändå spårar exakt på den horisontella axeln.",
+      "delayDesc": "Ställ in fördröjning för att undvika felaktiga utlösningar från snabba musklick/skakningar.",
+      "factorySetDesc": "Om du klickar på detta raderas enhetens aktuella inställningar och den återställs till fabriksinställningarna",
+      "fps20kDesc": "Musens sensor fångar 20 000 bilder av musmattans ytbild per sekund, vilket ger exakt och fördröjningsfri spårning av musrörelser.",
+      "indicatorDesc": "Den här inställningen styr endast visningen av normal batterinivå och påverkar inte påminnelser om lågt batteri.",
+      "leftLockDesc": "När Vänsterklickslås är på kan vänsterknappen inte mappas om.",
+      "lineDesc": "Filtrerar intelligent mindre handskakningar för att minska banavvikelsen längs den horisontella och vertikala axeln.",
+      "lodCurr": "Musens aktuella lyftavstånd",
+      "lodDesc": "Den maximala höjd vid vilken musrörelse fortfarande upptäcks och spåras.",
+      "motionDesc": "Synkroniserar sensorinmatning med systemrespons för att minska hackande eller fördröjd markör.",
+      "pairBondDesc": "Anpassa tangentkombinationen och tryck på den samtidigt i 4 sekunder för att gå in i Bluetooth/2.4G-ihopparningsläge.",
+      "scrollDirDesc": "Riktningen för innehållets rörelse på skärmen när mushjulet rullas uppåt eller nedåt",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Förbättrar musens precision och stabilitet vid ritning av linjära, cirkulära och andra banor.",
+      "sleepDesc": "Stöder automatiskt viloläge när enheten är inaktiv under en tidsgräns i trådlöst läge.",
+      "waveDesc": "Minskar vågiga markörspår orsakade av handskakningar för smidigare rörelse."
+    },
+    "wheel": {
+      "adjustTimeout": "Tidsgräns för kalibrering",
+      "sensitivity": "Känslighet"
+    }
+  },
+  "notify": {
+    "emptyHid": "Ingen HID-enhet vald",
+    "fail": "Misslyckades",
+    "fr_not_connect": "Drivrutinen kan inte användas efter att enheten har gått in i viloläge; du kan väcka enheten genom att röra vid någon av dess knappar",
+    "hidAlreadyConnected": "HID-enhet ansluten",
+    "hidConfNotBrand": "Det här varumärket stöds för närvarande inte",
+    "hidConfNotFound": "Ingen giltig HID-enhetskonfiguration hittades",
+    "hidDeviceNotFount": "HID-enhet saknas",
+    "hidUnconnected": "HID-enhet ej ansluten",
+    "import": {
+      "layout": "Din tangentbordslayout har importerats framgångsrikt",
+      "title": "Import lyckades"
+    },
+    "invalid_macro_json": "Ogiltig konfiguration",
+    "invalid_rgb_json": "Ogiltig konfiguration",
+    "keyboard_not_support_wireless": "Tangentbordsfirmware stöder för närvarande inte trådlöst",
+    "keycodeNotFound": "Tangentskods-konfigurationsfel",
+    "limited": "Maximalt antal överskridet",
+    "macroSizeLimit": "Makrostorlek överskrider tillgängligt utrymme",
+    "notSupportHid": "Den här webbläsaren stöder inte HID-anslutning, använd Chrome, Edge eller Opera för att ansluta",
+    "select_key": "Please select a button first",
+    "sleep": "Ingen enhet ansluten eller enheten är i viloläge",
+    "success": "Lyckades",
+    "success_competitive": "Växla till Tävlingsläge",
+    "success_connect": "Anslutningen lyckades",
+    "success_office": "Växla till Standardläge",
+    "unknownErr": "Okänt fel"
+  },
+  "onboarding": {
+    "completed": "Guiden är klar 🎉",
+    "connect": {
+      "description": "Anslut tangentbordet till datorn med en USB-kabel.",
+      "title": "Anslut ditt tangentbord"
+    },
+    "entry": "Kom igång",
+    "flow": {
+      "connect": "Anslut enhet",
+      "keymap": "Ändra tangenter",
+      "light": "Bakgrundsbelysningseffekter"
+    },
+    "hint": "Klicka på det markerade området för att slutföra åtgärden, eller hoppa över rundturen.",
+    "keymap": {
+      "select_a": {
+        "description": "Klicka på ”A” i funktionspanelen nedan för att ändra mellanslagstangenten.",
+        "title": "Steg 2 · Ändra den till ”A”"
+      },
+      "select_space": {
+        "description": "Klicka på mellanslagstangenten längst ned på tangentbordet för att markera den.",
+        "title": "Steg 1 · Välj mellanslagstangenten"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Använd färgväljaren till höger för att ställa in färgen på grön.",
+        "title": "Steg 2 · Ställ in den på grön"
+      },
+      "select_static": {
+        "description": "Välj ”Enfärgad” bland ljuseffekterna nedan.",
+        "title": "Steg 1 · Välj ”Enfärgad”"
+      }
+    },
+    "skip": "Hoppa över rundturen",
+    "step": "STEG"
+  },
+  "os_key_switch": {
+    "cancel": "Avbryt",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Aktuellt operativsystem: {{os}}",
+    "desc": {
+      "mac": "Vill du ändra Alt- och Win-tangenterna till Opt och Cmd?",
+      "win": "Vill du ändra Opt- och Cmd-tangenterna till Alt och Win?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Växla tangentlayout",
+    "title": {
+      "mac": "macOS har identifierats på den här datorn",
+      "win": "Windows har identifierats på den här datorn"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "Bildformatet kan endast vara PNG, JPG eller GIF"
+    },
+    "resolution": {
+      "limit": "Bildstorleken får inte överstiga 240×240"
+    },
+    "size": {
+      "limit": "Bildfilens storlek får inte överstiga 300KB"
+    },
+    "upload": {
+      "format": "PNG eller JPG (max. 500KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Den här funktionen kan välja upp till {{count}} tangenter"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Scan-intervall"
+    },
+    "file_extra_properties_not_supported": "Filen innehåller attribut som inte stöds.",
+    "file_import_failed": "Det gick inte att importera filen",
+    "file_upload_no_config_file": "Konfigurationsfilen upptäcktes inte. Vänligen ladda upp.",
+    "info": "Enhetsinformation",
+    "infos": {
+      "bluVersion": "Bluetooth-version",
+      "deviceDesc": "Version av fast programvara",
+      "name": "Namn"
+    },
+    "json_config": "Json-inställning",
+    "lng": "Språk",
+    "log": "Köranteckningar",
+    "onlyview": "Det här tangentbordets konfiguration kan inte ändras.",
+    "other": "Övrigt",
+    "others": {
+      "debounce": {
+        "name": "Fördröjd knappsvar",
+        "tip": "Efter aktivering kan den minsta fördröjda svarstiden ställas in på 0ms",
+        "title": "Justera minsta värde",
+        "warning": {
+          "title": "Är du säker på att du vill aktivera det?"
+        }
+      }
+    },
+    "theme": "Utseende",
+    "updateLog": "Versionshistorik"
+  },
+  "snap": {
+    "list": "Lista över kommandobindningar"
+  },
+  "test": {
+    "btn": {
+      "reset": "Testa igen",
+      "reset_bindings": "Rensa bindningar"
+    },
+    "msg": {
+      "bind_success": "{{count}} tangenter har bundits till {{audioName}}",
+      "bind_success_single": "{{keyName}}-tangenten har bundits till {{audioName}}",
+      "no_key_selected": "Välj först tangenten som ska bindas",
+      "reset_success": "Återställningen lyckades",
+      "storage_full": "Otillräckligt lagringsutrymme",
+      "unsupported_format": "Ljudformatet stöds inte. Använd MP3, WAV, OGG eller M4A.",
+      "upload_success": "Ljudet laddades upp"
+    },
+    "per_key_sound": {
+      "desc": "Tilldela ett unikt ljud till varje tangent. När den här funktionen är inaktiverad använder alla tangenter det valda ljudet som standard.",
+      "tip": "I läget utan testmatris kan du endast ställa in ett enhetligt knappsvarsljud."
+    },
+    "sound": {
+      "tip": "När strömbrytaren är på får tangenttestet ljudåterkoppling, och du kan välja det ljud du föredrar."
+    },
+    "sound_btn": {
+      "Balloon": "Ballong",
+      "CarHorn": "CarHorn",
+      "Cartoon": "Tecknat",
+      "CoinCollecting": "Myntinsamling",
+      "custom": "Anpassad",
+      "default": "Standard",
+      "DogBarking": "Hundskall",
+      "Donkey": "Åsna",
+      "Glass": "Glas",
+      "PartyHorn": "Partytuta",
+      "PhoneDial": "Telefonuppringning",
+      "Punch": "Slag",
+      "RubberChicken": "Gummikyckling",
+      "RubberToy": "Gummileksak",
+      "Sneeze": "Nysning"
+    },
+    "title": {
+      "custom_sound": "Anpassat ljudbibliotek",
+      "per_key_sound": "Ljudtilldelning per tangent",
+      "reset_custom_bindings": "Är du säker på att du vill återställa ljudbindningarna?",
+      "sound": "Aktivera ljudeffekter",
+      "sound_effect": "Val av ljudeffekt",
+      "uploaded_sounds": "Uppladdade ljud"
+    },
+    "upload": {
+      "browse": "bläddra för att ladda upp",
+      "info": "Stöds: MP3, WAV, OGG, M4A ·  Total gräns: 25 MB  ·  Rekommenderat ljud: 1-2 sekunder",
+      "placeholder": "Dra och släpp ljudfiler här, eller"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Välj en tangent först."
+    },
+    "key": {
+      "direction": "8-vägars vinkelfäste",
+      "gesture": "Gestläge",
+      "held": "Håll",
+      "scroll": "Rulla",
+      "scrollLock": "Rullningslås",
+      "tap": "Tryck"
+    },
+    "keycode": {
+      "key": "tangent",
+      "modifiers": "Modifierare"
+    },
+    "key_fun": {
+      "basic": "Grundläggande",
+      "comb": "Kombinationstangent",
+      "feature": "Vinkelfäste",
+      "keyCombination": "Tangentkombination",
+      "layer": "Lager",
+      "macro": "Makro",
+      "simulate": "Tryck samtidigt",
+      "single": "Tryck / Håll",
+      "special": "Specialtangenter",
+      "trackball": "Styrkula"
+    },
+    "onlyOneNormalKey": "Du kan bara ställa in en standardtangent.",
+    "placeholder": {
+      "selectionKeys": "Valtangenter"
+    },
+    "selectInputFirst": "Välj ett inmatningsfält först.",
+    "slide": {
+      "leftSlide": "Svep vänster",
+      "rightSlide": "Svep höger",
+      "underSlide": "Svep nedåt",
+      "upSlide": "Svep uppåt"
+    },
+    "tips": {
+      "angleGearsDesc": "Om du till exempel tilldelar \"90°\" till tangent 4, ställer ett klick på tangent 4 in det aktuella lagrets orientering till 90° (horisontellt).",
+      "directionDesc": "Till exempel: När tangent 4 är bunden till funktionen \"åttavägsnavigering\" roterar styrkulan medurs 45 grader när tangent 4 klickas. Upprepade klick ger ytterligare 45 graders rotation, och så vidare.",
+      "disTapLayer": "Lagret kan endast ställas in genom långtryck",
+      "disTwoMs": "Två musknappar kan inte ställas in samtidigt",
+      "gestureDesc": "Till exempel: När tangent 4 tilldelas \"gestläge\" och det önskade tangentvärdet som ska matas ut är bundet i kolumnen \"styrkula\", kan det inställda tangentvärdet matas ut genom att trycka på tangent 4 och föra styrkulan uppåt, nedåt, vänster eller höger.",
+      "held": "Vid hållning",
+      "heldTerm": "Håll ned längre än {{ms}} ms",
+      "knobNotSupportSet": "Vredet kan inte ställa in denna funktion",
+      "layerDesc1": "Stöder lager 0–7, och varje lagers tangenter kan ställas in för att binda olika vinklar och funktioner.",
+      "layerDesc2": "Till exempel kan tangent 4 på lager 0 bindas till \"rulla upp och ner\", och tangent 4 på lager 1 kan bindas till \"åttavägsväxling\".",
+      "layerHeaderDesc": "Standardlagret är 0. Kommandona nedan används för att aktivera och inaktivera lager. Om flera lager är aktiva samtidigt har tangentlayouten för lagret med högst nummer företräde. Som en allmän regel rekommenderas att du använder `MO(n)` för lager avsedda för tillfällig användning och `TO(n)` för lager avsedda för växling. *Obs: Eftersom `TG(n)` kräver att du manuellt hanterar dess på/av-tillstånd finns det en risk att ett oavsiktligt lager förblir aktivt.",
+      "layerMODesc": "Denna tangent aktiverar det n:te lagret endast när den trycks ned. Släpp tangenten så återgår systemet till sitt ursprungliga tillstånd. Denna funktion är mycket användbar när du vill använda ett annat lager tillfälligt, liknande Fn-tangenten.",
+      "layerTGDesc": "Växla på/av-tillståndet för lager n. Om lager n är av, aktivera det; om det är aktiverat, inaktivera det. Tillståndet förblir oförändrat efter att knappen släppts tills den trycks igen. Eftersom det är nödvändigt att kontinuerligt övervaka lagrens på/av-tillstånd är det oftast bekvämare att använda MO(n) eller TO(n).",
+      "layerTODesc": "Tryck på denna knapp en gång för att växla till lager n. Vid denna punkt inaktiveras alla lager utom standardlagret. Denna funktion är idealisk när du vill utse ett specifikt lager som ditt primära arbetslager.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "Till exempel: När tangent 4 är bunden till \"rulla upp och ner\" kan styrkulan styra fönstrets vertikala rörelse när tangent 4 trycks ned.Till exempel: När tangent 4 är bunden till \"rulla upp och ner\" kan styrkulan styra fönstrets vertikala rörelse när tangent 4 trycks ned.",
+      "selectKey": "Valtangenter",
+      "simulateAlreadyAddRow": "Skicka in det aktuella listinnehållet först innan du lägger till mer.",
+      "simulateAlreadyExists": "Denna kombination av siffertangenter finns redan.",
+      "simulateAntiGhosting": "Denna tangentkombination är för återställningsfunktion. Ställ in andra kombinationer",
+      "simulateMaxLen": "Högst fyra tangenter kan väljas",
+      "simulateMaxList": "Överskred det maximala lagringsantalet",
+      "simulateMinLen": "Välj minst två tangenter",
+      "tap": "Vid tryck",
+      "tapTerm": "Släpp inom {{ms}} ms",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Ange en titel"
+    },
+    "title": {
+      "advanceFeatures": "Avancerade lagerkontroller",
+      "basickey": "Grundläggande tangenter",
+      "bindList": "Bundna kommandon",
+      "defaultFeatures": "Fästvinkel",
+      "dpiReturnRate": "DPI / Pollningsfrekvens",
+      "gesture": "Styrkulegest",
+      "modifierKey": "Modifierare"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Startprogrammet kräver VIA-jsonfilen för den valda enheten. Klicka på knappen ”Bekräfta” nedan och ladda upp json-filen för den valda enheten för att använda startprogrammet. Du kan få VIA-jsonfilen från produktleverantören.",
+      "title": "VIA Json-filuppladdning"
+    }
+  }
+}

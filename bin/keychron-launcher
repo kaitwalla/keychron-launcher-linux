@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+APP_DIR=""
+for dir in "/usr/lib/keychron-launcher-linux" "/opt/keychron-launcher-linux" "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"; do
+  if [[ -f "$dir/package.json" && -f "$dir/src/main.js" ]]; then
+    APP_DIR="$dir"
+    break
+  fi
+done
+
+if [[ -z "$APP_DIR" ]]; then
+  echo "Error: Keychron Launcher application directory not found." >&2
+  exit 1
+fi
+
+ELECTRON_BIN=""
+for candidate in \
+  electron44 electron42 electron38 electron37 electron36 electron35 electron34 electron33 electron32 electron \
+  "$APP_DIR/node_modules/.bin/electron"; do
+  if command -v "$candidate" >/dev/null 2>&1; then
+    ELECTRON_BIN="$candidate"
+    break
+  elif [[ -x "$candidate" ]]; then
+    ELECTRON_BIN="$candidate"
+    break
+  fi
+done
+
+if [[ -z "$ELECTRON_BIN" ]]; then
+  echo "Error: Electron runtime not found." >&2
+  echo "  Arch Linux / CachyOS: sudo pacman -S electron44" >&2
+  echo "  Other distros:        cd '$APP_DIR' && npm install --no-save electron" >&2
+  exit 1
+fi
+
+EXTRA_FLAGS=()
+if [[ "${XDG_SESSION_TYPE:-}" == "wayland" ]]; then
+  EXTRA_FLAGS+=(--ozone-platform-hint=auto --enable-features=UseOzonePlatform,WebHID,WebUSB,WebSerial)
+fi
+
+exec "$ELECTRON_BIN" "${EXTRA_FLAGS[@]}" "$APP_DIR" "$@"

@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Perhatian:"
+    },
+    "debounce": {
+      "defer_global": "Debounce mengikut papan kekunci. Apabila terdapat sebarang perubahan keadaan, pemasa global akan ditetapkan. Apabila DEBOUNCE milisaat berlalu tanpa sebarang perubahan, semua perubahan input akan dihantar. Ini ialah algoritma berprestasi tertinggi dengan penggunaan memori terendah dan tahan hingar.",
+      "defer_per_key": "Debounce mengikut kekunci. Apabila terdapat sebarang perubahan keadaan, pemasa bagi setiap kekunci akan ditetapkan. Apabila DEBOUNCE milisaat berlalu tanpa sebarang perubahan pada kekunci itu, perubahan status kekunci akan dihantar.",
+      "eager_defer_per_key": "Debounce mengikut kekunci. Apabila kekunci ditekan, respons adalah serta-merta, diikuti dengan DEBOUNCE milisaat tanpa sebarang input lanjut untuk kekunci itu. Apabila kekunci dilepaskan, pemasa bagi setiap kekunci akan ditetapkan. Apabila DEBOUNCE milisaat berlalu tanpa sebarang perubahan pada kekunci itu, perubahan status pelepasan kekunci akan dihantar.",
+      "eager_per_key": "Debounce mengikut kekunci. Apabila terdapat sebarang perubahan keadaan, respons adalah serta-merta, diikuti dengan DEBOUNCE milisaat tanpa sebarang input lanjut untuk kekunci itu.",
+      "none": "Tiada pemprosesan debounce dilakukan.",
+      "tip": {
+        "1": "“Eager Per Key” ialah mod debounce yang disyorkan: apabila anda menekan kekunci, ia bertindak balas serta-merta, tetapi semua input lanjut kekunci itu akan diabaikan dalam saat respons yang anda pilih.",
+        "2": "Jika anda ingin mengurangkan masa respons kepada kurang daripada 10 ms, sila pergi ke Tetapan - Lain-lain untuk membuat pelarasan.",
+        "3": "Apabila masa respons hampir 0 ms, masalah klik berganda mungkin berlaku."
+      }
+    },
+    "macro": {
+      "gesture": "Sentiasa kekalkan Mod Gerak Isyarat aktif",
+      "gesture_description": "Apabila didayakan, anda tidak perlu menetapkan butang gerak isyarat.",
+      "gesture_not_configured": "Tidak dapat dibuka. Sila pergi ke tetapan \"Fungsi Butang - Trackball\" untuk menetapkan nilai output terlebih dahulu.",
+      "scroll": "Sentiasa kekalkan Mod Tatal aktif",
+      "scroll_description": "Selepas diaktifkan, tidak perlu dikaitkan dengan butang gerak isyarat.",
+      "title": "Tingkah Laku Gerak Isyarat (pilih satu)"
+    },
+    "nkro": {
+      "desc": "NKRO (N-Key Rollover) ialah teknologi input papan kekunci yang membolehkan penekanan serentak bilangan kekunci tanpa had tanpa sebarang konflik input atau isyarat tercicir. Melumpuhkan NKRO bermaksud papan kekunci akan mendaftarkan sehingga 6 penekanan kekunci serentak dengan betul.",
+      "title": "Tetapan NKRO"
+    },
+    "performance": {
+      "mode_battery": "Mod Bateri",
+      "mode_high": "Mod Prestasi",
+      "mode_normal": "Mod Lalai",
+      "title": "Penukaran Mod Prestasi"
+    },
+    "poll_rate": "Tetapan Kadar Polling",
+    "poll_rate_tip": {
+      "bt": "Mod sambungan Bluetooth",
+      "bt_desc": "Dalam mod sambungan Bluetooth, Kadar Polling ditetapkan pada 125Hz. Tetapan ini tidak boleh diubah disebabkan had sambungan.",
+      "fr": "Mod sambungan 2.4GHz",
+      "usb": "Mod Berwayar"
+    },
+    "sleep": {
+      "backlight": "Had Masa Auto-Mati Lampu Latar",
+      "magnet": "Masa Terbiar Pengimbasan Matriks Papan Kekunci",
+      "magnet_range": "Masa terbiar pengimbasan matriks mesti lebih besar daripada lengah mematikan lampu latar dan kurang daripada tempoh had masa tidur.",
+      "magnet_tip": "Masa Terbiar Pengimbasan Matriks Papan Kekunci Kesan Hall Mesti Lebih Daripada 60 Saat",
+      "time": "Had Masa Auto-Tidur"
+    },
+    "tips": {
+      "keepLayer_close": "2. Jika pilihan ini dinyahdayakan, NapePro akan beralih bersama Layer 1 apabila anda pergi ke skrin penyuntingan Layer 1.",
+      "keepLayer_enable": "1. Jika pilihan ini didayakan, contohnya, jika NapePro berjalan pada \"Layer 0\", NapePro akan mengekalkan pemetaan kekunci \"Layer 0\" walaupun anda beralih ke skrin penyuntingan \"Layer 1\"."
+    },
+    "title": {
+      "keepLayer": "Mod Penyuntingan Lapisan"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. Secara lalai, trackball mengawal kursor\\n2. Apabila didayakan, memutar trackball sejauh jarak tersuai akan menukar lapisan; selepas tempoh tanpa aktiviti, ia kembali ke lapisan biasa secara automatik\\n    (Sesuaikan di \"Snap Action\" → Trackball)",
+      "title": "Pertukaran Lapisan Trackball"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Peranti disambungkan",
+        "idle": "Ketik untuk menyambung peranti",
+        "pending": "Melancarkan kebenaran…"
+      },
+      "download_assistant": {
+        "idle": "Klik untuk memuat turun Assistant terkini"
+      },
+      "resume_assistant": {
+        "done": "Teruskan pemprosesan",
+        "idle": "Assistant didayakan",
+        "pending": "Pemprosesan diteruskan…",
+        "prompt": "Saya telah membukanya"
+      },
+      "undo_remap": {
+        "done": "Pemetaan semula kekunci dibatalkan",
+        "idle": "Batalkan pemetaan semula kekunci ini",
+        "pending": "Membatalkan…"
+      }
+    },
+    "clear_tooltip": "Kosongkan perbualan",
+    "close_tooltip": "Ditutup",
+    "deep_thinking": "Pemikiran Mendalam",
+    "generated_content_notice": "Kandungan yang dijana AI mungkin mengandungi ralat. Sila sahkan.",
+    "input_placeholder": "Tanya Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Fokus pada respons pantas",
+        "label": "Lebih Pantas"
+      },
+      "deepseek-v4-pro": {
+        "description": "Untuk tugas yang lebih kompleks",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Seimbang",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Biasa",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Pelaksanaan selesai, tetapi tiada respons yang boleh dipaparkan diterima.",
+    "pin": {
+      "tooltip_off": "Nyahsemat",
+      "tooltip_on": "Sematkan tetingkap sembang"
+    },
+    "pinned_success": "Tetingkap dialog telah disematkan dan tidak boleh diseret.",
+    "quick": {
+      "connect_keyboard": "Petakan semula kekunci Space kepada A",
+      "remap_space": "Tukar kesan pencahayaan kepada Band Spiral Val",
+      "set_light": "Bantu saya buka Discord"
+    },
+    "result": {
+      "connect_failed": "Gagal menyambung: {{error}}",
+      "device_connected": "Peranti disambungkan",
+      "no_device_undo": "Tiada peranti disambungkan, jadi pemetaan semula tidak dapat dibatalkan.",
+      "no_remap_to_undo": "Tiada pemetaan semula untuk dibatalkan.",
+      "undo_failed": "Gagal membatalkan pemetaan semula: {{error}}",
+      "undo_success": "Membatalkan pemetaan semula terakhir dan memulihkan {{count}} kekunci."
+    },
+    "select_model": "Pilih Model",
+    "status": {
+      "answering": "Membalas",
+      "executing": "Melaksanakan",
+      "loading": "Memuatkan",
+      "thinking": "Berfikir",
+      "verifying": "Mengesahkan"
+    },
+    "stopped": "Dihentikan",
+    "title": "Keychron AI",
+    "unpinned_success": "Dinyahsemat",
+    "welcome": "Hai! \"Keychron AI Assistant\" boleh membantu anda menyambung peranti, memetakan semula kekunci, menyesuaikan kesan pencahayaan, mencipta makro, dan banyak lagi. Jangan segan untuk bertanya apa sahaja!"
+  },
+  "application": {
+    "addr": "Laman Web Lancar Pantas",
+    "add_addr": "Tambah alamat",
+    "apple_silicon_version": "Muat Turun untuk Apple Silicon (.pkg)",
+    "app_duplicate": "Aplikasi ini sudah wujud, tidak perlu ditambah semula.",
+    "app_hint": "Anda boleh menetapkan kekunci pintasan, pilih perisian yang ingin dibuka dengan pantas, kemudian ikat ia pada satu kekunci.",
+    "app_placeholder": "Sila pilih aplikasi",
+    "clear_all": "Kosongkan Semua",
+    "desktop_old_content": "Sila muat turun dan pasang versi terkini perkhidmatan desktop untuk menggunakan ciri ini.",
+    "desktop_old_title": "Perkhidmatan desktop yang lapuk telah dikesan.",
+    "download_keychron_assistant": "Jika belum dipasang, klik untuk memuat turunnya.",
+    "download_new_assistant_tip": "Muat turun Keychron Assistant terkini untuk menggunakan semua ciri.",
+    "download_zip_tip": "Perhatian: Sebelum memasang Keychron Assist, anda perlu mengekstrak fail yang dimuat turun.",
+    "file_not_found": "Fail tidak wujud",
+    "intel_version": "Muat Turun untuk Mac Intel (.dmg)",
+    "keySetting": "Kekunci ini sudah mempunyai pintasan!",
+    "key_no_conf": "Tiada kekunci pintasan telah ditetapkan",
+    "limited": "Had maksimum telah dilampaui. Buat masa ini, had untuk lancar pantas ialah 5. Kami merancang untuk meningkatkan bilangan ini pada masa hadapan.",
+    "need_keychron_assistant": "Ciri ini memerlukan Keychron Assistant sedang berjalan.",
+    "no_key_selected": "Tiada kekunci dipilih",
+    "open_assistant_no_response_tip": "Jika tiada apa-apa berlaku selepas mengklik \"Buka\", muat turun Assistant terkini dan cuba lagi.",
+    "open_tip1": "1. Fungsi mula pantas merujuk kepada mengikat aplikasi yang anda mahu lancarkan dengan pantas pada butang tertentu, klik butang itu untuk melancarkannya dengan pantas.",
+    "open_tip2": "2. Sila muat turun Assist terlebih dahulu, kemudian tambah aplikasi yang anda mahu lancarkan dengan pantas. Akhir sekali, kembali ke Launcher untuk mengikat kekunci dan melancarkannya.",
+    "select_key_to_bind": "Sila pilih kekunci daripada papan kekunci untuk mengikat tetapan ini",
+    "soft": "Aplikasi Mula Pantas",
+    "submit_hint": "Sila pilih perisian yang ingin anda buka dengan pantas, kemudian klik [Hantar]. Selepas dihantar, pembukaan pantas boleh diaktifkan dan digunakan.",
+    "title_placeholder": "Tajuk tersuai (pilihan)",
+    "unsupported_feature": "Ciri tidak disokong",
+    "unsupported_feature_download_new_version": "Ciri ini tidak disokong. Sila muat turun versi terkini untuk mencubanya.",
+    "url": "Buka laman web dengan pantas",
+    "url_hint": "Anda boleh menetapkan kekunci pintasan, pilih alamat web yang ingin dibuka dengan pantas, kemudian ikat ia pada satu kekunci.",
+    "url_placeholder": "Sila masukkan URL yang sah"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Teruskan",
+      "later": "Kemudian",
+      "openSystemPreferences": "Buka Keutamaan Sistem",
+      "restartMessage": "Kebenaran kebolehcapaian telah berjaya diberikan. Aplikasi perlu dimulakan semula untuk berkuat kuasa.",
+      "restartNow": "Mulakan Semula Sekarang",
+      "restartTitle": "Kebenaran Diberikan",
+      "step1": "Klik butang di bawah untuk masuk ke halaman kebenaran kebolehcapaian sistem",
+      "step2": "Cari dan hidupkan kebenaran suis Launcher Assistant",
+      "step3": "Sila masukkan kata laluan anda",
+      "step4": "Selepas kebenaran diberikan, sila keluar dari aplikasi dan buka semula untuk berkuat kuasa",
+      "welcomeTitle": "Selamat Menggunakan Assistant"
+    },
+    "click_no_response_tip": "Buka tetapan tetikus komputer anda untuk pilihan penuding, tatal dan klik.",
+    "common": {
+      "add": "Tambah",
+      "back": "Kembali",
+      "delete": "Padam",
+      "info": "Maklumat",
+      "refresh": "Muat Semula",
+      "settings": "Tetapan"
+    },
+    "hint_reset": "Perubahan peranti dikesan. Disebabkan perbezaan susun atur, sesetengah kekunci mungkin tidak berfungsi seperti yang ditunjukkan dalam Mula Pantas. Set semula tetapan agar sepadan dengan susun atur baharu?",
+    "hint_reset_1": "Dikesan bahawa anda telah bertukar kepada peranti lain. Adakah anda ingin menetapkan semula tetapan anda?",
+    "hint_reset_2": "(Nota: Disebabkan perbezaan susun atur kekunci antara model, paparan Mula Pantas mungkin tidak sepadan dengan fungsi sebenar, mengakibatkan kekunci tidak berfungsi.)",
+    "home": {
+      "addAddress": "Tambah alamat",
+      "addSoftwareDescription": "Tambah perisian yang ingin anda buka dengan pantas di bawah, kemudian klik 「Mula Pantas」 untuk mengikat butang dalam Launcher",
+      "delete": "padam",
+      "onceAddedDescription": "Setelah anda menambah apl anda di bawah, klik butang untuk kembali",
+      "quickStartApplication": "Aplikasi Mula Pantas",
+      "search": "Cari",
+      "setUpQuickStart": "Sediakan Mula Pantas",
+      "tooltipText1": "1. Fungsi mula pantas merujuk kepada mengikat aplikasi yang ingin anda mulakan dengan pantas pada butang tertentu, klik butang itu untuk memulakannya dengan pantas.",
+      "tooltipText2": "2. Klik tanda \\\"+\\\" di bawah untuk memilih mula pantas yang ingin anda mulakan dan klik \\\"Buka Mula Pantas\\\" untuk kembali ke Launcher bagi mengikat kekunci dan memulakannya."
+    },
+    "license": {
+      "agree": "Setuju",
+      "disagreeAndWithdraw": "Tidak Setuju Dan Keluar",
+      "userLicenseAgreement": "Perjanjian Lesen Pengguna",
+      "welcomeDescription": "Sila bersetuju dengan",
+      "welcomeDescriptionEnd": "supaya kami dapat memberi perkhidmatan yang lebih baik kepada anda",
+      "welcomeTitle": "Selamat Menggunakan Assistant"
+    },
+    "open_title": "1. Untuk menggunakan Mula Pantas, anda perlu memuat turun Assist terlebih dahulu",
+    "open_title2": "2. Disebabkan kemas kini perisian, disyorkan untuk memuat turun dan memasang versi terkini Assist.",
+    "settings": {
+      "aikeyUpdate": "Peningkatan AIKey: templat boleh disesuaikan dan pencetus pantas, penghantaran arahan dan pengendalian respons yang diperbaik, memberikan kestabilan dan kebolehgunaan yang lebih baik.",
+      "autostart": "Mula Secara Automatik Apabila Dihidupkan",
+      "currentLatestVersion": "Sudah versi terkini",
+      "endUserLicenseAgreement": "Perjanjian Lesen Pengguna Akhir",
+      "fixedKnownIssues": "Membaiki isu yang diketahui",
+      "interfaceOptimization": "Pengoptimuman antara muka",
+      "language": "Bahasa",
+      "mosUpdate": "Pengoptimuman tatal/pecutan MOS: lengkung pecutan dan strategi pensampelan yang direka semula untuk kawalan yang lebih lancar dan konsisten pada kelajuan rendah dan tinggi, dengan ketaran dan kependaman yang berkurangan.",
+      "nkroDescription1": "Hak Cipta © 2025 Keychron Assistant. Tanda dagangan Keychron Assistant dimiliki oleh Keychron atau didaftarkan dengan pihak berkuasa yang berkaitan. Semua tanda dagangan lain adalah hak milik pemilik masing-masing.",
+      "nkroDescription2": "Melumpuhkan NKRO bermaksud papan kekunci akan mendaftarkan sehingga 6 penekanan kekunci serentak dengan betul.",
+      "selectLanguage": "Pilih bahasa",
+      "title": "Tetapan",
+      "updateLog": "Log Kemas Kini"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Gateron Jade Magnetic Switch",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Lime-fast Magnetic Switc",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Sesetengah kekunci gagal ditentukur, sila semak suis pada papan kekunci dan tetapan kekunci tersebut!",
+    "set_successfully": "Konfigurasi suis telah berjaya diubah.",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Semak sama ada suis magnetik yang diganti pada papan kekunci konsisten dengan pilihan suis magnetik yang dipilih.",
+    "sure_content2": "Klik butang “Sahkan” di bawah, anda akan memasuki halaman penentukuran untuk menentukur kekunci ini.",
+    "sure_title": "Adakah Anda Pasti Untuk Menukar Jenis Suis?",
+    "switch_type_settings": "Tetapan Jenis Suis",
+    "tip": {
+      "1": "Ciri ini membolehkan anda menetapkan jenis suis magnetik untuk keseluruhan papan kekunci. Selepas mengkonfigurasinya, warna sempadan kekunci akan berubah mengikut jenis suis magnetik yang anda pilih. Langkah-langkahnya adalah seperti berikut:",
+      "2": "Gantikan semua suis magnetik pada papan kekunci terlebih dahulu (keseluruhan papan kekunci hanya boleh menyokong satu jenis suis magnetik) dan semak sama ada suis yang diganti muncul dalam senarai di bawah.",
+      "3": "Pilih pilihan jenis suis magnetik di bawah dan klik butang \"Tetapkan Semua Kekunci\" untuk melengkapkan konfigurasi.",
+      "4": "Tentukur semula semua kekunci untuk mengelakkan kesan perbezaan jenis suis magnetik."
+    },
+    "tip_reset": "Mengklik butang set semula ini akan mengosongkan semua item lancar pantas yang telah dikonfigurasikan sebelum ini.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC KOM Magnetic Switch"
+  },
+  "common": {
+    "advance": "Lanjutan",
+    "basic": "Asas",
+    "beta_test_version": "Ujian Beta",
+    "cancel": "Tutup",
+    "cancel_btn": "Batal",
+    "clear": "Kosongkan",
+    "close": "Mati",
+    "connected": "Tersambung",
+    "connect_btn": "Sambung",
+    "connect_tip": "ingin menyambung ke peranti HID",
+    "create": "Cipta",
+    "delete": "Padam",
+    "deleteConfirm": "Sahkan untuk menetapkan semula data ini?",
+    "disconnected": "Tidak Disambungkan",
+    "download": "Muat Turun",
+    "empty": "Kosong",
+    "error": "Ralat",
+    "export": "Eksport",
+    "general": "Umum",
+    "hide": "Sembunyi",
+    "iknow": "Difahami",
+    "import": "Import",
+    "is": "Ya",
+    "keyboard": "Papan Kekunci",
+    "key_back": "Kembalikan",
+    "key_confirm": "Sahkan",
+    "loading": "Memuatkan...",
+    "matrix": "Ujian Matriks",
+    "max_string_length": "Teks melebihi had panjang maksimum",
+    "min": "Minit",
+    "mouse": "Tetikus",
+    "noResult": "Tiada hasil",
+    "not": "Tidak",
+    "notSubmit": "Data belum dihantar. Hantar sekarang?",
+    "on": "Hidup",
+    "open": "Buka",
+    "paired": "Dipasangkan",
+    "plugged_in": "Telah dipasang",
+    "plug_and_ret": "Sila pasang peranti dan cuba lagi.",
+    "plug_and_retry": "Sila pasang peranti dan cuba lagi",
+    "recover": "Pulihkan",
+    "reset": "Set Semula",
+    "resetLayout": "Set Semula Susun Atur",
+    "reset_single": "Set Semula Tunggal",
+    "resolution_not_support": "Peta papan kekunci tidak dapat dipaparkan kerana tetingkap pelayar terlalu kecil.",
+    "results": "Hasil",
+    "save": "Simpan",
+    "search": "Cari",
+    "select": "Pilih",
+    "selectall": "Pilih Semua",
+    "status": {
+      "update_success": "Berjaya Dikemas Kini"
+    },
+    "submit": "Sahkan",
+    "timeSync": "Kalibrasi masa skrin",
+    "turnoff": "MATIKAN",
+    "turnon": "HIDUPKAN",
+    "type": "Jenis",
+    "upload": "Sahkan muat naik",
+    "view": "Lihat",
+    "warring": "Amaran",
+    "window_too_small": "Pratonton tidak dapat dipaparkan kerana tetingkap terlalu kecil"
+  },
+  "connecting": "Menyambung...",
+  "cross": {
+    "btn": {
+      "active": "Papan Kekunci/Tetikus Merentas Skrin",
+      "agree": "Setuju",
+      "cancel": "Batal",
+      "close": "Tutup",
+      "connect": "Sambung",
+      "disconnect": "Putuskan Sambungan",
+      "minimize": "Minimumkan",
+      "quick": {
+        "connect": "Sambung Pantas"
+      },
+      "reject": "Tolak",
+      "reject_cancel": "Batal",
+      "trust": "Percayai Peranti",
+      "waiting": "Menunggu…"
+    },
+    "disconnect_confirm": {
+      "content": "Memutuskan sambungan akan menghentikan pemindahan fail. Pemindahan yang telah bermula akan disimpan ke sejarah, dan fail yang menunggu akan dibuang.",
+      "title": "Pemindahan fail sedang berjalan"
+    },
+    "file_transfer": {
+      "average_speed": "Kelajuan Purata",
+      "change": "Tukar",
+      "clear": "Kosongkan",
+      "clear_failed_desc": "Tidak dapat mengosongkan sejarah pemindahan setempat",
+      "clear_failed_title": "Pengosongan Gagal",
+      "connected": "Disambungkan",
+      "delete": "Padam",
+      "desc": "Sebarang jenis fail · Pemindahan stabil ke komputer yang disambungkan",
+      "direction": {
+        "receive": "Terima",
+        "send": "Hantar"
+      },
+      "dir_err_desc": "Folder terima yang dipilih tidak boleh digunakan",
+      "dir_err_title": "Kemas Kini Folder Gagal",
+      "dir_ok_desc": "Fail baharu akan disimpan ke folder yang dipilih",
+      "dir_ok_title": "Folder Simpan Dikemas Kini",
+      "drop_unavailable_desc": "Sila gunakan butang \"Pilih\" untuk memilih fail ini",
+      "drop_unavailable_title": "Tidak Dapat Membaca Laluan Fail",
+      "elapsed_label": "Masa Berlalu",
+      "enable": "Dayakan Pemindahan Fail",
+      "file_missing_desc": "Fail asal telah dialihkan atau dipadam dan tidak dapat dihantar semula.",
+      "file_missing_title": "Fail asal tidak wujud",
+      "history": "Sejarah Pemindahan",
+      "no_active": "Tiada pemindahan aktif",
+      "no_history": "Tiada sejarah pemindahan",
+      "open": "Tetapan",
+      "open_err_desc": "Tidak dapat membuka folder terima",
+      "open_err_title": "Tidak Dapat Membuka Folder",
+      "open_folder": "Buka",
+      "peer_cancelled": "Peranti satu lagi telah membatalkan pemindahan",
+      "quick_send": "Hantar Pantas",
+      "quick_send_desc": "Pilih fail dan hantar terus ke PC yang disambungkan",
+      "receive_failed_desc": "Fail tidak lengkap atau tidak dapat disimpan secara setempat",
+      "receive_failed_title": "Penerimaan Fail Gagal",
+      "receiving": "Menerima",
+      "receiving_path": "Laluan Simpan Setempat",
+      "resend": "Hantar Semula",
+      "select_button": "Pilih Fail",
+      "select_desc": "Pilih fail tertentu untuk dipindahkan",
+      "select_title": "Klik untuk Memilih Fail",
+      "sending": "Menghantar",
+      "send_failed_desc": "Tidak dapat menghantar fail yang dipilih",
+      "send_failed_title": "Pemindahan Fail Gagal",
+      "send_to": "Hantar Ke",
+      "status": {
+        "cancelled": "Dibatalkan",
+        "failed": "Gagal",
+        "received": "Diterima",
+        "receive_error": "Ralat Terima",
+        "sent": "Dihantar"
+      },
+      "title": "Pemindahan Fail",
+      "transfer_time": "Masa Pemindahan",
+      "transmitting": "Memindahkan",
+      "unsupported_file": "Format fail ini tidak disokong untuk pemindahan",
+      "waiting": "Menunggu"
+    },
+    "notification": {
+      "conn_end_t": "Sambungan Terputus",
+      "conn_err_t": "Sambungan Gagal",
+      "conn_lost_t": "Sambungan Hilang",
+      "conn_reject_t": "Permintaan Sambungan Ditolak",
+      "conn_req_err": "Gagal menghantar permintaan sambungan",
+      "hist_clear_err": "Gagal mengosongkan sejarah sambungan",
+      "hist_clear_ok": "Sejarah sambungan dikosongkan",
+      "id_err_t": "Pengesahan Gagal",
+      "network_lost": "Sambungan rangkaian hilang. Sesi merentas skrin telah tamat.",
+      "op_err_t": "Operasi Gagal",
+      "op_ok_t": "Berjaya",
+      "pair_id_err": "Pengesahan peranti berpasangan gagal",
+      "pair_ok": "Peranti berjaya dipasangkan",
+      "pair_ok_t": "Berpasangan",
+      "peer_end": "Peranti satu lagi telah menamatkan sesi merentas skrin",
+      "peer_reject": "Peranti satu lagi menolak permintaan ini",
+      "reconfirm_t": "Pengesahan Semula Diperlukan",
+      "sync_err_t": "Penyegerakan Gagal",
+      "trust_id_changed": "Identiti peranti dipercayai telah berubah. Sila sahkan semula permintaan sambungan.",
+      "trust_id_err": "Pengesahan peranti dipercayai gagal",
+      "trust_rm_err": "Gagal mengalih keluar peranti dipercayai",
+      "trust_sync_err": "Kelayakan kepercayaan tidak disegerakkan ke peranti satu lagi"
+    },
+    "page": {
+      "sub_desc": "Sambungkan dua PC · Papan Kekunci/Tetikus merentas skrin · Penyegerakan manual papan keratan · Seret fail terus — semula jadi seperti satu PC",
+      "sub_title": "Pratonton Ciri",
+      "title": "Merentas Skrin"
+    },
+    "panel": {
+      "desc": "Sehingga 2 PC disambungkan (termasuk setempat) · Ciri peranti tersedia selepas penggandingan",
+      "found": "peranti ditemui",
+      "history": {
+        "active": "Keluar",
+        "passive": "Masuk",
+        "subtitle": "Baru-baru Ini Disambungkan",
+        "title": "Sejarah Sambungan"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Lain-lain",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Mengimbas semua PC pada penghala Wi-Fi yang sama",
+        "start": "Mula mengimbas",
+        "stop": "Henti mengimbas",
+        "title": "Mengimbas Rangkaian setempat.."
+      },
+      "tag_1": "Dipercayai",
+      "title": "Sambung PC"
+    },
+    "scan": {
+      "incoming_notice": "Setelah diterima, peranti lain boleh mewujudkan sambungan rentas skrin dengan komputer ini",
+      "incoming_subtitle": "Permintaan untuk menyambung ke komputer ini",
+      "incoming_title": "Permintaan Sambungan Masuk",
+      "network_changed_cancel": "Bukan Sekarang",
+      "network_changed_confirm": "Imbas Semula",
+      "network_changed_desc": "Persekitaran rangkaian telah berubah. Imbas semula?",
+      "network_changed_title": "Rangkaian Berubah",
+      "rejected": "Permintaan sambungan ditolak oleh peranti satu lagi",
+      "request_confirm": "Menunggu Pengesahan Pihak Satu Lagi... Permintaan Tamat Tempoh Dalam",
+      "request_tip": "Minta Sambungan Kepada",
+      "trust": "Percayai peranti ini untuk sambungan pada masa hadapan.",
+      "unavailable": "Peranti lain ini tidak tersedia buat sementara waktu"
+    },
+    "settings": {
+      "automatic_connection": "Peranti Sambung Auto",
+      "automatic_connection_help": "Sambungan automatik: Pilih peranti daripada senarai peranti dipercayai komputer ini. Kedua-dua peranti mesti mengkonfigurasi satu sama lain untuk menyambung secara automatik selepas Assistant dimulakan.",
+      "automatic_connection_hint": "(Kedua-dua peranti mesti disediakan)",
+      "clear_automatic_device": "Kosongkan Peranti Sambung Auto",
+      "close": "Tutup",
+      "confirm": "Sahkan",
+      "disconnect_shortcut": "Putuskan Sambungan Merentas Skrin",
+      "disconnect_shortcut_help": "Jika rentas skrin berhenti berfungsi, gunakan pintasan papan kekunci ini untuk memutuskan sambungan. Pintasan ini boleh diubah, tetapi tidak boleh dipadamkan.",
+      "enter_shortcut_key": "Masukkan Kekunci Tersuai",
+      "no_trusted_devices": "Tiada Peranti Dipercayai",
+      "remove_confirmation": "Berhenti mempercayai {device}?",
+      "remove_device": "Alih Keluar Peranti Dipercayai",
+      "select_device": "Pilih Peranti Dipercayai",
+      "shortcut_hint": "(Menyokong huruf, nombor dan F1–F12; tekan Backspace atau Delete untuk mengosongkan)",
+      "shortcut_keys": "Pintasan",
+      "system_lock_shortcut": "Kunci Skrin",
+      "title": "Kepercayaan & Sambung Auto",
+      "trusted_count": "Peranti Dipercayai ({count})",
+      "trust_help": "Percaya: Peranti yang dipercayai boleh menyambung pada masa akan datang tanpa memerlukan kelulusan pada komputer ini."
+    },
+    "step": {
+      "collapse": "Runtuhkan",
+      "connected": "Disambungkan",
+      "desc": "Imbas dan gandingkan PC lain dalam Keychron Assistant · Setelah disambungkan, kawalan papan kekunci dan tetikus merentas skrin serta pemindahan fail tersedia",
+      "desc_1": "Temui PC secara automatik pada rangkaian kawasan setempat yang sama dan hantar permintaan",
+      "desc_2": "Pihak satu lagi mengklik \"Benarkan\" untuk melengkapkan penggandingan",
+      "desc_3": "Semua ciri merentas skrin tersedia",
+      "expand": "Kembangkan",
+      "local": "Setempat",
+      "network_changed_cancel": "Bukan Sekarang",
+      "network_changed_confirm": "Imbas Semula",
+      "network_changed_desc": "Persekitaran rangkaian telah berubah. Imbas semula?",
+      "network_changed_title": "Rangkaian Berubah",
+      "title": "Aliran Sambungan",
+      "title_1": "Imbas & Minta",
+      "title_2": "Pihak Satu Lagi Mengesahkan",
+      "title_3": "Disambungkan",
+      "trust": "Disambungkan · Dipercayai",
+      "wait_1": "Menunggu",
+      "wait_2": "Mengklik “Benarkan”",
+      "wait_3": "Menggandingkan Dengan PC Lain"
+    },
+    "tabs": {
+      "file_transfer": "Pemindahan Fail",
+      "settings": "Tetapan"
+    },
+    "time": {
+      "ago": "yang lalu",
+      "days": "hari",
+      "hours": "jam",
+      "just_now": "sebentar tadi",
+      "last": "Terakhir",
+      "last_connection": "Sambungan terakhir",
+      "minutes": "minit",
+      "months": "bulan",
+      "seconds": "s"
+    },
+    "view": {
+      "bottom": "Bawah",
+      "desc": "Apabila kursor tetikus melintasi tepi skrin yang ditentukan, Papan Kekunci dan Tetikus anda akan mengendalikan peranti yang disambungkan.",
+      "left": "Kiri",
+      "off": "Mati",
+      "right": "Kanan",
+      "title": "Tetapkan Tepi Lintasan Skrin",
+      "top": "Atas"
+    },
+    "web": {
+      "auto_connect_target": "Sasaran Sambung Auto",
+      "center_cursor": "Pusatkan Kursor",
+      "clipboard": "Papan Keratan",
+      "clipboard_desc": "Segerakkan kandungan yang disalin antara PC secara manual",
+      "connect_assistant": "Buka Assistant",
+      "connect_hint": "Fungsi sambungan perlu dilakukan dalam Assistant.",
+      "custom_screenshot": "Tangkapan Skrin Tersuai",
+      "direction": "Arah",
+      "drop_box_key": "Pintasan Kotak Lepas",
+      "exit_application": "Putuskan Sambungan",
+      "file_transfer": "Pemindahan Fail",
+      "file_transfer_desc": "Pilih fail atau tekan pintasan untuk membuka kotak lepas",
+      "hold_ctrl": "Tahan Ctrl untuk merentas skrin",
+      "in_progress": "tugas",
+      "items": "item",
+      "keyboard_mouse": "Perkongsian Papan Kekunci / Tetikus",
+      "keyboard_mouse_desc": "Tukar kawalan apabila kursor melintasi tepi skrin",
+      "loading": "Mendapatkan status merentas skrin daripada Assistant…",
+      "lock_pc": "Kunci PC",
+      "max": "Maks",
+      "not_set": "Tiada",
+      "off": "Mati",
+      "on": "Hidup",
+      "ongoing": "Sedang Berjalan",
+      "read_only": "Papar sahaja · Tukar tetapan dalam Keychron Assistant",
+      "recent_items": "Item Terkini",
+      "save_dir": "Folder Simpan",
+      "settings": "Tetapan",
+      "settings_desc": "Peranti dipercayai · Sambung auto · Pintasan",
+      "shortcut_mapping": "Pemetaan Pintasan",
+      "switch_pc": "Tukar PC",
+      "sync_mode": "Mod Penyegerakan",
+      "target_device": "Peranti Sasaran",
+      "title": "Status Merentas Skrin",
+      "trusted_devices": "Peranti Dipercayai",
+      "trust_auto_connect": "Kepercayaan & Sambung Auto"
+    }
+  },
+  "debounce": {
+    "backlight": "Masa tidur lampu latar tidak boleh kurang daripada 5 saat.",
+    "mode": "Mod Debounce",
+    "press": "Saat Tekan Turun",
+    "release": "Saat Lepas",
+    "response": "Masa Tindak Balas",
+    "scan": "Kadar Imbasan",
+    "setting": "Tetapan Masa Lantunan Kekunci",
+    "sleep_limit": "Masa tidur tidak boleh kurang daripada 1 minit.",
+    "tip": "Masa mula pematian lampu latar automatik mesti lebih awal daripada masa mula mod tidur automatik.",
+    "warning": {
+      "content": "(Nota: Menetapkan di bawah 10ms mungkin berisiko klik dua kali. Sila tetapkan dengan berhati-hati.)",
+      "title": "Adakah anda pasti mahu menetapkannya?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Demo papan kekunci",
+    "device_mouse": "Demo tetikus",
+    "exit": "Keluar Mod Demo",
+    "keyboard": "Cuba Tanpa Papan Kekunci ",
+    "mode": "Mod Demo",
+    "mouse": "Cuba Tanpa Tetikus",
+    "tip": "Sila ambil perhatian: Ini kini dalam mod demo dan berfungsi hanya sebagai demonstrasi tanpa fungsi sebenar",
+    "title": "Demo"
+  },
+  "device": {
+    "version": "Versi Peranti"
+  },
+  "device_add": "Sambung",
+  "device_select": {
+    "notify": "Sila pilih peranti daripada senarai untuk meneruskan.",
+    "select": "Teruskan",
+    "un_select": "Tiada peranti dipilih"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Ujian Menaip"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Sambung",
+      "2": "Seterusnya",
+      "3": "Sebelumnya",
+      "6": "Pergi ke Kemas Kini",
+      "enterBootloaderMode": "Masuk mod naik taraf",
+      "flash": "Flash Firmware",
+      "matchDevice": "Padankan Peranti",
+      "retry": "Cuba Semula",
+      "startUpgrading": "Mula Naik Taraf"
+    },
+    "description": "Penerangan",
+    "downloadFailed": "Muat turun fail firmware gagal",
+    "error": {
+      "diff_model": "Model firmware peranti tidak konsisten",
+      "get_dfu_version": "Gagal mendapatkan versi kemas kini firmware peranti"
+    },
+    "flashError": "Naik taraf firmware gagal",
+    "flashSuccess": "Firmware berjaya dikemas kini",
+    "info": {
+      "currentVersion": "Versi semasa",
+      "latestVersion": "Versi Terkini",
+      "updateSize": "Saiz firmware",
+      "updateTime": "Kemas Kini Terakhir"
+    },
+    "mouse": {
+      "step1_hid_device": "Tekan kekunci K, E, Y pada papan kekunci mengikut urutan, dan teruskan ke langkah seterusnya sebaik sahaja gesaan sambungan peranti HID muncul."
+    },
+    "notFound": "Firmware terkini peranti tidak ditemui",
+    "productNotExist": "Maklumat peranti tidak diperoleh",
+    "requestFail": "Gagal mendapatkan peranti; semak sama ada ia sedang digunakan oleh program lain.",
+    "syncQuickStart": "Segerakkan Mula Pantas",
+    "tip": {
+      "confirm": "Sila sahkan",
+      "currentSelect": "Kini dipilih"
+    },
+    "tips": {
+      "0": "Tiada kemas kini firmware tersedia untuk peranti ini.",
+      "4": "Sila ikut langkah di bawah jika anda menggunakan peranti Windows dan belum memasang Toolbox Driver. Jika anda telah memasang Toolbox Driver, klik Seterusnya.",
+      "5": "Klik butang 'Muat Turun Toolbox' di bawah untuk memuat turun dan menyahzip Toolbox.",
+      "6": "Selepas menyahzip Toolbox, klik kanan ikon Toolbox dan klik 'Run as administrator' untuk membukanya.",
+      "7": "Bukanya dan klik pada menu 'Tool'.",
+      "8": "Klik 'Install Drivers', teruskan dengan mengklik 'yes' untuk mula memasang Drivers firmware, dan tunggu pemasangan selesai.",
+      "9": "Selepas pemasangan selesai, anda boleh klik Seterusnya untuk memulakan proses flash firmware.",
+      "10": "Nota: Anda boleh klik",
+      "11": "Ikuti langkah di bawah.",
+      "12": "Dalam keadaan semasa, cabut kabel USB papan kekunci dan biarkan papan kekunci terputus.",
+      "13": "Semasa papan kekunci terputus, tekan dan tahan kekunci ESC atau \"○\" pada papan kekunci dan pada masa yang sama sambungkan papan kekunci ke komputer dengan kabel USB. Biarkan papan kekunci memasuki keadaan bersedia untuk mengemas kini firmware.",
+      "15": "Selepas pemadanan berjaya, butang 'Flash Firmware' akan muncul, klik untuk mula mengemas kini firmware.",
+      "16": "Jangan putuskan sambungan peranti semasa kemas kini firmware.",
+      "18": "Muat Turun Toolbox",
+      "19": "Video tutorial pemasangan Toolbox Driver",
+      "20": "untuk memahami proses terperinci pemasangan Toolbox Driver.",
+      "22": "Klik butang \"Sambung\" untuk menyambung peranti semasa, dan sistem akan mencari versi firmware terkini peranti secara automatik",
+      "23": "Tekan dan tahan kekunci Fn dan - papan kekunci selama sekurang-kurangnya 5 saat untuk menyediakan papan kekunci mengemas kini firmware sehingga penunjuk biru menyala.",
+      "24": "Selepas pemadanan berjaya, butang \"Flash Firmware\" akan muncul, klik untuk mula mengemas kini firmware.",
+      "25": "Klik butang Padankan Peranti di bawah, pilih peranti yang bermula dengan ({{ mode }}), dan padankannya.",
+      "26": "Sila naik taraf modul Bluetooth dalam mod USB.",
+      "27": "Klik butang di bawah untuk mendapatkan versi firmware terkini.",
+      "28": "Semasa papan kekunci diputuskan sambungan, tekan dan tahan kekunci di penjuru kiri atas papan kekunci sambil menyambungkan papan kekunci ke komputer dengan kabel USB. Biarkan papan kekunci memasuki keadaan bersedia untuk mengemas kini firmware.",
+      "29": "Semasa papan kekunci terputus sambungan, tanggalkan keycap dan cari lubang suis set semula di sebelah suis kekunci. Gunakan pin untuk menekan suis di dalam lubang sambil menyambungkan papan kekunci ke komputer melalui USB. Papan kekunci akan memasuki mod kemas kini firmware.",
+      "bl-exceeded": "Melebihi bilangan cubaan semula, sila sambung semula kabel data",
+      "clickMatchBtn": "Klik butang “Padankan Peranti” di bawah, dan pilih peranti yang bermula dengan {{dfuName}} dan padankannya",
+      "currentDongle": "(Sila gunakan sambungan berwayar untuk menaik taraf papan kekunci/tetikus anda. Halaman ini kini menunjukkan penerima.)",
+      "link_wired_content": "Tetikus memasuki mod tidur semasa kemas kini firmware tanpa wayar, menjadikannya tidak boleh dikendalikan",
+      "link_wired_title": "Sila sambung melalui sambungan berwayar sebelum menaik taraf",
+      "longPress": "Tekan ESC dahulu, kemudian tekan kekunci Tab serentak selama 3 saat.",
+      "matchErr": "Kini tidak digandingkan. Sila pilih peranti yang hendak dinaik taraf secara manual.",
+      "mouseTip2": "2. Jika sambungan sudah dibuat dan pemadanan sudah tersedia, klik Flash Firmware untuk mula flash.",
+      "mouseTip4": "Klik butang \"Sambung\" di bawah, pilih \"peranti Bootloader\", dan sambungkannya.",
+      "mouseTip6": "(Jangan putuskan penerima daripada komputer semasa flash firmware.)",
+      "mouseTip7": "Tunggu kemas kini selesai - mesej berjaya akan muncul.",
+      "patch": {
+        "1": "Kemas kini ini ialah tampung keselamatan. Sila ikuti langkah di bawah untuk mengemas kini terlebih dahulu.",
+        "2": "Dalam keadaan semasa, cabut kabel USB papan kekunci untuk memutuskan sambungannya.",
+        "3": "Semasa papan kekunci terputus sambungan, tanggalkan keycap kekunci Space dan cari butang logam kecil di sebelah suis.",
+        "4": "Tahan butang tersebut dan sambung semula papan kekunci ke komputer menggunakan kabel USB.",
+        "5": "Klik butang Padankan Peranti di bawah, kemudian pilih peranti berlabel (DFU) dan gandingkannya.",
+        "6": "Selepas penggandingan berjaya, butang Flash Firmware akan muncul. Klik untuk mula mengemas kini tampung keselamatan."
+      },
+      "toFlash": "Selepas padanan berjaya, butang “Flash Firmware” akan muncul. Klik untuk mula mengemas kini firmware"
+    },
+    "update": {
+      "dfu_check": "Sila semak sama ada peranti DFU yang dipilih adalah betul"
+    },
+    "update_available": "Terdapat versi firmware yang boleh dinaik taraf",
+    "update_latest": "Ini ialah versi firmware terkini",
+    "update_success": "Kemas kini berjaya, klik butang \"Sambung\" untuk menyambung peranti semasa.",
+    "warning": "Sila jangan tanggalkan peranti atau muat semula halaman untuk mengelakkan sebarang kerosakan berpotensi pada peranti.",
+    "write": "Semasa Penulisan Firmware"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Manual Peranti",
+      "tutorial": "Tutorial",
+      "user_feedback": "Maklum Balas Pengguna"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Cara Menetapkan Mod Tidur Automatik dan Masa Mula Pematian Lampu Latar pada Launcher?",
+        "set_keyboard_bounce_time": "Cara Menetapkan Masa Lantunan Kekunci pada Launcher?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Cara Menetapkan Kekunci Lampu Latar pada Launcher?",
+        "set_mix_rgb": "Cara Menetapkan Mix RGB pada Launcher?",
+        "set_per_key_rgb": "Cara Menetapkan RGB Setiap Kekunci pada Launcher?"
+      },
+      "bridge_firmware_update": "Cara Flash Firmware untuk Penerima Keychron",
+      "create_mouse_macro": "Cara Membuat Makro Tetikus pada Launcher",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Cara Memulihkan Tetapan Kilang dan Mengemas Kini Firmware pada Launcher?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Cara Mengurus Profil HE Anda pada Launcher?",
+        "set_gamepad_analog_and_curves": "Cara Menetapkan Analog Gamepad dan Lengkung Gamepad pada Launcher?",
+        "set_long_press_switch": "Cara Menetapkan Suis Tekan Lama pada Launcher?",
+        "set_one_key_multiple_commands": "Cara Menetapkan Berbilang Perintah pada Satu Kekunci?",
+        "set_snap_click": "Cara Menetapkan Snap Click pada Launcher?",
+        "use_he_mode": "Cara menggunakan mod HE pada Keychron Launcher?"
+      },
+      "keymap": {
+        "fn_keys_function": "Bagaimana kombinasi Kekunci Fn berfungsi pada papan kekunci Keychron?",
+        "remap_key": "Cara Memetakan Semula Kekunci pada Launcher?",
+        "set_keymap_language": "Cara Menetapkan Bahasa Peta Kekunci pada Launcher?",
+        "use_different_function_layers": "Menukar dan Menogol Lapisan: Penyesuaian Papan Kekunci yang Cekap?"
+      },
+      "key_test": {
+        "custom_sounds": "Cara menyesuaikan bunyi papan kekunci anda?",
+        "perform_keyboard_key_testing": "Cara Melakukan Ujian Kekunci Papan Kekunci pada Launcher?"
+      },
+      "macro": {
+        "create_macro": "Cara Mencipta Makro pada Launcher?"
+      },
+      "make_mouse_factory_reset_setting": "Cara Menetapkan Tetapan Semula Kilang Tetikus pada Launcher",
+      "mouse_angle_adjustment": "Cara Menggunakan Pelarasan Sudut pada Launcher",
+      "mouse_firmware_update": "Tutorial Kemas Kini Firmware Tetikus",
+      "mouse_receiver_firmware_update": "Cara Flash Firmware untuk Penerima Keychron",
+      "quick_start": {
+        "download_and_install_assistant": "Cara Memuat Turun dan Memasang Keychron Assist?",
+        "set_quick_start": "Cara menggunakan Mula Pantas pada Launcher?"
+      },
+      "set_mouse_customize_buttons": "Cara Menetapkan Butang Tersuai Tetikus pada Launcher",
+      "set_mouse_debounce_time": "Cara Menetapkan Masa Nyahlantun Tetikus pada Launcher",
+      "set_mouse_dpi_and_polling_rate": "Cara Menetapkan DPI dan Kadar Polling Tetikus pada Launcher",
+      "set_mouse_system_features_setting": "Cara Menetapkan Tetapan Ciri Sistem Tetikus pada Launcher"
+    },
+    "user_manual": "Manual Pengguna"
+  },
+  "issue": {
+    "content": "Kandungan",
+    "device": "Peranti",
+    "email": "E-mel",
+    "tips": {
+      "content": "Kandungan Diperlukan",
+      "device": "Peranti Diperlukan",
+      "email": "Alamat E-mel Tidak Sah",
+      "input": "Sila masukkan kandungan",
+      "send": "Laporan Dihantar",
+      "title": "Tajuk Diperlukan"
+    },
+    "type": {
+      "1": "Kekunci tidak berfungsi/tiada tindak balas",
+      "2": "Masalah sambungan",
+      "3": "Kegagalan perkakasan",
+      "4": "Susun atur/dimensi tidak sesuai",
+      "5": "Masalah pemacu",
+      "6": "Lain-lain",
+      "7": "Sila pilih jenis maklum balas"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Laraskan sudut penderia trackball papan kekunci supaya ia tetap menjejak dengan tepat pada paksi mendatar walaupun dipegang dalam keadaan sedikit condong.",
+    "menu": "Pelarasan Sudut",
+    "preview": "Sebelum & Selepas",
+    "reset": "Set Semula ke 0°",
+    "title": "Pelarasan Sudut"
+  },
+  "keycap": {
+    "character": "Kekunci Huruf",
+    "fnc": "Kekunci Fungsi",
+    "general": "Umum",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Kekunci Nombor",
+    "symbol": "Kekunci Simbol",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": " Tahan = kekunci atas (pengubah)  ·  Ketik = kekunci bawah "
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Gabungan Kekunci",
+      "combo_description": "Pintasan Kekunci Tersuai",
+      "launch_app": "Lancarkan Apl",
+      "launch_app_description": "Lancar Apl Satu Klik",
+      "launch_web": "Lancarkan Web",
+      "launch_web_description": "Lancar Web Satu Klik",
+      "macro": "Makro",
+      "macro_description": "Satu siri tindakan",
+      "remap": "Ubah Kekunci",
+      "remap_description": "Berikan Kekunci Lain",
+      "title": "Ubah {{key}}",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Masukkan Ketukan Kekunci",
+    "knob_not_support": "Firmware semasa tidak menyokong penyesuaian tombol, sila kemas kini firmware.",
+    "layer": {
+      "1": "1. Tekan dan tahan untuk mengaktifkan lapisan sasaran buat sementara; nilai asal dipulihkan sebaik sahaja kekunci dilepaskan.",
+      "2": "2. Ia hanya berkuat kuasa apabila digunakan dari lapisan lebih rendah ke lapisan lebih tinggi; menggunakannya dari lapisan lebih tinggi ke lapisan lebih rendah tidak akan berfungsi.",
+      "3": "1. Klik untuk mematikan/mengaktifkan lapisan sasaran; selepas mematikan lapisan sasaran, lapisan aktif tertinggi akan dipilih.",
+      "4": "2. Lapisan lalai tidak boleh dimatikan; jika semua lapisan dimatikan, lapisan lalai akan digunakan.",
+      "5": "Fungsi tekan-lama adalah sama seperti MO; fungsi klik 5 kali adalah sama seperti TG",
+      "6": "1. Klik/tekan-lama untuk mengaktifkan lapisan; pengaktifan hanya mungkin dari tahap lebih rendah ke tahap lebih tinggi.",
+      "7": "Snap Tap hanya menyokong kekunci suis magnetik",
+      "8": "Klik untuk mengaktifkan lapisan sasaran secara sehala, tanpa membezakan antara lapisan atas dan bawah.",
+      "9": "Mengklik satu item mengaktifkan lapisan lalai sasaran buat sementara, tanpa membezakan antara lapisan atas dan bawah.",
+      "10": "1. Selepas papan kekunci kehilangan kuasa, ia kembali ke lapisan lalai yang sepadan dengan tetapan suis sistem (cth., Windows sepadan dengan Lapisan 2, dan macOS sepadan dengan Lapisan 0).",
+      "11": "2. Sesetengah model papan kekunci tidak mempunyai suis sistem fizikal; ia biasanya kembali ke lapisan lalai tetap, seperti Lapisan 0.",
+      "error_info": "Tetapan sistem papan kekunci anda tidak sepadan dengan sistem komputer anda; fungsi kekunci pengubah suai mungkin berubah.",
+      "tip": "petua："
+    },
+    "modal": {
+      "combo": {
+        "description": "Pilih satu atau lebih kekunci pengubah dan satu kekunci utama, kemudian cetuskan dengan satu kekunci.",
+        "modifier_keys": "Kekunci pengubah",
+        "press_primary_key": "Tekan kekunci utama",
+        "primary_key": "Kekunci utama",
+        "title": "Gabungan Kekunci"
+      },
+      "launch_app": {
+        "app": "Apl",
+        "description": "Tekan butang ini untuk membuka apl yang ditetapkan.",
+        "no_available_apps": "Tiada apl tersedia",
+        "search_apps": "Cari Apl",
+        "title": "Lancarkan Apl"
+      },
+      "launch_web": {
+        "description": "Tekan butang ini untuk membuka halaman web yang ditetapkan.",
+        "title": "Lancarkan Web",
+        "web_page_url": "URL halaman web"
+      },
+      "macro": {
+        "description": "Rakam makro terus dalam kotak input: kekunci yang anda tekan akan dirakam sebagai satu urutan tindakan.",
+        "macro_keys": "Kekunci makro",
+        "press_key": "Tekan kekunci untuk merakam",
+        "title": "Rakam Makro"
+      },
+      "remap": {
+        "description": "“{{key}}” patut ditukar kepada apa?",
+        "press_key": "Tekan kekunci untuk ditetapkan",
+        "primary_keys": "Kekunci utama",
+        "title": "Ubah Kekunci"
+      }
+    },
+    "modtap": {
+      "double": "Ketik Dua Kali",
+      "held": "Tahan",
+      "heldTip": "Semasa ditahan",
+      "heldUnsupported": "Dengan firmware semasa, fungsi tahan hanya menyokong kekunci pengubah suai (atau gabungan pengubah suai) dan lapisan MO(n)",
+      "noKey": "Sila pilih kekunci pada papan kekunci terlebih dahulu",
+      "selectKey": "Pilih kekunci",
+      "tap": "Ketik",
+      "tapTip": "Apabila diketik"
+    },
+    "reset": {
+      "all": "Sahkan tetapan semula semua tetapan?",
+      "single": "Sahkan tetapan semula tetapan kekunci ini?",
+      "title": "Adakah Anda Pasti Untuk Menetapkan Semula?"
+    },
+    "scrollWheel": {
+      "scroll": "Skrol ke kiri dan kanan",
+      "title": "Roda Skrol",
+      "volume": "Pelarasan kelantangan"
+    },
+    "sidePad": {
+      "scroll": "Skrol ke atas dan bawah",
+      "selectFirst": "Sila pilih panel sisi pada papan kekunci terlebih dahulu",
+      "title": "Panel Sisi",
+      "volume": "Pelarasan kelantangan"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Sila hantar kandungan senarai semasa sebelum menambah lagi",
+      "alreadyExists": "Gabungan kekunci ini sudah wujud",
+      "bindList": "Arahan Terikat",
+      "disTapLayer": "Lapisan hanya boleh ditetapkan untuk tindakan tahan",
+      "duplicateKey": "Kekunci ini sudah dirakam",
+      "emptyList": "Klik + di bawah untuk menambah ikatan tekan serentak",
+      "emptyOutput": "Sila tetapkan kekunci output untuk ketik atau tahan",
+      "held": "Tahan",
+      "maxLen": "Maksimum empat kekunci boleh dirakam",
+      "maxList": "Melebihi bilangan maksimum yang boleh disimpan",
+      "minLen": "Sila rakam sekurang-kurangnya dua kekunci",
+      "noRow": "Sila tambah atau pilih ikatan dalam senarai terlebih dahulu",
+      "selectKey": "Pilih kekunci",
+      "tap": "Ketik",
+      "titlePlaceholder": "Sila masukkan tajuk"
+    },
+    "tabs": {
+      "assist": "Mula Pantas",
+      "basic": "Asas",
+      "custom": "Tersuai",
+      "layers": "Lapisan",
+      "macro": "Makro",
+      "media": "Media",
+      "modtap": "Tahan / Ketik",
+      "mouse": "Tetikus",
+      "qmk_lighting": "Pencahayaan",
+      "scroll_wheel": "Roda Skrol",
+      "side_pad": "Panel Sisi",
+      "simultaneous": "Tekan Serentak",
+      "special": "Kekunci Khas",
+      "touchpad": "Pad Tatal",
+      "trackball": "Trackball",
+      "wt_lighting": "Pencahayaan"
+    },
+    "touchpad": {
+      "minScrollStep": "Langkah Tatal Minimum",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Gerak isyarat paksa",
+      "forceGestureDesc": "Cetuskan gerak isyarat di atas dengan menggerakkan trackball, tanpa menahan kekunci gerak isyarat",
+      "forceScroll": "Skrol paksa",
+      "forceScrollDesc": "Menggerakkan trackball akan menskrol; tidak boleh dihidupkan bersama gerak isyarat paksa",
+      "gestureNotConfigured": "Sila tetapkan dan simpan gerak isyarat terlebih dahulu",
+      "layer": {
+        "distance": "Jarak Tatal",
+        "distanceDesc": "Jarak tatal untuk mencetuskan pertukaran (1-80px)",
+        "distancePlaceholder": "Masukkan 1-80px",
+        "idleTime": "Masa Melahu",
+        "idleTimeDesc": "Pulih secara automatik selepas tiada aktiviti (s)",
+        "idleTimePlaceholder": "Masukkan 0.1-3s",
+        "layer": "Lapisan Sasaran",
+        "layerDesc": "Beralih ke lapisan kekunci ini apabila memutar trackball",
+        "layerPlaceholder": "Masukkan 0-{{max}}",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Set Semula kepada Lalai",
+        "tip": "Apabila trackball diputar melepasi jarak yang ditetapkan, lapisan beralih ke lapisan sasaran; ia pulih secara automatik selepas masa melahu tamat",
+        "title": "Pertukaran Lapisan Trackball"
+      },
+      "maxMods": "Anda boleh memilih paling banyak dua kekunci pengubah suai",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Terima / Luluskan",
+    "capture_hint": "Klik kawasan di bawah dan tekan kekunci pintasan anda serentak.",
+    "choose_tool": "Pilih alat pengekodan AI anda",
+    "choose_tool_desc": "Pilih codex, claude atau profil tersuai untuk meneroka macro pad anda.",
+    "confirm": "Sahkan",
+    "custom": "Tersuai {{index}}",
+    "custom_shortcut": "Pintasan tersuai",
+    "dictation": "Tetapan Imlak",
+    "dictation_desc": "Gunakan kekunci ini untuk input suara. Pilih satu kaedah:",
+    "dictation_key": "Imlak",
+    "dictation_title": "Kekunci {{index}}: Imlak",
+    "finish": "Selesai",
+    "got_it": "Faham",
+    "guide": "Panduan pengguna",
+    "guide_preview_done": "Panduan selesai.",
+    "mac_dictation_image_alt": "Tetapan Papan Kekunci Mac: hidupkan Imlak, pilih pintasan tersuai, dan tekan Command dan H.",
+    "mac_dictation_step1": "Buka Tetapan Sistem › Papan Kekunci dan hidupkan Imlak.",
+    "mac_dictation_step2": "Di bawah Pintasan, pilih Suaikan…",
+    "mac_dictation_step3": "Tekan",
+    "mac_dictation_title": "Sediakan Imlak pada Mac",
+    "mac_setup": "Persediaan kali pertama diperlukan pada Mac.",
+    "main_key": "Kekunci utama",
+    "manual_hint": "Pilih kekunci pengubah, kemudian tekan kekunci utama.",
+    "manual_select": "Tidak dapat merakam? Pilih secara manual",
+    "microphone_notice": "Sebelum menggunakan Imlak, sambungkan mikrofon dan berikan kebenaran yang diperlukan oleh sistem pengendalian anda.",
+    "modifiers": "Kekunci pengubah",
+    "new_chat_key": "Perbualan baharu",
+    "next": "Seterusnya",
+    "open_system_settings": "Buka Tetapan Sistem",
+    "previous": "Sebelumnya",
+    "profiles": "Profil",
+    "profile_keys": "Pratonton kekunci {{profile}}",
+    "profile_keys_desc": "Lihat fungsi setiap kekunci, kemudian pilih kaedah Imlak. Ini ialah contoh pintasan yang disyorkan.",
+    "reject_key": "Tolak / Jeda",
+    "rerecord": "Rakam semula",
+    "skip_dictation": "Langkau kekunci Imlak",
+    "skip_guide": "Langkau panduan",
+    "system_dictation": "Imlak sistem",
+    "view_method": "Lihat arahan",
+    "waiting_key": "Menunggu kekunci…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Tersuai",
+      "default_layer": "Lapisan lalai",
+      "display": "Pilih lapisan paparan",
+      "functional": "Lapisan fungsi sebenar",
+      "funtional": "Semasa",
+      "warn": "Jika butang gagal berfungsi, sila tukar suis sistem dan hidupkan semula kuasa."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": ". Adakah anda mahu menukar kepada",
+    "connect": {
+      "1": "Sambungkan peranti anda menggunakan kabel atau penerima 2.4G. \n(sesetengah model hanya menyokong mod berwayar)",
+      "2": "Klik butang \"Sambung\" di penjuru kiri atas dan pilih peranti yang anda ingin sediakan."
+    },
+    "detectedKeyboardLanguage": "Kami mengesan bahawa bahasa papan kekunci anda ialah",
+    "guide_tip": "Ikut panduan di bawah untuk menyambung peranti anda",
+    "keepCurrentSetting": "Kekalkan tetapan semasa",
+    "lang": "Bahasa Susun Atur",
+    "resetSuccessContent": "Susun atur papan kekunci anda telah berjaya ditetapkan semula",
+    "resetSuccessTitle": "Berjaya ditetapkan semula",
+    "select_device": "Sila pilih peranti yang anda ingin sambungkan",
+    "switchImmediately": "Tukar sekarang"
+  },
+  "light": {
+    "ai": {
+      "generate": "Jana",
+      "generating": "Menjana",
+      "han_not_allowed": "Sila masukkan aksara yang sah.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Masukkan huruf / nombor / simbol",
+      "tip": "Masukkan satu aksara dan klik Jana. Aksara tersebut akan dipaparkan di tengah kawasan kekunci utama mengikut susun atur papan kekunci semasa."
+    },
+    "brightness": "Kecerahan",
+    "color": "Warna",
+    "common": {
+      "setting_color": "Tetapkan Warna"
+    },
+    "commonColor": "Warna Biasa",
+    "customColor": "Tentukan Warna",
+    "decorate_light": {
+      "0": "Tiada",
+      "1": "Warna Tetap",
+      "2": "Pernafasan",
+      "3": "Kitaran Rona",
+      "4": "Lampu Berjalan"
+    },
+    "effect": "Kesan",
+    "effect speed": "Kelajuan",
+    "hue": "Rona",
+    "layer2": "Zon RGB",
+    "led": {
+      "sub": {
+        "title": "Petua: Sila pilih Bar Lampu di bawah semasa menetapkan warnanya."
+      },
+      "title": "Bar Lampu"
+    },
+    "level": "Tahap",
+    "mix": {
+      "config": "Tetapan Kesan Pencahayaan",
+      "hxxg": {
+        "hue": "Rona",
+        "saturability": "Ketepuan",
+        "speed": "Kelajuan"
+      },
+      "rk": "Ciri ini membolehkan anda menyediakan 2 zon kekunci berbeza pada papan kekunci yang sama untuk kesan lampu RGB yang berbeza. Bagi setiap zon, anda boleh menetapkan tempoh masa yang berbeza dalam satu gelung, dan setiap tempoh masa boleh ditetapkan dengan kesan lampu RGB yang berbeza.",
+      "timeLine": {
+        "second_tips": "Input untuk saat terlalu besar atau terlalu kecil.",
+        "title": "Garis Masa"
+      },
+      "verify_duration": {
+        "tip1": "Nilai input mestilah nombor dan mestilah lebih besar daripada 1 dan kurang daripada 99!",
+        "tip2": "Hanya dua tempat perpuluhan boleh dimasukkan",
+        "tip3": "Nilai yang dimasukkan terlalu besar",
+        "tip4": "Nilai yang dimasukkan terlalu kecil"
+      }
+    },
+    "notSupport": "Peranti tidak menyokong tetapan lampu",
+    "perkey": {
+      "effect": "Pemilihan Kesan",
+      "effects": {
+        "0": "Umum",
+        "1": "Pernafasan",
+        "2": "Tindak Balas Kekunci Tunggal",
+        "3": "Tindak Balas Kekunci Bersebelahan",
+        "4": "Seluruh Papan Kekunci"
+      },
+      "redo": "Buat semula",
+      "region": "Pemilihan Kawasan",
+      "region_select": "Pilih Kawasan",
+      "region_tip": "Pilih kawasan pada kekunci papan kekunci dan tetapkan warna. Klik Simpan untuk menukar warna kawasan yang berkaitan.",
+      "rk": "Warna setiap kekunci boleh ditetapkan secara individu. Anda boleh menukar warna kekunci dengan memilihnya, mengklik kawasan tempat warna ditetapkan, menukar warna, dan menyimpannya.",
+      "save_warn": "Terlalu banyak zon RGB, sila padam beberapa zon RGB dan cuba lagi.",
+      "select_tip": "Butang yang dipilih tidak mewujudkan kawasan",
+      "select_warn": "Sila pilih butang",
+      "undo": "Buat asal"
+    },
+    "saturation": "Ketepuan",
+    "settingAllBrightnessArea": "Menetapkan Kecerahan Semua Zon",
+    "tabs": {
+      "ai_light": "Kesan Lampu AI",
+      "decorate_light": "Lampu Hiasan",
+      "indication": "Lampu Penunjuk",
+      "led_light": "Kawalan Bar Lampu",
+      "mix_rgb": "Campur RGB",
+      "perkey_rgb": "RGB Setiap Kekunci",
+      "screen": "Pelarasan skrin",
+      "selection": "Lampu Latar",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Kecerahan"
+  },
+  "lights": {
+    "0. None": "Tiada",
+    "1. Solid Color": "Warna Pejal",
+    "10. Cycle Pinwheel": "Kitar Kincir",
+    "11. Cycle Spiral": "Kitar Spiral",
+    "12. Dual Beacon": "Suar Berkembar",
+    "13. Rainbow Beacon": "Suar Pelangi",
+    "14. Jellybean Raindrops": "Titisan Hujan Jellybean",
+    "15. Pixel Rain": "Hujan Piksel",
+    "16. Typing Heatmap": "Peta Haba Menaip",
+    "17. Digital Rain": "Hujan Digital",
+    "18. Reactive Simple": "Reaktif Ringkas",
+    "19. Reactive Multiwide": "Reaktif Multilebar",
+    "2. Breathing": "Bernafas",
+    "20. Reactive Multinexus": "Reaktif Multinexus",
+    "21. Splash": "Percikan",
+    "22. Solid Splash": "Percikan Pejal",
+    "23. Per Key Rgb": "RGB Setiap Kekunci",
+    "3. Band Spiral Val": "Jalur Spiral Val",
+    "4. Cycle All": "Kitar Semua",
+    "5. Cycle Left Right": "Kitar Kiri Kanan",
+    "6. Cycle Up Down": "Kitar Atas Bawah",
+    "7. Rainbow Moving Chevron": "Chevron Bergerak Pelangi",
+    "8. Cycle Out In": "Kitar Keluar Masuk",
+    "9. Cycle Out In Dual": "Kitar Keluar Masuk Berkembar"
+  },
+  "macro": {
+    "allchar": "Semua Aksara",
+    "anyKey": "Henti pada Sebarang Kekunci",
+    "closeDelay": "Lumpuhkan Kelewatan",
+    "code": "Input Kod",
+    "common": {
+      "flash": "Flash",
+      "title": "Untuk menetapkan makro, pilih makro tersebut, kemudian klik butang pada tetikus di atas."
+    },
+    "config": "Konfigurasi",
+    "delay": "Kelewatan",
+    "delaySet": "Kelewatan Masa",
+    "dynamicDelay": "Kelewatan Dinamik",
+    "endREC": "Hentikan Rakaman",
+    "enterDown": "Sisip ke bawah",
+    "enterUp": "Sisip ke atas",
+    "fixedDelay": "Kelewatan Tetap",
+    "hold": "Henti apabila Dilepaskan",
+    "inputdelay": "Masukkan Masa Kelewatan",
+    "inputtexct": "Masukkan Teks",
+    "insertDelay": "Sisip Kelewatan",
+    "keydown": "Tekan",
+    "keyup": "Lepas",
+    "loopCount": "Kiraan Gelung",
+    "loopCurrentDown": "Henti apabila Ditekan",
+    "loopDown": "Henti pada Sebarang Kekunci",
+    "loopOne": "Gelung Sekali",
+    "loopSet": "Tetapan Gelung",
+    "loopUp": "Henti apabila Dilepaskan",
+    "macroReccord": "Rakam",
+    "macroSetup": "Makro",
+    "mouse": "Tetikus",
+    "notEqual": "Kekunci berikut dikesan belum dilepaskan, teruskan menyimpan?",
+    "record": "Rakam",
+    "rename": "Namakan Semula",
+    "save": "Simpan",
+    "setRepeatCount": "Bilangan Ulangan",
+    "specialText": "Teks Khas",
+    "startREC": "Mula Rakaman",
+    "stop": "Henti",
+    "text": "Teks",
+    "texttype": "Hanya aksara Inggeris, nombor dan simbol asas boleh dimasukkan.",
+    "tip": {
+      "clickCopy": "Klik untuk menyalin teks",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Di sini, kelewatan tetap bermaksud ia dibenamkan dalam setiap peristiwa, dan peristiwa itu mengandungi peristiwa kelewatan.",
+      "keyDelay": "Kelewatan: {200}, Unit: MS",
+      "keyDown": "Tetap Semula: {-KC_A}",
+      "keyText": "Teks: ABCDEF",
+      "keyUp": "Tekan: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Masukkan makro yang anda mahu laksanakan..",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Henti apabila Ditekan Semula"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Magnetik",
+      "mechanical": "Mekanikal",
+      "tip": "petua",
+      "title": "Statistik Suis"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Mulakan Penentukuran",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Sesetengah kawalan, seperti tombol lima hala, tidak memerlukan penentukuran.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Profil Lengkung Analog",
+      "save": "Simpan Lengkungan",
+      "title": "Tetapan Lengkung Joystick"
+    },
+    "directive": {
+      "bottomBack": "Lantun Balik",
+      "bottomIn": "Masuk Bawah",
+      "bottomOut": "Tekan Habis",
+      "trigger": "Cetusan Mula"
+    },
+    "distance": {
+      "advance_mode": "Lanjutan",
+      "basic_mode": "Asas",
+      "current": "Kekunci Semasa",
+      "globalDis": "Pilih Semua",
+      "globalRt": "Tetapkan Cetusan Semua Kekunci",
+      "limitTip": "Nilai telah melebihi had. Sila isi semula.",
+      "magnet_calibrate": "Demo Cetusan",
+      "magnet_calibrate_point": "Titik Cetusan",
+      "magnet_calibrate_tip": "Demo Cetusan hanya menyokong satu kekunci sahaja",
+      "magnet_calibrate_tip_desc": "Pilih satu kekunci dan hidupkan butang suis di bahagian atas kanan untuk menunjukkan cetusan kekunci yang dipilih.",
+      "magnet_calibrate_tip_empty": "Sila pilih satu kekunci",
+      "profile_help": "tekan \"fn\" + \"p\" + \"z / x / c\", anda boleh menukar profil dengan pantas kepada profil 1 / 2 / 3",
+      "result": "Masukkan Nilai Kekunci",
+      "sensitive": "Kepekaan",
+      "setting": "Tetapkan Jarak Cetusan",
+      "show_mode_dis": "Jarak Cetusan",
+      "show_mode_hide": "Tiada Data",
+      "show_mode_rt": "Rapid Trigger",
+      "speed_trigger": "Rapid Trigger",
+      "trigger_distance": "(Tekan) Jarak Cetusan",
+      "trigger_distance_reset": "(Lepas) Jarak Tetap Semula",
+      "trigger_distance_twice": "(Tekan) Jarak Cetusan"
+    },
+    "dkr": {
+      "desc": "Kiraan cetusan maksimum:(6-100)",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Kosongkan Pemetaan",
+      "left_emu": "Emulasi Kiri",
+      "reflect": {
+        "conflict": "Kekunci ini telah ditetapkan"
+      },
+      "titles": {
+        "1": "Pemilihan Butang Joystick",
+        "2": "Tetapan Butang Joystick",
+        "4": "Dayakan atau lumpuhkan kekunci papan kekunci",
+        "5": "Dayakan jika anda boleh menaip semasa joystick disimulasikan, lumpuhkan jika anda tidak boleh menaip semasa joystick disimulasikan.",
+        "6": "Demo Kesan Joystick",
+        "7": "Ciri Pengecaman Pengawal",
+        "8": "1. Setelah dilumpuhkan, papan kekunci tidak lagi akan dikenali sebagai pengawal.",
+        "9": "2. Selepas melakukan sebarang operasi berkaitan ciri ini, anda mesti mencabut dan memasang semula kabel supaya perubahan berkuat kuasa.",
+        "10": "Pengawal Standard",
+        "11": "Pengawal Xbox",
+        "12": "Pemilihan mod pengawal",
+        "13": "Selepas beralih ke mod pengawal, anda mesti mencabut dan memasang semula kabel supaya perubahan berkuat kuasa.",
+        "xbox": "1. Perubahan hanya akan berkuat kuasa selepas kabel dicabut dan dipasang semula apabila Xbox dihidupkan atau dimatikan.</br>2. Xbox tidak serasi dengan sistem macOS."
+      }
+    },
+    "mode": {
+      "default": "Lalai",
+      "gamepad": "Gamepad",
+      "gaming": "Gaming"
+    },
+    "multi_cmd": {
+      "b": "Masuk Bawah",
+      "fulfilled": "Ruang penuh. Padam arahan sedia ada untuk menetapkan yang baharu.",
+      "list": "Arahan Terikat",
+      "setting": "Satu Kekunci Pelbagai Arahan",
+      "test": "Uji Kekunci"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy hanya menyokong kekunci suis magnetik",
+      "only_support_magnetic": "Kekunci suis mekanikal dipilih. Menu ini hanya menyokong kekunci suis magnetik."
+    },
+    "profile": "Profil",
+    "rename": "Namakan Semula",
+    "simulate": "Simulasi",
+    "snap_tap": {
+      "absolute_priority": "Keutamaan Mutlak",
+      "AP": "Berikan keutamaan cetus yang lebih tinggi kepada salah satu daripada dua kekunci apabila ditekan serentak.</br>*Klik ikon tengah kekunci untuk menukar keutamaan.",
+      "cancel_mode": "Neutral",
+      "CM": "Anda boleh menetapkan dua kekunci. Apabila kedua-dua kekunci ditekan serentak, kedua-duanya tidak akan tercetus.",
+      "create": "cipta",
+      "key_exist": "Kekunci konfigurasi sudah wujud",
+      "last_key_priority": "Keutamaan Kekunci Terakhir",
+      "LKP": "Dua kekunci boleh ditetapkan supaya apabila kedua-dua kekunci ditekan pada masa yang sama, kekunci yang dicetuskan terakhir akan mencetus serentak dengan kekunci satu lagi ditetapkan semula.",
+      "SC": "Anda boleh menetapkan dua kekunci supaya apabila kedua-dua kekunci ditekan pada masa yang sama, kekunci yang ditekan lebih dalam akan mencetus dan satu lagi ditetapkan semula.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Adakah anda pasti mahu bertukar?",
+    "sure_switch_gamepad_desc": "Selepas beralih ke mod pengawal permainan, sesetengah butang tidak lagi akan berfungsi.",
+    "tab": {
+      "calibration": "Penentukuran",
+      "curve": "Lengkung",
+      "distance": "Jarak Cetusan",
+      "exit_calibration": "Keluar Penentukuran",
+      "joystick_reflect": "Analog Gamepad",
+      "multi_cmd": "Satu Kekunci Pelbagai Arahan",
+      "snap_tap": "SOCD",
+      "toggle": "Suis Tekan Lama",
+      "toggle_tip": "Ciri ini membolehkan anda mencetuskan sesuatu kekunci secara berturut-turut dengan pantas hanya dengan satu tekanan.",
+      "turbo": "Turbo",
+      "turbo_tip": "Menghasilkan kesan klik berterusan apabila menekan butang"
+    },
+    "toggle": {
+      "drk_guide_tip": "Ciri ini membolehkan anda menekan kekunci lebih dalam, lebih banyak kali ia mencetus.",
+      "keySpeed": {
+        "times": "Bilangan Cetus Maksimum",
+        "title": "Kelajuan Tekan Kekunci",
+        "unit": "kali"
+      },
+      "selected": "Kekunci Dipilih",
+      "set": "Kekunci Ditetapkan",
+      "title": "Buka"
+    }
+  },
+  "menu": {
+    "addconnect": "Tambah peranti",
+    "assist": "Mula Pantas",
+    "bluetooth_firmware": "Firmware Wayarles",
+    "disconnect": "Putuskan Sambungan",
+    "expTools": "Alat Peluasan",
+    "fr_firmware": "Kemas Kini Penerima",
+    "help": "Pusat Bantuan",
+    "issue": "Maklum Balas",
+    "keyboard_advance": "Mod Lanjutan",
+    "keyboard_firmware": "Kemas Kini Firmware",
+    "keyboard_he": "Mod HE",
+    "keyboard_light": "Lampu Latar",
+    "keyboard_macro": "Makro",
+    "keyboard_map": "Peta Kekunci",
+    "keyboard_test": "Ujian Kekunci",
+    "keyset": "Action",
+    "scroll": "Penatalan Dipertingkat",
+    "setting": "Tetapan",
+    "switchSetting": "Tetapan Suis"
+  },
+  "mouse": {
+    "batteryLife": "hayat bateri",
+    "common": {
+      "disableKey": "Adakah anda pasti mahu melumpuhkan butang ini?",
+      "resetAll": "Operasi ini akan memadamkan semua data yang disimpan. Teruskan?",
+      "resetBtn": "Pulihkan kepada tetapan lalai?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Berwayar",
+      "customDPITips": "Nilai DPI tersuai boleh ditetapkan dan ditugaskan kepada kekunci tertentu; menahan kekunci tersebut akan mencetuskan tetapan yang sepadan.",
+      "dpiTip": "DPI (titik per inci) menetapkan sensitiviti kursor — nilai lebih tinggi menggerakkan kursor lebih jauh bagi pergerakan tangan yang sama.",
+      "gear": "Tahap",
+      "previousSetting": "Jika tiada tindakan selama {{time}} saat, ia akan mengesahkan secara automatik. Klik “Kembalikan” untuk kembali kepada tetapan sebelumnya.",
+      "properties": "Tetapan Tetikus Sistem",
+      "properties_open": "Buka Tetapan Tetikus Sistem",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Kadar Polling",
+      "reportRateDesc": "Menyokong sehingga 8000Hz",
+      "reportTip": "Laraskan kekerapan peranti menghantar laporan kembali kepada komputer.",
+      "title": "Tetapan DPI",
+      "wireless": "2.4GHz",
+      "xyTip": "DPI paksi‑X mengawal kepekaan kursor pada arah mendatar, manakala DPI paksi‑Y mengawal kepekaan pada arah menegak. Nilai yang lebih tinggi menjadikan kursor lebih responsif pada arah yang berkenaan.",
+      "xy_split_label": "Pisah X/Y"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Tipikal",
+      "custom_mode": "Tersuai",
+      "desc": "Melaraskan kepekaan kursor secara dinamik berdasarkan kelajuan pergerakan tetikus masa nyata.",
+      "jump_mode": "Lompat",
+      "mode": "Pemilihan Mod",
+      "multiplier": "Pendarab output",
+      "natural_mode": "Beransur-ansur",
+      "speed": "Kelajuan input",
+      "title": "DPI Dinamik"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Dalam",
+      "distinguish_key": "Butang kiri/kanan bebas",
+      "gear": "tahap",
+      "left_btn": "Butang kiri",
+      "light_blocked": "Laluan optik disekat",
+      "light_desc": "Semasa rehat, pancaran cahaya disekat, jadi tiada klik didaftarkan. Tekan butang untuk membuka laluan — cahaya sampai ke penderia dan mencetuskan klik, tanpa sesentuh logam yang boleh haus atau menyebabkan klik berganda dari masa ke masa.",
+      "light_led": "LED",
+      "light_mode": "Optik",
+      "light_pd": "Penderia Cahaya",
+      "light_triggered": "Tercetus",
+      "magnet_desc": "Pilih sejauh mana untuk menekan sebelum klik didaftarkan.",
+      "magnet_mode": "Magnetik",
+      "motor_desc": "Tetapkan kekuatan getaran.",
+      "motor_tip": "Tetapkan kekuatan getaran.",
+      "motor_trigger": "Maklum Balas Haptik",
+      "off": "OFF",
+      "right_btn": "Butang kanan",
+      "rt_desc": "Tetapkan jarak pergerakan untuk melepaskan dan mencetus semula.",
+      "rt_tip1": "Rapid Trigger:</br>Selepas klik pertama didaftarkan, angkat jari sejauh jarak yang ditetapkan untuk melepaskan butang, kemudian tekan ke bawah sejauh jarak yang ditetapkan untuk mencetuskan klik seterusnya. Anda tidak perlu melepaskan butang sepenuhnya.</br>Jarak cetusan menentukan sejauh mana anda menekan untuk klik pertama. Rapid Trigger menentukan jarak pergerakan untuk melepaskan dan mencetus semula.",
+      "rt_tip2": "Had Jarak Tekan Dikongsi:</br>Jumlah tetapan jarak cetusan dan jarak Rapid Trigger tidak boleh melebihi jarak tekan keseluruhan (contohnya, jika jarak tekan keseluruhan ialah 12 tahap dan jarak cetusan ditetapkan kepada 5 tahap, tetapan maksimum untuk jarak Rapid Trigger ialah 7 tahap).",
+      "shared_btn": "Butang Tetikus",
+      "title": "Tetapan Cetus Butang Tetikus",
+      "travel_easy": "Mudah dicetuskan",
+      "travel_easy_tip": "Tekanan ringan boleh mendaftarkan klik. Meletakkan jari pada butang boleh menyebabkan klik tidak sengaja (cth. menembak tanpa sengaja dalam permainan atau tersalah klik item). Jika ini berlaku, tingkatkan jarak cetusan.",
+      "travel_hard": "Sukar dicetuskan",
+      "travel_hard_tip": "Tekanan yang lebih dalam diperlukan untuk mendaftarkan klik. Tekanan ringan mungkin tidak didaftarkan (cth. terlepas tembakan dalam permainan atau perlu menekan sekali lagi untuk memilih item). Jika ini berlaku, kurangkan jarak cetusan.",
+      "travel_recommend": "disyorkan",
+      "travel_recommend_tip": "Disyorkan",
+      "travel_tip": "Mudah tercetus secara tidak sengaja",
+      "trigger_point": "Tetapan Jarak Cetus",
+      "trigger_travel": "Jarak Cetusan"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "{{count}} klik",
+      "current_level": "Tahap",
+      "hold": "Tahan",
+      "idle": "Tekan butang tetikus untuk mencuba",
+      "last_hold": "Tahan terakhir",
+      "optical_title": "Isyarat Optik",
+      "press_level": "Cetusan: tahap {{level}}",
+      "reset": "Klik untuk set semula",
+      "travel_title": "Jarak Tekan Langsung"
+    },
+    "key": {
+      "backward": "Undur",
+      "brightnessDown": "Kurangkan Kecerahan",
+      "brightnessUp": "Tingkatkan Kecerahan",
+      "calculate": "Kalkulator",
+      "colorSwitch": "Penukaran Warna Lampu",
+      "copy": "Salin",
+      "customDpi": "DPI Tersuai",
+      "cut": "Potong",
+      "default": "Lalai",
+      "dock": "Dock Hidup/Mati",
+      "downScroll": "Skrol Ke Bawah",
+      "dpiLoop": "Kitar DPI",
+      "email": "Mel",
+      "fn": "Fn",
+      "forward": "Maju",
+      "he": "Gerakan Mikro Optik / Magnetik",
+      "home": "Tunjukkan Desktop",
+      "homePage": "Buka Laman Utama",
+      "launchPad": "Launchpad",
+      "left": "Klik Kiri",
+      "leftClick": "Klik Kiri",
+      "leftDouble": "Klik Kiri Dua Kali",
+      "leftLock": "Kunci Klik Kiri",
+      "leftScroll": "Skrol Ke Kiri",
+      "leftScrollSustain": "Tatal Kiri Berterusan",
+      "leftTilt": "Condong Ke Kiri",
+      "left_lock": "Kunci Klik Kiri",
+      "lickDoubleClick": "Klik Kiri Dua Kali",
+      "light": "Kesan Lampu",
+      "lightModeSwitch": "Kitar Pernafasan Berwarna-warni",
+      "loop": "Gelung",
+      "loopColorfulBreathing": "Kitar Pernafasan Berwarna-warni",
+      "loopDpi": "Kitar DPI",
+      "loopOpticalMagnetic": "Kitar Optik Magnetik",
+      "loopPollingRate": "Kitar Kadar Polling",
+      "middle": "Klik Tengah",
+      "middleClick": "Klik Tengah",
+      "modeToggleAll": "Kitar Optik/Magnetik",
+      "mute": "Senyap",
+      "myComputer": "Komputer Saya",
+      "next": "Seterusnya",
+      "nextDpi": "DPI Seterusnya",
+      "nextPollingRate": "Kadar Polling Seterusnya",
+      "pageDown": "Page Down",
+      "pageUp": "Page Up",
+      "paste": "Tampal",
+      "pause": "Main/Jeda",
+      "player": "Pemain Media",
+      "prevDpi": "DPI Sebelumnya",
+      "previous": "Sebelumnya",
+      "prevPollingRate": "Kadar Polling Sebelumnya",
+      "refresh": "Muat Semula",
+      "restoreFactory": "Set Semula Kilang",
+      "right": "Klik Kanan",
+      "rightClick": "Klik Kanan",
+      "rightScroll": "Skrol Ke Kanan",
+      "rightScrollSustain": "Tatal Kanan Berterusan",
+      "rightTilt": "Condong Ke Kanan",
+      "screenshot": "Tangkapan Skrin",
+      "scrollLeftClick": "Condong Ke Kanan",
+      "scrollRightClick": "Condong Ke Kiri",
+      "sideKey": "Kekunci Sisi",
+      "speedSwitch": "Penukaran Kelajuan Lampu",
+      "stop": "Henti",
+      "swichLight": "Penukaran Kesan Lampu",
+      "switchApp": "Tukar Aplikasi",
+      "task": "Mission Control",
+      "trackballToScroll": "Trackball ke Skrol",
+      "upScroll": "Skrol Ke Atas",
+      "volumeDown": "Kurangkan Kelantangan",
+      "volumeUp": "Tingkatkan Kelantangan",
+      "webLessen": "Zum Keluar",
+      "webMagnify": "Zum Masuk"
+    },
+    "keyboard": "Papan Kekunci",
+    "key_fun": {
+      "basic": "Butang Asas",
+      "disable": "Lumpuhkan Butang",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Kekunci Permainan",
+      "game_tip": "Tahan kekunci yang dipetakan untuk mengeluarkan ketukan kekunci terpilih secara berulang, dengan bilangan dan kadar yang boleh dilaraskan.",
+      "keyboard": "Gabungan Kekunci",
+      "keyboard_tip": "Pilih satu atau lebih kekunci pengubah suai, kemudian tambah satu kekunci standard. Klik medan dan tekan kekunci, atau pilih satu dari sebelah kanan.",
+      "macro": "Makro",
+      "media": "Kekunci Multimedia",
+      "pollingRate": "Kadar Polling",
+      "profile": "Profil",
+      "sensitive": "Kepekaan",
+      "shortCut": "Kekunci Pintasan"
+    },
+    "key_game": {
+      "count": "Bilangan",
+      "infinite": "Tanpa Had",
+      "rate": "Kadar"
+    },
+    "light": {
+      "colorFlowing": "Cahaya Mengalir Warna-warni",
+      "flashLight": "Neon Berkelip",
+      "fullColorCycle": "Kitaran Penuh Warna",
+      "soleBreathe": "Pernafasan Ekawarna",
+      "soleFlowing": "Cahaya Berjalan Ekawarna",
+      "soleLight": "Cahaya Tetap Ekawarna"
+    },
+    "macro": {
+      "isEmpty": "Rakaman tidak boleh kosong"
+    },
+    "menu": {
+      "angle": "Pelarasan Sudut",
+      "dpi": "Tetapan DPI",
+      "gestures": "Gesture",
+      "he": "Mod MagOptic",
+      "key": "Sesuaikan",
+      "light": "Lampu",
+      "macro": "Makro",
+      "poll_rate": "Kadar Polling",
+      "profile": "Profil",
+      "sys": "Lanjutan"
+    },
+    "mouse": "Tetikus",
+    "polling_rate": {
+      "daily": "Pejabat",
+      "fps20k": "Mod Pensampelan Penderia",
+      "game": "Permainan",
+      "office_mode": "Mod Standard",
+      "office_mode_desc": "Operasi lancar dengan pengimbasan stabil.",
+      "rage_content": "Penggunaan kuasa akan meningkat apabila Mod Kompetitif didayakan.",
+      "rage_desc": "Kadar imbasan penderia ≥20K untuk latensi lebih rendah dan ketepatan lebih tinggi. Menggunakan lebih banyak kuasa.",
+      "rage_mode": "Mod Kompetitif",
+      "rage_title": "Sahkan pendayaan Mod Kompetitif?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Tukar Ikon",
+      "selectMode": "Pilih Mod"
+    },
+    "scroll": {
+      "acceleration": "Pecutan Kelajuan",
+      "consecutive_times": "Bilangan tatalan berterusan",
+      "demo": "Demo Tatal",
+      "direction": "Arah Tatal",
+      "duration": "Tempoh Tatal",
+      "interval": "Selang tatal (ms)",
+      "scroll": "Tatal Mendatar",
+      "speed": "Kelajuan Tatal",
+      "step": "Langkah Tatal Minimum",
+      "tip_acceleration": "Tetapkan pecutan tatal kepada gandaan nilai semasa.",
+      "tip_consecutive_times": "Selepas tatalan berterusan, ia akan bertukar secara automatik kepada tatalan lancar",
+      "tip_demo": "Anda boleh mencuba tetapan gelombang dipertingkat di sini",
+      "tip_direction": "Tukar arah tatalan tetikus",
+      "tip_disconnect": "Tatal Dipertingkat memerlukan anda memuat turun Assist untuk menggunakannya",
+      "tip_interval": "Masa selang tatalan berterusan",
+      "tip_speed": "Tingkatkan kelajuan tatal"
+    },
+    "shortcut_tooltip": {
+      "general": "Tetapan ciri berikut hanya akan berkuat kuasa pada komputer riba Mac dan Windows (bukan pada komputer meja).",
+      "mac": "Tetapan fungsi berikut hanya akan berkuat kuasa pada sistem Mac",
+      "win": "Tetapan fungsi berikut hanya akan berkuat kuasa pada sistem Windows"
+    },
+    "sys": {
+      "angle": "Pelarasan Sudut",
+      "angle_correction_after": "Selepas Pelarasan",
+      "angle_correction_no": "Sebelum Pelarasan",
+      "angle_preview": "Sebelum & Selepas",
+      "angle_reset_btn": "Set Semula ke 0°",
+      "backward": "Songsang",
+      "battery_indicator": "Penunjuk Bateri",
+      "delay": "Masa Nyahlantun",
+      "forward": "Standard",
+      "funConfig": "Ciri Sistem",
+      "keyResponseTime": "Masa Tindak Balas Kekunci",
+      "leftLock": "Kunci Klik Kiri",
+      "line": "Angle Snap",
+      "lock": "Kunci",
+      "lod": "Jarak Angkat",
+      "motion": "Motion Sync",
+      "pairBond": "Pintasan Gandingan",
+      "pairLimit": "Kekunci gandingan hanya menyokong 1-3 kekunci",
+      "power": "Pengurusan Kuasa",
+      "respSeconds": "Masa Tindak Balas (ms)",
+      "scroll": "Arah Skrol",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Prestasi Sensor",
+      "sleep": "Tidur Peranti",
+      "unlock": "Buka Kunci",
+      "wave": "Kawalan Riak"
+    },
+    "tip": {
+      "leftLock": "Konfigurasi klik kiri telah dikunci dan tidak boleh dikonfigurasikan."
+    },
+    "tips": {
+      "advanceDelayDesc": "Dalam Mod Lanjutan, anda boleh menetapkan kelewatan tindak balas bebas untuk setiap kekunci secara individu.",
+      "angleDesc": "Laraskan sudut penderia tetikus supaya tetikus yang dipegang pada kecondongan sedikit masih menjejak dengan tepat pada paksi mendatar.",
+      "delayDesc": "Tetapkan kelewatan untuk mengelakkan cetusan palsu daripada klik/gegaran tetikus yang pantas.",
+      "factorySetDesc": "Mengklik ini akan memadam tetapan semasa peranti anda dan memulihkannya kepada tetapan lalai kilang",
+      "fps20kDesc": "Penderia tetikus menangkap 20,000 bingkai imej permukaan alas tetikus sesaat, memberikan penjejakan yang tepat dan bebas lag untuk pergerakan tetikus.",
+      "indicatorDesc": "Suis ini hanya mengawal paparan status bateri biasa dalam mod 2.4G",
+      "leftLockDesc": "Semasa Kunci Klik Kiri dihidupkan, butang kiri tidak boleh dipetakan semula.",
+      "lineDesc": "Menapis getaran halus tangan secara pintar untuk mengurangkan sisihan trajektori pada paksi mendatar dan menegak.",
+      "lodCurr": "Jarak angkat tetikus semasa",
+      "lodDesc": "Ketinggian maksimum yang masih membolehkan pergerakan tetikus dikesan dan dijejaki.",
+      "motionDesc": "Menyegerakkan input penderia dengan tindak balas sistem untuk mengurangkan kursor tersekat-sekat atau lengah.",
+      "pairBondDesc": "Sesuaikan gabungan kekunci, dan tekan serentak selama 4 saat untuk masuk ke mod gandingan Bluetooth/2.4G.",
+      "scrollDirDesc": "Arah pergerakan kandungan pada skrin apabila roda tetikus ditatal ke atas atau ke bawah",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Meningkatkan kepersisan dan kestabilan tetikus semasa melukis trajektori lurus, bulat dan lain-lain.",
+      "sleepDesc": "Menyokong mod tidur automatik apabila peranti melahu melebihi had masa dalam mod tanpa wayar.",
+      "waveDesc": "Mengurangkan jejak kursor beralun akibat getaran tangan untuk pergerakan yang lebih lancar."
+    },
+    "wheel": {
+      "adjustTimeout": "Tamat Masa Penentukuran",
+      "sensitivity": "Kepekaan"
+    }
+  },
+  "notify": {
+    "emptyHid": "Tiada Peranti HID Dipilih",
+    "fail": "Gagal",
+    "fr_not_connect": "Pemacu tidak boleh digunakan selepas peranti memasuki mod tidur; anda boleh mengejutkan peranti dengan menyentuh mana-mana butangnya",
+    "hidAlreadyConnected": "Peranti HID Disambungkan",
+    "hidConfNotBrand": "Jenama Ini Buat Masa Ini Tidak Disokong",
+    "hidConfNotFound": "Tiada Konfigurasi Peranti HID Sah Ditemui",
+    "hidDeviceNotFount": "Peranti HID Tidak Wujud",
+    "hidUnconnected": "Peranti HID Tidak Disambungkan",
+    "import": {
+      "layout": "Susun atur papan kekunci anda telah diimport dengan jayanya",
+      "title": "Import Berjaya"
+    },
+    "invalid_macro_json": "Konfigurasi Makro Tidak Sah",
+    "invalid_rgb_json": "Konfigurasi Tidak Sah",
+    "keyboard_not_support_wireless": "Firmware Papan Kekunci Tidak Menyokong Wayarles",
+    "keycodeNotFound": "Ralat Konfigurasi Kod Kekunci",
+    "limited": "Had Maksimum Dilampaui",
+    "macroSizeLimit": "Saiz Makro Melebihi Saiz Tersedia",
+    "notSupportHid": "Pelayar ini tidak menyokong sambungan HID, sila gunakan pelayar Chrome, Edge atau Opera untuk menyambung",
+    "select_key": "Please select a button first",
+    "sleep": "Tiada peranti yang disambungkan atau peranti dalam mod tidur",
+    "success": "Berjaya",
+    "success_competitive": "Beralih ke Mod Kompetitif",
+    "success_connect": "Sambungan berjaya",
+    "success_office": "Beralih ke Mod Standard",
+    "unknownErr": "Ralat Tidak Diketahui"
+  },
+  "onboarding": {
+    "completed": "Panduan selesai 🎉",
+    "connect": {
+      "description": "Sambungkan papan kekunci anda ke komputer dengan kabel USB, klik “Sambung”, kemudian pilih peranti anda dalam dialog.",
+      "title": "Sambungkan papan kekunci anda"
+    },
+    "entry": "Bermula",
+    "flow": {
+      "connect": "Sambung peranti",
+      "keymap": "Ubah kekunci",
+      "light": "Kesan lampu latar"
+    },
+    "hint": "Klik kawasan yang diserlahkan untuk melengkapkan tindakan, atau klik “Langkau lawatan”.",
+    "keymap": {
+      "select_a": {
+        "description": "Klik “A” dalam panel fungsi di bawah untuk mengubah kekunci Space kepada A. Lawatan akan ditutup secara automatik apabila selesai.",
+        "title": "Langkah 2 · Ubah kepada “A”"
+      },
+      "select_space": {
+        "description": "Klik kekunci Space di bahagian bawah papan kekunci untuk memilihnya.",
+        "title": "Langkah 1 · Pilih kekunci Space"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Gunakan pemilih warna di sebelah kanan untuk menetapkan warna kepada hijau (seret pemilih atau masukkan RGB 0, 255, 0). Lawatan akan ditutup secara automatik apabila selesai.",
+        "title": "Langkah 2 · Tetapkan kepada hijau"
+      },
+      "select_static": {
+        "description": "Pilih “Warna Pejal” daripada kesan pencahayaan di bawah untuk menetapkan papan kekunci kepada kesan satu warna statik.",
+        "title": "Langkah 1 · Pilih “Warna Pejal”"
+      }
+    },
+    "skip": "Langkau lawatan",
+    "step": "LANGKAH"
+  },
+  "os_key_switch": {
+    "cancel": "Batal",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Sistem pengendalian semasa {{os}}",
+    "desc": {
+      "mac": "Tukar kekunci Alt dan Win kepada Opt dan Cmd?",
+      "win": "Tukar kekunci Opt dan Cmd kepada Alt dan Win?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Tukar Pemetaan Kekunci",
+    "title": {
+      "mac": "macOS dikesan pada komputer ini",
+      "win": "Windows dikesan pada komputer ini"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "Format imej hanya boleh PNG, JPG atau GIF"
+    },
+    "resolution": {
+      "limit": "Saiz imej tidak boleh melebihi 240×240"
+    },
+    "size": {
+      "limit": "Saiz fail imej tidak boleh melebihi 300KB"
+    },
+    "upload": {
+      "format": "PNG atau JPG (maks. 500KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Ciri ini membenarkan pemilihan sehingga {{count}} kekunci sahaja."
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Selang Imbasan"
+    },
+    "file_extra_properties_not_supported": "Fail mengandungi atribut yang tidak disokong",
+    "file_import_failed": "Gagal mengimport fail",
+    "file_upload_no_config_file": "Fail konfigurasi tidak dikesan. Sila muat naik",
+    "info": "Maklumat Peranti",
+    "infos": {
+      "bluVersion": "Versi Bluetooth",
+      "deviceDesc": "Versi Firmware",
+      "name": "Nama"
+    },
+    "json_config": "Tetapan Json",
+    "lng": "Bahasa",
+    "log": "Nota Keluaran",
+    "onlyview": "Konfigurasi papan kekunci ini tidak boleh diubah suai.",
+    "other": "Lain-lain",
+    "others": {
+      "debounce": {
+        "name": "Tindak Balas Lengah Kekunci",
+        "tip": "Selepas didayakan, tindak balas lengah minimum boleh ditetapkan kepada 0ms",
+        "title": "Laraskan Nilai Minimum",
+        "warning": {
+          "title": "Adakah anda pasti mahu mendayakannya?"
+        }
+      }
+    },
+    "theme": "Penampilan",
+    "updateLog": "Sejarah Versi"
+  },
+  "snap": {
+    "list": "Arahan Terikat"
+  },
+  "test": {
+    "btn": {
+      "reset": "Uji Semula",
+      "reset_bindings": "Kosongkan Ikatan"
+    },
+    "msg": {
+      "bind_success": "{{count}} kekunci telah diikat pada {{audioName}}",
+      "bind_success_single": "Kekunci {{keyName}} telah diikat pada {{audioName}}",
+      "no_key_selected": "Sila pilih kekunci untuk diikat terlebih dahulu",
+      "reset_success": "Set semula berjaya",
+      "storage_full": "Ruang storan tidak mencukupi",
+      "unsupported_format": "Format audio tidak disokong. Sila gunakan MP3, WAV, OGG atau M4A.",
+      "upload_success": "Audio berjaya dimuat naik"
+    },
+    "per_key_sound": {
+      "desc": "Berikan bunyi unik kepada setiap kekunci. Apabila ciri ini dilumpuhkan, semua kekunci akan menggunakan bunyi terpilih secara lalai.",
+      "tip": "Dalam mod bukan Matriks Ujian, anda hanya boleh menetapkan satu bunyi tindak balas kekunci yang seragam."
+    },
+    "sound": {
+      "tip": "Apabila suis dihidupkan, ujian kekunci akan mempunyai maklum balas bunyi, dan anda boleh memilih bunyi pilihan anda."
+    },
+    "sound_btn": {
+      "Balloon": "Belon",
+      "CarHorn": "Hon Kereta",
+      "Cartoon": "Kartun",
+      "CoinCollecting": "Kutip Syiling",
+      "custom": "Tersuai",
+      "default": "Lalai",
+      "DogBarking": "Salakan Anjing",
+      "Donkey": "Keldai",
+      "Glass": "Kaca",
+      "PartyHorn": "Hon Pesta",
+      "PhoneDial": "Dail Telefon",
+      "Punch": "Tumbukan",
+      "RubberChicken": "Ayam Getah",
+      "RubberToy": "Mainan Getah",
+      "Sneeze": "Bersin"
+    },
+    "title": {
+      "custom_sound": "Pustaka Bunyi Tersuai",
+      "per_key_sound": "Penetapan Bunyi Setiap Kekunci",
+      "reset_custom_bindings": "Adakah anda pasti mahu menetapkan semula ikatan audio?",
+      "sound": "Dayakan Kesan Bunyi",
+      "sound_effect": "Pemilihan Kesan Bunyi",
+      "uploaded_sounds": "Bunyi Dimuat Naik"
+    },
+    "upload": {
+      "browse": "semak imbas untuk memuat naik",
+      "info": "Disokong: MP3, WAV, OGG, M4A · Had jumlah: 25 MB · Audio disyorkan: 1-2 Saat",
+      "placeholder": "Seret & lepas fail audio di sini, atau"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Sila pilih kekunci terlebih dahulu."
+    },
+    "key": {
+      "direction": "Snap Sudut 8 Arah",
+      "gesture": "Mod Gerak Isyarat",
+      "held": "Tahan",
+      "scroll": "Tatal",
+      "scrollLock": "Kunci Tatal",
+      "tap": "Ketik"
+    },
+    "keycode": {
+      "key": "kekunci",
+      "modifiers": "Kekunci Pengubah"
+    },
+    "key_fun": {
+      "basic": "Asas",
+      "comb": "Kekunci Gabungan",
+      "feature": "Angle Snap",
+      "keyCombination": "Gabungan Kekunci",
+      "layer": "Lapisan",
+      "macro": "Makro",
+      "simulate": "Tekan Serentak",
+      "single": "Ketik / Tahan",
+      "special": "Kekunci Khas",
+      "trackball": "Trackball"
+    },
+    "onlyOneNormalKey": "Anda hanya boleh menetapkan satu kekunci standard.",
+    "placeholder": {
+      "selectionKeys": "Kekunci Pilihan"
+    },
+    "selectInputFirst": "Sila pilih medan input terlebih dahulu.",
+    "slide": {
+      "leftSlide": "Leret ke Kiri",
+      "rightSlide": "Leret ke Kanan",
+      "underSlide": "Leret ke Bawah",
+      "upSlide": "Leret ke Atas"
+    },
+    "tips": {
+      "angleGearsDesc": "Sebagai contoh, jika anda menetapkan \"90°\" kepada kekunci 4, mengklik kekunci 4 akan menetapkan orientasi lapisan semasa kepada 90° (mendatar).",
+      "directionDesc": "Sebagai contoh: Apabila kekunci 4 diikat pada fungsi \"navigasi lapan arah\", maka apabila kekunci 4 diklik, trackball akan berputar mengikut arah jam sebanyak 45 darjah. Klik berulang akan menyebabkan putaran 45 darjah yang lain, dan seterusnya.",
+      "disTapLayer": "Lapisan hanya boleh ditetapkan dengan tekan lama",
+      "disTwoMs": "Dua kekunci tetikus tidak boleh ditetapkan serentak",
+      "gestureDesc": "Sebagai contoh: Apabila kekunci 4 ditetapkan kepada \"mod gerak isyarat\", dan nilai kekunci yang ingin dikeluarkan diikat dalam lajur \"trackball\", maka dengan menekan kekunci 4 dan meleretkan trackball ke atas, bawah, kiri atau kanan, nilai kekunci yang ditetapkan itu boleh dikeluarkan.",
+      "held": "Semasa ditahan",
+      "heldTerm": "Tahan lebih daripada {{ms}} ms",
+      "knobNotSupportSet": "Tombol tidak boleh menetapkan fungsi ini",
+      "layerDesc1": "Menyokong lapisan 0-7, dan kekunci setiap lapisan boleh ditetapkan untuk mengikat sudut dan fungsi yang berbeza.",
+      "layerDesc2": "Sebagai contoh, kekunci 4 pada lapisan 0 boleh diikat pada \"tatal atas dan bawah\", dan kekunci 4 pada lapisan 1 boleh diikat pada \"pertukaran lapan arah\".",
+      "layerHeaderDesc": "Lapisan lalai ialah 0. Arahan di bawah mendayakan dan melumpuhkan lapisan. Jika beberapa lapisan aktif serentak, pemetaan kekunci lapisan bernombor tertinggi diutamakan. Disyorkan `MO(n)` untuk lapisan sementara dan `TO(n)` untuk pertukaran. *Nota: Oleh sebab `TG(n)` perlu diurus hidup/mati secara manual, lapisan tidak diingini mungkin kekal aktif.",
+      "layerMODesc": "Kekunci ini mengaktifkan lapisan ke-n hanya semasa ditekan. Lepaskan kekunci, dan sistem akan kembali kepada keadaan asalnya. Fungsi ini sangat berguna apabila anda ingin menggunakan lapisan yang berbeza buat sementara, serupa dengan kekunci Fn.",
+      "layerTGDesc": "Togol keadaan hidup/mati lapisan n. Jika lapisan n dimatikan, dayakannya; jika ia didayakan, lumpuhkannya. Keadaan kekal tidak berubah selepas butang dilepaskan sehingga ia ditekan semula. Oleh sebab keadaan hidup/mati lapisan perlu dipantau secara berterusan, menggunakan MO(n) atau TO(n) biasanya lebih mudah.",
+      "layerTODesc": "Tekan butang ini sekali untuk beralih ke Lapisan n. Pada ketika ini, semua lapisan—kecuali lapisan lalai—akan dilumpuhkan. Ciri ini sesuai apabila anda ingin menetapkan lapisan tertentu sebagai lapisan kerja utama anda.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "Sebagai contoh: Apabila kekunci 4 diikat pada \"tatal atas dan bawah\", maka apabila kekunci 4 ditekan, trackball boleh mengawal pergerakan menegak tetingkap. Sebagai contoh: Apabila kekunci 4 diikat pada \"tatal atas dan bawah\", maka apabila kekunci 4 ditekan, trackball boleh mengawal pergerakan menegak tetingkap.",
+      "selectKey": "Kekunci Pilihan",
+      "simulateAlreadyAddRow": "Sila serahkan kandungan senarai semasa terlebih dahulu sebelum menambah lagi.",
+      "simulateAlreadyExists": "Gabungan kekunci digit ini sudah wujud.",
+      "simulateAntiGhosting": "Gabungan kekunci ini adalah untuk fungsi set semula. Sila tetapkan gabungan lain",
+      "simulateMaxLen": "Maksimum empat kekunci boleh dipilih",
+      "simulateMaxList": "Melebihi kuantiti storan maksimum",
+      "simulateMinLen": "Sila pilih sekurang-kurangnya dua kekunci",
+      "tap": "Semasa diketik",
+      "tapTerm": "Lepaskan dalam tempoh {{ms}} ms",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Sila masukkan tajuk"
+    },
+    "title": {
+      "advanceFeatures": "Kawalan Lapisan Lanjutan",
+      "basickey": "Kekunci Asas",
+      "bindList": "Arahan Terikat",
+      "defaultFeatures": "Snap Sudut",
+      "dpiReturnRate": "DPI / Kadar Polling",
+      "gesture": "Gerak Isyarat Trackball",
+      "modifierKey": "Kekunci Pengubah"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Launcher memerlukan fail VIA json bagi peranti yang dipilih. Sila klik butang “Sahkan” di bawah dan muat naik fail json bagi peranti yang dipilih untuk menggunakan Launcher. Anda boleh mendapatkan fail VIA json daripada pembekal produk.",
+      "title": "Muat Naik Fail VIA Json"
+    }
+  }
+}

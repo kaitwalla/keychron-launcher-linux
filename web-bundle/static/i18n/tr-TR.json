@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Uyarı:"
+    },
+    "debounce": {
+      "defer_global": "Klavye başına debouncing. Herhangi bir durum değişikliğinde, genel bir zamanlayıcı ayarlanır. DEBOUNCE milisaniye boyunca hiçbir değişiklik olmadığında, tüm giriş değişiklikleri gönderilir. Bu, en düşük bellek kullanımıyla en yüksek performanslı algoritmadır ve gürültüye karşı dayanıklıdır.",
+      "defer_per_key": "Tuş başına zamanlayıcı. Herhangi bir durum değişikliğinde, tuş başına bir zamanlayıcı ayarlanır. Bu tuşta milisaniye boyunca herhangi bir değişiklik olmadığında, tuş durum değişikliği gönderilir.",
+      "eager_defer_per_key": "Tuş başına arıza giderme. Tuş basılı durum değişikliğinde, yanıt anında verilir ve ardından bu tuş için milisaniye boyunca başka giriş yapılmaz. Tuş bırakma durum değişikliğinde, tuş başına bir zamanlayıcı ayarlanır. Bu tuşta milisaniye boyunca değişiklik olmadığında, tuş bırakma durum değişikliği gönderilir.",
+      "eager_per_key": "Her tuş için hata giderme. Herhangi bir durum değişikliğinde, yanıt anında verilir ve ardından o tuş için DEBOUNCE milisaniye boyunca başka giriş yapılmaz.",
+      "none": "Debounce işlemi gerçekleştirilmez.",
+      "tip": {
+        "1": "“EAGER PER KEY” (Tuş Başına Hevesli), bir tuşa bastığınızda tuşun hemen yanıt verdiği, ancak seçtiğiniz yanıt saniyeleri içinde o tuşa yapılan tüm diğer girişlerin yok sayıldığı önerilen debounce modudur.",
+        "2": "Diğer debounce modlarını seçmek istiyorsanız, üstteki “?” düğmesine tıklayarak diğer debounce modlarının açıklamalarını görüntüleyebilirsiniz.",
+        "3": "Tepki süresi 0 ms'ye yakın olduğunda, çift tıklama sorunu ortaya çıkabilir."
+      }
+    },
+    "macro": {
+      "gesture": "Hareket Modunu her zaman açık tut",
+      "gesture_description": "Etkinleştirildiğinde, bir hareket düğmesi atamanıza gerek yoktur.",
+      "gesture_not_configured": "Açılamıyor. Lütfen önce \"Düğme İşlevi - İzküre\" ayarına gidip çıkış değerini belirleyin.",
+      "scroll": "Kaydırma Modunu her zaman açık tut",
+      "scroll_description": "Etkinleştirdikten sonra, hareket düğmeleriyle ilişkilendirmenize gerek yoktur.",
+      "title": "Hareket Davranışı (birini seçin)"
+    },
+    "nkro": {
+      "desc": "NKRO (N-Key Rollover), herhangi bir giriş çakışması veya sinyal kaybı olmadan sınırsız sayıda tuşa aynı anda basılmasını sağlayan bir klavye giriş teknolojisidir. NKRO'yu devre dışı bırakmak, klavyenin aynı anda 6 tuşa kadar basılmasını doğru şekilde kaydedeceği anlamına gelir.",
+      "title": "NKRO Ayarı"
+    },
+    "performance": {
+      "mode_battery": "Pil Modu",
+      "mode_high": "Yüksek performans modu",
+      "mode_normal": "Varsayılan Mod",
+      "title": "Performans Modu Değiştirme"
+    },
+    "poll_rate": "Sorgulama Hızı Ayarı",
+    "poll_rate_tip": {
+      "bt": "Bluetooth bağlantı modu",
+      "bt_desc": "Bluetooth bağlantı modunda, yoklama hızı 125 Hz olarak sabitlenmiştir. Bu ayar, bağlantı sınırlamaları nedeniyle değiştirilemez.",
+      "fr": "2,4 GHz bağlantı modu",
+      "usb": "Kablo bağlantı modu"
+    },
+    "sleep": {
+      "backlight": "Otomatik arka ışık kapanma başlangıç zamanı",
+      "magnet": "Klavye Matrisi Tarama Bekleme Süresi",
+      "magnet_range": "Matris tarama bekleme süresi, arka ışık kapanma gecikmesinden daha uzun ve uyku zaman aşımı süresinden daha kısa olmalıdır.",
+      "magnet_tip": "Hall Etkisi Klavye Matrisi Tarama Boşta Kalma Süresi 60 Saniyeden Fazla Olmalıdır",
+      "time": "Otomatik Uyku Modu Başlangıç Zamanı"
+    },
+    "tips": {
+      "keepLayer_close": "2. Bu seçenek devre dışı bırakılırsa, Katman 1 düzenleme ekranına gittiğinizde NapePro, Katman 1 ile birlikte geçiş yapar.",
+      "keepLayer_enable": "1. Bu seçenek etkinleştirilirse, örneğin NapePro \"Katman 0\" üzerinde çalışıyorsa, \"Katman 1\" düzenleme ekranına geçseniz bile NapePro \"Katman 0\" tuş eşlemesini korur."
+    },
+    "title": {
+      "keepLayer": "Katman Düzenleme Modu"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. Trackball varsayılan olarak imleci kontrol eder\\n2. Etkinleştirildiğinde, trackball'u belirlediğiniz mesafe kadar çevirmek katmanı değiştirir; bir süre işlem yapılmazsa otomatik olarak normal katmana geri dönülür\\n    (“Snap Action” → Trackball bölümünden özelleştirin)",
+      "title": "Trackball ile Katman Değiştirme"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Cihaz bağlandı",
+        "idle": "Cihazı bağlamak için dokunun",
+        "pending": "Yetkilendirme başlatılıyor..."
+      },
+      "download_assistant": {
+        "idle": "En son Assistant'ı indirmek için tıklayın"
+      },
+      "resume_assistant": {
+        "done": "İşlemeye devam et",
+        "idle": "Assistant etkinleştirildi",
+        "pending": "İşleme devam ediyor…",
+        "prompt": "Açtım"
+      },
+      "undo_remap": {
+        "done": "Tuş yeniden eşlemesi geri alındı",
+        "idle": "Bu tuş yeniden eşlemesini geri al",
+        "pending": "Geri alınıyor..."
+      }
+    },
+    "clear_tooltip": "Konuşmayı temizle",
+    "close_tooltip": "kapalı",
+    "deep_thinking": "Derin Düşünme",
+    "generated_content_notice": "AI tarafından oluşturulan içerik hatalar içerebilir. Lütfen doğrulayın.",
+    "input_placeholder": "Keychron AI'ya sor",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Hızlı yanıta odaklanır",
+        "label": "Daha Hızlı"
+      },
+      "deepseek-v4-pro": {
+        "description": "Daha karmaşık görevler için",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Dengeli",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Normal",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Yürütme tamamlandı, ancak görüntülenebilir bir yanıt alınmadı.",
+    "pin": {
+      "tooltip_off": "Sabiti kaldır",
+      "tooltip_on": "Sohbet penceresini sabitle"
+    },
+    "pinned_success": "Diyalog penceresi sabitlendi ve sürüklenemez.",
+    "quick": {
+      "connect_keyboard": "Boşluk tuşunu A olarak yeniden eşle",
+      "remap_space": "Işık efektini Band Spiral Val olarak değiştir",
+      "set_light": "Discord'u açmama yardım et"
+    },
+    "result": {
+      "connect_failed": "Bağlanılamadı: {{error}}",
+      "device_connected": "Cihaz bağlandı",
+      "no_device_undo": "Hiçbir cihaz bağlı değil, bu nedenle yeniden eşleme geri alınamaz.",
+      "no_remap_to_undo": "Geri alınacak bir yeniden eşleme yok.",
+      "undo_failed": "Yeniden eşleme geri alınamadı: {{error}}",
+      "undo_success": "Son yeniden eşleme geri alındı ve {{count}} tuş geri yüklendi."
+    },
+    "select_model": "Model Seç",
+    "status": {
+      "answering": "Yanıtlanıyor",
+      "executing": "Yürütülüyor",
+      "loading": "Yükleniyor",
+      "thinking": "Düşünülüyor",
+      "verifying": "Doğrulanıyor"
+    },
+    "stopped": "Durduruldu",
+    "title": "Keychron AI",
+    "unpinned_success": "Sabit kaldırıldı",
+    "welcome": "Merhaba! \"Keychron AI Assistant\" cihazları bağlamanıza, tuşları yeniden eşlemenize, ışık efektlerini özelleştirmenize, makrolar oluşturmanıza ve daha fazlasına yardımcı olabilir. Bana istediğiniz her şeyi sorabilirsiniz!"
+  },
+  "application": {
+    "addr": "Hızlı başlatma web sayfası",
+    "add_addr": "Adres ekle",
+    "apple_silicon_version": "Apple Silicon için indirin (.pkg)",
+    "app_duplicate": "Uygulama zaten mevcut, tekrar eklemenize gerek yok.",
+    "app_hint": "Kısayol tuşu ayarlayabilir, hızlıca açmak istediğiniz yazılımı seçebilir ve ardından bir tuşa atayabilirsiniz.",
+    "app_placeholder": "Lütfen bir uygulama seçin",
+    "clear_all": "Tümünü Temizle",
+    "desktop_old_content": "Bu özelliği kullanmak için lütfen masaüstü hizmetinin en son sürümünü indirip yükleyin.",
+    "desktop_old_title": "Güncel olmayan bir masaüstü hizmeti algılandı.",
+    "download_keychron_assistant": "Yüklü değilse, indirmek için tıklayın",
+    "download_new_assistant_tip": "Tüm özellikleri kullanmak için en son Keychron Assistant'ı indirin.",
+    "download_zip_tip": "Uyarı: Keychron Assist'i yüklemeden önce, indirilen dosyayı açmanız gerekir.",
+    "file_not_found": "Dosya mevcut değil",
+    "intel_version": "Intel Mac'ler için indir (.dmg)",
+    "keySetting": "Bu tuşun zaten bir kısayolu var!",
+    "key_no_conf": "Kısayol tuşları ayarlanmamıştır.",
+    "limited": "Maksimum sınır aşıldı. Şu anda hızlı başlatma sınırı 5'tir. Gelecekte bu sayıyı artırmayı planlıyoruz.",
+    "need_keychron_assistant": "Bu özellik Keychron Assistant'ın çalışır durumda olmasını gerektirir.",
+    "no_key_selected": "Seçili anahtar yok",
+    "open_assistant_no_response_tip": "\"Aç\"a tıkladıktan sonra hiçbir şey olmazsa, en son Assistant'ı indirip tekrar deneyin.",
+    "open_tip1": "1. Hızlı başlatma işlevi, hızlıca başlatmak istediğiniz uygulamayı belirli bir düğmeye bağlamayı ifade eder; hızlı başlatmak için düğmeye tıklayın.",
+    "open_tip2": "2. Lütfen önce Assist'i indirin, ardından hızlı başlatmak istediğiniz uygulamayı ekleyin. Son olarak, tuş atama ve başlatma için launcher'a geri dönün.",
+    "select_key_to_bind": "Bu ayarı bağlamak için klavyeden tuşları seçin",
+    "soft": "Hızlı Başlangıç Uygulaması",
+    "submit_hint": "Hızlı açmak istediğiniz yazılımı seçin ve ardından [Gönder] düğmesine tıklayın. Gönderildikten sonra, hızlı açma özelliği etkinleştirilebilir ve kullanılabilir.",
+    "title_placeholder": "Özel başlık (isteğe bağlı)",
+    "unsupported_feature": "Desteklenmeyen özellik",
+    "unsupported_feature_download_new_version": "Bu özellik desteklenmiyor. Denemek için lütfen en son sürümü indirin.",
+    "url": "Bir web sayfasını hızlıca açın",
+    "url_hint": "Kısayol tuşu ayarlayabilir, hızlıca açmak istediğiniz web adresini seçebilir ve ardından bir tuşa atayabilirsiniz.",
+    "url_placeholder": "Lütfen geçerli bir URL girin"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Devam et",
+      "later": "Daha Sonra",
+      "openSystemPreferences": "Sistem Tercihlerini aç",
+      "restartMessage": "Erişilebilirlik izni başarıyla verildi. Etkili olması için uygulamanın yeniden başlatılması gerekiyor.",
+      "restartNow": "Şimdi Yeniden Başlat",
+      "restartTitle": "İzin Verildi",
+      "step1": "Sistem erişilebilirlik izin sayfasına girmek için aşağıdaki düğmeye tıklayın",
+      "step2": "Launcher Assistant anahtarını bulun ve yetkilendirmeyi açın",
+      "step3": "Lütfen şifrenizi girin",
+      "step4": "Yetkilendirmeden sonra, etkili olması için lütfen uygulamadan çıkıp yeniden açın\"",
+      "welcomeTitle": "Kullanım Asistanına Hoş Geldiniz"
+    },
+    "click_no_response_tip": "İşaretçi, kaydırma ve tıklama seçenekleri için bilgisayarınızın fare ayarlarını açın.",
+    "common": {
+      "add": "Ekle",
+      "back": "Geri",
+      "delete": "Sil",
+      "info": "Bilgi",
+      "refresh": "Yenile",
+      "settings": "Ayarlar"
+    },
+    "hint_reset": "Cihaz değişikliği algılandı. Yerleşim farklılıkları nedeniyle, bazı tuşlar Hızlı Başlangıç'ta gösterildiği gibi çalışmayabilir. Yeni yerleşime uyacak şekilde ayarları sıfırlayacak mısınız?",
+    "hint_reset_1": "Farklı bir cihaza geçtiğiniz tespit edildi. Ayarlarınızı sıfırlamak ister misiniz?",
+    "hint_reset_2": "(Not: Modeller arasındaki tuş düzeni farklılıkları nedeniyle, Hızlı Başlangıç ekranı gerçek işlevlerle eşleşmeyebilir ve bu da tuşların çalışmamasına neden olabilir.",
+    "home": {
+      "addAddress": "Adres ekle",
+      "addSoftwareDescription": "Hızlı açmak istediğiniz yazılımı aşağıya ekleyin ve ardından 「Hızlı Başlat」 düğmesini tıklayarak başlatıcıdaki düğmeyi bağlayın.",
+      "delete": "sil",
+      "onceAddedDescription": "Uygulamanızı aşağıya ekledikten sonra, geri dönmek için düğmeye tıklayın.",
+      "quickStartApplication": "Hızlı Başlangıç Uygulaması",
+      "search": "Arama",
+      "setUpQuickStart": "Hızlı Başlangıç Kurulum",
+      "tooltipText1": "1. Hızlı başlatma işlevi, hızlı bir şekilde başlatmak istediğiniz uygulamayı belirli bir düğmeye bağlamayı ifade eder; hızlı bir şekilde başlatmak için düğmeye tıklayın.",
+      "tooltipText2": "2. Başlamak istediğiniz hızlı başlangıcı seçmek için aşağıdaki “+” işaretine tıklayın ve “Hızlı Başlangıcı Aç”a tıklayarak başlatıcıya geri dönün, tuş ataması yapın ve başlatın."
+    },
+    "license": {
+      "agree": "Kabul ediyorum",
+      "disagreeAndWithdraw": "Katılmıyorum ve Geri Çekiyorum",
+      "userLicenseAgreement": "Kullanıcı Lisans Sözleşmesi",
+      "welcomeDescription": "Lütfen kabul edin",
+      "welcomeDescriptionEnd": "size daha iyi hizmet verebilmemiz için",
+      "welcomeTitle": "Asistanı Kullanmaya Hoş Geldiniz"
+    },
+    "open_title": "1. Hızlı başlatma çalışması Kullanmak için Assist'i indirmeniz gerekir",
+    "open_title2": "2. Yazılım güncellemesi nedeniyle Assist'in en son sürümünü indirip yüklemeniz önerilir.",
+    "settings": {
+      "aikeyUpdate": "AIKey geliştirmeleri: özelleştirilebilir şablonlar ve hızlı tetikleme, iyileştirilmiş komut gönderimi ve yanıt işleme ile daha iyi kararlılık ve kullanılabilirlik sağlar.",
+      "autostart": "Açılışta Otomatik Başlat",
+      "currentLatestVersion": "güncel En Son Sürüm",
+      "endUserLicenseAgreement": "Son Kullanıcı Lisans Sözleşmesi",
+      "fixedKnownIssues": "Bilinen sorunlar düzeltildi",
+      "interfaceOptimization": "Arayüz optimizasyonu",
+      "language": "dil",
+      "mosUpdate": "MOS kaydırma/hızlanma optimizasyonu: hem düşük hem yüksek hızlarda daha akıcı, daha tutarlı kontrol için yeniden tasarlanmış hızlanma eğrisi ve örnekleme stratejisi; titreme ve gecikme azaltılmıştır.",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. Keychron Assistant ticari markası Keychron'a aittir veya ilgili makamlarda tescillidir. Diğer tüm ticari markalar ilgili sahiplerinin mülkiyetindedir.",
+      "nkroDescription2": "NKRO'yu devre dışı bırakmak, klavyenin aynı anda 6 tuşa kadar basılmasını doğru şekilde kaydedeceği anlamına gelir.",
+      "selectLanguage": "Dil seç",
+      "title": "Ayarlar",
+      "updateLog": "Güncelleme Günlüğü"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Gateron Jade Manyetik Anahtar",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Lime-fast Manyetik Anahtar",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Bazı tuşlar kalibre edilemedi, lütfen klavyedeki anahtarı ve tuşun ayarını kontrol edin!",
+    "set_successfully": "Anahtar yapılandırması başarıyla değiştirildi.",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Klavye üzerindeki değiştirilen manyetik anahtarın, seçilen manyetik anahtar seçeneği ile tutarlı olup olmadığını kontrol edin.",
+    "sure_content2": "Aşağıdaki “Onayla” düğmesini tıklayın, bu tuşları kalibre etmek için kalibrasyon sayfasına gireceksiniz.",
+    "sure_title": "Anahtar Türünü Değiştirmek İstediğinizden Emin misiniz?",
+    "switch_type_settings": "Anahtar Türü Ayarları",
+    "tip": {
+      "1": "Bu özellik, tüm klavyenin manyetik anahtar türünü ayarlamanıza olanak tanır. Yapılandırdıktan sonra, tuş kenar rengi seçtiğiniz manyetik anahtar türüne göre değişir. Ayar sırası aşağıdaki gibidir:",
+      "2": "Önce klavyedeki tüm manyetik anahtarları değiştirin (klavyenin tamamı yalnızca bir manyetik anahtar türünü destekler) ve değiştirilen anahtarların aşağıdaki listede olup olmadığını kontrol edin.",
+      "3": "Aşağıdaki manyetik anahtar tipi seçeneğini seçin ve yapılandırmayı tamamlamak için “Tüm tuşları ayarla” düğmesine tıklayın.",
+      "4": "Manyetik anahtar türlerindeki farklılıkların etkisini önlemek için tüm tuşları yeniden kalibre edin."
+    },
+    "tip_reset": "Bu sıfırlama düğmesine tıklandığında, önceden yapılandırılmış tüm hızlı başlatma öğeleri silinir.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC KOM Manyetik Anahtar"
+  },
+  "common": {
+    "advance": "Gelişmiş",
+    "basic": "Temel",
+    "beta_test_version": "Beta Test",
+    "cancel": "Kapat",
+    "cancel_btn": "İptal",
+    "clear": "Temizle",
+    "close": "Kapalı",
+    "connected": "Bağlandı",
+    "connect_btn": "Bağlan",
+    "connect_tip": "HID cihazına bağlanmak istiyor",
+    "create": "Oluştur",
+    "delete": "Sil",
+    "deleteConfirm": "Bu verileri sıfırlamak için onaylayın.",
+    "disconnected": "Bağlanmadı",
+    "download": "İndir",
+    "empty": "Boş",
+    "error": "Hata",
+    "export": "Dışa Aktar",
+    "general": "Genel",
+    "hide": "Gizle",
+    "iknow": "Anlaşıldı",
+    "import": "İçe Aktar",
+    "is": "Evet",
+    "keyboard": "Klavye",
+    "key_back": "Geri Al",
+    "key_confirm": "Onayla",
+    "loading": "Yükleniyor…",
+    "matrix": "Test Matrixi",
+    "max_string_length": "Metin maksimum uzunluk sınırını aşıyor",
+    "min": "Dakika",
+    "mouse": "Fare",
+    "noResult": "Sonuç yok",
+    "not": "Hayır",
+    "notSubmit": "Gönderilmemiş veriler. Şimdi göndermek ister misiniz?",
+    "on": "açık",
+    "open": "Açık",
+    "paired": "eşleştirildi",
+    "plugged_in": "Takılı",
+    "plug_and_ret": "Lütfen cihazı takıp tekrar deneyin.",
+    "plug_and_retry": "Lütfen cihazı takıp tekrar deneyin",
+    "recover": "Kurtar",
+    "reset": "Yeniden Başlat",
+    "resetLayout": "Düzeni Sıfırla",
+    "reset_single": "Tekli Sıfırlama",
+    "resolution_not_support": "Tarayıcı penceresi çok küçük olduğu için klavye haritası görüntülenemiyor.",
+    "results": "Sonuçlar",
+    "save": "Kaydet",
+    "search": "Arama",
+    "select": "Seç",
+    "selectall": "Tümünü Seç",
+    "status": {
+      "update_success": "Başarıyla Güncellendi"
+    },
+    "submit": "Onayla",
+    "timeSync": "Ekran saatini kalibre et",
+    "turnoff": "KAPAT",
+    "turnon": "AÇ",
+    "type": "Tür",
+    "upload": "Yükle",
+    "view": "Görüntüle",
+    "warring": "Uyarı !",
+    "window_too_small": "Pencere çok küçük olduğu için önizleme görüntülenemiyor"
+  },
+  "connecting": "Bağlanıyor",
+  "cross": {
+    "btn": {
+      "active": "Klavye/Fare çapraz ekran",
+      "agree": "Kabul Et",
+      "cancel": "İptal",
+      "close": "Kapat",
+      "connect": "Bağlan",
+      "disconnect": "Bağlantıyı Kes",
+      "minimize": "Küçült",
+      "quick": {
+        "connect": "Hızlı Bağlan"
+      },
+      "reject": "Reddet",
+      "reject_cancel": "cancel",
+      "trust": "Cihaza Güven",
+      "waiting": "Bekleniyor..."
+    },
+    "disconnect_confirm": {
+      "content": "Bağlantı kesildiğinde dosya aktarımları durur. Başlamış aktarımlar geçmişe kaydedilir, bekleyen dosyalar atılır.",
+      "title": "Dosya aktarımı devam ediyor"
+    },
+    "file_transfer": {
+      "average_speed": "Ort. Hız",
+      "change": "Değiştir",
+      "clear": "Temizle",
+      "clear_failed_desc": "Yerel aktarım geçmişi temizlenemiyor",
+      "clear_failed_title": "Temizleme Başarısız",
+      "connected": "Bağlandı",
+      "delete": "Sil",
+      "desc": "Herhangi bir dosya türü · Bağlı bilgisayarlara kararlı aktarım",
+      "direction": {
+        "receive": "Al",
+        "send": "Gönder"
+      },
+      "dir_err_desc": "Seçilen alma klasörü kullanılamıyor",
+      "dir_err_title": "Klasör Güncellemesi Başarısız",
+      "dir_ok_desc": "Yeni dosyalar seçilen klasöre kaydedilecek",
+      "dir_ok_title": "Kayıt Klasörü Güncellendi",
+      "drop_unavailable_desc": "Bu dosyayı seçmek için lütfen \"Seç\" düğmesini kullanın",
+      "drop_unavailable_title": "Dosya Yolu Okunamıyor",
+      "elapsed_label": "Geçen Süre",
+      "enable": "Dosya Aktarımını Etkinleştir",
+      "file_missing_desc": "Orijinal dosya taşındı veya silindi ve yeniden gönderilemiyor.",
+      "file_missing_title": "Orijinal dosya mevcut değil",
+      "history": "Aktarım Geçmişi",
+      "no_active": "Etkin aktarım yok",
+      "no_history": "Aktarım geçmişi yok",
+      "open": "Ayarlar",
+      "open_err_desc": "Alma klasörü açılamıyor",
+      "open_err_title": "Klasör Açılamıyor",
+      "open_folder": "Aç",
+      "peer_cancelled": "Diğer cihaz aktarımı iptal etti",
+      "quick_send": "Hızlı Gönder",
+      "quick_send_desc": "Dosyaları seçin ve doğrudan bağlı PC'ye gönderin",
+      "receive_failed_desc": "Dosya eksik veya yerel olarak kaydedilemedi",
+      "receive_failed_title": "Dosya Alma Başarısız",
+      "receiving": "Alınıyor",
+      "receiving_path": "Yerel Kayıt Yolu",
+      "resend": "Yeniden Gönder",
+      "select_button": "Dosya Seç",
+      "select_desc": "Aktarılacak belirli dosyaları seçin",
+      "select_title": "Dosya Seçmek İçin Tıklayın",
+      "sending": "Gönderiliyor",
+      "send_failed_desc": "Seçilen dosya gönderilemiyor",
+      "send_failed_title": "Dosya Aktarımı Başarısız",
+      "send_to": "Şuraya Gönder",
+      "status": {
+        "cancelled": "İptal Edildi",
+        "failed": "Başarısız",
+        "received": "Alındı",
+        "receive_error": "Alma Hatası",
+        "sent": "Gönderildi"
+      },
+      "title": "Dosya Aktarımı",
+      "transfer_time": "Aktarım Süresi",
+      "transmitting": "Aktarılıyor",
+      "unsupported_file": "Bu dosya biçimi aktarım için desteklenmiyor",
+      "waiting": "Bekleniyor"
+    },
+    "notification": {
+      "conn_end_t": "Bağlantı Kesildi",
+      "conn_err_t": "Bağlantı Başarısız",
+      "conn_lost_t": "Bağlantı Kaybedildi",
+      "conn_reject_t": "Bağlantı İsteği Reddedildi",
+      "conn_req_err": "Bağlantı isteği gönderilemedi",
+      "hist_clear_err": "Bağlantı geçmişi temizlenemedi",
+      "hist_clear_ok": "Bağlantı geçmişi temizlendi",
+      "id_err_t": "Doğrulama Başarısız",
+      "network_lost": "Ağ bağlantısı kesildi. Çapraz ekran oturumu sona erdi.",
+      "op_err_t": "İşlem Başarısız",
+      "op_ok_t": "Başarılı",
+      "pair_id_err": "Eşleştirilen cihaz doğrulaması başarısız",
+      "pair_ok": "Cihaz başarıyla eşleştirildi",
+      "pair_ok_t": "Eşleştirildi",
+      "peer_end": "Diğer cihaz çapraz ekran oturumunu sonlandırdı",
+      "peer_reject": "Diğer cihaz isteği reddetti",
+      "reconfirm_t": "Yeniden Onay Gerekli",
+      "sync_err_t": "Senkronizasyon Başarısız",
+      "trust_id_changed": "Güvenilir cihaz kimliği değişti. Lütfen bağlantı isteğini yeniden onaylayın.",
+      "trust_id_err": "Güvenilir cihaz doğrulaması başarısız",
+      "trust_rm_err": "Güvenilir cihaz kaldırılamadı",
+      "trust_sync_err": "Güven kimlik bilgileri diğer cihazla senkronize edilmedi"
+    },
+    "page": {
+      "sub_desc": "İki PC'yi bağlayın · Ekranlar arası Klavye/Fare · Manuel pano senkronizasyonu · Doğrudan dosya sürükleme — tek bir PC kadar doğal",
+      "sub_title": "Özellik Önizlemesi",
+      "title": "Çapraz Ekran"
+    },
+    "panel": {
+      "desc": "En fazla 2 PC bağlı (yerel dahil) · Cihaz özellikleri eşleştirmeden sonra kullanılabilir",
+      "found": "cihaz bulundu",
+      "history": {
+        "active": "Giden",
+        "passive": "Gelen",
+        "subtitle": "Yakın Zamanda Bağlanılan",
+        "title": "Bağlantı Geçmişi"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Diğer",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Aynı Wi-Fi yönlendiricisindeki tüm PC'ler taranıyor",
+        "start": "Taramayı başlat",
+        "stop": "Taramayı durdur",
+        "title": "Yerel ağ taranıyor.."
+      },
+      "tag_1": "Güvenilir",
+      "title": "PC Bağla"
+    },
+    "scan": {
+      "incoming_notice": "Onayladıktan sonra karşı taraf bu bilgisayarla ekranlar arası bağlantı kurabilir",
+      "incoming_subtitle": "Bu bilgisayara bağlanma istekleri",
+      "incoming_title": "Gelen Bağlantı İsteği",
+      "network_changed_cancel": "Şimdi Değil",
+      "network_changed_confirm": "Yeniden Tara",
+      "network_changed_desc": "Ağ ortamı değişti. Yeniden taransın mı?",
+      "network_changed_title": "Ağ Değişti",
+      "rejected": "Bağlantı isteği diğer cihaz tarafından reddedildi",
+      "request_confirm": "Karşı Tarafın Onayı Bekleniyor... İsteğin Süresi Dolmasına Kalan",
+      "request_tip": "Şuraya Bağlantı İste",
+      "trust": "Gelecekteki bağlantılar için bu cihaza güven.",
+      "unavailable": "Karşı cihaz geçici olarak kullanılamıyor"
+    },
+    "settings": {
+      "automatic_connection": "Cihaza Otomatik Bağlan",
+      "automatic_connection_help": "Otomatik bağlantı: Bir sonraki açılışta otomatik bağlanmak için bu bilgisayardan bir cihaz seçin.",
+      "automatic_connection_hint": "(Her iki cihaz da kurulmalıdır)",
+      "clear_automatic_device": "Otomatik Bağlanma Cihazını Temizle",
+      "close": "Kapat",
+      "confirm": "Onayla",
+      "disconnect_shortcut": "Çapraz Ekran Bağlantısını Kes",
+      "disconnect_shortcut_help": "Ekranlar arası özelliği çalışmazsa, bağlantıyı kesmek için bu klavye kısayolunu kullanın.",
+      "enter_shortcut_key": "Özel Tuş Gir",
+      "no_trusted_devices": "Güvenilir Cihaz Yok",
+      "remove_confirmation": "{device} cihazına güvenmeyi bırak?",
+      "remove_device": "Güvenilir Cihazı Kaldır",
+      "select_device": "Güvenilir Cihaz Seç",
+      "shortcut_hint": "Supports letters, numbers, and F1–F12; press Backspace or Delete to clear",
+      "shortcut_keys": "Kısayollar",
+      "system_lock_shortcut": "Ekranı Kilitle",
+      "title": "Güven ve Otomatik Bağlanma",
+      "trusted_count": "Güvenilir Cihazlar ({count})",
+      "trust_help": "Güven: Güvenilen bir cihaz bir sonraki sefer onay olmadan bağlanabilir."
+    },
+    "step": {
+      "collapse": "Daralt",
+      "connected": "Bağlandı",
+      "desc": "Keychron Assistant'ta başka bir PC'yi tarayıp eşleştirin · Bağlandıktan sonra çapraz ekran klavye ve fare kontrolü, dosya aktarımı kullanılabilir hale gelir",
+      "desc_1": "Aynı yerel ağdaki PC'leri otomatik keşfedin ve istek gönderin",
+      "desc_2": "Karşı taraf eşleştirmeyi tamamlamak için \"İzin Ver\"e tıklar",
+      "desc_3": "Tüm çapraz ekran özellikleri kullanılabilir",
+      "expand": "Genişlet",
+      "local": "Yerel",
+      "network_changed_cancel": "Şimdi Değil",
+      "network_changed_confirm": "Yeniden Tara",
+      "network_changed_desc": "Ağ ortamı değişti. Yeniden taransın mı?",
+      "network_changed_title": "Ağ Değişti",
+      "title": "Bağlantı Akışı",
+      "title_1": "Tara ve İste",
+      "title_2": "Karşı Taraf Onaylar",
+      "title_3": "Bağlandı",
+      "trust": "Bağlandı · Güvenilir",
+      "wait_1": "Bekleniyor",
+      "wait_2": "\"İzin Ver\"e Tıklaması",
+      "wait_3": "Başka Bir PC İle Eşleştiriliyor"
+    },
+    "tabs": {
+      "file_transfer": "Dosya Aktarımı",
+      "settings": "Ayarlar"
+    },
+    "time": {
+      "ago": "önce",
+      "days": "gün",
+      "hours": "saat",
+      "just_now": "az önce",
+      "last": "Son",
+      "last_connection": "Son bağlantı",
+      "minutes": "dakika",
+      "months": "ay",
+      "seconds": "seconds"
+    },
+    "view": {
+      "bottom": "Alt",
+      "desc": "Fare imleci belirtilen ekran kenarını geçtiğinde, Klavyeniz ve Fareniz bağlı cihazı kontrol eder.",
+      "left": "Sol",
+      "off": "Kapalı",
+      "right": "Sağ",
+      "title": "Ekran Geçiş Kenarını Ayarla",
+      "top": "Üst"
+    },
+    "web": {
+      "auto_connect_target": "Otomatik Bağlanma Hedefi",
+      "center_cursor": "İmleci Ortala",
+      "clipboard": "Pano",
+      "clipboard_desc": "Kopyalanan içeriği PC'ler arasında manuel senkronize et",
+      "connect_assistant": "Assistant'ı Aç",
+      "connect_hint": "Bağlantı işlevinin Assistant içinde yapılması gerekir.",
+      "custom_screenshot": "Özel Ekran Görüntüsü",
+      "direction": "Yön",
+      "drop_box_key": "Bırakma Kutusu Kısayolu",
+      "exit_application": "Bağlantıyı Kes",
+      "file_transfer": "Dosya Aktarımı",
+      "file_transfer_desc": "Dosyaları seçin veya bırakma kutusunu açmak için kısayola basın",
+      "hold_ctrl": "Ekran geçişi için Ctrl'ye basılı tutun",
+      "in_progress": "görev",
+      "items": "öğe",
+      "keyboard_mouse": "Klavye / Fare Paylaşımı",
+      "keyboard_mouse_desc": "İmleç ekran kenarını geçtiğinde kontrolü değiştirin",
+      "loading": "Assistant'tan çapraz ekran durumu alınıyor…",
+      "lock_pc": "PC'yi Kilitle",
+      "max": "Maks",
+      "not_set": "Hayır",
+      "off": "Kapalı",
+      "on": "Açık",
+      "ongoing": "Devam Ediyor",
+      "read_only": "Yalnızca görüntüleme · Ayarları Keychron Assistant'ta değiştirin",
+      "recent_items": "Son Öğeler",
+      "save_dir": "Kayıt Klasörü",
+      "settings": "Ayarlar",
+      "settings_desc": "Güvenilir cihazlar · Otomatik bağlanma · Kısayollar",
+      "shortcut_mapping": "Kısayol Eşleme",
+      "switch_pc": "PC Değiştir",
+      "sync_mode": "Senkronizasyon Modu",
+      "target_device": "Hedef Cihaz",
+      "title": "Çapraz Ekran Durumu",
+      "trusted_devices": "Güvenilir Cihazlar",
+      "trust_auto_connect": "Güven ve Otomatik Bağlanma"
+    }
+  },
+  "debounce": {
+    "backlight": "Arka ışık uyku süresi 5 saniyeden az olamaz.",
+    "mode": "Sarsıntı Önleme Modu",
+    "press": "Basılı tutma süresi",
+    "release": "Saniyeleri Sıfırla",
+    "response": "Yanıt süresi (saniye)",
+    "scan": "Tarama Hızı",
+    "setting": "Keyboard Bouncee Time Settings",
+    "sleep_limit": "Uyku süresi 1 dakikadan az olamaz.",
+    "tip": "Otomatik arka ışığın kapanma başlangıç zamanı, otomatik uyku modunun başlangıç zamanından daha az olmalıdır.",
+    "warning": {
+      "content": "(Not: 10 ms'nin altında ayarlamak çift tıklama riskine yol açabilir. Lütfen dikkatli ayarlayın.)",
+      "title": "Ayarlamak istediğinizden emin misiniz?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Klavye demosu",
+    "device_mouse": "Fare demosu",
+    "exit": "Demo Modundan Çık",
+    "keyboard": "Klavye Olmadan Deneyin",
+    "mode": "Demo Modu",
+    "mouse": "Fare Olmadan Deneyin",
+    "tip": "Lütfen dikkat: Şu anda demo modundadır ve gerçek işlevselliği olmayan yalnızca bir gösterim amaçlıdır",
+    "title": "Demo"
+  },
+  "device": {
+    "version": "Cihaz sürümü"
+  },
+  "device_add": "Bağlan",
+  "device_select": {
+    "notify": "Devam etmek için lütfen listeden bir cihaz seçin.",
+    "select": "Devam et",
+    "un_select": "Seçili cihaz yok"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Yazma Testi"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "bağlamak",
+      "2": "Sonraki",
+      "3": "Önceki",
+      "6": "Güncelleme Sırası",
+      "enterBootloaderMode": "Güncelleme moduna gir",
+      "flash": "Flash Yazılımı",
+      "matchDevice": "Cihaz Eşleştirme",
+      "retry": "Yeniden dene",
+      "startUpgrading": "Güncellemeyi Başlat"
+    },
+    "description": "Sürüm notları",
+    "downloadFailed": "Bellenim dosyası indirme başarısız oldu",
+    "error": {
+      "diff_model": "Cihazların donanım yazılımı modelleri tutarsız",
+      "get_dfu_version": "Cihaz donanım yazılımı güncelleme sürümünü alamadı"
+    },
+    "flashError": "Yazılım indirme işlemi başarısız oldu",
+    "flashSuccess": "Yazılım güncellemesi başarıyla tamamlandı",
+    "info": {
+      "currentVersion": "Mevcut sürüm",
+      "latestVersion": "En Son Sürüm",
+      "updateSize": "Bellenim boyutu",
+      "updateTime": "Son Güncelleme"
+    },
+    "mouse": {
+      "step1_hid_device": "Klavyedeki K, E, Y tuşlarına sırayla basın ve HID cihaz bağlantısı istemini gördüğünüzde bir sonraki adıma geçin."
+    },
+    "notFound": "Cihazın en son ürün yazılımı bulunamadı",
+    "productNotExist": "Cihaz bilgileri alınamadı",
+    "requestFail": "Cihazı elde edemedi; başka programlar tarafından kullanılıp kullanılmadığını kontrol edin.",
+    "syncQuickStart": "Hızlı Başlatmayı Eşitle",
+    "tip": {
+      "confirm": "Lütfen onaylayın",
+      "currentSelect": "Şu anda seçili"
+    },
+    "tips": {
+      "0": "Mevcut cihaz için ürün yazılımı güncellemesi yoktur.",
+      "4": "Windows cihaz kullanıyorsanız ve Araç Kutusu Sürücüsünü yüklemediyseniz, lütfen aşağıdaki adımları izleyin. Araç Kutusu Sürücüsünü zaten yüklediyseniz, İleri'ye tıklayın.",
+      "5": "Araç Kutusunu indirmek ve açmak için aşağıdaki ‘Araç Kutusunu İndir’ düğmesine tıklayın.",
+      "6": "Dosyaları çıkardıktan sonra Toolbox simgesine sağ tıklayın veya sistem arama çubuğunda “driver” aratın, ardından açmak için “Yönetici olarak çalıştır” seçeneğini belirleyin.",
+      "7": "Açın ve “Araç” menüsünü tıklayın.",
+      "8": "“Sürücüleri Yükle”yi tıklayın, “Evet”i tıklayarak ürün yazılımı sürücülerinin yüklenmesini başlatın ve yükleme işleminin tamamlanmasını bekleyin.",
+      "9": "Kurulum tamamlandıktan sonra, İleri'ye tıklayarak ürün yazılımını güncelleme işlemini başlatabilirsiniz.",
+      "10": "Not: Tıklayabilirsiniz",
+      "11": "Aşağıdaki adımları izleyin.",
+      "12": "Mevcut durumda, klavyenin USB kablosunu çıkarın ve klavyenin bağlantısının kesilmesini bekleyin.",
+      "13": "Klavye bağlantısı kesikken, klavyenin ESC veya “○” tuşunu basılı tutun ve aynı anda klavyeyi USB kablosuyla bilgisayara bağlayın. Klavyenin donanım yazılımını güncellemeye hazır hale gelmesini bekleyin.",
+      "15": "Eşleştirme başarılı olduktan sonra, ‘Flash Firmware’ düğmesi görünecektir, yazılım güncellemesini başlatmak için bu düğmeye tıklayın.",
+      "16": "Bellenim güncellemesi sırasında cihazın bağlantısını kesmeyin.",
+      "18": "Araç Kutusunu İndir",
+      "19": "Alet Kutusu Sürücüsünü Yükleme eğitim videosu",
+      "20": "Alet kutusu Sürücüsünü yüklemenin ayrıntılı sürecini anlamak için.",
+      "22": "Mevcut cihazı bağlamak için “Bağlan” düğmesine tıklayın, sistem cihazın en son ürün yazılımı sürümünü otomatik olarak bulacaktır.",
+      "23": "Mavi gösterge yanana kadar klavyeyi güncellemeye hazır hale getirmek için klavyenin Fn ve - tuşlarını en az 5 saniye basılı tutun.",
+      "24": "Eşleştirme başarılı olduktan sonra, “Flash Firmware” düğmesi görünecektir, tıklayarak firmware güncellemesini başlatın.",
+      "25": "Aşağıdaki Cihazı Eşleştir düğmesine tıklayın, ({{ mode }}) ile başlayan cihazı seçin ve eşleştirin.",
+      "26": "Lütfen Bluetooth modülünü USB modunda güncelleyin.",
+      "27": "En son bellenim sürümünü almak için aşağıdaki düğmeye tıklayın.",
+      "28": "Klavye bağlı değilken, sol üst köşedeki tuşu basılı tutun, ardından bellenim güncelleme moduna girmek için klavyeyi bir USB kablosuyla bilgisayara bağlayın.",
+      "29": "Klavyenin bağlantısı kesikken tuş kapağını çıkarın ve switch'in yanındaki sıfırlama düğmesi deliğini bulun. Klavyeyi USB ile bilgisayara bağlarken bir iğneyle deliğin içindeki düğmeye basın. Klavye bellenim güncelleme moduna girecektir.",
+      "bl-exceeded": "Yeniden deneme sayısı aşıldı, lütfen kabloyu yeniden bağlayın",
+      "clickMatchBtn": "Aşağıdaki 'Cihaz Eşleştir' düğmesine tıklayın ve {{dfuName}} ile başlayan cihazı seçip eşleştirin",
+      "currentDongle": "(Klavyenizi/farenizi güncellemek için lütfen kablolu bağlantı kullanın. Bu sayfa şu anda alıcıyı gösteriyor.)",
+      "link_wired_content": "Fare, kablosuz bellenim güncellemesi sırasında uyku moduna girer ve çalışmaz hale gelir",
+      "link_wired_title": "Güncellemeden önce lütfen kablolu bağlantı kurun",
+      "longPress": "Önce ESC'ye basın, ardından aynı anda Tab tuşuna 3 saniye basılı tutun.",
+      "matchErr": "Şu anda eşleştirilmemiş. Lütfen güncellenecek cihazı manuel olarak seçin.",
+      "mouseTip2": "2. Bağlantı zaten kurulmuşsa ve eşleşme zaten mevcutsa. Fırçayı başlatmak için Fırça ürün yazılımına tıklayın.",
+      "mouseTip4": "Aşağıdaki “Bağlan” düğmesini tıklayın, “ Önyükleme aygıtı”nı seçin ve bağlayın.",
+      "mouseTip6": "( Yazılım güncellemesi sırasında alıcıyı bilgisayardan ayırmayın.)",
+      "mouseTip7": "Güncellemenin tamamlanmasını bekleyin - başarılı olduğu mesajı görünecektir.",
+      "patch": {
+        "1": "Bu güncelleme bir güvenlik yamasıdır. Lütfen önce aşağıdaki adımları izleyerek güncelleyin.",
+        "2": "Mevcut durumda, bağlantıyı kesmek için klavyenin USB kablosunu çıkarın.",
+        "3": "Klavye bağlı değilken, Boşluk tuşunun keycapini çıkarın ve switchin yanındaki küçük metal düğmeyi bulun.",
+        "4": "Düğmeyi basılı tutun ve klavyeyi USB kablosuyla bilgisayara yeniden bağlayın.",
+        "5": "Aşağıdaki Cihaz Eşleştir düğmesine tıklayın, ardından (DFU) etiketli cihazı seçip eşleştirin.",
+        "6": "Eşleştirme başarılı olduktan sonra bir Bellenim Yaz düğmesi görünecektir. Güvenlik yamasını güncellemeye başlamak için ona tıklayın."
+      },
+      "toFlash": "Eşleştirme başarılı olduktan sonra bir \"Bellenim Yaz\" düğmesi görünecektir. Bellenimi güncellemeye başlamak için ona tıklayın"
+    },
+    "update": {
+      "dfu_check": "Lütfen seçilen DFU cihazının doğru olup olmadığını kontrol edin"
+    },
+    "update_available": "Yükseltilebilir bir ürün yazılımı sürümü var",
+    "update_latest": "Bu, en son donanım yazılımı sürümüdür.",
+    "update_success": "Güncelleme başarıyla tamamlandı, mevcut cihazı bağlamak için “Bağlan” düğmesine tıklayın.",
+    "warning": "Cihaza Olası Zarar Vermemek İçin Lütfen Cihazı Çıkarmayın Veya Sayfayı Yenilemeyin.",
+    "write": "Yazılım Yazma Sırasında"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Cihaz Kılavuzu",
+      "tutorial": "Öğretici",
+      "user_feedback": "Kullanıcı Geri Bildirimi"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Launcher'da otomatik uyku modu ve aydınlatma kapanma başlangıç süresi nasıl ayarlanır?",
+        "set_keyboard_bounce_time": "Launcher'da klavye sekme süresi nasıl ayarlanır?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Launcher'da aydınlatma tuşları nasıl ayarlanır?",
+        "set_mix_rgb": "Launcher'da Karışık RGB nasıl ayarlanır?",
+        "set_per_key_rgb": "Launcher'da her tuş için ayrı RGB nasıl ayarlanır?"
+      },
+      "bridge_firmware_update": "Keychron Alıcısının Bellenimi Nasıl Yazılır",
+      "create_mouse_macro": "Launcher'da Fare Makrosu Nasıl Oluşturulur",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Launcher'da fabrika ayarlarına dönme ve bellenim güncelleme nasıl yapılır?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Launcher'da HE profilinizi nasıl yönetirsiniz?",
+        "set_gamepad_analog_and_curves": "Launcher'da Gamepad Analog ve eğrileri nasıl ayarlanır?",
+        "set_long_press_switch": "Launcher'da uzun basma anahtarı nasıl ayarlanır?",
+        "set_one_key_multiple_commands": "Launcher'da bir tuşa birden fazla komut nasıl atanır?",
+        "set_snap_click": "Launcher'da Snap Click nasıl ayarlanır?",
+        "use_he_mode": "Keychron Launcher'da HE modu nasıl kullanılır?"
+      },
+      "keymap": {
+        "fn_keys_function": "Keychron klavyelerde Fn tuşları nasıl çalışır?",
+        "remap_key": "Launcher'da tuş eşlemesi nasıl değiştirilir?",
+        "set_keymap_language": "Launcher'da klavye düzeni dili nasıl ayarlanır?",
+        "use_different_function_layers": "Farklı işlev katmanları nasıl kullanılır?"
+      },
+      "key_test": {
+        "custom_sounds": "Klavyenizin sesini nasıl özelleştirirsiniz?",
+        "perform_keyboard_key_testing": "Launcher'da klavye tuş testi nasıl yapılır?"
+      },
+      "macro": {
+        "create_macro": "Launcher'da makro nasıl oluşturulur?"
+      },
+      "make_mouse_factory_reset_setting": "Launcher'da Fare Fabrika Ayarlarına Sıfırlama Nasıl Yapılır",
+      "mouse_angle_adjustment": "Launcher'da Açı Ayarlama Nasıl Kullanılır",
+      "mouse_firmware_update": "Fare Bellenim Güncelleme Eğitimi",
+      "mouse_receiver_firmware_update": "Keychron Alıcısının Bellenimi Nasıl Yazılır",
+      "quick_start": {
+        "download_and_install_assistant": "Keychron-Assistant nasıl indirilir ve kurulur?",
+        "set_quick_start": "Launcher'da Hızlı Başlatma nasıl ayarlanır?"
+      },
+      "set_mouse_customize_buttons": "Launcher'da Fare Düğmeleri Nasıl Özelleştirilir",
+      "set_mouse_debounce_time": "Launcher'da Fare Debounce Süresi Nasıl Ayarlanır",
+      "set_mouse_dpi_and_polling_rate": "Launcher'da Fare DPI ve Sorgulama Hızı Nasıl Ayarlanır",
+      "set_mouse_system_features_setting": "Launcher'da Fare Sistem Özellikleri Ayarı Nasıl Yapılır"
+    },
+    "user_manual": "Kullanıcı Kılavuzu"
+  },
+  "issue": {
+    "content": "İçerik",
+    "device": "Aygıt",
+    "email": "E-posta",
+    "tips": {
+      "content": "İçerik Gerekli",
+      "device": "Cihaz Gerekli",
+      "email": "Geçersiz E-posta Adresi",
+      "input": "Lütfen bir içerik girin",
+      "send": "Rapor Gönderildi",
+      "title": "Başlık Gerekli"
+    },
+    "type": {
+      "1": "Düğme arızası/yanıt yok",
+      "2": "Bağlantı sorunları",
+      "3": "Donanım arızası",
+      "4": "Düzen/boyut uygun değil",
+      "5": "Sürücü Sorunu",
+      "6": "Diğer",
+      "7": "Lütfen sorun türünü seçin"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Klavyedeki trackball sensörünün açısını ayarlayarak hafif eğik tutulduğunda bile yatay eksende hassas takip etmesini sağlayın.",
+    "menu": "Açı Ayarlama",
+    "preview": "Önce ve Sonra",
+    "reset": "0°'ye Sıfırla",
+    "title": "Açı Ayarlama"
+  },
+  "keycap": {
+    "character": "Harf Tuşları",
+    "fnc": "İşlev Tuşları",
+    "general": "Genel",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Sayı Tuşları",
+    "symbol": "Sembol Tuşları",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": "Basılı tut = üstteki tuş (değiştirici)  ·  Dokun = alttaki tuş"
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Tuş Kombinasyonu",
+      "combo_description": "Özel Tuş Kısayolu",
+      "launch_app": "Uygulama Aç",
+      "launch_app_description": "Tek Tıkla Uygulama Aç",
+      "launch_web": "Web Sayfası Aç",
+      "launch_web_description": "Tek Tıkla Web Aç",
+      "macro": "Makro",
+      "macro_description": "Bir dizi eylem",
+      "remap": "Yeniden Ata",
+      "remap_description": "Başka Bir Tuş Ata",
+      "title": "{{key}} tuşunu yeniden ata",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Bir Tuş Vuruşu Girin",
+    "knob_not_support": "Mevcut donanım yazılımı, düğme özelleştirmesini desteklemiyor; lütfen donanım yazılımını güncelleyin.",
+    "layer": {
+      "1": "1. Hedef katmanı geçici olarak etkinleştirmek için basılı tutun; tuş bırakıldığında orijinal değer geri yüklenir.",
+      "2": "2. Yalnızca alt katmandan üst katmana uygulandığında etkili olur; üst katmandan alt katmana uygulamak işe yaramaz.",
+      "3": "1. Hedef katmanı kapatmak/etkinleştirmek için tıklayın; hedef katman kapatıldıktan sonra en yüksek etkin katman seçilir.",
+      "4": "2. Varsayılan katman kapatılamaz; tüm katmanlar kapatılırsa varsayılan katman kullanılır.",
+      "5": "Uzun basma işlevi MO ile aynıdır; 5 kez tıklama işlevi TG ile aynıdır",
+      "6": "1. Bir katmanı etkinleştirmek için tıklayın/uzun basın; etkinleştirme yalnızca alt seviyeden üst seviyeye mümkündür.",
+      "7": "Snap Tap yalnızca manyetik switch tuşlarını destekler",
+      "8": "Üst ve alt katmanları ayırt etmeden hedef katmanı tek yönlü olarak etkinleştirmek için tıklayın.",
+      "9": "Tek bir öğeye tıklamak, üst ve alt katmanları ayırt etmeden hedefin varsayılan katmanını geçici olarak etkinleştirir.",
+      "10": "1. Klavye gücü kesildikten sonra, sistem anahtarı ayarına karşılık gelen varsayılan katmana döner (örneğin, Windows Katman 2'ye, macOS ise Katman 0'a karşılık gelir).",
+      "11": "2. Bazı klavye modellerinde fiziksel sistem anahtarı yoktur; bunlar genellikle Katman 0 gibi sabit bir varsayılan katmana döner.",
+      "error_info": "Klavye sistem ayarınız bilgisayar sisteminizle eşleşmiyor; değiştirici tuş işlevleri değişebilir.",
+      "tip": "ipucu:"
+    },
+    "modal": {
+      "combo": {
+        "description": "Bir veya daha fazla değiştirici tuş ve bir ana tuş seçin.",
+        "modifier_keys": "Değiştirici tuşlar",
+        "press_primary_key": "Ana tuşa basın",
+        "primary_key": "Ana tuş",
+        "title": "Tuş Kombinasyonu"
+      },
+      "launch_app": {
+        "app": "Uygulama",
+        "description": "Atanan uygulamayı açmak için bu tuşa basın.",
+        "no_available_apps": "Kullanılabilir uygulama yok",
+        "search_apps": "Uygulama Ara",
+        "title": "Uygulama Aç"
+      },
+      "launch_web": {
+        "description": "Atanan web sayfasını açmak için bu tuşa basın.",
+        "title": "Web Sayfası Aç",
+        "web_page_url": "Web sayfası URL'si"
+      },
+      "macro": {
+        "description": "Makroyu doğrudan giriş kutusunda kaydedin: bastığınız tuşlar sırayla kaydedilir.",
+        "macro_keys": "Makro tuşları",
+        "press_key": "Kaydetmek için tuşa basın",
+        "title": "Makro Kaydet"
+      },
+      "remap": {
+        "description": "“{{key}}” ne olsun?",
+        "press_key": "Atamak için tuşa basın",
+        "primary_keys": "Ana tuşlar",
+        "title": "Tuşları Yeniden Ata"
+      }
+    },
+    "modtap": {
+      "double": "Çift Dokun",
+      "held": "Basılı Tut",
+      "heldTip": "Basılı tutulurken",
+      "heldUnsupported": "Mevcut bellenimde basılı tutma yalnızca değiştirici tuşları (veya değiştirici tuş kombinasyonlarını) ve MO(n) katmanlarını destekler",
+      "noKey": "Lütfen önce klavyede bir tuş seçin",
+      "selectKey": "Tuş seçin",
+      "tap": "Dokun",
+      "tapTip": "Dokunulduğunda"
+    },
+    "reset": {
+      "all": "Tüm ayarları sıfırlamak için onaylayın ?",
+      "single": "Bu tuşun ayarlarını sıfırlamak için onaylayın ?",
+      "title": "Sıfırlamaktan emin misiniz?"
+    },
+    "scrollWheel": {
+      "scroll": "Sola ve sağa kaydır",
+      "title": "Kaydırma Tekerleği",
+      "volume": "Ses ayarı"
+    },
+    "sidePad": {
+      "scroll": "Yukarı ve aşağı kaydır",
+      "selectFirst": "Lütfen önce klavyede bir yan panel seçin",
+      "title": "Yan Panel",
+      "volume": "Ses ayarı"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Daha fazla eklemeden önce lütfen mevcut liste içeriğini gönderin",
+      "alreadyExists": "Bu tuş kombinasyonu zaten mevcut",
+      "bindList": "Atanmış Komutlar",
+      "disTapLayer": "Katman yalnızca basılı tutma için ayarlanabilir",
+      "duplicateKey": "Bu tuş zaten kaydedildi",
+      "emptyList": "Eşzamanlı basma ataması eklemek için aşağıdaki + simgesine tıklayın",
+      "emptyOutput": "Lütfen dokunma veya basılı tutma için bir çıkış tuşu ayarlayın",
+      "held": "Basılı Tut",
+      "maxLen": "En fazla dört tuş kaydedilebilir",
+      "maxList": "Maksimum kayıt sayısı aşıldı",
+      "minLen": "Lütfen en az iki tuş kaydedin",
+      "noRow": "Lütfen önce listeye bir atama ekleyin veya listeden bir atama seçin",
+      "selectKey": "Tuş seçin",
+      "tap": "Dokun",
+      "titlePlaceholder": "Lütfen bir başlık girin"
+    },
+    "tabs": {
+      "assist": "Hızlı Başlat",
+      "basic": "Temel",
+      "custom": "Özelleştirme",
+      "layers": "Katman",
+      "macro": "Makro",
+      "media": "Medya",
+      "modtap": "Basılı Tut / Dokun",
+      "mouse": "Fare",
+      "qmk_lighting": "Aydınlatma",
+      "scroll_wheel": "Kaydırma Tekerleği",
+      "side_pad": "Yan Panel",
+      "simultaneous": "simultaneous",
+      "special": "Özel anahtar",
+      "touchpad": "Kaydırma Paneli",
+      "trackball": "trackball",
+      "wt_lighting": "Aydınlatma"
+    },
+    "touchpad": {
+      "minScrollStep": "Minimum Kaydırma Adımı",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Zorunlu hareket",
+      "forceGestureDesc": "Hareket tuşunu basılı tutmadan, trackball'u çevirerek yukarıdaki hareketleri tetikleyin",
+      "forceScroll": "Zorunlu kaydırma",
+      "forceScrollDesc": "Trackball'u çevirmek kaydırma yapar; zorunlu hareketle aynı anda açık olamaz",
+      "gestureNotConfigured": "Lütfen önce hareketleri ayarlayıp kaydedin",
+      "layer": {
+        "distance": "Kaydırma Mesafesi",
+        "distanceDesc": "Katman değişimini tetikleyen kaydırma mesafesi (1-80px)",
+        "distancePlaceholder": "1-80px girin",
+        "idleTime": "Boşta Kalma Süresi",
+        "idleTimeDesc": "İşlem yapılmadığında otomatik geri dönüş süresi (s)",
+        "idleTimePlaceholder": "0.1-3s girin",
+        "layer": "Hedef Katman",
+        "layerDesc": "Trackball çevrildiğinde bu tuş katmanına geçilir",
+        "layerPlaceholder": "0-{{max}} girin",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Varsayılana Sıfırla",
+        "tip": "Trackball ayarlanan mesafeden fazla çevrildiğinde hedef katmana geçilir; boşta kalma süresi dolunca otomatik olarak geri dönülür",
+        "title": "Trackball ile Katman Değiştirme"
+      },
+      "maxMods": "En fazla iki değiştirici tuş seçebilirsiniz",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Kabul et / Onayla",
+    "capture_hint": "Aşağıdaki alana tıklayın ve kısayol tuşlarınıza aynı anda basın.",
+    "choose_tool": "Yapay zekâ kodlama aracınızı seçin",
+    "choose_tool_desc": "Makro tuş takımınızı keşfetmek için codex, claude ya da özel bir profil seçin.",
+    "confirm": "Onayla",
+    "custom": "Özel {{index}}",
+    "custom_shortcut": "Özel kısayol",
+    "dictation": "Dikte ayarları",
+    "dictation_desc": "Bu tuşu sesli giriş için kullanın. Bir yöntem seçin:",
+    "dictation_key": "Dikte",
+    "dictation_title": "Tuş {{index}}: Dikte",
+    "finish": "Bitir",
+    "got_it": "Anladım",
+    "guide": "Kullanıcı kılavuzu",
+    "guide_preview_done": "Kılavuz tamamlandı.",
+    "mac_dictation_image_alt": "Mac Klavye ayarları: Dikte'yi etkinleştirin, özel bir kısayol seçin ve Command ile H tuşlarına basın.",
+    "mac_dictation_step1": "Sistem Ayarları › Klavye'yi açın ve Dikte'yi etkinleştirin.",
+    "mac_dictation_step2": "Kısayol bölümünde Özelleştir… öğesini seçin.",
+    "mac_dictation_step3": "Basın",
+    "mac_dictation_title": "Mac'te dikteyi ayarlama",
+    "mac_setup": "Mac'te ilk kullanımda kurulum gerekir.",
+    "main_key": "Ana tuş",
+    "manual_hint": "Değiştirici tuşları seçin, ardından ana tuşa basın.",
+    "manual_select": "Kaydedilemiyor mu? Elle seçin",
+    "microphone_notice": "Dikteyi kullanmadan önce bir mikrofon bağlayın ve işletim sisteminizin gerektirdiği izinleri verin.",
+    "modifiers": "Değiştirici tuşlar",
+    "new_chat_key": "Yeni sohbet",
+    "next": "Sonraki",
+    "open_system_settings": "Sistem Ayarları'nı aç",
+    "previous": "Önceki",
+    "profiles": "Profiller",
+    "profile_keys": "{{profile}} tuş önizlemesi",
+    "profile_keys_desc": "Her tuşun ne yaptığını görün, ardından bir dikte yöntemi seçin. Bunlar örnek olarak önerilen kısayollardır.",
+    "reject_key": "Reddet / Duraklat",
+    "rerecord": "Yeniden kaydet",
+    "skip_dictation": "Dikte tuşunu atla",
+    "skip_guide": "Kılavuzu atla",
+    "system_dictation": "Sistem diktesi",
+    "view_method": "Yönergeleri görüntüle",
+    "waiting_key": "Tuşlar bekleniyor…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Özel",
+      "default_layer": "Varsayılan katman",
+      "display": "Görüntü katmanını seç",
+      "functional": "Gerçek işlevsel katman",
+      "funtional": "Mevcut",
+      "warn": "Düğmeler çalışmazsa, lütfen sistem anahtarını değiştirin ve tekrar açın."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": ".Şuna geçmek ister misiniz...",
+    "connect": {
+      "1": "Cihazınızı bir kablo veya 2.4G alıcı kullanarak bağlayın. \n(bazı modeller yalnızca kablolu modu destekler)",
+      "2": "Sol üst köşedeki \"Bağlan\" düğmesine tıklayın ve kurmak istediğiniz cihazı seçin."
+    },
+    "detectedKeyboardLanguage": "Klavye dilinizin... olduğunu tespit ettik.",
+    "guide_tip": "Cihazınızı Bağlamak İçin Aşağıdaki Kılavuzu İzleyin",
+    "keepCurrentSetting": "Mevcut ayarları koru",
+    "lang": "Düzen dili",
+    "resetSuccessContent": "Klavye düzeniniz başarıyla sıfırlandı",
+    "resetSuccessTitle": "Sıfırlama başarıyla gerçekleştirildi.",
+    "select_device": "Lütfen bağlanmak istediğiniz cihazı seçin",
+    "switchImmediately": "Şimdi değiştir"
+  },
+  "light": {
+    "ai": {
+      "generate": "Oluştur",
+      "generating": "Oluşturuluyor",
+      "han_not_allowed": "Lütfen geçerli karakterler girin.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Bir harf / rakam / sembol girin",
+      "tip": "Bir karakter girin ve Oluştur'a tıklayın. Karakter, mevcut klavye düzenine göre ana tuş alanında ortalanarak gösterilir."
+    },
+    "brightness": "Parlaklık",
+    "color": "Renk",
+    "common": {
+      "setting_color": "Renk Ayarı"
+    },
+    "commonColor": "Ortak Renkler",
+    "customColor": "Renkleri Tanımlayın",
+    "decorate_light": {
+      "0": "Hiç",
+      "1": "Katı",
+      "2": "Nefes alma",
+      "3": "Döngü Tonu",
+      "4": "At Yarışı"
+    },
+    "effect": "Efekt",
+    "effect speed": "Hız",
+    "hue": "Kromatiklik",
+    "layer2": "RGB Bölgesi",
+    "led": {
+      "sub": {
+        "title": "İpucu: Rengini ayarlarken lütfen aşağıdaki LED şeridini seçin."
+      },
+      "title": "Işık çubuğu"
+    },
+    "level": "Seviye",
+    "mix": {
+      "config": "Aydınlatma Efekti Ayarları",
+      "hxxg": {
+        "hue": "Ton",
+        "saturability": "Doygunluk",
+        "speed": "Hız"
+      },
+      "rk": "Bu özellik, farklı RGB ışık efektleri için aynı klavyede 2 farklı tuş bölgesi ayarlamanıza olanak tanır. Her bölge için döngüde farklı süreler ayarlayabilir ve her süre için farklı RGB ışık efektleri belirleyebilirsiniz.",
+      "timeLine": {
+        "second_tips": "Saniye girişi çok büyük veya çok küçük.",
+        "title": "Zaman çizelgesi"
+      },
+      "verify_duration": {
+        "tip1": "Giriş değeri bir sayı olmalı ve 1'den büyük, 99'dan küçük olmalıdır!",
+        "tip2": "Sadece iki ondalık basamak girilebilir",
+        "tip3": "Girilen değer çok büyük",
+        "tip4": "Girilen değer çok küçük"
+      }
+    },
+    "notSupport": "Cihaz aydınlatma ayarlarını desteklemiyor",
+    "perkey": {
+      "effect": "Etki Seçimi",
+      "effects": {
+        "0": "Genel",
+        "1": "Soluk alma",
+        "2": "Tek Anahtar Yanıtı",
+        "3": "Komşu tuş tepkisi",
+        "4": "Tüm Klavye"
+      },
+      "redo": "yeniden yap",
+      "region": "Alan Seçimi",
+      "region_select": "Alanı Seçin",
+      "region_tip": "Klavye tuşlarında alanı seçin ve rengi ayarlayın. İlgili alanın rengini değiştirmek için Kaydet'i tıklayın.",
+      "rk": "Her tuşun rengi ayrı ayrı ayarlanabilir. Tuşun rengini değiştirmek için tuşu seçin, rengin ayarlandığı alana tıklayın, rengi değiştirin ve kaydedin.",
+      "save_warn": "Çok fazla rgb bölgesi var, lütfen bazı rgb bölgelerini silin ve tekrar deneyin.",
+      "select_tip": "Seçilen düğme bir bölge oluşturmuyor",
+      "select_warn": "Lütfen düğmeyi seçin",
+      "undo": "geri al"
+    },
+    "saturation": "Doygunluk",
+    "settingAllBrightnessArea": "Tüm Bölgelerin Parlaklığını Ayarlama",
+    "tabs": {
+      "ai_light": "AI Işık Efektleri",
+      "decorate_light": "Işık Süsleme",
+      "indication": "Gösterge Işığı",
+      "led_light": "Işık şeridi kontrolü",
+      "mix_rgb": "RGB Karıştır",
+      "perkey_rgb": "Tuş Başına RGB",
+      "screen": "Ekran ayarı",
+      "selection": "Arka Aydınlatma",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Parlaklık"
+  },
+  "lights": {
+    "0. None": "Hiçbiri",
+    "1. Solid Color": "Düz Renk",
+    "10. Cycle Pinwheel": "Döngü Pinwheel",
+    "11. Cycle Spiral": "Döngü Spiral",
+    "12. Dual Beacon": "Çift İşaret",
+    "13. Rainbow Beacon": "Gökkuşağı Feneri",
+    "14. Jellybean Raindrops": "Jellybean Yağmur Damlaları",
+    "15. Pixel Rain": "Piksel Yağmuru",
+    "16. Typing Heatmap": "Yazma Isı Haritası",
+    "17. Digital Rain": "Dijital Yağmur",
+    "18. Reactive Simple": "Reaktif Basit",
+    "19. Reactive Multiwide": "Reaktif Çok Amaçlı",
+    "2. Breathing": "Soluk",
+    "20. Reactive Multinexus": "Reaktif Çok Eksenlilik",
+    "21. Splash": "Sıçrama",
+    "22. Solid Splash": "Sabit sıçrama",
+    "23. Per Key Rgb": "Tuş Başına RGB",
+    "3. Band Spiral Val": "Bant Spiral Val",
+    "4. Cycle All": "Tam döngü",
+    "5. Cycle Left Right": "Sola Sağa Döndür",
+    "6. Cycle Up Down": "Döngü Yukarı Aşağı",
+    "7. Rainbow Moving Chevron": "Gökkuşağı Hareketli Chevron",
+    "8. Cycle Out In": "Dışa ve içe döngü",
+    "9. Cycle Out In Dual": "Çift Çıkışlı Döngü"
+  },
+  "macro": {
+    "allchar": "Tüm Karakterler",
+    "anyKey": "Herhangi Bir Tuşla Durdur",
+    "closeDelay": "Gecikmeyi Devre Dışı Bırak",
+    "code": "Kod Girişi",
+    "common": {
+      "flash": "Yaz",
+      "title": "Bir makro atamak için onu seçin, ardından yukarıdaki farede bir düğmeye tıklayın."
+    },
+    "config": "Yapılandırma",
+    "delay": "Gecikmeler",
+    "delaySet": "Zaman Gecikmesi",
+    "dynamicDelay": "Dinamik Gecikme",
+    "endREC": "Kaydı Durdur",
+    "enterDown": "Ekle",
+    "enterUp": "Yukarı ekle",
+    "fixedDelay": "Sabit Gecikme",
+    "hold": "Bırakınca Durdur",
+    "inputdelay": "Gecikme Süresini Girin",
+    "inputtexct": "Metin girin",
+    "insertDelay": "Gecikme Ekle",
+    "keydown": "Aşağı Bas",
+    "keyup": "Serbest Bırak",
+    "loopCount": "Döngü Sayısı",
+    "loopCurrentDown": "Durdura Basın",
+    "loopDown": "İsteğe bağlı tuş Durdur",
+    "loopOne": "Tek Kez Döngü",
+    "loopSet": "Döngü Ayarları",
+    "loopUp": "Serbest Bırakma Durdurma",
+    "macroReccord": "Kayıt",
+    "macroSetup": "Makro ayarı",
+    "mouse": "Fare",
+    "notEqual": "Basılan tuş hareketi serbest bırakılmadı, devam ediyor mu?",
+    "record": "Kayıt",
+    "rename": "Yeniden Adlandır",
+    "save": "Kaydet",
+    "setRepeatCount": "Tekrar Sayısı",
+    "specialText": "Metinsel Özgüllük",
+    "startREC": "Kaydı Başlat",
+    "stop": "Durdur",
+    "text": "Metin",
+    "texttype": "Yalnızca İngilizce, rakamlar ve temel semboller girilebilir.",
+    "tip": {
+      "clickCopy": "Metni kopyalamak için tıklayın",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Burada, sabit gecikme her etkinin içine gömülü olduğunu ve etkinin gecikmeli etkinin içerdiğini gösterir.",
+      "keyDelay": "Gecikme: 200ms",
+      "keyDown": "Yeniden Başlat: +KC_A",
+      "keyText": "Metin: ABCDEF",
+      "keyUp": "Aşağı Bas: +KC_A",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Yürütmek istediğiniz makroyu girin.",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Tekrar Basınca Durdur"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Manyetik",
+      "mechanical": "Mekanik",
+      "tip": "ipucu",
+      "title": "Switch İstatistikleri"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Ayarlamayı Başlat",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Beş yönlü döner düğme gibi bazı kontroller kalibrasyon gerektirmez.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Analog Eğri Profili",
+      "save": "Eğriliği Kaydet",
+      "title": "Rocker Eğrisi Ayarları"
+    },
+    "directive": {
+      "bottomBack": "Geri Sekme",
+      "bottomIn": "Alttan Giriş",
+      "bottomOut": "Dibe Ulaşmak",
+      "trigger": "Başlama Tetikleyicisi"
+    },
+    "distance": {
+      "advance_mode": "Gelişmiş",
+      "basic_mode": "Temel",
+      "current": "Güncel Tuşlar",
+      "globalDis": "Tüm Çalışma Mesafesini Ayarla",
+      "globalRt": "Tüm Tuş Tetikleyicileri Ayarla",
+      "limitTip": "Değer sınırı aştı. Lütfen tekrar girin.",
+      "magnet_calibrate": "Tetikleyici Demosu",
+      "magnet_calibrate_point": "Tetik noktası",
+      "magnet_calibrate_tip": "Trigger Demo yalnızca tek bir tuşu destekler",
+      "magnet_calibrate_tip_desc": "Bir tuş seçin ve sağ üstteki anahtar düğmesini açarak seçilen tuşun tetikleyicisini gösterin.",
+      "magnet_calibrate_tip_empty": "Lütfen bir tuş seçin",
+      "profile_help": "“fn” + ‘p’ + “z / x / c” tuşlarına basarak profili hızlı bir şekilde profil 1 / 2 / 3'e geçirebilirsiniz",
+      "result": "Giriş Tuşu Değerleri",
+      "sensitive": "Hassasiyet",
+      "setting": "Çalıştırma Mesafesini Ayarla",
+      "show_mode_dis": "Çalıştırma Mesafesi",
+      "show_mode_hide": "Veri Yok",
+      "show_mode_rt": "Hızlı Tetikleme",
+      "speed_trigger": "Hızlı Tetikleme",
+      "trigger_distance": "(Bas) Tetik Mesafesi",
+      "trigger_distance_reset": "(Bırak) Mesafeyi Sıfırla",
+      "trigger_distance_twice": "(Bas) Tetik Mesafesi"
+    },
+    "dkr": {
+      "desc": "Max trigger count",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Eşlemeyi Temizle",
+      "left_emu": "Sola Emüle Et",
+      "reflect": {
+        "conflict": "Bu tuş ayarlandı"
+      },
+      "titles": {
+        "1": "Kumanda Düğmesi Seçimi",
+        "2": "Oyun Kumandası Düğmesi Ayarı",
+        "4": "Klavye tuşlarını etkinleştir veya devre dışı bırak",
+        "5": "Oyun konsolu simüle edilirken yazabiliyorsanız etkinleştirin, oyun konsolu simüle edilirken yazamıyorsanız devre dışı bırakın.",
+        "6": "Oyun Kumandası Etkisi Demosu",
+        "7": "Kumanda Tanıma Özelliği",
+        "8": "1. Devre dışı bırakıldığında, klavye artık kumanda olarak tanınmaz.",
+        "9": "2. Bu özellikle ilgili herhangi bir işlem gerçekleştirdikten sonra, değişikliklerin etkili olması için kabloyu çıkarıp yeniden takmalısınız.",
+        "10": "Standart Kumanda",
+        "11": "Xbox Kumandası",
+        "12": "Kumanda modu seçimi",
+        "13": "Kumanda moduna geçtikten sonra, değişikliğin etkili olması için kabloyu çıkarıp yeniden takmalısınız.",
+        "xbox": "1. Değişiklikler yalnızca Xbox açık veya kapalıyken kablo çıkarılıp yeniden takıldığında etkili olur.</br>2. Xbox, macOS sistemiyle uyumlu değildir."
+      }
+    },
+    "mode": {
+      "default": "Varsayılan",
+      "gamepad": "Oyun Kumandası",
+      "gaming": "Oyun modu"
+    },
+    "multi_cmd": {
+      "b": "Altta",
+      "fulfilled": "Alan dolu. Yeni bir komut ayarlamak için mevcut komutu silin.",
+      "list": "Komut Bağlantıları Listesi",
+      "setting": "Birden Fazla Anahtar İçin Komut",
+      "test": "Test Anahtarları"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy yalnızca manyetik switch tuşlarını destekler",
+      "only_support_magnetic": "Mekanik switch tuşları seçildi. Bu menü yalnızca manyetik switch tuşlarını destekler."
+    },
+    "profile": "Profil",
+    "rename": "Yeniden Adlandır",
+    "simulate": "Simüle Et",
+    "snap_tap": {
+      "absolute_priority": "Mutlak Öncelik",
+      "AP": "Aynı anda basıldığında iki tuştan birine daha yüksek tetikleme önceliği atayın.</br>*Önceliği değiştirmek için tuşun merkez simgesine tıklayın.",
+      "cancel_mode": "Nötr",
+      "CM": "İki düğme ayarlayabilirsiniz. İki düğmeye aynı anda basıldığında, iki düğmenin hiçbiri tetiklenmez.",
+      "create": "Oluştur",
+      "key_exist": "Yapılandırma anahtarı mevcut",
+      "last_key_priority": "Son Tuş Önceliği",
+      "LKP": "İki tuş, aynı anda basıldığında, son tetiklenen tuş diğer tuş sıfırlanırken aynı anda tetiklenecek şekilde ayarlanabilir.",
+      "SC": "İki tuş ayarlayabilirsiniz, böylece her iki tuşa aynı anda basıldığında, bir tuş daha derin basılabilir ve diğeri sıfırlanabilir.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Geçmek istediğinizden emin misiniz?",
+    "sure_switch_gamepad_desc": "Oyun kumandası moduna geçtikten sonra bazı düğmeler artık çalışmayacaktır.",
+    "tab": {
+      "calibration": "Kalibrasyon",
+      "curve": "Eğim",
+      "distance": "Çalıştırma Mesafesi",
+      "exit_calibration": "Kalibrasyondan Çıkış",
+      "joystick_reflect": "Oyun Kumandası Analogu",
+      "multi_cmd": "Birden Fazla Anahtar İçin Komut",
+      "snap_tap": "Hızlı Çalışma",
+      "toggle": "Tuşa Uzun Bas",
+      "toggle_tip": "Bu özellik, tek bir basışla bir tuşu hızlı bir şekilde art arda tetiklemenizi sağlar.",
+      "turbo": "Turbolu",
+      "turbo_tip": "Bir düğmeye basıldığında sürekli tıklama etkisi oluşturur"
+    },
+    "toggle": {
+      "drk_guide_tip": "Bu özellik, bir tuşa ne kadar derin basarsanız o kadar çok tetiklenmesini sağlar.",
+      "keySpeed": {
+        "times": "Maksimum Tetikleme Sayısı",
+        "title": "Tuş Basma Hızı",
+        "unit": "kez"
+      },
+      "selected": "Seçili Tuşlar",
+      "set": "Tuşlar Ayarı",
+      "title": "Aç"
+    }
+  },
+  "menu": {
+    "addconnect": "Cihaz ekle",
+    "assist": "Hızlı Başlangıç",
+    "bluetooth_firmware": "Kablosuz Ürün Yazılımı",
+    "disconnect": "Bağlantıyı Kes",
+    "expTools": "Genişletme Araçları",
+    "fr_firmware": "Alıcı Güncellemesi",
+    "help": "Yardım Merkezi",
+    "issue": "Hata Raporu",
+    "keyboard_advance": "Gelişmiş Mod",
+    "keyboard_firmware": "Yazılım Güncellemesi",
+    "keyboard_he": "Manyetik işlevler",
+    "keyboard_light": "Arka Aydınlatma",
+    "keyboard_macro": "Klavye makroları",
+    "keyboard_map": "Tuş Düzeni",
+    "keyboard_test": "Anahtar Testi",
+    "keyset": "Action",
+    "scroll": "Gelişmiş Kaydırma",
+    "setting": "Ayarlar",
+    "switchSetting": "Anahtar Ayarı"
+  },
+  "mouse": {
+    "batteryLife": "pil ömrü",
+    "common": {
+      "disableKey": "Bu düğmeyi devre dışı bırakmak istediğinizden emin misiniz?",
+      "resetAll": "Bu işlem kaydedilen tüm verileri silecektir. Devam etmek istiyor musunuz?",
+      "resetBtn": "Varsayılan ayarlara geri yüklemek ister misiniz?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Kablolu",
+      "customDPITips": "Özel DPI değerleri ayarlanıp belirli tuşlara atanabilir; tuş basılı tutulduğunda ilgili ayar devreye girer.",
+      "dpiTip": "DPI (inç başına nokta) imleç hassasiyetini ayarlar — daha yüksek bir değer, aynı el hareketi için imleci daha uzağa taşır.",
+      "gear": "Seviyeler",
+      "previousSetting": "{{time}} saniye boyunca hiçbir işlem yapılmazsa, otomatik olarak onaylanır. Önceki ayarlara dönmek için “Geri Al”ı tıklayın.",
+      "properties": "Sistem Fare Ayarları",
+      "properties_open": "Sistem Fare Ayarlarını Aç",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Oylama Oranı",
+      "reportRateDesc": "8000Hz'e kadar destekler",
+      "reportTip": "Cihazın bilgisayara rapor gönderme sıklığını ayarlayın.",
+      "title": "DPI Ayarları",
+      "wireless": "2.4GHz",
+      "xyTip": "X ekseni DPI, imlecin yatay yöndeki hassasiyetini kontrol eder; Y ekseni DPI dikey yönü kontrol eder.",
+      "xy_split_label": "X/Y Ayrımı"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Tipik",
+      "custom_mode": "Özel",
+      "desc": "İmleç hassasiyetini farenin gerçek zamanlı hareket hızına göre dinamik olarak ayarlar.",
+      "jump_mode": "Atlamalı",
+      "mode": "Mod Seçimi",
+      "multiplier": "Çıkış çarpanı",
+      "natural_mode": "Kademeli",
+      "speed": "Giriş hızı",
+      "title": "Dinamik DPI"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Derin",
+      "distinguish_key": "Bağımsız sol/sağ düğmeler",
+      "gear": "kademe",
+      "left_btn": "Sol düğme",
+      "light_blocked": "Optik yol engellendi",
+      "light_desc": "Boştayken ışık ışını engellenir, bu nedenle hiçbir tıklama kaydedilmez. Yolu temizlemek için düğmeye basın — ışık sensöre ulaşır ve tıklamayı tetikler; zamanla aşınacak veya çift tıklamaya neden olacak metal kontak yoktur.",
+      "light_led": "LED",
+      "light_mode": "Optik",
+      "light_pd": "Işık Sensörü",
+      "light_triggered": "Tetiklendi",
+      "magnet_desc": "Tıklamanın algılanması için ne kadar derine basılması gerektiğini seçin.",
+      "magnet_mode": "Manyetik",
+      "motor_desc": "Titreşim gücünü ayarlayın.",
+      "motor_tip": "Titreşim gücünü ayarlayın.",
+      "motor_trigger": "Dokunsal Geri Bildirim",
+      "off": "OFF",
+      "right_btn": "Sağ düğme",
+      "rt_desc": "Bırakma ve yeniden tetikleme için gereken hareket mesafesini ayarlayın.",
+      "rt_tip1": "Rapid Trigger:</br>İlk tıklama algılandıktan sonra düğmeyi ayarlanan mesafe kadar kaldırdığınızda bırakılmış sayılır, ardından ayarlanan mesafe kadar bastığınızda yeni bir tıklama tetiklenir. Düğmeyi tamamen bırakmanız gerekmez.</br>Aktivasyon, ilk tıklama için ne kadar derine basacağınızı belirler. Rapid Trigger ise bırakma ve yeniden tetikleme için gereken hareket mesafesini belirler.",
+      "rt_tip2": "Ortak Mesafe Sınırı:</br>Aktivasyon mesafesi ile Rapid Trigger mesafesi ayarlarının toplamı toplam mesafeyi aşamaz (örneğin, toplam mesafe 12 kademe ve aktivasyon mesafesi 5 kademe olarak ayarlanmışsa, Rapid Trigger mesafesi en fazla 7 kademe olarak ayarlanabilir).",
+      "shared_btn": "Fare Düğmeleri",
+      "title": "Fare Düğmesi Tetikleme Ayarları",
+      "travel_easy": "Kolay tetiklenir",
+      "travel_easy_tip": "Hafif bir basış tıklama olarak algılanabilir. Parmağınızı düğmenin üzerinde bekletmek istenmeyen tıklamalara yol açabilir (ör. oyunda istemeden ateş etmek veya bir öğeye yanlışlıkla tıklamak). Bu durumda aktivasyon mesafesini artırın.",
+      "travel_hard": "Zor tetiklenir",
+      "travel_hard_tip": "Tıklamanın algılanması için daha derine basmak gerekir. Hafif basışlar algılanmayabilir (ör. oyunda atışı kaçırmak veya bir öğeyi seçmek için tekrar basmak zorunda kalmak). Bu durumda aktivasyon mesafesini azaltın.",
+      "travel_recommend": "önerilen",
+      "travel_recommend_tip": "Önerilen",
+      "travel_tip": "Yanlışlıkla tetiklenmeye yatkın",
+      "trigger_point": "Aktivasyon Ayarları",
+      "trigger_travel": "Aktivasyon"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "{{count}} tıklama",
+      "current_level": "Seviye",
+      "hold": "Basılı Tutma",
+      "idle": "Denemek için bir fare tuşuna basın",
+      "last_hold": "Son Basılı Tutma",
+      "optical_title": "Optik Sinyal",
+      "press_level": "Aktivasyon seviyesi: {{level}}",
+      "reset": "Sıfırlamak için tıklayın",
+      "travel_title": "Anlık Basma Mesafesi"
+    },
+    "key": {
+      "backward": "Geri",
+      "brightnessDown": "Parlaklık Azalt",
+      "brightnessUp": "Parlaklık Artır",
+      "calculate": "Hesap Makinesi",
+      "colorSwitch": "Işık Rengi Değiştirme",
+      "copy": "Kopyala",
+      "customDpi": "Özel DPI",
+      "cut": "Kes",
+      "default": "Varsayılan",
+      "dock": "Bağlan/Bağlantıyı Kes",
+      "downScroll": "Aşağı Kaydır",
+      "dpiLoop": "DPI Döngüsü",
+      "email": "Posta",
+      "fn": "Fn",
+      "forward": "İleri",
+      "he": "Optik / Manyetik mikro anahtar",
+      "home": "Masaüstünü Göster",
+      "homePage": "Ana Sayfayı Aç",
+      "launchPad": "Launchpad",
+      "left": "Sol Tıkla",
+      "leftClick": "Sol Tıklama",
+      "leftDouble": "Çift Sol Tıklama",
+      "leftLock": "Sol Tık Kilidi",
+      "leftScroll": "Sola Kaydır",
+      "leftScrollSustain": "Sürekli Sola Kaydırma",
+      "leftTilt": "Sola eğ",
+      "left_lock": "Sol Tık Kilidi",
+      "lickDoubleClick": "Çift Sol Tıklama",
+      "light": "Lamba Efekti",
+      "lightModeSwitch": "Renkli Nefes Döngüsü",
+      "loop": "Döngü",
+      "loopColorfulBreathing": "Renkli Nefes Döngüsü",
+      "loopDpi": "DPI Döngüsü",
+      "loopOpticalMagnetic": "Optik Manyetik Döngü",
+      "loopPollingRate": "Sorgulama Hızı Döngüsü",
+      "middle": "Orta Tıklama",
+      "middleClick": "Orta Tıklama",
+      "modeToggleAll": "Optik / Manyetik Döngüsü",
+      "mute": "Sessiz",
+      "myComputer": "Bilgisayarım",
+      "next": "Sonraki",
+      "nextDpi": "Sonraki DPI",
+      "nextPollingRate": "Sonraki Sorgulama Hızı",
+      "pageDown": "Sayfa Aşağı",
+      "pageUp": "Sayfa Yukarı",
+      "paste": "Yapıştır",
+      "pause": "Oynat/Duraklat",
+      "player": "Oynatıcı",
+      "prevDpi": "Önceki DPI",
+      "previous": "Önceki",
+      "prevPollingRate": "Önceki Anket Hızı",
+      "refresh": "Yenile",
+      "restoreFactory": "Fabrika Ayarlarına Sıfırla",
+      "right": "Sağ Tıkla",
+      "rightClick": "Sağ Tıkla",
+      "rightScroll": "Sağa Kaydır",
+      "rightScrollSustain": "Sürekli Sağa Kaydırma",
+      "rightTilt": "Sağa Eğ",
+      "screenshot": "Ekran Görüntüsü",
+      "scrollLeftClick": "Sağa Eğ",
+      "scrollRightClick": "Sola Eğ",
+      "sideKey": "Yan Tuş",
+      "speedSwitch": "Işık Efekti Hızı Değiştirme",
+      "stop": "Durdur",
+      "swichLight": "Işık Efekti Değiştirme",
+      "switchApp": "Uygulama Değiştir",
+      "task": "Görev Kontrolü",
+      "trackballToScroll": "Kaydırma için trackball",
+      "upScroll": "Yukarı Kaydır",
+      "volumeDown": "Sesi Azalt",
+      "volumeUp": "Sesi Artır",
+      "webLessen": "Uzaklaştır",
+      "webMagnify": "Yakınlaştır"
+    },
+    "keyboard": "Klavye",
+    "key_fun": {
+      "basic": "Temel Düğmeler",
+      "disable": "Düğmeyi Devre Dışı Bırak",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Oyun Tuşları",
+      "game_tip": "Seçilen tuş vuruşlarını tekrar tekrar çıktı almak için eşlenen tuşu basılı tutun; sayı ve hız ayarlanabilir.",
+      "keyboard": "Tuş Kombinasyonları",
+      "keyboard_tip": "Bir veya daha fazla değiştirici tuş seçin, ardından standart bir tuş ekleyin. Alana tıklayıp bir tuşa basın veya sağdan birini seçin.",
+      "macro": "Makro",
+      "media": "Multimedya Tuşları",
+      "pollingRate": "Anket Hızı",
+      "profile": "Profil",
+      "sensitive": "Hassasiyet",
+      "shortCut": "Kısayol Tuşları"
+    },
+    "key_game": {
+      "count": "Sayma",
+      "infinite": "Sınırsız",
+      "rate": "Oran"
+    },
+    "light": {
+      "colorFlowing": "Warwick Streamer",
+      "flashLight": "Yanıp sönen neon ışıklar",
+      "fullColorCycle": "Tam Renk Döngüsü",
+      "soleBreathe": "Tek Renkli Solunum",
+      "soleFlowing": "At yarışı",
+      "soleLight": "Tek Renkli Sabit Işık"
+    },
+    "macro": {
+      "isEmpty": "Kayıtlar boş olamaz"
+    },
+    "menu": {
+      "angle": "Açı Ayarlama",
+      "dpi": "DPI Ayarları",
+      "gestures": "Gesture",
+      "he": "MagOptic Modu",
+      "key": "Özelleştir",
+      "light": "Işık",
+      "macro": "Makro ayarı",
+      "poll_rate": "Sorgulama Hızı",
+      "profile": "Profil",
+      "sys": "Gelişmiş"
+    },
+    "mouse": "Fare",
+    "polling_rate": {
+      "daily": "Ofis",
+      "fps20k": "Sensör Örnekleme Modu",
+      "game": "Oyun",
+      "office_mode": "Standart Mod",
+      "office_mode_desc": "Kararlı taramayla sorunsuz çalışma.",
+      "rage_content": "Rekabet Modu etkinleştirildiğinde güç tüketimi artar.",
+      "rage_desc": "Daha düşük gecikme ve daha yüksek hassasiyet için ≥20K sensör tarama hızı. Daha fazla güç kullanır.",
+      "rage_mode": "Rekabet Modu",
+      "rage_title": "Rekabet Modunu etkinleştirmeyi onaylıyor musunuz?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Simgeyi Değiştir",
+      "selectMode": "Mod Seç"
+    },
+    "scroll": {
+      "acceleration": "Hız İvmesi",
+      "consecutive_times": "Sürekli kaydırma sayısı",
+      "demo": "Kaydırma Demosu",
+      "direction": "Kaydırma Yönü",
+      "duration": "Kaydırma Süresi",
+      "interval": "Kaydırma aralığı (ms)",
+      "scroll": "Yatay Kaydırma",
+      "speed": "Kaydırma Hızı",
+      "step": "Minimum Kaydırma Adımı",
+      "tip_acceleration": "Kaydırma ivmesini mevcut değerin katı olarak ayarlayın.",
+      "tip_consecutive_times": "Sürekli kaydırmadan sonra otomatik olarak yumuşak kaydırmaya geçer",
+      "tip_demo": "Gelişmiş dalga ayarını burada deneyebilirsiniz",
+      "tip_direction": "Fare kaydırma yönünü değiştirin",
+      "tip_disconnect": "Gelişmiş Kaydırmanın çalışması için Assist'i indirmeniz gerekir",
+      "tip_interval": "Sürekli kaydırma aralığı süresi",
+      "tip_speed": "Kaydırma hızını artırın"
+    },
+    "shortcut_tooltip": {
+      "general": "Aşağıdaki özellik ayarları yalnızca Mac ve Windows dizüstü bilgisayarlarda geçerli olur (masaüstü bilgisayarlarda geçerli olmaz).",
+      "mac": "Aşağıdaki işlev ayarları yalnızca Mac sisteminde etkili olur",
+      "win": "Aşağıdaki işlev ayarları yalnızca Windows sisteminde etkili olur"
+    },
+    "sys": {
+      "angle": "Açı Ayarlama",
+      "angle_correction_after": "Ayarlamadan Sonra",
+      "angle_correction_no": "Ayarlamadan Önce",
+      "angle_preview": "Öncesi ve Sonrası",
+      "angle_reset_btn": "0°'ye Sıfırla",
+      "backward": "Ters",
+      "battery_indicator": "Pil Göstergesi",
+      "delay": "Debounce Süresi",
+      "forward": "Standart",
+      "funConfig": "Sistem Özellikleri",
+      "keyResponseTime": "Tuş Yanıt Süresi",
+      "leftLock": "Sol Tıklama Kilidi",
+      "line": "Açı Kilidi",
+      "lock": "Kilit",
+      "lod": "Kalkış Mesafesi",
+      "motion": "Hareket Senkronizasyonu",
+      "pairBond": "Eşleştirme Kısayolu",
+      "pairLimit": "Eşleştirme tuşları yalnızca 1-3 tuşu destekler",
+      "power": "Güç Yönetimi",
+      "respSeconds": "Tepki Süresi (ms)",
+      "scroll": "Kaydırma Yönü",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Sensör Performansı",
+      "sleep": "Cihaz Uykusu",
+      "unlock": "Kilidi Aç",
+      "wave": "Ripple Kontrolü"
+    },
+    "tip": {
+      "leftLock": "Sol tıklama yapılandırması kilitlidir ve yapılandırılamaz."
+    },
+    "tips": {
+      "advanceDelayDesc": "Gelişmiş Modda, her tuş için ayrı ayrı bağımsız bir yanıt gecikmesi ayarlayabilirsiniz.",
+      "angleDesc": "Hafif eğik tutulan bir farenin yatay eksende hala hassas bir şekilde izlemesi için fare sensör açısını ayarlayın.",
+      "delayDesc": "Hızlı fare tıklamalarından/titremelerinden kaynaklanan yanlış tetiklemeleri önlemek için gecikme ayarlayın.",
+      "factorySetDesc": "Buna tıklamak, cihazınızın mevcut ayarlarını siler ve fabrika ayarlarına geri yükler",
+      "fps20kDesc": "Fare sensörü, mouse pad yüzeyinin saniyede 20.000 kare görüntüsünü yakalayarak fare hareketleri için doğru ve gecikmesiz izleme sağlar.",
+      "indicatorDesc": "Bu anahtar yalnızca normal pil seviyesinin gösterimini kontrol eder ve düşük pil uyarılarını etkilemez.",
+      "leftLockDesc": "Sol Tıklama Kilidi açıkken sol düğme yeniden eşlenemez.",
+      "lineDesc": "Yatay ve dikey eksenlerdeki yörünge sapmasını azaltmak için küçük el titremelerini akıllıca filtreler.",
+      "lodCurr": "Mevcut fare kalkış mesafesi",
+      "lodDesc": "Fare hareketinin hala algılanıp izlendiği maksimum yükseklik.",
+      "motionDesc": "İmleç kekemeliğini veya gecikmesini azaltmak için sensör girişini sistem yanıtıyla eşitler.",
+      "pairBondDesc": "Tuş kombinasyonunu özelleştirin ve Bluetooth/2.4G eşleştirme moduna girmek için aynı anda 4 saniye basılı tutun.",
+      "scrollDirDesc": "Fare tekerleği yukarı veya aşağı kaydırıldığında ekrandaki içeriğin hareket yönü",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Doğrusal, dairesel ve diğer yörüngeleri çizerken farenin hassasiyetini ve kararlılığını artırır.",
+      "sleepDesc": "Kablosuz modda cihaz belirli bir süre boşta kaldığında otomatik uyku desteği sağlar.",
+      "waveDesc": "Daha yumuşak hareket için el titremelerinden kaynaklanan dalgalı imleç izlerini azaltır."
+    },
+    "wheel": {
+      "adjustTimeout": "Kalibrasyon zaman aşımı",
+      "sensitivity": "Hassasiyet"
+    }
+  },
+  "notify": {
+    "emptyHid": "HID cihazı seçilmedi",
+    "fail": "Başarısız",
+    "fr_not_connect": "Cihaz uyku moduna girdikten sonra sürücü kullanılamaz; cihazın herhangi bir düğmesine dokunarak cihazı uyandırabilirsiniz",
+    "hidAlreadyConnected": "HID Cihazı Bağlandı",
+    "hidConfNotBrand": "Bu Marka Şu Anda Desteklenmiyor",
+    "hidConfNotFound": "Geçerli HID Aygıt Yapılandırması Bulunamadı",
+    "hidDeviceNotFount": "HID Cihazı Mevcut Değil",
+    "hidUnconnected": "HID Cihazı Bağlı Değil",
+    "import": {
+      "layout": "Klavye düzeniniz başarıyla içe aktarıldı",
+      "title": "İçe Aktarma Başarılı"
+    },
+    "invalid_macro_json": "Geçersiz Makro Yapılandırması",
+    "invalid_rgb_json": "Geçersiz Yapılandırma",
+    "keyboard_not_support_wireless": "Klavye Donanım Yazılımı Kablosuz Bağlantıyı Desteklemiyor",
+    "keycodeNotFound": "Anahtar Kodu Yapılandırma Hatası",
+    "limited": "Maximum limit exceeded",
+    "macroSizeLimit": "Makro boyutu kullanılabilir boyutu aşıyor",
+    "notSupportHid": "Bu tarayıcı HID bağlantısını desteklemiyor, bağlanmak için lütfen Chrome, Edge veya Opera tarayıcısını kullanın",
+    "select_key": "Please select a button first",
+    "sleep": "Bağlı cihaz yok veya cihaz uyku modunda",
+    "success": "Başarılı",
+    "success_competitive": "Rekabet Moduna geç",
+    "success_connect": "Bağlantı başarılı",
+    "success_office": "Standart Moda geç",
+    "unknownErr": "Bilinmeyen Hata"
+  },
+  "onboarding": {
+    "completed": "Kılavuz tamamlandı 🎉",
+    "connect": {
+      "description": "Klavyenizi bir USB kablosuyla bilgisayarınıza bağlayın.",
+      "title": "Klavyenizi bağlayın"
+    },
+    "entry": "Başlarken",
+    "flow": {
+      "connect": "Cihazı bağla",
+      "keymap": "Tuşları yeniden ata",
+      "light": "Arka ışık efektleri"
+    },
+    "hint": "Eylemi tamamlamak için vurgulanan alana tıklayın veya turu atlayın.",
+    "keymap": {
+      "select_a": {
+        "description": "Boşluk tuşunu yeniden atamak için aşağıdaki işlev panelinde “A” harfine tıklayın.",
+        "title": "2. Adım · “A” olarak ata"
+      },
+      "select_space": {
+        "description": "Seçmek için klavyenin altındaki Boşluk tuşuna tıklayın.",
+        "title": "1. Adım · Boşluk tuşunu seç"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Rengi yeşile ayarlamak için sağdaki renk seçiciyi kullanın.",
+        "title": "2. Adım · Yeşile ayarla"
+      },
+      "select_static": {
+        "description": "Aşağıdaki ışık efektlerinden “Düz Renk” seçeneğini seçin.",
+        "title": "1. Adım · “Düz Renk” seç"
+      }
+    },
+    "skip": "Turu atla",
+    "step": "ADIM"
+  },
+  "os_key_switch": {
+    "cancel": "İptal",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Mevcut işletim sistemi: {{os}}",
+    "desc": {
+      "mac": "Alt ve Win tuşları Opt ve Cmd olarak değiştirilsin mi?",
+      "win": "Opt ve Cmd tuşları Alt ve Win olarak değiştirilsin mi?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Tuş Eşlemesi Değiştirme",
+    "title": {
+      "mac": "Bu bilgisayarda macOS algılandı",
+      "win": "Bu bilgisayarda Windows algılandı"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "Görüntü formatı yalnızca PNG, JPG veya GIF olabilir"
+    },
+    "resolution": {
+      "limit": "Görüntü boyutu 240×240'ı aşamaz"
+    },
+    "size": {
+      "limit": "Görüntü dosyası boyutu 300KB'ı aşamaz"
+    },
+    "upload": {
+      "format": "PNG veya JPG (maks. 500KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Bu özellik en fazla {{count}} tuş seçilmesine izin verir"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Tarama Aralığı"
+    },
+    "file_extra_properties_not_supported": "Dosya desteklenmeyen öznitelikler içeriyor",
+    "file_import_failed": "Dosya içe aktarılamadı",
+    "file_upload_no_config_file": "Yapılandırma dosyası algılanmadı. Lütfen yükleyin",
+    "info": "Cihaz Bilgisi",
+    "infos": {
+      "bluVersion": "Bluetooth sürümü",
+      "deviceDesc": "Bellenim Sürümü",
+      "name": "Ad"
+    },
+    "json_config": "Json Ayarı",
+    "lng": "Dil",
+    "log": "Çalıştırma Notları",
+    "onlyview": "Bu klavyenin yapılandırması değiştirilemez.",
+    "other": "Diğer",
+    "others": {
+      "debounce": {
+        "name": "Tuş Gecikmeli Yanıt",
+        "tip": "Etkinleştirdikten sonra, minimum gecikmeli yanıt 0ms olarak ayarlanabilir",
+        "title": "Minimum Değeri Ayarla",
+        "warning": {
+          "title": "Etkinleştirmek istediğinizden emin misiniz?"
+        }
+      }
+    },
+    "theme": "Görünüm",
+    "updateLog": "Sürüm Geçmişi"
+  },
+  "snap": {
+    "list": "Komut Bağlantıları Listesi"
+  },
+  "test": {
+    "btn": {
+      "reset": "Yeniden test et",
+      "reset_bindings": "Bağlamaları Temizle"
+    },
+    "msg": {
+      "bind_success": "{{count}} tuş {{audioName}} sesine bağlandı",
+      "bind_success_single": "{{keyName}} tuşu {{audioName}} sesine bağlandı",
+      "no_key_selected": "Lütfen önce bağlanacak tuşu seçin",
+      "reset_success": "Sıfırlama başarılı",
+      "storage_full": "Yetersiz depolama alanı",
+      "unsupported_format": "Desteklenmeyen ses formatı. Lütfen MP3, WAV, OGG veya M4A kullanın.",
+      "upload_success": "Ses başarıyla yüklendi"
+    },
+    "per_key_sound": {
+      "desc": "Her tuşa benzersiz bir ses atayın. Bu özellik devre dışı bırakıldığında, tüm tuşlar varsayılan olarak seçilen sesi kullanır.",
+      "tip": "Test Matrisi olmayan modda, yalnızca birleşik bir tuş yanıt sesi ayarlayabilirsiniz."
+    },
+    "sound": {
+      "tip": "Anahtar açıkken, tuş testi sesli geri bildirim verecek ve tercih ettiğiniz sesi seçebileceksiniz."
+    },
+    "sound_btn": {
+      "Balloon": "Balon",
+      "CarHorn": "Araba Kornası",
+      "Cartoon": "Çizgi Film",
+      "CoinCollecting": "Para Toplama",
+      "custom": "Özel",
+      "default": "Varsayılan",
+      "DogBarking": "Köpek Havlaması",
+      "Donkey": "Eşek",
+      "Glass": "Cam",
+      "PartyHorn": "Parti Kornası",
+      "PhoneDial": "Telefon Tuşları",
+      "Punch": "Yumruk",
+      "RubberChicken": "Lastik Tavuk",
+      "RubberToy": "Lastik Oyuncak",
+      "Sneeze": "Hapşırma"
+    },
+    "title": {
+      "custom_sound": "Özel Ses Kütüphanesi",
+      "per_key_sound": "Tuş Başına Ses Ataması",
+      "reset_custom_bindings": "Ses bağlamalarını sıfırlamak istediğinizden emin misiniz?",
+      "sound": "Ses Efektlerini Etkinleştir",
+      "sound_effect": "Ses Efekti Seçimi",
+      "uploaded_sounds": "Yüklenen Sesler"
+    },
+    "upload": {
+      "browse": "yüklemek için göz atın",
+      "info": "Desteklenen: MP3, WAV, OGG, M4A · Toplam sınır: 25 MB · Önerilen ses: 1-2 saniye",
+      "placeholder": "Ses dosyalarını buraya sürükleyip bırakın veya"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Lütfen önce bir tuş seçin."
+    },
+    "key": {
+      "direction": "8 Yönlü Açı Kilidi",
+      "gesture": "Hareket Modu",
+      "held": "Basılı Tut",
+      "scroll": "Kaydır",
+      "scrollLock": "Kaydırma Kilidi",
+      "tap": "Dokun"
+    },
+    "keycode": {
+      "key": "tuş",
+      "modifiers": "Değiştiriciler"
+    },
+    "key_fun": {
+      "basic": "Temel",
+      "comb": "Kombinasyon Tuşu",
+      "feature": "Açı Kilidi",
+      "keyCombination": "Tuş Kombinasyonu",
+      "layer": "Katman",
+      "macro": "Makro",
+      "simulate": "Aynı Anda Bas",
+      "single": "Dokun / Basılı Tut",
+      "special": "Özel Tuşlar",
+      "trackball": "Trackball"
+    },
+    "onlyOneNormalKey": "Yalnızca bir standart tuş ayarlayabilirsiniz.",
+    "placeholder": {
+      "selectionKeys": "Seçim Tuşları"
+    },
+    "selectInputFirst": "Lütfen önce bir giriş alanı seçin.",
+    "slide": {
+      "leftSlide": "Sola Kaydır",
+      "rightSlide": "Sağa Kaydır",
+      "underSlide": "Aşağı Kaydır",
+      "upSlide": "Yukarı Kaydır"
+    },
+    "tips": {
+      "angleGearsDesc": "Örneğin, 4 numaralı tuşa \"90°\" atarsanız, 4 numaralı tuşa tıklamak mevcut katmanın yönünü 90°'ye (yatay) ayarlar.",
+      "directionDesc": "Örneğin: 4 numaralı tuş \"sekiz yönlü navigasyon\" işlevine bağlandığında, 4 numaralı tuşa tıklandığında trackball saat yönünde 45 derece döner. Tekrarlanan tıklamalar bir 45 derecelik dönüşe daha neden olur, vb.",
+      "disTapLayer": "Katman yalnızca uzun basma ile ayarlanabilir",
+      "disTwoMs": "İki fare tuşu aynı anda ayarlanamaz",
+      "gestureDesc": "Örneğin: 4 numaralı tuş \"hareket moduna\" atandığında ve çıktı alınacak istenen tuş değeri \"trackball\" sütununa bağlandığında, 4 numaralı tuşa basıp trackball'ı yukarı, aşağı, sola veya sağa kaydırarak ayarlanan tuş değeri çıktı alınabilir.",
+      "held": "Basılı tutulurken",
+      "heldTerm": "{{ms}} ms'den uzun basılı tutun",
+      "knobNotSupportSet": "Düğme bu işlevi ayarlayamaz",
+      "layerDesc1": "0-7 katmanı destekler ve her katmanın tuşları farklı açılar ve işlevler bağlanacak şekilde ayarlanabilir.",
+      "layerDesc2": "Örneğin, katman 0'daki 4 numaralı tuş \"yukarı ve aşağı kaydırma\"ya, katman 1'deki 4 numaralı tuş ise \"sekiz yönlü geçiş\"e bağlanabilir.",
+      "layerHeaderDesc": "Varsayılan katman 0'dır. Aşağıda listelenen komutlar katmanları etkinleştirmek ve devre dışı bırakmak için kullanılır. Aynı anda birden fazla katman etkinse, en yüksek numaralı katmanın tuş eşlemesi önceliklidir. Genel bir kural olarak, geçici kullanım amaçlı katmanlar için `MO(n)`, geçiş amaçlı katmanlar için ise `TO(n)` kullanılması önerilir. *Not: `TG(n)` açık/kapalı durumunu manuel olarak yönetmenizi gerektirdiğinden, istenmeyen bir katmanın etkin kalma olasılığı vardır.",
+      "layerMODesc": "Bu tuş yalnızca basılı tutulduğunda n'inci katmanı etkinleştirir. Tuşu bıraktığınızda sistem ilk durumuna döner. Bu işlev, Fn tuşuna benzer şekilde, geçici olarak farklı bir katman kullanmak istediğinizde çok kullanışlıdır.",
+      "layerTGDesc": "Katman n'in açık/kapalı durumunu değiştirir. Katman n kapalıysa etkinleştirir; etkinse devre dışı bırakır. Durum, tuş bırakıldıktan sonra tekrar basılana kadar değişmeden kalır. Katmanların açık/kapalı durumunu sürekli izlemek gerektiğinden, genellikle MO(n) veya TO(n) kullanmak daha kullanışlıdır.",
+      "layerTODesc": "Katman n'e geçmek için bu tuşa bir kez basın. Bu noktada, varsayılan katman dışındaki tüm katmanlar devre dışı bırakılır. Bu özellik, belirli bir katmanı birincil çalışma katmanınız olarak belirlemek istediğinizde idealdir.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "Örneğin: 4 numaralı tuş \"yukarı ve aşağı kaydırma\"ya bağlandığında, 4 numaralı tuşa basıldığında trackball pencerenin dikey hareketini kontrol edebilir. Örneğin: 4 numaralı tuş \"yukarı ve aşağı kaydırma\"ya bağlandığında, 4 numaralı tuşa basıldığında trackball pencerenin dikey hareketini kontrol edebilir.",
+      "selectKey": "Seçim Tuşları",
+      "simulateAlreadyAddRow": "Daha fazla eklemeden önce lütfen mevcut liste içeriğini gönderin.",
+      "simulateAlreadyExists": "Bu rakam tuşu kombinasyonu zaten mevcut.",
+      "simulateAntiGhosting": "Bu tuş kombinasyonu sıfırlama işlevi içindir. Lütfen başka kombinasyonlar ayarlayın",
+      "simulateMaxLen": "En fazla dört tuş seçilebilir",
+      "simulateMaxList": "Maksimum depolama miktarı aşıldı",
+      "simulateMinLen": "Lütfen en az iki tuş seçin",
+      "tap": "Dokunulduğunda",
+      "tapTerm": "{{ms}} ms içinde bırakın",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Lütfen bir başlık girin"
+    },
+    "title": {
+      "advanceFeatures": "Gelişmiş Katman Kontrolleri",
+      "basickey": "Temel Tuşlar",
+      "bindList": "Bağlı Komutlar",
+      "defaultFeatures": "Kademe Açısı",
+      "dpiReturnRate": "DPI / Sorgulama Hızı",
+      "gesture": "Trackball Hareketi",
+      "modifierKey": "Değiştiriciler"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Başlatma programı, seçilen cihazın VIA json dosyasını gerektirir. Lütfen aşağıdaki “Onayla” düğmesine tıklayın ve başlatma programını kullanmak için seçilen cihazın json dosyasını yükleyin. VIA json dosyasını ürün sağlayıcısından temin edebilirsiniz.",
+      "title": "VIA Json Dosya Yükleme"
+    }
+  }
+}

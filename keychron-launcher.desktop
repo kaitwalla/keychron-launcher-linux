@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Keychron Launcher
+GenericName=Keyboard & Peripheral Configurator
+Comment=Native 1:1 Offline-First Keychron Launcher for Linux (WebHID/WebUSB, Auto-Sync, RGB-Safe)
+Exec=/usr/bin/keychron-launcher %U
+Icon=keychron-launcher
+Terminal=false
+Categories=Utility;HardwareSettings;Settings;
+Keywords=keychron;keyboard;via;qmk;he;rgb;macro;mouse;firmware;
+StartupWMClass=keychron-launcher-linux

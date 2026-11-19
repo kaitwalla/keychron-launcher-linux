@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Pranešimas:"
+    },
+    "debounce": {
+      "defer_global": "Klaviatūros debounce. Bet kokiam būsenos pasikeitimui nustatomas laikmatis. Kai neįvyksta jokių DEBOUNCE milisekundžių, visi įvesties pakeitimai yra panaikinami. Tai efektyviausias algoritmas, naudojantis mažiausiai atminties ir atsparus triukšmui.",
+      "defer_per_key": "Mygtuko atleidimas kiekvienam klavišui. Bet kokiam mygtuko nuspaudimui nustatomas individualaus mygtuko laikmatis. Kai klavišas nepakeičiamas per DEBOUNCE milisekundes, atliekamas mygtuko būsenos pakeitimas.",
+      "eager_defer_per_key": "Mygtuko atleidimas kiekvienam klavišui. Bet kokiam mygtuko nuspaudimui nustatomas individualaus mygtuko laikmatis. Kai klavišas nepakeičiamas per DEBOUNCE milisekundes, atliekamas mygtuko būsenos pakeitimas.",
+      "eager_per_key": "Debouncing per mygtuką. Bet kokiam būsenos pasikeitimui atsakas yra iškart, po to seka DEBOUNCE milisekundės, kai tuo mygtuku daugiau nespaudžiama.",
+      "none": "Joks debounce procesas nėra atliekamas.",
+      "tip": {
+        "1": "„EAGER PER KEY“ yra rekomenduojamas debounce slopinimo režimas, kai paspaudus klavišą, jis reaguoja nedelsiant, tačiau visi kiti to mygtuko paspaudimai per jūsų pasirinktas reakcijos sekundes bus ignoruojami.",
+        "2": "Jei norite pasirinkti kitus debounce režimus, spustelėkite mygtuką „?“ viršuje, kad gautumėte kitų debounce režimų paaiškinimą.",
+        "3": "Kai atsakymo laikas sekundėmis artimas 0 ms, gali kilti dvigubo paspaudimo problema."
+      }
+    },
+    "macro": {
+      "gesture": "Visada palikti gestų režimą įjungtą",
+      "gesture_description": "Kai įjungta, gestų mygtuko priskirti nereikia.",
+      "gesture_not_configured": "Negalima atidaryti. Pirmiausia eikite į nustatymą „Mygtukų funkcijos – Trackball“ ir nustatykite išvesties reikšmę.",
+      "scroll": "Visada palikti slinkties režimą įjungtą",
+      "scroll_description": "Aktyvavus, susieti su gestų mygtukais nereikia.",
+      "title": "Gestų elgsena (pasirinkite vieną)"
+    },
+    "nkro": {
+      "desc": "NKRO (N klavišų perjungimas) – tai klaviatūros įvesties technologija, leidžianti vienu metu paspausti neribotą skaičių mygtukų be jokių įvesties klaidų ar signalo praradimo. Išjungus NKRO, klaviatūra teisingai užregistruos iki 6 vienu metu paspaustų mygtukų.",
+      "title": "NKRO nustatymas"
+    },
+    "performance": {
+      "mode_battery": "Baterijos režimas",
+      "mode_high": "Didelio našumo režimas",
+      "mode_normal": "Numatytasis režimas",
+      "title": "Performance režimo perjungimas"
+    },
+    "poll_rate": "Atnaujinimo dažnio nustatymas",
+    "poll_rate_tip": {
+      "bt": "Bluetooth režimas",
+      "bt_desc": "Naudojant Bluetooth režimu, atnaujinimo dažnis yra 125Hz. Šis nustatymas negali būti pakeistas, dėl technologijos ribojimų.",
+      "fr": "2.4 GHz ryšio režimas",
+      "usb": "Kabelio režimas"
+    },
+    "sleep": {
+      "backlight": "Auto backlight off starting time",
+      "magnet": "Klaviatūros matricos nuskaitymo laikas",
+      "magnet_range": "Matricos skenavimo neveikos laikas turi būti ilgesnis nei apšvietimo išjungimo delsimas ir trumpesnis nei miego režimo skirtasis laikas.",
+      "magnet_tip": "Hall Effect klaviatūros matricos nuskaitymo laikas turi būti ilgesnis nei 60 sekundžių",
+      "time": "Automatinio miego režimo pradžios laikas"
+    },
+    "tips": {
+      "keepLayer_close": "2. Jei ši parinktis išjungta, NapePro persijungs kartu su 1 sluoksniu, kai pereisite į 1 sluoksnio redagavimo ekraną.",
+      "keepLayer_enable": "1. Jei ši parinktis įjungta, pavyzdžiui, jei NapePro veikia „0 sluoksnyje“, NapePro išlaikys „0 sluoksnio“ klavišų priskyrimą, net jei pereisite į „1 sluoksnio“ redagavimo ekraną."
+    },
+    "title": {
+      "keepLayer": "Sluoksnių redagavimo režimas"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. Pagal numatytuosius nustatymus rutuliukas valdo žymeklį\\n2. Įjungus šią funkciją, sluoksnis perjungiamas pasukus rutuliuką pasirinktą atstumą; po tam tikro neveiklumo laiko automatiškai grįžtama į įprastą sluoksnį\\n    (Nustatykite skiltyje „Snap Action“ → Rutuliukas)",
+      "title": "Sluoksnių perjungimas rutuliuku"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Įrenginys prijungtas",
+        "idle": "Bakstelėkite, kad prijungtumėte įrenginį",
+        "pending": "Paleidžiama autorizacija..."
+      },
+      "download_assistant": {
+        "idle": "Spustelėkite, kad atsisiųstumėte naujausią Assistant"
+      },
+      "resume_assistant": {
+        "done": "Tęsti apdorojimą",
+        "idle": "Assistant įjungtas",
+        "pending": "Apdorojimas tęsiamas…",
+        "prompt": "Aš jį atidariau"
+      },
+      "undo_remap": {
+        "done": "Klavišo priskyrimas atšauktas",
+        "idle": "Atšaukti šį klavišo priskyrimą",
+        "pending": "Atšaukiama..."
+      }
+    },
+    "clear_tooltip": "Išvalyti pokalbį",
+    "close_tooltip": "uždaryta",
+    "deep_thinking": "Gilus mąstymas",
+    "generated_content_notice": "AI sugeneruotame turinyje gali būti klaidų. Patikrinkite.",
+    "input_placeholder": "Paklausti Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Orientuota į greitą atsaką",
+        "label": "Greitesnis"
+      },
+      "deepseek-v4-pro": {
+        "description": "Sudėtingesnėms užduotims",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Subalansuotas",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Įprastas",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Vykdymas baigtas, bet nebuvo gauta rodytino atsakymo.",
+    "pin": {
+      "tooltip_off": "Atsegti",
+      "tooltip_on": "Prisegti pokalbių langą"
+    },
+    "pinned_success": "Dialogo langas prisegtas ir jo negalima vilkti.",
+    "quick": {
+      "connect_keyboard": "Priskirti Space klavišą į A",
+      "remap_space": "Pakeisti apšvietimo efektą į Band Spiral Val",
+      "set_light": "Padėk man atidaryti Discord"
+    },
+    "result": {
+      "connect_failed": "Nepavyko prisijungti: {{error}}",
+      "device_connected": "Įrenginys prijungtas",
+      "no_device_undo": "Įrenginys neprijungtas, todėl priskyrimo atšaukti negalima.",
+      "no_remap_to_undo": "Nėra priskyrimo, kurį būtų galima atšaukti.",
+      "undo_failed": "Nepavyko atšaukti priskyrimo: {{error}}",
+      "undo_success": "Atšauktas paskutinis priskyrimas ir atkurta {{count}} klaviš(-ų)."
+    },
+    "select_model": "Pasirinkti modelį",
+    "status": {
+      "answering": "Atsakoma",
+      "executing": "Vykdoma",
+      "loading": "Įkeliama",
+      "thinking": "Mąstoma",
+      "verifying": "Tikrinama"
+    },
+    "stopped": "Sustabdyta",
+    "title": "Keychron AI",
+    "unpinned_success": "Atsegta",
+    "welcome": "Sveiki! „Keychron AI Assistant“ gali padėti prijungti įrenginius, priskirti klavišus, tinkinti apšvietimo efektus, kurti makrokomandas ir dar daugiau. Drąsiai klauskite bet ko!"
+  },
+  "application": {
+    "addr": "Quick launch puslapis",
+    "add_addr": "Pridėti adresą",
+    "apple_silicon_version": "Atsiųsti Apple Silicon (.pkg)",
+    "app_duplicate": "Programa jau yra, jos nereikia pridėti dar kartą.",
+    "app_hint": "Galite nustatyti spartųjį klavišą, pasirinkti programinę įrangą, kurią norite greitai atidaryti, ir susieti ją su klavišu.",
+    "app_placeholder": "Pasirinkite programą",
+    "clear_all": "Išvalyti viską",
+    "desktop_old_content": "Norėdami naudoti šią funkciją, atsisiųskite ir įdiekite naujausią darbalaukio paslaugos versiją.",
+    "desktop_old_title": "Aptikta pasenusi darbalaukio paslauga.",
+    "download_keychron_assistant": "Jei neįdiegta, spustelėkite, kad atsisiųstumėte",
+    "download_new_assistant_tip": "Atsisiųskite naujausią Keychron Assistant, kad galėtumėte naudoti visas funkcijas.",
+    "download_zip_tip": "Pastaba: prieš diegdami „Keychron Assist“, turite išskleisti atsisiųstą failą.",
+    "file_not_found": "Failas neegzistuoja",
+    "intel_version": "Atsisiųsti „Intel Mac“ kompiuteriams (.dmg)",
+    "keySetting": "Šis klavišas jau turi spartųjį klavišą!",
+    "key_no_conf": "Nėra nustatytų sparčiųjų klavišų",
+    "limited": "Viršytas maksimalus limitas. Šiuo metu quick start limitas yra 5. Ateityje planuojame šį skaičių padidinti.",
+    "need_keychron_assistant": "Šiai funkcijai reikalinga, kad veiktų „Keychron Assistant“",
+    "no_key_selected": "Nėra pasirinktų mygtukų",
+    "open_assistant_no_response_tip": "Jei spustelėjus „Atidaryti“ nieko neįvyksta, atsisiųskite naujausią Assistant ir bandykite dar kartą.",
+    "open_tip1": "1. Sparčiojo paleidimo funkcija reiškia norimos greitai paleisti programos susiejimą su tam tikru mygtuku; spustelėjus mygtuką programa greitai paleidžiama.",
+    "open_tip2": "2. Pirmiausia atsisiųskite Assist, tada pridėkite norimą greitai paleisti programą. Galiausiai grįžkite į Launcher, kad priskirtumėte klavišą ir paleistumėte.",
+    "select_key_to_bind": "Norėdami susieti šį nustatymą, pasirinkite klaviatūros mygtukus",
+    "soft": "Quick Start Programa",
+    "submit_hint": "Pasirinkite programą, kurią norite greitai atidaryti, ir spustelėkite [Submit]. Pateikus, galima suaktyvinti ir quick start funkciją.",
+    "title_placeholder": "Pasirinktinis pavadinimas (nebūtina)",
+    "unsupported_feature": "Nepalaikoma funkcija",
+    "unsupported_feature_download_new_version": "Ši funkcija nepalaikoma. Atsisiųskite naujausią versiją, kad ją išbandytumėte.",
+    "url": "Greitas puslapio atidarymas",
+    "url_hint": "Galite nustatyti spartųjį klavišą, pasirinkti norimą greitai atidaryti svetainės adresą ir susieti jį su klavišu.",
+    "url_placeholder": "Įveskite teisingą URL"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Tęsti",
+      "later": "Vėliau",
+      "openSystemPreferences": "Atidaryti sistemos nustatymus",
+      "restartMessage": "Pritaikymo neįgaliesiems leidimas sėkmingai suteiktas. Kad įsigaliotų, programą reikia paleisti iš naujo.",
+      "restartNow": "Paleisti iš naujo dabar",
+      "restartTitle": "Leidimas suteiktas",
+      "step1": "Spustelėkite mygtuką žemiau, kad patektumėte į sistemos pritaikymo neįgaliesiems leidimų puslapį",
+      "step2": "Raskite ir įjunkite Launcher Assistant jungiklio autorizaciją",
+      "step3": "Įveskite slaptažodį",
+      "step4": "Suteikę autorizaciją, uždarykite programą ir vėl ją atidarykite, kad įsigaliotų\"",
+      "welcomeTitle": "Sveiki atvykę į asistento naudojimą"
+    },
+    "click_no_response_tip": "Atidarykite kompiuterio pelės nustatymus, kad reguliuotumėte žymeklio, slinkties ir spustelėjimo parinktis.",
+    "common": {
+      "add": "Pridėti",
+      "back": "Atgal",
+      "delete": "Ištrinti",
+      "info": "Informacija",
+      "refresh": "Atnaujinti",
+      "settings": "Nustatymai"
+    },
+    "hint_reset": "Aptiktas kitas įrenginys. Dėl klaviatūros išdėstymo skirtumų kai kurie klavišai gali neveikti taip, kaip atvaizduota Quick start dalyje. Atkurti nustatymus, kad jie atitiktų naują išdėstymą?",
+    "hint_reset_1": "Aptikta, kad perjungėte į kitą įrenginį. Ar norite atkurti nustatymus?",
+    "hint_reset_2": "(Patarimas: dėl skirtingų modelių mygtukų išdėstymo skirtumų, quick start ekranas gali neatitikti tikrųjų funkcijų, todėl klavišai gali neveikti.)",
+    "home": {
+      "addAddress": "Pridėti adresą",
+      "addSoftwareDescription": "Žemiau pridėkite programinę įrangą, kurią norite greitai atidaryti, tada spustelėkite 「Quick Start」 , kad susietumėte mygtuką paleidimo programoje.",
+      "delete": "Ištrinti",
+      "onceAddedDescription": "Pridėję programėlę apačioje, spustelėkite mygtuką, kad grįžtumėte",
+      "quickStartApplication": "Quick Start Programa",
+      "search": "Paieška",
+      "setUpQuickStart": "Quick Start paleidimas",
+      "tooltipText1": "1. Quick start funkcija reiškia programos, kurią norite greitai paleisti, susiejimą su tam tikru mygtuku; spustelėkite mygtuką, kad greitai paleistumėte.",
+      "tooltipText2": "2. Spustelėkite žemiau esantį ženklą \\\"+\\\", kad pasirinktumėte norimą paleisti greitąjį paleidimą, ir spustelėkite \\\"Open Quick Start\\\", kad grįžtumėte į paleidimo priemonę, galėtumėte susieti mygtukus ir paleisti."
+    },
+    "license": {
+      "agree": "Sutinku",
+      "disagreeAndWithdraw": "Nesutikti ir išeiti",
+      "userLicenseAgreement": "Vartotojo licencijos sutikimas",
+      "welcomeDescription": "Prašome sutikti su",
+      "welcomeDescriptionEnd": "kad galėtume geriau Jums tarnauti",
+      "welcomeTitle": "Sveiki atvykę į asistento naudojimą"
+    },
+    "open_title": "1. Norėdami naudoti sparčiojo paleidimo funkciją, turite atsisiųsti Assist",
+    "open_title2": "2. Dėl programinės įrangos atnaujinimo rekomenduojama atsisiųsti ir įdiegti naujausią Assist versiją.",
+    "settings": {
+      "aikeyUpdate": "AIKey patobulinimai: tinkinami šablonai ir spartusis suaktyvinimas, patobulintas komandų siuntimas ir atsakymų apdorojimas, užtikrinantis geresnį stabilumą ir naudojimo patogumą.",
+      "autostart": "Paleisti automatiškai įjungus",
+      "currentLatestVersion": "Dabartinė naujausia versija",
+      "endUserLicenseAgreement": "Galutinio vartotojo licencinė sutartis",
+      "fixedKnownIssues": "Ištaisytos žinomos klaidos",
+      "interfaceOptimization": "Sąsajos optimizavimas",
+      "language": "kalba",
+      "mosUpdate": "MOS slinkties/pagreitinimo optimizavimas: perdaryta pagreitinimo kreivė ir atrankos strategija, užtikrinanti sklandesnę, nuoseklesnę kontrolę tiek mažu, tiek dideliu greičiu, sumažinant virpėjimą ir vėlinimą.",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. Keychron Assistant prekės ženklas priklauso Keychron arba yra registruotas atitinkamose institucijose. Visi kiti prekių ženklai priklauso jų atitinkamiems savininkams.",
+      "nkroDescription2": "Išjungus NKRO, klaviatūra vienu metu registruos iki 6 vienu metu paspaustų mygtukų.",
+      "selectLanguage": "Pasirinkti kalbą",
+      "title": "Nustatymai",
+      "updateLog": "Atnaujinimų žurnalas"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Gateron Jade Magnetinis mygtukas",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Lime-fast Magnetinis mygtukas",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Nepavyko sukalibruoti kažkurio mygtuko, patikrinkite klaviatūros mygtuką ir klavišo nustatymą",
+    "set_successfully": "Mygtuko konfigūracija sėkmingai pakeista.",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Patikrinkite, ar pakeistas klaviatūros magnetinis mygtukas atitinka pasirinktą magnetinio mygtuko nustatymą.",
+    "sure_content2": "Paspauskite žemiau esantį mygtuką „Patvirtinti“ mygtuką, norėdami patekti į kalibracijos puslapį, šių mygtukų kalibracijai.",
+    "sure_title": "Ar tikrai norite pakeisti mygtuko tipą?",
+    "switch_type_settings": "Mygtuko tipo nustatymai",
+    "tip": {
+      "1": "Ši funkcija leidžia nustatyti visos klaviatūros magnetinių mygtukų tipą. Ją sukonfigūravus, mygtuko rėmelio spalva pasikeis pagal pasirinktą magnetinio mygtuko tipą. Nustatymų tvarka yra tokia:",
+      "2": "Pakeiskite visus magnetinės klaviatūros mygtukus pradžioje (klaviatūra gali palaikyti tik tokios pat rūšies mygtukus) ir patikrinkite ar pakeisti mygtukai yra sąraše.",
+      "3": "Pasirinkite magnetinio mygtuko tipo nustatymą žemiau ir spustelėkite mygtuką „Nustatyti visus mygtukus“, kad užbaigtumėte konfigūraciją.",
+      "4": "Iš naujo sukalibruokite visus mygtukus, kad išvengtumėte skirtingų magnetinių mygtukų tipų."
+    },
+    "tip_reset": "Paspaudus šį nustatymo iš naujo mygtuką, bus išvalyti visi anksčiau sukonfigūruoti quick start elementai.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC KOM Magnetinis mygtukas"
+  },
+  "common": {
+    "advance": "Išplėstinis",
+    "basic": "Paprastas",
+    "beta_test_version": "Beta testavimas",
+    "cancel": "Užverti",
+    "cancel_btn": "Atšaukti",
+    "clear": "Ištrinti",
+    "close": "Išjungta",
+    "connected": "Prisijungta",
+    "connect_btn": "Prijungti",
+    "connect_tip": "nori prisijungti prie HID įrenginio",
+    "create": "sukurti",
+    "delete": "Ištrinti",
+    "deleteConfirm": "Patvirtinti šių duomenų nustatymą iš naujo?",
+    "disconnected": "Neprisijungta",
+    "download": "Atsisiųsti",
+    "empty": "Tuščias",
+    "error": "Klaida",
+    "export": "Eksportuoti",
+    "general": "Bendrieji",
+    "hide": "Paslėpti",
+    "iknow": "Supratau",
+    "import": "Importuoti",
+    "is": "Taip",
+    "keyboard": "Klaviatūra",
+    "key_back": "Grąžinti",
+    "key_confirm": "Patvirtinti",
+    "loading": "Įkeliama…",
+    "matrix": "Testo Matrix",
+    "max_string_length": "Tekstas viršija didžiausią leistiną ilgį",
+    "min": "Minutės",
+    "mouse": "Pelė",
+    "noResult": "Nėra rezultatų",
+    "not": "Ne",
+    "notSubmit": "Nepateikti duomenys. Pateikti?",
+    "on": "Įjungta",
+    "open": "Įjungta",
+    "paired": "prijungtas HID įrenginys",
+    "plugged_in": "Prijungta",
+    "plug_and_ret": "Prijunkite įrenginį ir bandykite dar kartą.",
+    "plug_and_retry": "Prijunkite įrenginį ir bandykite dar kartą",
+    "recover": "Sugrąžinti",
+    "reset": "Nustatyti iš naujo",
+    "resetLayout": "Nustatyti išdėstymą iš naujo",
+    "reset_single": "Atstatyti vieną",
+    "resolution_not_support": "Klaviatūros žemėlapio negalima rodyti, nes naršyklės langas yra per mažas.",
+    "results": "Rezultatai",
+    "save": "Išsaugoti",
+    "search": "Paieška",
+    "select": "Pasirinkti",
+    "selectall": "Pasirinkti viską",
+    "status": {
+      "update_success": "Atnaujinta sėkmingai"
+    },
+    "submit": "Patvirtinti",
+    "timeSync": "Kalibruoti ekrano laiką",
+    "turnoff": "IŠJUNGTI",
+    "turnon": "ĮJUNGTI",
+    "type": "Tipas",
+    "upload": "Įkelti",
+    "view": "Peržiūrėti",
+    "warring": "Prieštarauja",
+    "window_too_small": "Peržiūros negalima rodyti, nes peržiūros langas yra per mažas"
+  },
+  "connecting": "Prisijungiama",
+  "cross": {
+    "btn": {
+      "active": "Klaviatūros / pelės tarpekraninis valdymas",
+      "agree": "Sutinku",
+      "cancel": "Atšaukti",
+      "close": "Uždaryti",
+      "connect": "Prisijungti",
+      "disconnect": "Atsijungti",
+      "minimize": "Sumažinti",
+      "quick": {
+        "connect": "Spartusis prisijungimas"
+      },
+      "reject": "Atmesti",
+      "reject_cancel": "cancel",
+      "trust": "Patikimas įrenginys",
+      "waiting": "Laukiama..."
+    },
+    "disconnect_confirm": {
+      "content": "Atsijungus failų perkėlimas bus sustabdytas. Pradėti perkėlimai bus išsaugoti istorijoje, o laukiantys failai bus atmesti.",
+      "title": "Vyksta failų perkėlimas"
+    },
+    "file_transfer": {
+      "average_speed": "Vid. greitis",
+      "change": "Keisti",
+      "clear": "Išvalyti",
+      "clear_failed_desc": "Nepavyksta išvalyti vietinės perkėlimų istorijos",
+      "clear_failed_title": "Nepavyko išvalyti",
+      "connected": "Prijungta",
+      "delete": "Ištrinti",
+      "desc": "Bet koks failų tipas · Stabilus perkėlimas į prijungtus kompiuterius",
+      "direction": {
+        "receive": "Gauti",
+        "send": "Siųsti"
+      },
+      "dir_err_desc": "Pasirinkto gavimo aplanko naudoti negalima",
+      "dir_err_title": "Nepavyko atnaujinti aplanko",
+      "dir_ok_desc": "Nauji failai bus išsaugoti pasirinktame aplanke",
+      "dir_ok_title": "Išsaugojimo aplankas atnaujintas",
+      "drop_unavailable_desc": "Naudokite mygtuką „Pasirinkti“, kad pasirinktumėte šį failą",
+      "drop_unavailable_title": "Nepavyksta nuskaityti failo kelio",
+      "elapsed_label": "Praėjęs laikas",
+      "enable": "Įjungti failų perkėlimą",
+      "file_missing_desc": "Pradinis failas buvo perkeltas arba ištrintas ir jo negalima siųsti iš naujo.",
+      "file_missing_title": "Pradinis failas neegzistuoja",
+      "history": "Perkėlimų istorija",
+      "no_active": "Nėra aktyvių perkėlimų",
+      "no_history": "Nėra perkėlimų istorijos",
+      "open": "Nustatymai",
+      "open_err_desc": "Nepavyksta atidaryti gavimo aplanko",
+      "open_err_title": "Nepavyksta atidaryti aplanko",
+      "open_folder": "Atidaryti",
+      "peer_cancelled": "Kitas įrenginys atšaukė perkėlimą",
+      "quick_send": "Spartusis siuntimas",
+      "quick_send_desc": "Pasirinkite failus ir siųskite tiesiai į prijungtą kompiuterį",
+      "receive_failed_desc": "Failas nepilnas arba jo nepavyko išsaugoti vietiniame įrenginyje",
+      "receive_failed_title": "Nepavyko gauti failo",
+      "receiving": "Gaunama",
+      "receiving_path": "Vietinis išsaugojimo kelias",
+      "resend": "Siųsti iš naujo",
+      "select_button": "Pasirinkti failus",
+      "select_desc": "Pasirinkite konkrečius failus perkelti",
+      "select_title": "Spustelėkite, kad pasirinktumėte failus",
+      "sending": "Siunčiama",
+      "send_failed_desc": "Nepavyksta išsiųsti pasirinkto failo",
+      "send_failed_title": "Nepavyko perkelti failo",
+      "send_to": "Siųsti į",
+      "status": {
+        "cancelled": "Atšaukta",
+        "failed": "Nepavyko",
+        "received": "Gauta",
+        "receive_error": "Gavimo klaida",
+        "sent": "Išsiųsta"
+      },
+      "title": "Failų perkėlimas",
+      "transfer_time": "Perkėlimo laikas",
+      "transmitting": "Perkeliama",
+      "unsupported_file": "Šio failo formatas nepalaikomas perduoti",
+      "waiting": "Laukiama"
+    },
+    "notification": {
+      "conn_end_t": "Atsijungta",
+      "conn_err_t": "Nepavyko prisijungti",
+      "conn_lost_t": "Ryšys nutrūko",
+      "conn_reject_t": "Prisijungimo užklausa atmesta",
+      "conn_req_err": "Nepavyko išsiųsti prisijungimo užklausos",
+      "hist_clear_err": "Nepavyko išvalyti prisijungimų istorijos",
+      "hist_clear_ok": "Prisijungimų istorija išvalyta",
+      "id_err_t": "Nepavyko patikrinti",
+      "network_lost": "Tinklo ryšys nutrūko. Tarpekraninė sesija baigta.",
+      "op_err_t": "Nepavyko atlikti operacijos",
+      "op_ok_t": "Sėkmingai",
+      "pair_id_err": "Nepavyko patikrinti suporuoto įrenginio",
+      "pair_ok": "Įrenginys sėkmingai suporuotas",
+      "pair_ok_t": "Suporuota",
+      "peer_end": "Kitas įrenginys baigė tarpekraninę sesiją",
+      "peer_reject": "Kitas įrenginys atmetė užklausą",
+      "reconfirm_t": "Reikia patvirtinti iš naujo",
+      "sync_err_t": "Nepavyko sinchronizuoti",
+      "trust_id_changed": "Patikimo įrenginio tapatybė pasikeitė. Patvirtinkite prisijungimo užklausą iš naujo.",
+      "trust_id_err": "Nepavyko patikrinti patikimo įrenginio",
+      "trust_rm_err": "Nepavyko pašalinti patikimo įrenginio",
+      "trust_sync_err": "Patikimumo kredencialai nesinchronizuoti su kitu įrenginiu"
+    },
+    "page": {
+      "sub_desc": "Sujunkite du kompiuterius · Klaviatūra / pelė per ekranus · Rankinis iškarpinės sinchronizavimas · Tiesioginis failų vilkimas — natūralu kaip vienas kompiuteris",
+      "sub_title": "Funkcijos peržiūra",
+      "title": "Tarpekraninis valdymas"
+    },
+    "panel": {
+      "desc": "Prijungiama iki 2 kompiuterių (įsk. vietinį) · Įrenginio funkcijos prieinamos po suporavimo",
+      "found": "rasta įrenginių",
+      "history": {
+        "active": "Išeinantys",
+        "passive": "Įeinantys",
+        "subtitle": "Neseniai prijungta",
+        "title": "Prisijungimų istorija"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Kita",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Skenuojami visi kompiuteriai tame pačiame Wi-Fi maršruto parinktuve",
+        "start": "Pradėti skenavimą",
+        "stop": "Stabdyti skenavimą",
+        "title": "Skenuojamas vietinis tinklas.."
+      },
+      "tag_1": "Patikimas",
+      "title": "Prijungti kompiuterį"
+    },
+    "scan": {
+      "incoming_notice": "Sutikus, kitas įrenginys galės užmegzti tarpekraninį ryšį su šiuo kompiuteriu",
+      "incoming_subtitle": "Užklausos prisijungti prie šio kompiuterio",
+      "incoming_title": "Įeinanti prisijungimo užklausa",
+      "network_changed_cancel": "Ne dabar",
+      "network_changed_confirm": "Nuskaityti iš naujo",
+      "network_changed_desc": "Tinklo aplinka pasikeitė. Nuskaityti iš naujo?",
+      "network_changed_title": "Tinklas pasikeitė",
+      "rejected": "Prisijungimo užklausą atmetė kitas įrenginys",
+      "request_confirm": "Laukiama kito įrenginio patvirtinimo... Užklausa nustoja galioti po",
+      "request_tip": "Prašoma prisijungti prie",
+      "trust": "Pasitikėti šiuo įrenginiu būsimiems prisijungimams.",
+      "unavailable": "Šis įrenginys laikinai nepasiekiamas"
+    },
+    "settings": {
+      "automatic_connection": "Automatinis įrenginio prijungimas",
+      "automatic_connection_help": "Automatinis prisijungimas: pasirinkite šio kompiuterio įrenginį, kad kitą kartą paleidus būtų prisijungiama automatiškai.",
+      "automatic_connection_hint": "(Abu įrenginiai turi būti sukonfigūruoti)",
+      "clear_automatic_device": "Išvalyti automatiškai prijungiamą įrenginį",
+      "close": "Uždaryti",
+      "confirm": "Patvirtinti",
+      "disconnect_shortcut": "Atjungti tarpekraninį valdymą",
+      "disconnect_shortcut_help": "Jei tarpekraninis ryšys nustoja veikti, atsijunkite šiuo sparčiuoju klavišu.",
+      "enter_shortcut_key": "Įveskite pasirinktinį klavišą",
+      "no_trusted_devices": "Nėra patikimų įrenginių",
+      "remove_confirmation": "Nebepasitikėti {device}?",
+      "remove_device": "Pašalinti patikimą įrenginį",
+      "select_device": "Pasirinkti patikimą įrenginį",
+      "shortcut_hint": "Supports letters, numbers, and F1–F12; press Backspace or Delete to clear",
+      "shortcut_keys": "Spartieji klavišai",
+      "system_lock_shortcut": "Užrakinti ekraną",
+      "title": "Pasitikėjimas ir automatinis prijungimas",
+      "trusted_count": "Patikimi įrenginiai ({count})",
+      "trust_help": "Pasitikėjimas: patikimas įrenginys kitą kartą galės prisijungti be patvirtinimo."
+    },
+    "step": {
+      "collapse": "Suskleisti",
+      "connected": "Prijungta",
+      "desc": "Skenuokite ir suporuokite kitą kompiuterį Keychron Assistant · Prisijungus tampa prieinamas tarpekraninis klaviatūros ir pelės valdymas bei failų perkėlimas",
+      "desc_1": "Automatiškai aptikite kompiuterius tame pačiame vietiniame tinkle ir siųskite užklausą",
+      "desc_2": "Kita pusė spustelėja „Leisti“, kad užbaigtų suporavimą",
+      "desc_3": "Visos tarpekraninės funkcijos prieinamos",
+      "expand": "Išskleisti",
+      "local": "Vietinis",
+      "network_changed_cancel": "Ne dabar",
+      "network_changed_confirm": "Skenuoti iš naujo",
+      "network_changed_desc": "Tinklo aplinka pasikeitė. Skenuoti iš naujo?",
+      "network_changed_title": "Tinklas pasikeitė",
+      "title": "Prisijungimo eiga",
+      "title_1": "Skenuoti ir siųsti užklausą",
+      "title_2": "Kita pusė patvirtina",
+      "title_3": "Prijungta",
+      "trust": "Prijungta · Patikima",
+      "wait_1": "Laukiama",
+      "wait_2": "Kol spustelės „Leisti“",
+      "wait_3": "Suporavimas su kitu kompiuteriu"
+    },
+    "tabs": {
+      "file_transfer": "Failų perdavimas",
+      "settings": "Nustatymai"
+    },
+    "time": {
+      "ago": "prieš",
+      "days": "d.",
+      "hours": "val.",
+      "just_now": "ką tik",
+      "last": "Paskutinis",
+      "last_connection": "Paskutinis prisijungimas",
+      "minutes": "min.",
+      "months": "mėn.",
+      "seconds": "seconds"
+    },
+    "view": {
+      "bottom": "Apačia",
+      "desc": "Kai pelės žymeklis kerta nurodytą ekrano kraštą, jūsų klaviatūra ir pelė valdys prijungtą įrenginį.",
+      "left": "Kairė",
+      "off": "Išjungta",
+      "right": "Dešinė",
+      "title": "Nustatyti ekrano kirtimo kraštą",
+      "top": "Viršus"
+    },
+    "web": {
+      "auto_connect_target": "Automatinio prisijungimo tikslas",
+      "center_cursor": "Centruoti žymeklį",
+      "clipboard": "Iškarpinė",
+      "clipboard_desc": "Rankiniu būdu sinchronizuoti nukopijuotą turinį tarp kompiuterių",
+      "connect_assistant": "Atidaryti Assistant",
+      "connect_hint": "Prisijungimo funkciją reikia atlikti Assistant viduje.",
+      "custom_screenshot": "Pasirinktinė ekrano nuotrauka",
+      "direction": "Kryptis",
+      "drop_box_key": "Failų dėžės spartusis klavišas",
+      "exit_application": "Atsijungti",
+      "file_transfer": "Failų perkėlimas",
+      "file_transfer_desc": "Pasirinkite failus arba paspauskite spartųjį klavišą, kad atidarytumėte failų dėžę",
+      "hold_ctrl": "Laikykite Ctrl, kad kirstumėte ekranus",
+      "in_progress": "užduotys",
+      "items": "elementai",
+      "keyboard_mouse": "Klaviatūros / pelės bendrinimas",
+      "keyboard_mouse_desc": "Perjungti valdymą, kai žymeklis kerta ekrano kraštą",
+      "loading": "Gaunama tarpekraninė būsena iš Assistant…",
+      "lock_pc": "Užrakinti PC",
+      "max": "Maks.",
+      "not_set": "Ne",
+      "off": "Išjungta",
+      "on": "Įjungta",
+      "ongoing": "Vykdoma",
+      "read_only": "Tik peržiūra · Keiskite nustatymus Keychron Assistant",
+      "recent_items": "Naujausi elementai",
+      "save_dir": "Išsaugojimo aplankas",
+      "settings": "Nustatymai",
+      "settings_desc": "Patikimi įrenginiai · Automatinis prijungimas · Spartieji klavišai",
+      "shortcut_mapping": "Sparčiųjų klavišų susiejimas",
+      "switch_pc": "Perjungti kompiuterį",
+      "sync_mode": "Sinchr. režimas",
+      "target_device": "Tikslinis įrenginys",
+      "title": "Tarpekraninė būsena",
+      "trusted_devices": "Patikimi įrenginiai",
+      "trust_auto_connect": "Pasitikėjimas ir automatinis prijungimas"
+    }
+  },
+  "debounce": {
+    "backlight": "Apšvietimo miego laikas negali būti trumpesnis nei 5 sekundės.",
+    "mode": "Debounce režimas",
+    "press": "Nuspaudimo sekundės",
+    "release": "Nustatyti sekundes iš naujo",
+    "response": "Atsako sekundės",
+    "scan": "Skenavimo greitis",
+    "setting": "Klaviatūros Bounce Laiko nustatymas",
+    "sleep_limit": "Miego trukmė negali būti trumpesnė nei 1 minutė.",
+    "tip": "Automatinio apšvietimo išjungimo pradžios laikas turi būti mažesnis nei automatinio miego režimo pradžios laikas.",
+    "warning": {
+      "content": "(Pastaba: nustačius mažiau nei 10 ms, gali kilti dvigubų spustelėjimų rizika. Nustatykite atsargiai.)",
+      "title": "Ar tikrai norite tai nustatyti?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Klaviatūros demonstracija",
+    "device_mouse": "Pelės demonstracija",
+    "exit": "Išeiti iš demonstracinio režimo",
+    "keyboard": "Išbandykite be klaviatūros",
+    "mode": "Demonstracinis režimas",
+    "mouse": "Išbandykite be pelės",
+    "tip": "Atkreipkite dėmesį: šiuo metu tai yra demonstracinis režimas ir tarnauja tik kaip demonstracija be jokio realaus funkcionalumo",
+    "title": "Demonstracija"
+  },
+  "device": {
+    "version": "Įrenginio versija"
+  },
+  "device_add": "Prijungti",
+  "device_select": {
+    "notify": "Norėdami tęsti, pasirinkite įrenginį iš sąrašo.",
+    "select": "Tęsti pasirinkimą",
+    "un_select": "Nepasirinktas įrenginys"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Spausdinimo testas"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Prijungti",
+      "2": "Sękantis",
+      "3": "Praeitas",
+      "6": "Toliau atnaujinti",
+      "enterBootloaderMode": "Įjungti naujinimo režimą",
+      "flash": "Flash programinę įrangą",
+      "matchDevice": "Suderinti įrenginį",
+      "retry": "Kartoti",
+      "startUpgrading": "Pradėti naujinimą"
+    },
+    "description": "Versijos pastabos",
+    "downloadFailed": "Nepavyko atsisiųsti programinės aparatinės įrangos failo",
+    "error": {
+      "diff_model": "Įrenginių programinės įrangos modeliai yra nenuoseklūs",
+      "get_dfu_version": "Nepavyko gauti įrenginio programinės įrangos atnaujinimo versijos"
+    },
+    "flashError": "Nepavyko atsisiųsti programinės įrangos",
+    "flashSuccess": "Programinė įranga sėkmingai atnaujinta",
+    "info": {
+      "currentVersion": "Dabartinė versija",
+      "latestVersion": "Naujausia versija",
+      "updateSize": "Firmware dydis",
+      "updateTime": "Paskutinis atnaujinimas"
+    },
+    "mouse": {
+      "step1_hid_device": "Paspauskite klaviatūros klavišus K, E, Y iš eilės ir, kai pasirodys HID įrenginio prijungimo punktas, pereikite prie kito veiksmo."
+    },
+    "notFound": "Naujausia įrenginio programinė įranga nerasta",
+    "productNotExist": "Įrenginio informacija negauta",
+    "requestFail": "Nepavyko prijungti įrenginio; patikrinkite, ar jo nenaudoja kitos programos.",
+    "syncQuickStart": "Sinchronizuoti sparčiąją paleistį",
+    "tip": {
+      "confirm": "Patvirtinkite",
+      "currentSelect": "Šiuo metu pasirinkta"
+    },
+    "tips": {
+      "0": "Dabartiniam įrenginiui nėra programinės įrangos atnaujinimo.",
+      "4": "Jei naudojate „Windows“ įrenginį ir neįdiegėte „QMK Toolbox Driver“ tvarkyklės, atlikite nurodytus veiksmus. Jei jau įdiegėte „QMK Toolbox Driver“ tvarkyklę, spustelėkite „Toliau“.",
+      "5": "Norėdami atsisiųsti ir išskleisti „Toolbox“, spustelėkite žemiau esantį mygtuką „Atsisiųsti „Toolbox“.",
+      "6": "Išskleidę failus, dešiniuoju pelės mygtuku spustelėkite „Toolbox“ piktogramą arba sistemos paieškos juostoje ieškokite „driver“, tada pasirinkite „Vykdyti kaip administratoriui“, kad ją atidarytumėte.",
+      "7": "Atidarykite jį ir spustelėkite meniu punktą „Įrankiai“.",
+      "8": "Spustelėkite „Įdiegti drivers“, toliau spustelėkite „taip“, kad pradėtumėte diegti programinės įrangos tvarkykles, ir palaukite, kol bus įdiegta.",
+      "9": "Įdiegimui pasibaigus, galite spustelėti „Toliau“, kad pradėtumėte programinės įrangos flashing procesą.",
+      "10": "Patarimas: galite spustelėti",
+      "11": "Atlikite toliau nurodytus veiksmus.",
+      "12": "Dabartinėje būsenoje atjunkite klaviatūros USB laidą ir leiskite klaviatūrai atsijungti.",
+      "13": "Kai klaviatūra atjungta, paspauskite ir palaikykite nuspaudę klaviatūros mygtuką ESC arba „○“ ir tuo pačiu metu prijunkite klaviatūrą prie kompiuterio USB laidu. Leiskite klaviatūrai pereiti į pasiruošimo atnaujinti programinę įrangą būseną.",
+      "15": "Sėkmingai suderinus, pasirodys mygtukas „Flash programinę įrangą“, spustelėkite jį, kad pradėtumėte atnaujinti programinę įrangą.",
+      "16": "Neatjunkite įrenginio programinės aparatinės įrangos naujinimo metu.",
+      "18": "Atsiųsti „Toolbox“",
+      "19": "Įdiegti Toolbox Driver instrukcijų video",
+      "20": "kad suprastumėte išsamų „Toolbox“ įdiegimo procesą.",
+      "22": "1. Perjunkite klaviatūros mygtuką į „Windows“ režimą.",
+      "23": "Nuspauskite ir palaikykite klaviatūros Fn ir - mygtukus bent 5 sekundes, kad klaviatūra būtų paruošta atnaujinti programinę įrangą, kol užsidegs mėlyna švieselė.",
+      "24": "Sėkmingai suderinus, pasirodys mygtukas „Flash Firmware“, spustelėkite jį, kad pradėtumėte atnaujinti programinę įrangą.",
+      "25": "Spustelėkite žemiau esantį mygtuką „Suderinti įrenginį“, pasirinkite įrenginį, kuris prasideda raide ({{ mode }}), ir suraskite jį.",
+      "26": "Bluetooth modulį naujinkite USB režimu.",
+      "27": "Spustelėkite žemiau esantį mygtuką, kad gautumėte naujausią programinės aparatinės įrangos versiją.",
+      "28": "Kol klaviatūra atjungta, paspauskite ir laikykite viršutinį kairįjį klavišą, tada USB kabeliu prijunkite klaviatūrą prie kompiuterio, kad pereitumėte į programinės aparatinės įrangos naujinimo režimą.",
+      "29": "Kol klaviatūra atjungta, nuimkite klavišo kepurėlę ir šalia jungiklio suraskite nustatymo iš naujo mygtuko angą. Adata paspauskite angoje esantį mygtuką ir tuo pat metu USB kabeliu prijunkite klaviatūrą prie kompiuterio. Klaviatūra pereis į programinės aparatinės įrangos naujinimo režimą.",
+      "bl-exceeded": "Viršytas bandymų skaičius, prijunkite kabelį iš naujo",
+      "clickMatchBtn": "Spustelėkite žemiau esantį mygtuką „Susieti įrenginį“ ir pasirinkite įrenginį, prasidedantį {{dfuName}}, tada jį susiekite",
+      "currentDongle": "(Naudokite laidinį ryšį klaviatūrai / pelei naujinti. Šiuo metu šiame puslapyje rodomas imtuvas.)",
+      "link_wired_content": "Belaidžio programinės aparatinės įrangos naujinimo metu pelė pereina į miego režimą ir tampa neveiksni",
+      "link_wired_title": "Prieš naujinant prijunkite laidiniu ryšiu",
+      "longPress": "Pirmiausia paspauskite ESC, tada 3 sekundes vienu metu laikykite Tab klavišą.",
+      "matchErr": "Šiuo metu nesusieta. Rankiniu būdu pasirinkite naujintiną įrenginį.",
+      "mouseTip2": "2. Jei nuoroda jau susieta ir atitikmuo jau pasiekiamas. Spustelėkite „Brush“ programinę įrangą, kad paleistumėte „Brush“.",
+      "mouseTip4": "Nuspauskite \"Prisijungti\" mygtuką ir pasirinkite Bootloader",
+      "mouseTip6": "(Neatjunkite receiver nuo kompiuterio programinės įrangos flashing metu.)",
+      "mouseTip7": "Palaukite, kol atnaujinimas bus baigtas – pasirodys pranešimas apie pavykusį procesą.",
+      "patch": {
+        "1": "Šis naujinimas yra saugos pataisa. Pirmiausia atlikite toliau nurodytus naujinimo veiksmus.",
+        "2": "Esant dabartinei būsenai, ištraukite klaviatūros USB kabelį, kad ją atjungtumėte.",
+        "3": "Kol klaviatūra atjungta, nuimkite Space klavišo kepurėlę ir suraskite mažą metalinį mygtuką šalia jungiklio.",
+        "4": "Laikydami mygtuką nuspaudę, USB kabeliu vėl prijunkite klaviatūrą prie kompiuterio.",
+        "5": "Spustelėkite žemiau esantį mygtuką „Susieti įrenginį“, tada pasirinkite įrenginį, pažymėtą (DFU), ir jį susiekite.",
+        "6": "Sėkmingai susiejus atsiras mygtukas „Įrašyti programinę aparatinę įrangą“. Spustelėkite jį, kad pradėtumėte saugos pataisos naujinimą."
+      },
+      "toFlash": "Sėkmingai susiejus atsiras mygtukas „Įrašyti programinę aparatinę įrangą“. Spustelėkite jį, kad pradėtumėte programinės aparatinės įrangos naujinimą"
+    },
+    "update": {
+      "dfu_check": "Patikrinkite, ar pasirinktas DFU įrenginys teisingas"
+    },
+    "update_available": "Yra atnaujinama programinės įrangos versija",
+    "update_latest": "Tai naujausia programinės įrangos versija",
+    "update_success": "Atnaujinimas sėkmingas, spustelėkite mygtuką „Prijungti“, kad prijungtumėte dabartinį įrenginį.",
+    "warning": "Prašome neatjungti įrenginio ir neatnaujinti puslapio, kad išvengtumėte galimos įrenginio žalos.",
+    "write": "Programinės įrangos rašymo metu"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Įrenginio vadovas",
+      "tutorial": "Mokymo programa",
+      "user_feedback": "Vartotojų atsiliepimai"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Kaip nustatyti automatinio miego režimą ir apšvietimo išjungimo pradžios laiką „Launcher“?",
+        "set_keyboard_bounce_time": "Kaip nustatyti klaviatūros atšokimo laiką „Launcher“?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Kaip nustatyti apšvietimo klavišus „Launcher“?",
+        "set_mix_rgb": "Kaip nustatyti „Mix RGB“ „Launcher“?",
+        "set_per_key_rgb": "Kaip nustatyti kiekvieno klavišo RGB „Launcher“?"
+      },
+      "bridge_firmware_update": "Kaip įrašyti Keychron imtuvo programinę aparatinę įrangą",
+      "create_mouse_macro": "Kaip sukurti pelės makrokomandą Launcher aplinkoje",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Kaip atkurti gamyklinius nustatymus ir atnaujinti programinę įrangą „Launcher“?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Kaip tvarkyti savo HE profilį „Launcher“?",
+        "set_gamepad_analog_and_curves": "Kaip nustatyti žaidimų pulto analogą ir kreives „Launcher“?",
+        "set_long_press_switch": "Kaip nustatyti ilgo paspaudimo jungiklį „Launcher“?",
+        "set_one_key_multiple_commands": "Kaip nustatyti vieno klavišo kelias komandas „Launcher“?",
+        "set_snap_click": "Kaip nustatyti „Snap Click“ „Launcher“?",
+        "use_he_mode": "Kaip naudoti HE režimą „Keychron Launcher“?"
+      },
+      "keymap": {
+        "fn_keys_function": "Kaip veikia Fn klavišai „Keychron“ klaviatūrose?",
+        "remap_key": "Kaip pakeisti klavišų priskyrimą „Launcher“?",
+        "set_keymap_language": "Kaip nustatyti klaviatūros išdėstymo kalbą „Launcher“?",
+        "use_different_function_layers": "Kaip naudoti skirtingus funkcijų sluoksnius?"
+      },
+      "key_test": {
+        "custom_sounds": "Kaip pritaikyti klaviatūros garsą?",
+        "perform_keyboard_key_testing": "Kaip atlikti klaviatūros klavišų testavimą „Launcher“?"
+      },
+      "macro": {
+        "create_macro": "Kaip sukurti makrokomandą „Launcher“?"
+      },
+      "make_mouse_factory_reset_setting": "Kaip Launcher aplinkoje atkurti pelės gamyklinius nustatymus",
+      "mouse_angle_adjustment": "Kaip Launcher aplinkoje naudoti kampo reguliavimą",
+      "mouse_firmware_update": "Pelės programinės aparatinės įrangos naujinimo vadovas",
+      "mouse_receiver_firmware_update": "Kaip įrašyti Keychron imtuvo programinę aparatinę įrangą",
+      "quick_start": {
+        "download_and_install_assistant": "Kaip atsisiųsti ir įdiegti „Keychron-Assistant“?",
+        "set_quick_start": "Kaip nustatyti greitąjį paleidimą „Launcher“?"
+      },
+      "set_mouse_customize_buttons": "Kaip Launcher aplinkoje priskirti pelės mygtukus",
+      "set_mouse_debounce_time": "Kaip Launcher aplinkoje nustatyti pelės atšokimo laiką",
+      "set_mouse_dpi_and_polling_rate": "Kaip Launcher aplinkoje nustatyti pelės DPI ir apklausos dažnį",
+      "set_mouse_system_features_setting": "Kaip Launcher aplinkoje nustatyti pelės sistemos funkcijas"
+    },
+    "user_manual": "Vartotojo vadovas"
+  },
+  "issue": {
+    "content": "Turinys",
+    "device": "Įrenginys",
+    "email": "El. paštas",
+    "tips": {
+      "content": "Turinys yra privalomas",
+      "device": "Įrenginys yra privalomas",
+      "email": "Neteisingas el. pašto adresas",
+      "input": "Įveskite turinį",
+      "send": "Ataskaita išsiųsta",
+      "title": "Pavadinimas yra privalomas"
+    },
+    "type": {
+      "1": "Sugedęs mygtukas / nėra atsako",
+      "2": "Prisijungimo problemos",
+      "3": "Aparatinės įrangos gedimas",
+      "4": "Netinkamas išdėstymas / matmenys",
+      "5": "Vairuoklio problema",
+      "6": "Kita",
+      "7": "Pasirinkite atsiliepimo tipą"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Sureguliuokite klaviatūros trackball jutiklio kampą, kad jis tiksliai sektų judesį horizontalia ašimi net ir šiek tiek pakreipus klaviatūrą.",
+    "menu": "Kampo reguliavimas",
+    "preview": "Prieš ir po",
+    "reset": "Grąžinti į 0°",
+    "title": "Kampo reguliavimas"
+  },
+  "keycap": {
+    "character": "Raidiniai klavišai",
+    "fnc": "Funkciniai klavišai",
+    "general": "Bendra",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Skaitmenų klavišai",
+    "symbol": "Simbolių klavišai",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": "Laikymas = viršutinis klavišas (modifikatorius) · Palietimas = apatinis klavišas"
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Klavišų kombinacija",
+      "combo_description": "Pasirinktinis klavišų derinys",
+      "launch_app": "Paleisti programą",
+      "launch_app_description": "Programos paleidimas vienu paspaudimu",
+      "launch_web": "Atidaryti svetainę",
+      "launch_web_description": "Svetainės atidarymas vienu paspaudimu",
+      "macro": "Makrokomanda",
+      "macro_description": "Veiksmų seka",
+      "remap": "Perskirti klavišą",
+      "remap_description": "Priskirti kitą klavišą",
+      "title": "Perskirti klavišą {{key}}",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Įveskite klavišo paspaudimą",
+    "knob_not_support": "Naudojama programinė įranga nepalaiko pritaikymo, prašome ją atnaujinti.",
+    "layer": {
+      "1": "1. Paspauskite ir laikykite, kad laikinai suaktyvintumėte pasirinktą sluoksnį; atleidus klavišą atkuriama pradinė reikšmė.",
+      "2": "2. Veikia tik pereinant iš žemesnio sluoksnio į aukštesnį; pereinant iš aukštesnio į žemesnį neveiks.",
+      "3": "1. Spustelėkite, kad išjungtumėte / suaktyvintumėte pasirinktą sluoksnį; išjungus pasirinktą sluoksnį bus pasirinktas aukščiausias aktyvus sluoksnis.",
+      "4": "2. Numatytojo sluoksnio išjungti negalima; jei išjungiami visi sluoksniai, naudojamas numatytasis sluoksnis.",
+      "5": "Ilgo paspaudimo funkcija tokia pati kaip MO; 5 paspaudimų funkcija tokia pati kaip TG",
+      "6": "1. Spustelėkite / ilgai paspauskite, kad suaktyvintumėte sluoksnį; suaktyvinti galima tik pereinant iš žemesnio į aukštesnį lygį.",
+      "7": "Snap Tap palaiko tik magnetinius jungiklius",
+      "8": "Spustelėkite, kad vienpusiu būdu suaktyvintumėte pasirinktą sluoksnį, neskiriant aukštesnių ir žemesnių sluoksnių.",
+      "9": "Spustelėjus vieną elementą laikinai suaktyvinamas tikslinio elemento numatytasis sluoksnis, neskiriant aukštesnių ir žemesnių sluoksnių.",
+      "10": "1. Klaviatūrai netekus maitinimo, ji grįžta į numatytąjį sluoksnį, atitinkantį sistemos jungiklio nustatymą (pvz., Windows atitinka 2 sluoksnį, o macOS — 0 sluoksnį).",
+      "11": "2. Kai kurie klaviatūrų modeliai neturi fizinio sistemos jungiklio; jie paprastai grįžta į fiksuotą numatytąjį sluoksnį, pvz., 0 sluoksnį.",
+      "error_info": "Jūsų klaviatūros sistemos nustatymas neatitinka kompiuterio sistemos; modifikavimo klavišų funkcijos gali pasikeisti.",
+      "tip": "patarimas:"
+    },
+    "modal": {
+      "combo": {
+        "description": "Pasirinkite vieną ar kelis modifikavimo klavišus ir pagrindinį klavišą.",
+        "modifier_keys": "Modifikavimo klavišai",
+        "press_primary_key": "Paspauskite pagrindinį klavišą",
+        "primary_key": "Pagrindinis klavišas",
+        "title": "Klavišų kombinacija"
+      },
+      "launch_app": {
+        "app": "Programa",
+        "description": "Paspauskite šį klavišą, kad atidarytumėte priskirtą programą.",
+        "no_available_apps": "Nėra pasiekiamų programų",
+        "search_apps": "Ieškoti programų",
+        "title": "Paleisti programą"
+      },
+      "launch_web": {
+        "description": "Paspauskite šį klavišą, kad atidarytumėte priskirtą svetainę.",
+        "title": "Atidaryti svetainę",
+        "web_page_url": "Svetainės URL"
+      },
+      "macro": {
+        "description": "Įrašykite makrokomandą tiesiai įvesties laukelyje: paspausti klavišai įrašomi iš eilės.",
+        "macro_keys": "Makrokomandos klavišai",
+        "press_key": "Paspauskite klavišą, kurį norite įrašyti",
+        "title": "Įrašyti makrokomandą"
+      },
+      "remap": {
+        "description": "Kuo pakeisti „{{key}}“?",
+        "press_key": "Paspauskite klavišą, kurį norite priskirti",
+        "primary_keys": "Pagrindiniai klavišai",
+        "title": "Perskirti klavišus"
+      }
+    },
+    "modtap": {
+      "double": "Dvigubas palietimas",
+      "held": "Laikymas",
+      "heldTip": "Laikant",
+      "heldUnsupported": "Dabartinėje programinėje aparatinėje įrangoje laikymui palaikomi tik modifikavimo klavišai (arba jų deriniai) ir MO(n) sluoksniai",
+      "noKey": "Pirmiausia klaviatūroje pasirinkite klavišą",
+      "selectKey": "Pasirinkite klavišą",
+      "tap": "Palietimas",
+      "tapTip": "Palietus"
+    },
+    "reset": {
+      "all": "Patvirtinti visų nustatymų atkūrimą?",
+      "single": "Patvirtinti šio mygtuko nustatymą iš naujo?",
+      "title": "Ar tikrai norite nustatyti iš naujo?"
+    },
+    "scrollWheel": {
+      "scroll": "Slinkimas kairėn ir dešinėn",
+      "title": "Slinkimo ratukas",
+      "volume": "Garsumo reguliavimas"
+    },
+    "sidePad": {
+      "scroll": "Slinkimas aukštyn ir žemyn",
+      "selectFirst": "Pirmiausia klaviatūroje pasirinkite šoninį skydelį",
+      "title": "Šoninis skydelis",
+      "volume": "Garsumo reguliavimas"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Prieš pridėdami daugiau, pirmiausia patvirtinkite dabartinį sąrašo turinį",
+      "alreadyExists": "Toks klavišų derinys jau yra",
+      "bindList": "Priskirtos komandos",
+      "disTapLayer": "Sluoksnį galima priskirti tik laikymui",
+      "duplicateKey": "Šis klavišas jau įrašytas",
+      "emptyList": "Spustelėkite žemiau esantį +, kad pridėtumėte vienalaikio paspaudimo priskyrimą",
+      "emptyOutput": "Nustatykite palietimo arba laikymo išvesties klavišą",
+      "held": "Laikymas",
+      "maxLen": "Galima įrašyti ne daugiau kaip keturis klavišus",
+      "maxList": "Viršytas didžiausias saugomų įrašų skaičius",
+      "minLen": "Įrašykite bent du klavišus",
+      "noRow": "Pirmiausia sąraše pridėkite arba pasirinkite priskyrimą",
+      "selectKey": "Pasirinkite klavišą",
+      "tap": "Palietimas",
+      "titlePlaceholder": "Įveskite pavadinimą"
+    },
+    "tabs": {
+      "assist": "Spartusis paleidimas",
+      "basic": "Paprastas",
+      "custom": "Keičiamas",
+      "layers": "Sluoksnis",
+      "macro": "Makrokomanda",
+      "media": "Medija",
+      "modtap": "Laikymas / palietimas",
+      "mouse": "Pelė",
+      "qmk_lighting": "Apšvietimas",
+      "scroll_wheel": "Slinkimo ratukas",
+      "side_pad": "Šoninis skydelis",
+      "simultaneous": "simultaneous",
+      "special": "Specialus mygtukas",
+      "touchpad": "Slinkimo skydelis",
+      "trackball": "trackball",
+      "wt_lighting": "Apšvietimas"
+    },
+    "touchpad": {
+      "minScrollStep": "Mažiausias slinkimo žingsnis",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Priverstiniai gestai",
+      "forceGestureDesc": "Aukščiau nurodyti gestai suveikia judinant trackball, nelaikant gestų klavišo",
+      "forceScroll": "Priverstinis slinkimas",
+      "forceScrollDesc": "Judinant trackball atliekamas slinkimas; negalima įjungti kartu su priverstiniais gestais",
+      "gestureNotConfigured": "Pirmiausia nustatykite ir išsaugokite gestus",
+      "layer": {
+        "distance": "Slinkimo atstumas",
+        "distanceDesc": "Slinkimo atstumas, kurį pasiekus perjungiamas sluoksnis (1-80px)",
+        "distancePlaceholder": "Įveskite 1-80px",
+        "idleTime": "Neveiklumo laikas",
+        "idleTimeDesc": "Automatinis atkūrimas po neveiklumo (s)",
+        "idleTimePlaceholder": "Įveskite 0.1-3s",
+        "layer": "Tikslinis sluoksnis",
+        "layerDesc": "Sukant rutuliuką perjungiama į šį klavišų sluoksnį",
+        "layerPlaceholder": "Įveskite 0-{{max}}",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Atkurti numatytuosius",
+        "tip": "Sukant rutuliuką ir viršijus nustatytą atstumą, perjungiama į tikslinį sluoksnį; praėjus neveiklumo laikui, grįžtama automatiškai",
+        "title": "Sluoksnių perjungimas rutuliuku"
+      },
+      "maxMods": "Galima pasirinkti ne daugiau kaip du modifikavimo klavišus",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Priimti / Leisti",
+    "capture_hint": "Spustelėkite sritį apačioje ir vienu metu paspauskite sparčiuosius klavišus.",
+    "choose_tool": "Pasirinkite savo DI programavimo įrankį",
+    "choose_tool_desc": "Pasirinkite codex, claude arba tinkintą profilį ir susipažinkite su savo makrokomandų klaviatūra.",
+    "confirm": "Patvirtinti",
+    "custom": "Tinkintas {{index}}",
+    "custom_shortcut": "Tinkintas spartusis klavišas",
+    "dictation": "Diktavimo nuostatos",
+    "dictation_desc": "Naudokite šį klavišą balso įvesčiai. Pasirinkite būdą:",
+    "dictation_key": "Diktavimas",
+    "dictation_title": "Klavišas {{index}}: Diktavimas",
+    "finish": "Baigti",
+    "got_it": "Supratau",
+    "guide": "Naudotojo vadovas",
+    "guide_preview_done": "Vadovas baigtas.",
+    "mac_dictation_image_alt": "Mac klaviatūros nuostatos: įjunkite diktavimą, pasirinkite tinkintą spartųjį klavišą ir paspauskite Command ir H.",
+    "mac_dictation_step1": "Atidarykite Sistemos nuostatos › Klaviatūra ir įjunkite diktavimą.",
+    "mac_dictation_step2": "Skiltyje Spartusis klavišas pasirinkite Tinkinti…",
+    "mac_dictation_step3": "Paspauskite",
+    "mac_dictation_title": "Diktavimo nustatymas Mac kompiuteryje",
+    "mac_setup": "Mac kompiuteryje reikia atlikti pradinį nustatymą.",
+    "main_key": "Pagrindinis klavišas",
+    "manual_hint": "Pasirinkite modifikavimo klavišus, tada paspauskite pagrindinį klavišą.",
+    "manual_select": "Nepavyksta įrašyti? Pasirinkite rankiniu būdu",
+    "microphone_notice": "Prieš naudodami diktavimą, prijunkite mikrofoną ir suteikite operacinės sistemos reikalaujamus leidimus.",
+    "modifiers": "Modifikavimo klavišai",
+    "new_chat_key": "Naujas pokalbis",
+    "next": "Toliau",
+    "open_system_settings": "Atidaryti Sistemos nuostatas",
+    "previous": "Atgal",
+    "profiles": "Profiliai",
+    "profile_keys": "{{profile}} klavišų peržiūra",
+    "profile_keys_desc": "Pažiūrėkite, ką atlieka kiekvienas klavišas, tada pasirinkite diktavimo būdą. Tai pavyzdiniai rekomenduojami spartieji klavišai.",
+    "reject_key": "Atmesti / Pristabdyti",
+    "rerecord": "Įrašyti iš naujo",
+    "skip_dictation": "Praleisti diktavimo klavišą",
+    "skip_guide": "Praleisti vadovą",
+    "system_dictation": "Sistemos diktavimas",
+    "view_method": "Žiūrėti instrukcijas",
+    "waiting_key": "Laukiama klavišų…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Pasirinktinis",
+      "default_layer": "Numatytasis sluoksnis",
+      "display": "Pasirinkite rodomą sluoksnį",
+      "functional": "Faktinis funkcinis sluoksnis",
+      "funtional": "Dabartinis",
+      "warn": "Jei mygtukai neveikia, perjunkite sistemos jungiklį ir vėl įjunkite maitinimą."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": ".Ar norėtumėte pereiti prie...",
+    "connect": {
+      "1": "Prijunkite įrenginį kabeliu arba 2.4G imtuvu. \n(kai kurie modeliai palaiko tik laidinį režimą)",
+      "2": "Spustelėkite mygtuką „Prijungti“ viršutiniame kairiajame kampe ir pasirinkite norimą nustatyti įrenginį."
+    },
+    "detectedKeyboardLanguage": "Aptikome, kad jūsų klaviatūros kalba yra...",
+    "guide_tip": "Vadovaukitės žemiau pateiktu vadovu, kad prijungtumėte savo įrenginį",
+    "keepCurrentSetting": "Išsaugoti dabartinius nustatymus",
+    "lang": "Išdėstymo kalba",
+    "resetSuccessContent": "Klaviatūros išdėstymas buvo sėkmingai nustatytas iš naujo",
+    "resetSuccessTitle": "Nustatyta iš naujo sėkmingai",
+    "select_device": "Pasirinkite norimą prijungti įrenginį",
+    "switchImmediately": "Perjungti iškart"
+  },
+  "light": {
+    "ai": {
+      "generate": "Generuoti",
+      "generating": "generuojama",
+      "han_not_allowed": "Įveskite tinkamus simbolius.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Įveskite raidę / skaičių / simbolį",
+      "tip": "Įveskite simbolį ir spustelėkite „Generuoti“. Ženklas bus rodomas pagrindinės klavišų srities centre pagal dabartinį klaviatūros išdėstymą."
+    },
+    "brightness": "Šviesumas",
+    "color": "Spalva",
+    "common": {
+      "setting_color": "Spalvos nustatymas"
+    },
+    "commonColor": "Dažnos spalvos",
+    "customColor": "Apibrėžkite spalvas",
+    "decorate_light": {
+      "0": "Jokie",
+      "1": "Solidi",
+      "2": "Kvėpavimas",
+      "3": "Ciklo atspalvis",
+      "4": "Arklių lentynės"
+    },
+    "effect": "Efektas",
+    "effect speed": "Greitis",
+    "hue": "Chromatinis intensyvumas",
+    "layer2": "RGB Zona",
+    "led": {
+      "sub": {
+        "title": "Patarimas: nustatydami spalvą, pasirinkite LED juostą žemiau."
+      },
+      "title": "Šviesos juosta"
+    },
+    "level": "Lygis",
+    "mix": {
+      "config": "Pasirinkti efektą",
+      "hxxg": {
+        "hue": "Atspalvis",
+        "saturability": "Sodrumas",
+        "speed": "Greitis"
+      },
+      "rk": "Ši funkcija leidžia toje pačioje klaviatūroje nustatyti 2 skirtingas mygtukų zonas skirtingiems RGB šviesos efektams. Kiekvienai zonai galite nustatyti skirtingus laiko periodus cikle, o kiekvieną laiko periodą galima nustatyti su skirtingais RGB šviesos efektais.",
+      "timeLine": {
+        "second_tips": "Sekundžių įvestis yra per didelė arba per maža.",
+        "title": "Laiko juosta"
+      },
+      "verify_duration": {
+        "tip1": "Įveskite skaičių didesnį nei 1 ir mažesnį nei 99!",
+        "tip2": "Tik du dešimtainiai gali būti įvesti",
+        "tip3": "Įvesta reikšmė yra per didelė",
+        "tip4": "Įvesta reikšmė yra per maža"
+      }
+    },
+    "notSupport": "Įrenginys nepalaiko apšvietimo nustatymų",
+    "perkey": {
+      "effect": "Efekto pasirinkimas",
+      "effects": {
+        "0": "Bendriniai",
+        "1": "Kvėpavimas",
+        "2": "Vieno mygtuko reakcija",
+        "3": "Kaimyninio mygtuko atsakas",
+        "4": "Visa klaviatūra"
+      },
+      "redo": "perdaryti",
+      "region": "Zonos pasirinkimas",
+      "region_select": "Pasirinkite zoną",
+      "region_tip": "Pasirinkite klaviatūros mygtukų zoną ir nustatykite spalvą. Spustelėkite „Išsaugoti“, kad pakeistumėte atitinkamos zonos spalvą",
+      "rk": "Kiekvieno mygtuko spalvą galima nustatyti atskirai. Mygtuko spalvą galite pakeisti jį pasirinkdami, spustelėdami sritį, kurioje nustatyta spalva, pakeisdami spalvą ir išsaugodami.",
+      "save_warn": "Per daug RGB zonų, ištrinkite kelias RGB zonas ir bandykite dar kartą.",
+      "select_tip": "Pasirinktas mygtukas nesukuria zonos",
+      "select_warn": "Pasirinkite mygtuką",
+      "undo": "anuliuoti"
+    },
+    "saturation": "Sodrumas",
+    "settingAllBrightnessArea": "Visų zonų šviesumo nustatymas",
+    "tabs": {
+      "ai_light": "DI šviesos efektai",
+      "decorate_light": "Dekoratyvinė šviesa",
+      "indication": "Indikatoriaus šviesa",
+      "led_light": "Šviesos juostos valdymas",
+      "mix_rgb": "Maišyti RGB",
+      "perkey_rgb": "Atskirų mygtukų RGB",
+      "screen": "Ekrano reguliavimas",
+      "selection": "Apšvietimas",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Šviesumas"
+  },
+  "lights": {
+    "0. None": "Jokie",
+    "1. Solid Color": "Solidi spalva",
+    "10. Cycle Pinwheel": "Ciklo vėjo malūnas",
+    "11. Cycle Spiral": "Ciklo spiralė",
+    "12. Dual Beacon": "Dvigubas švyturys",
+    "13. Rainbow Beacon": "Vaivorykštės švyturys",
+    "14. Jellybean Raindrops": "Jellybean lietaus lašai",
+    "15. Pixel Rain": "Pikselių lietus",
+    "16. Typing Heatmap": "Rašymo šilumos žemėlapis",
+    "17. Digital Rain": "Skaitmeninis lietus",
+    "18. Reactive Simple": "Reaktyvus paprastas",
+    "19. Reactive Multiwide": "Reaktyvus daugiaplanis",
+    "2. Breathing": "Kvėpavimas",
+    "20. Reactive Multinexus": "Reaktyvus daugiasluoksnis",
+    "21. Splash": "Purslas",
+    "22. Solid Splash": "Solidus purslas",
+    "23. Per Key Rgb": "Atskirų mygtukų RGB",
+    "3. Band Spiral Val": "Juostinė spiralinė Val",
+    "4. Cycle All": "Visas ciklas",
+    "5. Cycle Left Right": "Ciklas Kairėn Dešinėn",
+    "6. Cycle Up Down": "Ciklas aukštyn žemyn",
+    "7. Rainbow Moving Chevron": "Vaivorykštės judantis ševronas",
+    "8. Cycle Out In": "Ciklas į išorę ir į vidų",
+    "9. Cycle Out In Dual": "Dvigubas ciklo išėjimas"
+  },
+  "macro": {
+    "allchar": "Visi simboliai",
+    "anyKey": "Sustabdyti bet kuriuo klavišu",
+    "closeDelay": "Išjungti uždelsimą",
+    "code": "Kodo įvestis",
+    "common": {
+      "flash": "Įrašyti",
+      "title": "Norėdami priskirti makrokomandą, pasirinkite ją, tada spustelėkite mygtuką ant pelės viršuje."
+    },
+    "config": "Konfigūracija",
+    "delay": "Užvėlinimai",
+    "delaySet": "Laiko uždelsimas",
+    "dynamicDelay": "Dinaminis uždelsimas",
+    "endREC": "Stabdyti įrašymą",
+    "enterDown": "Įterpti žemyn",
+    "enterUp": "Įterpti aukštyn",
+    "fixedDelay": "Fiksuotas uždelsimas",
+    "hold": "Sustabdyti atleidus",
+    "inputdelay": "Įveskite uždelsimo laiką",
+    "inputtexct": "Pridėti tekstą",
+    "insertDelay": "Įterpti uždelsimą",
+    "keydown": "Nuspauskite",
+    "keyup": "Atleiskite",
+    "loopCount": "Ciklo kiekis",
+    "loopCurrentDown": "Nuspauskite Stop",
+    "loopDown": "Savavališkas mygtuko sustabdymas",
+    "loopOne": "Vienkartinis ciklas",
+    "loopSet": "Kartojimo nustatymai",
+    "loopUp": "Atleidimo sustabdymas",
+    "macroReccord": "Įrašyti",
+    "macroSetup": "Makrokomandos nustatymas",
+    "mouse": "Pelė",
+    "notEqual": "Aptikti nuspausti mygtukai, Norite tęsti?",
+    "record": "Įrašyti",
+    "rename": "Pervadinti",
+    "save": "Išsaugoti",
+    "setRepeatCount": "Kartojimų skaičius",
+    "specialText": "Tekstinis specifiškumas",
+    "startREC": "Pradėti įrašymą",
+    "stop": "Sustabdyti",
+    "text": "Pridėti tekstą",
+    "texttype": "Galima įvesti tik anglų kalbą, skaičius ir pagrindinius simbolius.",
+    "tip": {
+      "clickCopy": "Spustelėkite, jei norite nukopijuoti tekstą",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Čia fiksuotas vėlavimas rodo, kad jis yra įterptas į kiekvieną įvykį, o įvykis apima atidėtą įvykį.",
+      "keyDelay": "Uždelsimas: {200},Unit:MS",
+      "keyDown": "Nustatyti iš naujo: {-KC_A}",
+      "keyText": "Tekstas: ABCDEF",
+      "keyUp": "Nuspauskite: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Įveskite norimą vykdyti makro.",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Sustabdyti paspaudus dar kartą"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Magnetinis",
+      "mechanical": "Mechaninis",
+      "tip": "patarimas",
+      "title": "Jungiklių statistika"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Pradėti kalibraciją",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Kai kurių valdiklių, pvz., penkių krypčių rankenėlės, kalibruoti nereikia.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Analoginis kreivės profilis",
+      "save": "Išsaugoti kreivę",
+      "title": "Rocker kreivės nustatymai"
+    },
+    "directive": {
+      "bottomBack": "Atgarąsį atgal",
+      "bottomIn": "Įėjimas iš apačios",
+      "bottomOut": "Pasiekioti apačią",
+      "trigger": "Pradinės aktyvatoriaus"
+    },
+    "distance": {
+      "advance_mode": "Išplėstinis",
+      "basic_mode": "Paprastas",
+      "current": "Dabartiniai mygtukai",
+      "globalDis": "Pasirinkti viską",
+      "globalRt": "Nustatyti visų mygtukų Triggers",
+      "limitTip": "Reikšmė viršijo ribą. Įveskite dar kartą.",
+      "magnet_calibrate": "Trigger demo",
+      "magnet_calibrate_point": "Trigger taškas",
+      "magnet_calibrate_tip": "Trigger Demo palaiko tik vieną mygtuką",
+      "magnet_calibrate_tip_desc": "Pasirinkite ir įjunkite viršutiniame dešiniajame kampe esantį mygtuką, kad būtų parodytas pasirinkto klavišo suveikimo aktyvavimas.",
+      "magnet_calibrate_tip_empty": "Pasirinkite mygtuką",
+      "profile_help": "spustelėje „fn“ + „p“ + „z / x / c“, galite greitai perjungti profilį į 1 / 2 / 3 profilį",
+      "result": "Įvesti mygtukų reikšmes",
+      "sensitive": "Jautrumas",
+      "setting": "Nustatyti Veikimo atstumą",
+      "show_mode_dis": "Veikimo atstumas",
+      "show_mode_hide": "Nėra duomenų",
+      "show_mode_rt": "Rapid Trigger",
+      "speed_trigger": "Rapid Trigger",
+      "trigger_distance": "(Nuspausti) Trigger atstumą",
+      "trigger_distance_reset": "(Atleisti) Nustatyti atstumą iš naujo",
+      "trigger_distance_twice": "(Nuspausti) Trigger atstumą"
+    },
+    "dkr": {
+      "desc": "Max trigger count",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Išvalyti priskyrimą",
+      "left_emu": "Emuliuoti kairę",
+      "reflect": {
+        "conflict": "Šis mygtukas nustatytas"
+      },
+      "titles": {
+        "1": "Joystick mygtukų pasirinkimas",
+        "2": "Joystick mygtuko nustatymas",
+        "4": "Įjungti arba išjungti klaviatūros mygtukus",
+        "5": "Įjunkite, jei norite galėti vesti tekstą Joystick simuliacijoje, išjunkite, jei nenorite leisti.",
+        "6": "Joystick efekto demo",
+        "7": "Valdiklio atpažinimo funkcija",
+        "8": "1. Išjungus klaviatūra nebebus atpažįstama kaip valdiklis.",
+        "9": "2. Atlikus bet kokius su šia funkcija susijusius veiksmus, pakeitimai įsigalios tik atjungus ir vėl prijungus kabelį.",
+        "10": "Standartinis valdiklis",
+        "11": "Xbox valdiklis",
+        "12": "Valdiklio režimo pasirinkimas",
+        "13": "Perjungus į valdiklio režimą, pakeitimas įsigalios tik atjungus ir vėl prijungus kabelį.",
+        "xbox": "1. Pakeitimai įsigalios tik atjungus ir vėl prijungus kabelį įjungus arba išjungus Xbox.</br>2. Xbox nesuderinamas su macOS sistema."
+      }
+    },
+    "mode": {
+      "default": "Numatytasis",
+      "gamepad": "Žaidimų pultelis",
+      "gaming": "Žaidimai"
+    },
+    "multi_cmd": {
+      "b": "Įvestis apačioje",
+      "fulfilled": "Laisva vieta užpildyta. Ištrinkite esamas komandas, kad nustatytumėte naują.",
+      "list": "Komandų susiejimų sąrašas",
+      "setting": "Keletas komandu viename mygtuke",
+      "test": "Test mygtukai"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy palaiko tik magnetinius jungiklius",
+      "only_support_magnetic": "Pasirinkti mechaniniai jungikliai. Šis meniu palaiko tik magnetinius jungiklius."
+    },
+    "profile": "Profilis",
+    "rename": "Pervadinti",
+    "simulate": "Simuliuoti",
+    "snap_tap": {
+      "absolute_priority": "Absoliutus prioritetas",
+      "AP": "Priskirkite vienam iš dviejų klavišų aukštesnį suveikimo prioritetą, kai paspaudžiama vienu metu.</br>*Spustelėkite klavišo centre esančią piktogramą, kad perjungtumėte prioritetą.",
+      "cancel_mode": "Neutralus",
+      "CM": "Galite nustatyti du mygtukus. Kai abu mygtukai paspaudžiami vienu metu, nė vienas iš jų nesuveiks.",
+      "create": "sukurti",
+      "key_exist": "Konfigūracijos mygtukas jau egzistuoja",
+      "last_key_priority": "Paskutinio klavišo prioritetas",
+      "LKP": "Galima nustatyti du mygtukus taip, kad paspaudus abu vienu metu, paskutinis suaktyvintas mygtukas būtų aktyvus, tuo pačiu metu, kai kitas mygtukas būtų atleistas.",
+      "SC": "Galite nustatyti du mygtukus taip, kad paspaudus abu vienu metu, vienas būtų paspaustas stipriau, o kitas – atstatomas į pradinę būseną.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Ar tikrai norite perjungti?",
+    "sure_switch_gamepad_desc": "Perjungus į žaidimų valdiklio režimą, kai kurie mygtukai nebeveiks.",
+    "tab": {
+      "calibration": "Kalibracija",
+      "curve": "Kreivė",
+      "distance": "Veikimo atstumas",
+      "exit_calibration": "Išeiti iš kalibracijos",
+      "joystick_reflect": "Gamepad simuliacija",
+      "multi_cmd": "Keletas komandu viename mygtuke",
+      "snap_tap": "SOCD",
+      "toggle": "Ilgo-paspaudimo mygtukas",
+      "toggle_tip": "Ši funkcija leidžia vienu paspaudimu greitai suaktyvinti mygtuką.",
+      "turbo": "Turbo režimas",
+      "turbo_tip": "Paspaudus mygtuką sukuria nenutrūkstamo spustelėjimo efektą"
+    },
+    "toggle": {
+      "drk_guide_tip": "Ši funkcija lemia, kad kuo giliau paspausite klavišą, tuo daugiau kartų jis suaktyvinamas.",
+      "keySpeed": {
+        "times": "Didžiausias suveikimų skaičius",
+        "title": "Klavišo paspaudimo greitis",
+        "unit": "kartų"
+      },
+      "selected": "Pasirinkti klavišai",
+      "set": "Nustatyti mygtukai",
+      "title": "Atverti"
+    }
+  },
+  "menu": {
+    "addconnect": "Pridėti įrenginį",
+    "assist": "Sparčioji paleistis",
+    "bluetooth_firmware": "Belaidė programinė įranga",
+    "disconnect": "Atjungti",
+    "expTools": "Išplėtimo įrankiai",
+    "fr_firmware": "Receiver atnaujinimas",
+    "help": "Pagalbos centras",
+    "issue": "Klaidų pranešimas",
+    "keyboard_advance": "Išplėstinis režimas",
+    "keyboard_firmware": "Programinės įrangos naujinimas",
+    "keyboard_he": "Magnetinės funkcijos",
+    "keyboard_light": "Apšvietimas",
+    "keyboard_macro": "Klaviatūros makrokomandos",
+    "keyboard_map": "Išdėstymas",
+    "keyboard_test": "Mygtukų testas",
+    "keyset": "Action",
+    "scroll": "Patobulintas slinkimas",
+    "setting": "Nustatymai",
+    "switchSetting": "Mygtuko nustatymas"
+  },
+  "mouse": {
+    "batteryLife": "baterijos veikimo laikas",
+    "common": {
+      "disableKey": "Ar tikrai norite išjungti šį mygtuką?",
+      "resetAll": "Ši operacija ištrins visus išsaugotus duomenis. Tęsti?",
+      "resetBtn": "Atkurti numatytuosius nustatymus?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Laidinis",
+      "customDPITips": "Galima nustatyti pasirinktines DPI reikšmes ir priskirti jas konkretiems klavišams; laikant nuspaustą klavišą suveiks atitinkamas nustatymas.",
+      "dpiTip": "DPI (taškai colyje) nustato žymeklio jautrumą — didesnė reikšmė perkelia žymeklį toliau esant tam pačiam rankos judesiui.",
+      "gear": "Lygiai",
+      "previousSetting": "Jei per {{time}} sekundes nebus atliktas joks veiksmas, patvirtinimas bus atliktas automatiškai. Norėdami grįžti prie ankstesnių nustatymų, spustelėkite „Grąžinti“.",
+      "properties": "Sistemos pelės nustatymai",
+      "properties_open": "Atidaryti sistemos pelės nustatymus",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Atnaujinimo dažnis",
+      "reportRateDesc": "Palaiko iki 8000Hz",
+      "reportTip": "Koreguokite, kaip dažnai įrenginys siunčia ataskaitas į kompiuterį.",
+      "title": "DPI nustatymai",
+      "wireless": "2.4GHz",
+      "xyTip": "X ašies DPI valdo žymeklio jautrumą horizontalia kryptimi; Y ašies DPI valdo vertikalią kryptį.",
+      "xy_split_label": "X/Y atskyrimas"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Įprastas",
+      "custom_mode": "Pasirinktinis",
+      "desc": "Dinamiškai reguliuoja žymeklio jautrumą pagal realiuoju laiku matuojamą pelės judėjimo greitį.",
+      "jump_mode": "Šuolinis",
+      "mode": "Režimo pasirinkimas",
+      "multiplier": "Išvesties daugiklis",
+      "natural_mode": "Laipsniškas",
+      "speed": "Įvesties greitis",
+      "title": "Dinaminis DPI"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Gilus",
+      "distinguish_key": "Nepriklausomi kairysis / dešinysis mygtukai",
+      "gear": "pakopa",
+      "left_btn": "Kairysis mygtukas",
+      "light_blocked": "Optinis kelias blokuojamas",
+      "light_desc": "Ramybės būsenoje šviesos spindulys yra blokuojamas, todėl spustelėjimas neregistruojamas. Paspaudus mygtuką kelias atsilaisvina — šviesa pasiekia jutiklį ir suveikia spustelėjimas, be metalinių kontaktų, kurie susidėvėtų ar laikui bėgant sukeltų dvigubą spustelėjimą.",
+      "light_led": "LED",
+      "light_mode": "Optinis",
+      "light_pd": "Šviesos jutiklis",
+      "light_triggered": "Suveikė",
+      "magnet_desc": "Pasirinkite, kaip giliai paspausti, kad būtų užregistruotas spustelėjimas.",
+      "magnet_mode": "Magnetinis",
+      "motor_desc": "Nustatykite vibracijos stiprumą.",
+      "motor_tip": "Nustatykite vibracijos stiprumą.",
+      "motor_trigger": "Haptinis grįžtamasis ryšys",
+      "off": "OFF",
+      "right_btn": "Dešinysis mygtukas",
+      "rt_desc": "Nustatykite, kiek reikia pajudėti, kad mygtukas būtų atleistas ir vėl suveiktų.",
+      "rt_tip1": "Rapid Trigger:</br>Užregistravus pirmąjį spustelėjimą, pakėlus mygtuką nustatytu atstumu jis laikomas atleistu, o vėl nuspaudus nustatytu atstumu suveikia kitas spustelėjimas. Mygtuko nereikia visiškai atleisti.</br>Suveikimas nustato, kaip giliai reikia paspausti pirmajam spustelėjimui. Rapid Trigger nustato, kiek reikia pajudėti, kad mygtukas būtų atleistas ir vėl suveiktų.",
+      "rt_tip2": "Bendros eigos riba:</br>Suveikimo eigos ir Rapid Trigger eigos nustatymų suma negali viršyti visos eigos (pavyzdžiui, jei visa eiga yra 12 pakopų, o suveikimo eiga – 5 pakopos, didžiausia galima Rapid Trigger eiga – 7 pakopos).",
+      "shared_btn": "Pelės mygtukai",
+      "title": "Pelės mygtukų suveikimo nustatymai",
+      "travel_easy": "Lengvai suveikia",
+      "travel_easy_tip": "Spustelėjimas gali būti užregistruotas net lengvai paspaudus. Laikant pirštą ant mygtuko galimi atsitiktiniai spustelėjimai (pvz., netyčinis šūvis žaidime arba per klaidą spustelėtas elementas). Tokiu atveju padidinkite suveikimo atstumą.",
+      "travel_hard": "Sunkiai suveikia",
+      "travel_hard_tip": "Kad spustelėjimas būtų užregistruotas, reikia paspausti giliau. Lengvi paspaudimai gali būti neužregistruoti (pvz., žaidime neiššaunama arba norint pasirinkti elementą tenka spausti dar kartą). Tokiu atveju sumažinkite suveikimo atstumą.",
+      "travel_recommend": "rekomenduojama",
+      "travel_recommend_tip": "Rekomenduojama",
+      "travel_tip": "Galimi atsitiktiniai suveikimai",
+      "trigger_point": "Suveikimo nustatymai",
+      "trigger_travel": "Suveikimas"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "Paspaudimų: {{count}}",
+      "current_level": "Lygis",
+      "hold": "Laikymas",
+      "idle": "Paspauskite pelės mygtuką ir išbandykite",
+      "last_hold": "Paskutinis laikymas",
+      "optical_title": "Optinis signalas",
+      "press_level": "Suveikimo lygis: {{level}}",
+      "reset": "Spustelėkite, jei norite nustatyti iš naujo",
+      "travel_title": "Eiga realiuoju laiku"
+    },
+    "key": {
+      "backward": "Atgal",
+      "brightnessDown": "Mažinti ryškumą",
+      "brightnessUp": "Didinti ryškumą",
+      "calculate": "Skaičiuotuvas",
+      "colorSwitch": "Apšvietimo spalvos perjungimas",
+      "copy": "Kopijuoti",
+      "customDpi": "Pasirinktinis DPI",
+      "cut": "Iškirpti",
+      "default": "Numatytasis",
+      "dock": "Doko įjungimas / išjungimas",
+      "downScroll": "Slinkti žemyn",
+      "dpiLoop": "Perjungti DPI ciklu",
+      "email": "El. paštas",
+      "fn": "Fn",
+      "forward": "Pirmyn",
+      "he": "Optinis / magnetinis mikrojungiklis",
+      "home": "Rodyti desktop",
+      "homePage": "Atidaryti pagrindinį puslapį",
+      "launchPad": "Launchpad",
+      "left": "Kairys mygtukas",
+      "leftClick": "Kairys mygtukas",
+      "leftDouble": "Dvigubas kairysis spustelėjimas",
+      "leftLock": "Kairiojo mygtuko fiksavimas",
+      "leftScroll": "Slinkti kairėn",
+      "leftScrollSustain": "Nenutrūkstamas slinkimas kairėn",
+      "leftTilt": "Pakreipti kairėn",
+      "left_lock": "Kairiojo paspaudimo fiksavimas",
+      "lickDoubleClick": "Dvigubas kairysis spustelėjimas",
+      "light": "Lempos efektas",
+      "lightModeSwitch": "Spalvingo kvėpavimo ciklas",
+      "loop": "Ciklas",
+      "loopColorfulBreathing": "Spalvingo kvėpavimo ciklas",
+      "loopDpi": "Perjungti DPI ciklu",
+      "loopOpticalMagnetic": "Optinio / magnetinio ciklas",
+      "loopPollingRate": "Perjungti apklausos dažnį ciklu",
+      "middle": "Vidurinis mygtukas",
+      "middleClick": "Vidurinis mygtukas",
+      "modeToggleAll": "Perjungti optinį / magnetinį",
+      "mute": "Nutildyti",
+      "myComputer": "Mano kompiuteris",
+      "next": "Sękantis",
+      "nextDpi": "Sękantis DPI",
+      "nextPollingRate": "Kitas apklausos dažnis",
+      "pageDown": "Puslapis žemyn",
+      "pageUp": "Puslapis aukštyn",
+      "paste": "Įklijuoti",
+      "pause": "Pradėti/Sustabdyti",
+      "player": "žaidėjas",
+      "prevDpi": "Praeitas DPI",
+      "previous": "Praeitas",
+      "prevPollingRate": "Praeitas atnaujinimo dažnis",
+      "refresh": "Atnaujinti",
+      "restoreFactory": "Gamyklinė atstata",
+      "right": "Dešinys mygtukas",
+      "rightClick": "Dešinys mygtukas",
+      "rightScroll": "Slinkti dešinėn",
+      "rightScrollSustain": "Nenutrūkstamas slinkimas dešinėn",
+      "rightTilt": "Paverskite dešinėn",
+      "screenshot": "Ekrano kopija",
+      "scrollLeftClick": "Paverskite dešinėn",
+      "scrollRightClick": "Pakreipti kairėn",
+      "sideKey": "Šoninis mygtukas",
+      "speedSwitch": "Apšvietimo greičio perjungimas",
+      "stop": "Sustabdyti",
+      "swichLight": "Šviesos efektų perjungimas",
+      "switchApp": "Perjungti programą",
+      "task": "Misijos valdymo centras",
+      "trackballToScroll": "Trackball slinkimui",
+      "upScroll": "Slinkti aukštyn",
+      "volumeDown": "Mažinti garsą",
+      "volumeUp": "Didinti garsą",
+      "webLessen": "Mažinti mastelį",
+      "webMagnify": "Didinti mastelį"
+    },
+    "keyboard": "Klaviatūra",
+    "key_fun": {
+      "basic": "Pagrindiniai mygtukai",
+      "disable": "Išjungti mygtuką",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Žaidimų klavišai",
+      "game_tip": "Laikykite priskirtą klavišą, kad pakartotinai išvestumėte pasirinktus klavišų paspaudimus su reguliuojamu skaičiumi ir dažniu.",
+      "keyboard": "Klavišų deriniai",
+      "keyboard_tip": "Pasirinkite vieną ar daugiau modifikavimo klavišų, tada pridėkite standartinį klavišą. Spustelėkite lauką ir paspauskite klavišą arba pasirinkite jį dešinėje.",
+      "macro": "Makrokomanda",
+      "media": "Multimedijos mygtukai",
+      "pollingRate": "Atnaujinimo dažnis",
+      "profile": "Profilis",
+      "sensitive": "Jautrumas",
+      "shortCut": "Spartieji klavišai"
+    },
+    "key_game": {
+      "count": "Kiekis",
+      "infinite": "Neribotas",
+      "rate": "Dažnis"
+    },
+    "light": {
+      "colorFlowing": "Warwick Streamer",
+      "flashLight": "Mirksinčių neoninių šviesų",
+      "fullColorCycle": "Visas spalvų ciklas",
+      "soleBreathe": "Monochromatiškas kvėpavimas",
+      "soleFlowing": "Arklių lentynės",
+      "soleLight": "Monochrominė pastovi šviesa"
+    },
+    "macro": {
+      "isEmpty": "Įrašai negali būti tušti"
+    },
+    "menu": {
+      "angle": "Kampo reguliavimas",
+      "dpi": "DPI nustatymai",
+      "gestures": "Gesture",
+      "he": "Optinis / magnetinis režimas",
+      "key": "Redaguoti",
+      "light": "Šviesa",
+      "macro": "Makrokomandos nustatymas",
+      "poll_rate": "Apklausos dažnis",
+      "profile": "Profilis",
+      "sys": "Išplėstinis"
+    },
+    "mouse": "Pelė",
+    "polling_rate": {
+      "daily": "Biuras",
+      "fps20k": "Jutiklio diskretizavimo režimas",
+      "game": "Žaidimai",
+      "office_mode": "Standartinis režimas",
+      "office_mode_desc": "Sklandus veikimas su stabiliu nuskaitymu.",
+      "rage_content": "Įjungus varžybų režimą padidės energijos suvartojimas.",
+      "rage_desc": "≥20K jutiklio nuskaitymo dažnis mažesnei delsai ir didesniam tikslumui. Naudoja daugiau energijos.",
+      "rage_mode": "Varžybų režimas",
+      "rage_title": "Patvirtinti varžybų režimo įjungimą?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Pakeisti ikoną",
+      "selectMode": "Pasirinkite režimą"
+    },
+    "scroll": {
+      "acceleration": "Greičio pagreitis",
+      "consecutive_times": "Nenutrūkstamo slinkimo kartai",
+      "demo": "Slinkimo demonstracija",
+      "direction": "Slinkimo kryptis",
+      "duration": "Slinkimo trukmė",
+      "interval": "Slinkimo intervalas (ms)",
+      "scroll": "Horizontalus slinkimas",
+      "speed": "Slinkimo greitis",
+      "step": "Minimalus slinkimo žingsnis",
+      "tip_acceleration": "Nustatykite slinkimo pagreitį kaip dabartinės reikšmės kartotinį.",
+      "tip_consecutive_times": "Po nenutrūkstamo slinkimo bus automatiškai pereita prie sklandaus slinkimo",
+      "tip_demo": "Čia galite išbandyti patobulinto slinkimo nustatymą",
+      "tip_direction": "Pakeiskite pelės slinkimo kryptį",
+      "tip_disconnect": "Kad veiktų patobulintas slinkimas, turite atsisiųsti Assist",
+      "tip_interval": "Nenutrūkstamo slinkimo intervalo laikas",
+      "tip_speed": "Padidinkite slinkimo greitį"
+    },
+    "shortcut_tooltip": {
+      "general": "Toliau nurodytų funkcijų nustatymai veiks tik Mac ir Windows nešiojamuosiuose kompiuteriuose (ne staliniuose).",
+      "mac": "Po konfigūracijos toliau nurodytos funkcijos galioja tik Mac.",
+      "win": "Po konfigūracijos toliau nurodytos funkcijos galioja tik Windows."
+    },
+    "sys": {
+      "angle": "Kampo reguliavimas",
+      "angle_correction_after": "Po reguliavimo",
+      "angle_correction_no": "Prieš reguliavimą",
+      "angle_preview": "Prieš ir po",
+      "angle_reset_btn": "Atstatyti į 0°",
+      "backward": "Atvirkštinė",
+      "battery_indicator": "Baterijos indikatorius",
+      "delay": "Debounce laikas",
+      "forward": "Standartinė",
+      "funConfig": "Sistemos funkcijos",
+      "keyResponseTime": "Klavišo atsako laikas",
+      "leftLock": "Kairiojo paspaudimo užrakinimas",
+      "line": "Kampo fiksavimas",
+      "lock": "Užrakinti",
+      "lod": "Pakėlimo atstumas",
+      "motion": "Judesio sinchronizavimas",
+      "pairBond": "Susiejimo spartusis klavišas",
+      "pairLimit": "Mygtukų susiejimas palaiko tik 1–3 mygtukus",
+      "power": "Energijos valdymas",
+      "respSeconds": "Reakcijos laikas (ms)",
+      "scroll": "Slinkimo kryptis",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Sensoriaus našumas",
+      "sleep": "Įrenginio miego režimas",
+      "unlock": "Atrakinti",
+      "wave": "Ripple valdymas"
+    },
+    "tip": {
+      "leftLock": "Kairiojo pelės mygtuko paspaudimo konfigūracija yra užrakinta ir jos negalima keisti."
+    },
+    "tips": {
+      "advanceDelayDesc": "Išplėstiniame režime kiekvienam klavišui atskirai galite nustatyti nepriklausomą atsako delsą.",
+      "angleDesc": "Sureguliuokite pelės jutiklio kampą, kad šiek tiek pakreipta pelė vis tiek tiksliai sektų horizontaliąją ašį.",
+      "delayDesc": "Nustatykite delsą, kad išvengtumėte klaidingo suveikimo dėl greitų pelės spustelėjimų / virpėjimo.",
+      "factorySetDesc": "Spustelėjus tai bus ištrinti dabartiniai įrenginio nustatymai ir atkurti gamykliniai numatytieji",
+      "fps20kDesc": "Pelės jutiklis užfiksuoja 20 000 pelės kilimėlio paviršiaus vaizdo kadrų per sekundę, užtikrindamas tikslų ir sklandų pelės judesių sekimą.",
+      "indicatorDesc": "Šis jungiklis valdo tik normalaus baterijos lygio rodymą ir neturi įtakos įspėjimams apie žemą baterijos lygį.",
+      "leftLockDesc": "Kai kairiojo spustelėjimo užraktas įjungtas, kairiojo mygtuko negalima priskirti iš naujo.",
+      "lineDesc": "Išmaniai filtruoja nedidelius rankos virpesius, kad sumažintų trajektorijos nuokrypį horizontalioje ir vertikalioje ašyse.",
+      "lodCurr": "Dabartinis pelės pakėlimo atstumas",
+      "lodDesc": "Didžiausias aukštis, kuriame pelės judesys vis dar aptinkamas ir sekamas.",
+      "motionDesc": "Sinchronizuoja jutiklio įvestį su sistemos atsaku, kad sumažintų žymeklio trūkčiojimą ar delsą.",
+      "pairBondDesc": "Pritaikykite klavišų derinį ir paspauskite jį vienu metu 4 sekundes, kad įjungtumėte Bluetooth / 2.4G susiejimo režimą.",
+      "scrollDirDesc": "Ekrane rodomo turinio judėjimo kryptis sukant pelės ratuką aukštyn ar žemyn",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Pagerina pelės tikslumą ir stabilumą braižant tiesines, apskritas ir kitas trajektorijas.",
+      "sleepDesc": "Palaiko automatinį miego režimą, kai įrenginys neveikia tam tikrą laiką belaidžiu režimu.",
+      "waveDesc": "Sumažina bangas primenančias žymeklio pėdsakus, kuriuos sukelia rankos drebulys, sklandesniam judėjimui."
+    },
+    "wheel": {
+      "adjustTimeout": "Kalibravimo skirtasis laikas",
+      "sensitivity": "Jautrumas"
+    }
+  },
+  "notify": {
+    "emptyHid": "Nepasirinktas HID įrenginys",
+    "fail": "Nepavyko",
+    "fr_not_connect": "Įrenginiui perėjus į miego režimą tvarkyklės naudoti negalima; įrenginį galite pažadinti paliesdami bet kurį jo mygtuką",
+    "hidAlreadyConnected": "Prijungtas HID įrenginys",
+    "hidConfNotBrand": "Šis prekės ženklas šiuo metu nepalaikomas",
+    "hidConfNotFound": "Nerastas tinkama HID konfigūracija",
+    "hidDeviceNotFount": "Nėra HID įrenginio",
+    "hidUnconnected": "Neprijungas HID įrenginys",
+    "import": {
+      "layout": "Klaviatūros išdėstymas sėkmingai importuotas",
+      "title": "Importavimas sėkmingas"
+    },
+    "invalid_macro_json": "Neteisinga konfigūracija",
+    "invalid_rgb_json": "Neteisinga konfigūracija",
+    "keyboard_not_support_wireless": "Klaviatūros programinė įranga nepalaiko belaidžio ryšio",
+    "keycodeNotFound": "Keycode konfigūracijos klaida",
+    "limited": "Viršyta maksimali riba",
+    "macroSizeLimit": "Macro kiekis viršija limitą",
+    "notSupportHid": "Ši naršyklė nepalaiko HID prisijungimo, prisijungimui naudokite „Chrome“, „Edge“ arba „Opera“ naršyklę.",
+    "select_key": "Please select a button first",
+    "sleep": "Nėra prijungto įrenginio arba įrenginys veikia miego režimu",
+    "success": "Pavyko",
+    "success_competitive": "Perjungta į varžybų režimą",
+    "success_connect": "Sėkmingai prijungta",
+    "success_office": "Perjungta į standartinį režimą",
+    "unknownErr": "Nežinoma klaida"
+  },
+  "onboarding": {
+    "completed": "Vadovas baigtas 🎉",
+    "connect": {
+      "description": "USB kabeliu prijunkite klaviatūrą prie kompiuterio.",
+      "title": "Prijunkite klaviatūrą"
+    },
+    "entry": "Darbo pradžia",
+    "flow": {
+      "connect": "Prijungti įrenginį",
+      "keymap": "Perskirti klavišus",
+      "light": "Foninio apšvietimo efektai"
+    },
+    "hint": "Spustelėkite paryškintą sritį veiksmui atlikti arba praleiskite apžvalgą.",
+    "keymap": {
+      "select_a": {
+        "description": "Spustelėkite „A“ žemiau esančiame funkcijų skydelyje, kad perskirtumėte tarpo klavišą.",
+        "title": "2 žingsnis · Perskirti į „A“"
+      },
+      "select_space": {
+        "description": "Spustelėkite tarpo klavišą klaviatūros apačioje, kad jį pasirinktumėte.",
+        "title": "1 žingsnis · Pasirinkti tarpo klavišą"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Dešinėje esančiu spalvų parinkikliu nustatykite žalią spalvą.",
+        "title": "2 žingsnis · Nustatyti žalią"
+      },
+      "select_static": {
+        "description": "Iš žemiau esančių apšvietimo efektų pasirinkite „Vientisą spalvą“.",
+        "title": "1 žingsnis · Pasirinkti „Vientisą spalvą“"
+      }
+    },
+    "skip": "Praleisti apžvalgą",
+    "step": "ŽINGSNIS"
+  },
+  "os_key_switch": {
+    "cancel": "Atšaukti",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Dabartinė OS: {{os}}",
+    "desc": {
+      "mac": "Pakeisti Alt ir Win klavišus į Opt ir Cmd?",
+      "win": "Pakeisti Opt ir Cmd klavišus į Alt ir Win?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Klavišų schemos perjungimas",
+    "title": {
+      "mac": "Šiame kompiuteryje aptikta macOS",
+      "win": "Šiame kompiuteryje aptikta Windows"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "Vaizdo formatas gali būti tik PNG, JPG arba GIF"
+    },
+    "resolution": {
+      "limit": "Vaizdo dydis negali viršyti 240×240"
+    },
+    "size": {
+      "limit": "Vaizdo failo dydis negali viršyti 300KB"
+    },
+    "upload": {
+      "format": "PNG arba JPG (maks. 500KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Šioje funkcijoje galima pasirinkti daugiausiai {{count}} klavišų"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Skanavimo intervalas"
+    },
+    "file_extra_properties_not_supported": "Šiame faile yra nepalaikomi atributai",
+    "file_import_failed": "Nepavyko importuoti failo",
+    "file_upload_no_config_file": "Konfigūracijos failas neaptiktas. Prašome įkelti.",
+    "info": "Įrenginio informacija",
+    "infos": {
+      "bluVersion": "Bluetooth versija",
+      "deviceDesc": "Firmware versija",
+      "name": "Pavadinimas"
+    },
+    "json_config": "Json nustatymas",
+    "lng": "kalba",
+    "log": "Rodyti žurnalą",
+    "onlyview": "Šios klaviatūros konfigūracijos keisti negalima.",
+    "other": "Kita",
+    "others": {
+      "debounce": {
+        "name": "Klavišo delsos atsakas",
+        "tip": "Įjungus minimalų delsos atsaką galima nustatyti į 0ms",
+        "title": "Reguliuoti minimalią reikšmę",
+        "warning": {
+          "title": "Ar tikrai norite tai įjungti?"
+        }
+      }
+    },
+    "theme": "Išvaizda",
+    "updateLog": "Versijų istorija"
+  },
+  "snap": {
+    "list": "Komandų susiejimų sąrašas"
+  },
+  "test": {
+    "btn": {
+      "reset": "Testuoti iš naujo",
+      "reset_bindings": "Išvalyti priskyrimus"
+    },
+    "msg": {
+      "bind_success": "{{count}} klavišai priskirti garsui {{audioName}}",
+      "bind_success_single": "{{keyName}} klavišas priskirtas garsui {{audioName}}",
+      "no_key_selected": "Pirmiausia pasirinkite priskirtiną klavišą",
+      "reset_success": "Sėkmingai atstatyta",
+      "storage_full": "Nepakanka saugyklos vietos",
+      "unsupported_format": "Nepalaikomas garso formatas. Naudokite MP3, WAV, OGG arba M4A.",
+      "upload_success": "Garsas sėkmingai įkeltas"
+    },
+    "per_key_sound": {
+      "desc": "Priskirkite unikalų garsą kiekvienam klavišui. Kai ši funkcija išjungta, visi klavišai pagal numatytuosius nustatymus naudos pasirinktą garsą.",
+      "tip": "Ne testavimo matricos režimu galite nustatyti tik vieningą klavišų atsako garsą."
+    },
+    "sound": {
+      "tip": "Kai mygtukas įjungtas, mygtukų testavimo metu bus girdimas garsas ir galėsite pasirinkti pageidaujamą garsą."
+    },
+    "sound_btn": {
+      "Balloon": "Balionas",
+      "CarHorn": "Automobilio signalas",
+      "Cartoon": "Filmukas",
+      "CoinCollecting": "Monetų rinkimas",
+      "custom": "Pasirinktinis",
+      "default": "Numatytasis",
+      "DogBarking": "Šuns lojimas",
+      "Donkey": "Asilas",
+      "Glass": "Stiklas",
+      "PartyHorn": "Vakarėlio ragas",
+      "PhoneDial": "Telefono rinkimas",
+      "Punch": "Smūgis",
+      "RubberChicken": "Guminė višta",
+      "RubberToy": "Guminis žaislas",
+      "Sneeze": "Čiaudulys"
+    },
+    "title": {
+      "custom_sound": "Pasirinktinių garsų biblioteka",
+      "per_key_sound": "Garso priskyrimas kiekvienam klavišui",
+      "reset_custom_bindings": "Ar tikrai norite atstatyti garso priskyrimus?",
+      "sound": "Įjungti garso efektus",
+      "sound_effect": "Garso efekto pasirinkimas",
+      "uploaded_sounds": "Įkelti garsai"
+    },
+    "upload": {
+      "browse": "naršykite norėdami įkelti",
+      "info": "Palaikoma: MP3, WAV, OGG, M4A  ·  Bendra riba: 25 MB  ·  Rekomenduojamas garsas: 1–2 sekundės",
+      "placeholder": "Nutempkite garso failus čia arba"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Pirmiausia pasirinkite klavišą."
+    },
+    "key": {
+      "direction": "8 krypčių kampo fiksavimas",
+      "gesture": "Gestų režimas",
+      "held": "Laikyti",
+      "scroll": "Slinkti",
+      "scrollLock": "Slinkimo fiksavimas",
+      "tap": "Bakstelėti"
+    },
+    "keycode": {
+      "key": "klavišas",
+      "modifiers": "Modifikatoriai"
+    },
+    "key_fun": {
+      "basic": "Pagrindiniai",
+      "comb": "Klavišų derinys",
+      "feature": "Kampo fiksavimas",
+      "keyCombination": "Klavišų derinys",
+      "layer": "Sluoksnis",
+      "macro": "Makrokomanda",
+      "simulate": "Paspausti vienu metu",
+      "single": "Bakstelėti / laikyti",
+      "special": "Specialieji klavišai",
+      "trackball": "Rutulinukas"
+    },
+    "onlyOneNormalKey": "Galite nustatyti tik vieną standartinį klavišą.",
+    "placeholder": {
+      "selectionKeys": "Pasirinkimo klavišai"
+    },
+    "selectInputFirst": "Pirmiausia pasirinkite įvesties lauką.",
+    "slide": {
+      "leftSlide": "Braukti kairėn",
+      "rightSlide": "Braukti dešinėn",
+      "underSlide": "Braukti žemyn",
+      "upSlide": "Braukti aukštyn"
+    },
+    "tips": {
+      "angleGearsDesc": "Pavyzdžiui, jei klavišui 4 priskirsite „90°“, spustelėjus klavišą 4 dabartinio sluoksnio orientacija bus nustatyta į 90° (horizontaliai).",
+      "directionDesc": "Pavyzdžiui: kai 4 klavišas susietas su funkcija „aštuonių krypčių navigacija“, tuomet paspaudus 4 klavišą rutuliukas pasisuks 45 laipsniais pagal laikrodžio rodyklę. Pakartotinai spaudžiant jis vėl pasisuks 45 laipsniais ir taip toliau.",
+      "disTapLayer": "Sluoksnį galima nustatyti tik ilgai paspaudus",
+      "disTwoMs": "Negalima vienu metu nustatyti dviejų pelės klavišų",
+      "gestureDesc": "Pavyzdžiui: kai 4 klavišas priskirtas „gestų režimui“, o norimą išvesti klavišo reikšmę susiejate stulpelyje „rutuliukas“, tuomet paspaudę 4 klavišą ir braukdami rutuliuku aukštyn, žemyn, kairėn ar dešinėn galite išvesti nustatytą klavišo reikšmę.",
+      "held": "Laikant nuspaustą",
+      "heldTerm": "Laikykite ilgiau nei {{ms}} ms",
+      "knobNotSupportSet": "Ratukas negali nustatyti šios funkcijos",
+      "layerDesc1": "Palaikomi 0–7 sluoksniai, o kiekvieno sluoksnio klavišams galima priskirti skirtingus kampus ir funkcijas.",
+      "layerDesc2": "Pavyzdžiui, 4 klavišą 0 sluoksnyje galima susieti su „slinkimu aukštyn ir žemyn“, o 4 klavišą 1 sluoksnyje – su „aštuonių krypčių perjungimu“.",
+      "layerHeaderDesc": "Numatytasis sluoksnis yra 0. Toliau išvardytos komandos naudojamos sluoksniams įjungti ir išjungti. Jei vienu metu aktyvūs keli sluoksniai, pirmenybę turi didžiausią numerį turinčio sluoksnio klavišų schema. Paprastai laikiniam naudojimui skirtiems sluoksniams rekomenduojama naudoti `MO(n)`, o perjungimui skirtiems sluoksniams – `TO(n)`. *Pastaba: kadangi `TG(n)` reikalauja rankiniu būdu valdyti jo įjungimo / išjungimo būseną, gali atsitikti, kad netyčia liks aktyvus nepageidaujamas sluoksnis.",
+      "layerMODesc": "Šis klavišas aktyvina n-ąjį sluoksnį tik paspaustas. Atleidus klavišą, sistema grįžta į pradinę būseną. Ši funkcija labai naudinga, kai norite laikinai naudoti kitą sluoksnį, panašiai kaip Fn klavišas.",
+      "layerTGDesc": "Perjungia n sluoksnio įjungimo / išjungimo būseną. Jei n sluoksnis išjungtas, įjungia jį; jei įjungtas – išjungia. Atleidus mygtuką būsena išlieka nepakitusi, kol paspaudžiama dar kartą. Kadangi būtina nuolat stebėti sluoksnių įjungimo / išjungimo būseną, dažniausiai patogiau naudoti MO(n) arba TO(n).",
+      "layerTODesc": "Paspaudę šį mygtuką vieną kartą, perjungsite į n sluoksnį. Tuo metu visi sluoksniai, išskyrus numatytąjį, bus išjungti. Ši funkcija idealiai tinka, kai norite konkretų sluoksnį paskirti pagrindiniu darbo sluoksniu.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "Pavyzdžiui: kai 4 klavišas susietas su „slinkimu aukštyn ir žemyn“, tuomet paspaudus 4 klavišą rutuliuku galima valdyti vertikalų lango judėjimą. Pavyzdžiui: kai 4 klavišas susietas su „slinkimu aukštyn ir žemyn“, tuomet paspaudus 4 klavišą rutuliuku galima valdyti vertikalų lango judėjimą.",
+      "selectKey": "Pasirinkimo klavišai",
+      "simulateAlreadyAddRow": "Prieš pridėdami daugiau, pirmiausia pateikite dabartinį sąrašo turinį.",
+      "simulateAlreadyExists": "Toks skaitmenų klavišų derinys jau yra.",
+      "simulateAntiGhosting": "Šis klavišų derinys skirtas nustatymo iš naujo funkcijai. Nustatykite kitus derinius",
+      "simulateMaxLen": "Galima pasirinkti daugiausiai keturis klavišus",
+      "simulateMaxList": "Viršytas didžiausias saugomas kiekis",
+      "simulateMinLen": "Pasirinkite bent du klavišus",
+      "tap": "Bakstelėjus",
+      "tapTerm": "Atleiskite per {{ms}} ms",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Įveskite pavadinimą"
+    },
+    "title": {
+      "advanceFeatures": "Išplėstiniai sluoksnių valdikliai",
+      "basickey": "Pagrindiniai mygtukai",
+      "bindList": "Susietos komandos",
+      "defaultFeatures": "Fiksuotas kampas",
+      "dpiReturnRate": "DPI / apklausos dažnis",
+      "gesture": "Rutuliuko gestas",
+      "modifierKey": "Modifikavimo klavišai"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Paleidimo programai reikalingas pasirinkto įrenginio VIA JSON failas. Norėdami naudoti paleidimo programą, spustelėkite žemiau esantį mygtuką „Patvirtinti“ ir įkelkite pasirinkto įrenginio JSON failą. VIA JSON failą galite gauti iš prekės gamintojo.",
+      "title": "VIA Json failo įkelimas"
+    }
+  }
+}

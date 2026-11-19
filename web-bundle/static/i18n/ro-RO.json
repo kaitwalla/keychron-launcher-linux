@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Notă:"
+    },
+    "debounce": {
+      "defer_global": "Debounce la nivel de tastatură. La orice modificare de stare, se setează un cronometru global. Când au trecut DEBOUNCE milisecunde fără nicio modificare, toate modificările de intrare sunt transmise. Acesta este algoritmul cu cele mai bune performanțe, cu cel mai redus consum de memorie și rezistent la zgomot.",
+      "defer_per_key": "Debounce la nivel de tastă. La orice modificare de stare, se setează un cronometru pentru tasta respectivă. Când au trecut DEBOUNCE milisecunde fără nicio modificare pe tasta respectivă, modificarea stării tastei este transmisă.",
+      "eager_defer_per_key": "Debounce la nivel de tastă. La o modificare de stare de apăsare a tastei, răspunsul este imediat, urmat de DEBOUNCE milisecunde fără nicio altă intrare pentru tasta respectivă. La o modificare de stare de eliberare a tastei, se setează un cronometru pentru tasta respectivă. Când au trecut DEBOUNCE milisecunde fără nicio modificare pe tasta respectivă, modificarea stării de eliberare a tastei este transmisă.",
+      "eager_per_key": "Debounce la nivel de tastă. La orice modificare de stare, răspunsul este imediat, urmat de DEBOUNCE milisecunde fără nicio altă intrare pentru tasta respectivă.",
+      "none": "Nu se efectuează nicio procesare de debounce.",
+      "tip": {
+        "1": "„Eager Per Key” este modul de debounce recomandat: când apăsați o tastă, aceasta răspunde imediat, dar toate intrările ulterioare ale acelei taste vor fi ignorate în numărul de secunde de răspuns pe care îl alegeți.",
+        "2": "Dacă doriți să reduceți timpul de răspuns sub 10 ms, accesați Setări - Altele pentru a efectua ajustarea.",
+        "3": "Când timpul de răspuns este aproape de 0 ms, poate apărea problema dublei apăsări (double-click)."
+      }
+    },
+    "macro": {
+      "gesture": "Păstrați Modul Gesturi mereu activat",
+      "gesture_description": "Când este activat, nu mai trebuie să atribuiți o tastă pentru gesturi.",
+      "gesture_not_configured": "Nu poate fi activat. Accesați mai întâi setarea „Funcție tastă - Trackball” pentru a defini valoarea de ieșire.",
+      "scroll": "Păstrați Modul Derulare mereu activat",
+      "scroll_description": "După activare, nu mai este necesară asocierea cu tastele pentru gesturi.",
+      "title": "Comportament gesturi (selectați unul)"
+    },
+    "nkro": {
+      "desc": "NKRO (N-Key Rollover) este o tehnologie de intrare a tastaturii care permite apăsarea simultană a unui număr nelimitat de taste, fără conflicte de intrare sau semnale pierdute. Dezactivarea NKRO înseamnă că tastatura va înregistra corect până la 6 apăsări de taste simultane.",
+      "title": "Setare NKRO"
+    },
+    "performance": {
+      "mode_battery": "Mod economisire baterie",
+      "mode_high": "Mod performanță",
+      "mode_normal": "Mod implicit",
+      "title": "Comutare mod de performanță"
+    },
+    "poll_rate": "Setări rată de polling",
+    "poll_rate_tip": {
+      "bt": "Modul de conexiune Bluetooth",
+      "bt_desc": "În modul de conectare Bluetooth, rata de polling este fixată la 125 Hz. Această setare nu poate fi modificată din cauza limitărilor de conexiune.",
+      "fr": "Mod de conectare 2.4 GHz",
+      "usb": "Mod cu fir"
+    },
+    "sleep": {
+      "backlight": "Timp de stingere automată a iluminării de fundal",
+      "magnet": "Timp de inactivitate pentru scanarea matricei tastaturii magnetice",
+      "magnet_range": "Timpul de inactivitate pentru scanarea matricei trebuie să fie mai mare decât întârzierea de stingere a iluminării de fundal și mai mic decât perioada de expirare a repausului.",
+      "magnet_tip": "Timpul de inactivitate pentru scanarea matricei tastaturii magnetice (Hall Effect) trebuie să fie mai mare de 60 de secunde",
+      "time": "Timp de expirare pentru repausul automat"
+    },
+    "tips": {
+      "keepLayer_close": "2. Dacă această opțiune este dezactivată, NapePro va comuta odată cu Layer 1 când accesați ecranul de editare a Layer 1.",
+      "keepLayer_enable": "1. Dacă această opțiune este activată, de exemplu, dacă NapePro rulează pe „Layer 0”, NapePro va păstra maparea tastelor pentru „Layer 0” chiar dacă treceți la ecranul de editare a „Layer 1”."
+    },
+    "title": {
+      "keepLayer": "Mod de editare a straturilor"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. În mod implicit, trackball-ul controlează cursorul\\n2. Când funcția este activată, rotirea trackball-ului pe o distanță personalizată comută stratul; după o perioadă de inactivitate, se revine automat la stratul normal\\n    (Personalizați în „Snap Action” → Trackball)",
+      "title": "Comutare straturi cu trackball"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Dispozitiv conectat",
+        "idle": "Atingeți pentru a conecta dispozitivul",
+        "pending": "Se lansează autorizarea…"
+      },
+      "download_assistant": {
+        "idle": "Faceți clic pentru a descărca cea mai recentă versiune Assistant"
+      },
+      "resume_assistant": {
+        "done": "Continuați procesarea",
+        "idle": "Assistant activat",
+        "pending": "Procesarea continuă…",
+        "prompt": "L-am deschis"
+      },
+      "undo_remap": {
+        "done": "Remaparea tastei a fost anulată",
+        "idle": "Anulați această remapare de taste",
+        "pending": "Se anulează…"
+      }
+    },
+    "clear_tooltip": "Ștergeți conversația",
+    "close_tooltip": "Închis",
+    "deep_thinking": "Gândire aprofundată",
+    "generated_content_notice": "Conținutul generat de AI poate conține erori. Vă rugăm să verificați.",
+    "input_placeholder": "Întrebați Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Axat pe răspuns rapid",
+        "label": "Mai rapid"
+      },
+      "deepseek-v4-pro": {
+        "description": "Pentru sarcini mai complexe",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Echilibrat",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Normal",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Execuția s-a finalizat, dar nu s-a primit niciun răspuns afișabil.",
+    "pin": {
+      "tooltip_off": "Anulați fixarea",
+      "tooltip_on": "Fixați fereastra de chat"
+    },
+    "pinned_success": "Fereastra de dialog a fost fixată și nu poate fi trasă.",
+    "quick": {
+      "connect_keyboard": "Remapați tasta Space pe A",
+      "remap_space": "Schimbați efectul de iluminare în Band Spiral Val",
+      "set_light": "Ajutați-mă să deschid Discord"
+    },
+    "result": {
+      "connect_failed": "Conectare eșuată: {{error}}",
+      "device_connected": "Dispozitiv conectat",
+      "no_device_undo": "Niciun dispozitiv nu este conectat, deci remaparea nu poate fi anulată.",
+      "no_remap_to_undo": "Nu există nicio remapare de anulat.",
+      "undo_failed": "Anularea remapării a eșuat: {{error}}",
+      "undo_success": "S-a anulat ultima remapare și s-au restabilit {{count}} taste."
+    },
+    "select_model": "Selectați modelul",
+    "status": {
+      "answering": "Se răspunde",
+      "executing": "Se execută",
+      "loading": "Se încarcă",
+      "thinking": "Se gândește",
+      "verifying": "Se verifică"
+    },
+    "stopped": "Oprit",
+    "title": "Keychron AI",
+    "unpinned_success": "Fixare anulată",
+    "welcome": "Bună! „Keychron AI Assistant” vă poate ajuta să conectați dispozitive, să remapați taste, să personalizați efectele de iluminare, să creați macrocomenzi și multe altele. Nu ezitați să mă întrebați orice!"
+  },
+  "application": {
+    "addr": "Pagină web cu deschidere rapidă",
+    "add_addr": "Adăugați adresa",
+    "apple_silicon_version": "Descărcați pentru Apple Silicon (.pkg)",
+    "app_duplicate": "Aplicația există deja, nu este necesar să o adăugați din nou.",
+    "app_hint": "Puteți seta o tastă de comandă rapidă: selectați software-ul pe care doriți să îl deschideți rapid, apoi asociați-l unei taste.",
+    "app_placeholder": "Selectați o aplicație",
+    "clear_all": "Ștergeți tot",
+    "desktop_old_content": "Descărcați și instalați cea mai recentă versiune a serviciului desktop pentru a utiliza această funcție.",
+    "desktop_old_title": "S-a detectat un serviciu desktop învechit.",
+    "download_keychron_assistant": "Dacă nu este încă instalat, faceți clic pentru a-l descărca.",
+    "download_new_assistant_tip": "Descărcați cea mai recentă versiune Keychron Assistant pentru a utiliza toate funcțiile.",
+    "download_zip_tip": "Notă: Înainte de a instala Keychron Assist, trebuie să dezarhivați fișierul descărcat.",
+    "file_not_found": "Fișierul nu există",
+    "intel_version": "Descărcați pentru Mac-uri Intel (.dmg)",
+    "keySetting": "Această tastă are deja o comandă rapidă!",
+    "key_no_conf": "Nu a fost setată nicio tastă de comandă rapidă",
+    "limited": "Limita maximă a fost depășită. În prezent, limita pentru lansările rapide este de 5. Intenționăm să mărim acest număr în viitor.",
+    "need_keychron_assistant": "Această funcție necesită ca aplicația Keychron Assistant să fie în execuție.",
+    "no_key_selected": "Nicio tastă selectată",
+    "open_assistant_no_response_tip": "Dacă nu se întâmplă nimic după ce faceți clic pe „Deschideți”, descărcați cea mai recentă versiune Assistant și încercați din nou.",
+    "open_tip1": "1. Funcția de pornire rapidă înseamnă asocierea aplicației pe care doriți să o porniți rapid cu o anumită tastă; apăsați tasta pentru a porni rapid aplicația.",
+    "open_tip2": "2. Descărcați mai întâi Assist, apoi adăugați aplicația pe care doriți să o porniți rapid. La final, reveniți în Launcher pentru asocierea tastei și pornire.",
+    "select_key_to_bind": "Selectați tastele de pe tastatură pentru a asocia această setare",
+    "soft": "Aplicație Pornire rapidă",
+    "submit_hint": "Selectați software-ul pe care doriți să îl deschideți rapid, apoi faceți clic pe [Trimitere]. După trimitere, deschiderea rapidă poate fi activată și utilizată.",
+    "title_placeholder": "Titlu personalizat (opțional)",
+    "unsupported_feature": "Funcție neacceptată",
+    "unsupported_feature_download_new_version": "Această funcție nu este acceptată. Descărcați cea mai recentă versiune pentru a o încerca.",
+    "url": "Deschideți rapid o pagină web",
+    "url_hint": "Puteți seta o tastă de comandă rapidă: selectați adresa web pe care doriți să o deschideți rapid, apoi asociați-o unei taste.",
+    "url_placeholder": "Introduceți un URL valid"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Continuați",
+      "later": "Mai târziu",
+      "openSystemPreferences": "Deschideți Preferințe sistem",
+      "restartMessage": "Permisiunea de accesibilitate a fost acordată cu succes. Aplicația trebuie repornită pentru ca modificarea să aibă efect.",
+      "restartNow": "Reporniți acum",
+      "restartTitle": "Permisiune acordată",
+      "step1": "Faceți clic pe butonul de mai jos pentru a accesa pagina de permisiuni de accesibilitate a sistemului",
+      "step2": "Găsiți și activați autorizarea comutatorului Launcher Assistant",
+      "step3": "Introduceți parola",
+      "step4": "După autorizare, închideți aplicația și redeschideți-o pentru ca modificarea să aibă efect",
+      "welcomeTitle": "Bine ați venit în Assistant"
+    },
+    "click_no_response_tip": "Deschideți setările mouse-ului computerului pentru opțiunile de indicator, derulare și clic.",
+    "common": {
+      "add": "Adăugați",
+      "back": "Înapoi",
+      "delete": "Ștergeți",
+      "info": "Informații",
+      "refresh": "Reîmprospătați",
+      "settings": "Setări"
+    },
+    "hint_reset": "A fost detectată o schimbare de dispozitiv. Din cauza diferențelor de aranjament, este posibil ca unele taste să nu funcționeze așa cum se arată în Pornire rapidă. Resetați setările pentru a corespunde noului aranjament?",
+    "hint_reset_1": "S-a detectat că ați comutat pe un alt dispozitiv. Doriți să vă resetați setările?",
+    "hint_reset_2": "(Notă: Din cauza diferențelor dintre aranjamentele de taste ale modelelor, afișajul Pornire rapidă este posibil să nu corespundă funcțiilor reale, ceea ce poate duce la taste nefuncționale.)",
+    "home": {
+      "addAddress": "Adăugați adresa",
+      "addSoftwareDescription": "Adăugați mai jos software-ul pe care doriți să îl deschideți rapid, apoi faceți clic pe 「Pornire rapidă」 pentru a asocia butonul în launcher",
+      "delete": "Ștergeți",
+      "onceAddedDescription": "După ce ați adăugat aplicația mai jos, faceți clic pe buton pentru a reveni",
+      "quickStartApplication": "Aplicație Pornire rapidă",
+      "search": "Căutați",
+      "setUpQuickStart": "Configurați Pornire rapidă",
+      "tooltipText1": "1. Funcția de pornire rapidă înseamnă asocierea aplicației pe care doriți să o porniți rapid la un anumit buton; faceți clic pe buton pentru a o porni rapid.",
+      "tooltipText2": "2. Faceți clic pe semnul „+” de mai jos pentru a selecta pornirea rapidă dorită, apoi faceți clic pe „Deschideți Pornire rapidă” pentru a reveni în launcher, a asocia tasta și a porni."
+    },
+    "license": {
+      "agree": "Sunt de acord",
+      "disagreeAndWithdraw": "Nu sunt de acord și ies",
+      "userLicenseAgreement": "Acord de licență pentru utilizator",
+      "welcomeDescription": "Vă rugăm să acceptați",
+      "welcomeDescriptionEnd": "pentru a vă putea servi mai bine",
+      "welcomeTitle": "Bine ați venit în Assistant"
+    },
+    "open_title": "1. Pornire rapidă: trebuie să descărcați Assist pentru a o utiliza",
+    "open_title2": "2. Din cauza actualizării software, se recomandă descărcarea și instalarea celei mai recente versiuni Assist.",
+    "settings": {
+      "aikeyUpdate": "Îmbunătățiri AIKey: șabloane personalizabile și declanșare rapidă, expediere a comenzilor și gestionare a răspunsurilor optimizate, pentru o stabilitate și o utilizare mai bune.",
+      "autostart": "Pornește automat la pornirea sistemului",
+      "currentLatestVersion": "Aveți deja cea mai recentă versiune",
+      "endUserLicenseAgreement": "Acord de licență pentru utilizatorul final",
+      "fixedKnownIssues": "S-au remediat probleme cunoscute",
+      "interfaceOptimization": "Optimizarea interfeței",
+      "language": "Limbă",
+      "mosUpdate": "Optimizarea derulării/accelerării MOS: curbă de accelerare și strategie de eșantionare reproiectate pentru un control mai fluid și mai consecvent atât la viteze mici, cât și mari, cu tremur și latență reduse.",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. Marca Keychron Assistant este deținută de Keychron sau este înregistrată la autoritățile competente. Toate celelalte mărci comerciale sunt proprietatea deținătorilor respectivi.",
+      "nkroDescription2": "Dezactivarea NKRO înseamnă că tastatura va înregistra corect până la 6 apăsări de taste simultane.",
+      "selectLanguage": "Selectați limba",
+      "title": "Setări",
+      "updateLog": "Jurnal de actualizări"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Switch magnetic Gateron Jade",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Switch magnetic Keychron Lime-fast",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Calibrarea unei taste a eșuat; verificați switch-ul de pe tastatură și setarea tastei!",
+    "set_successfully": "Configurația switch-ului a fost modificată cu succes.",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Verificați dacă switch-ul magnetic înlocuit de pe tastatură corespunde opțiunii de switch magnetic selectate.",
+    "sure_content2": "Faceți clic pe butonul „Confirmați” de mai jos pentru a intra în pagina de calibrare și a calibra aceste taste.",
+    "sure_title": "Sigur doriți să modificați tipul de switch?",
+    "switch_type_settings": "Setări tip de switch",
+    "tip": {
+      "1": "Această funcție vă permite să setați tipul de switch magnetic pentru întreaga tastatură. După configurare, culoarea marginii tastelor se va modifica în funcție de tipul de switch magnetic ales. Pașii sunt următorii:",
+      "2": "Înlocuiți mai întâi toate switch-urile magnetice de pe tastatură (întreaga tastatură poate accepta un singur tip de switch magnetic) și verificați dacă switch-urile înlocuite apar în lista de mai jos.",
+      "3": "Alegeți opțiunea de tip de switch magnetic de mai jos și faceți clic pe butonul „Setați toate tastele” pentru a finaliza configurarea.",
+      "4": "Recalibrați toate tastele pentru a evita efectele diferențelor dintre tipurile de switch magnetic."
+    },
+    "tip_reset": "Apăsarea acestui buton de resetare va șterge toate elementele de lansare rapidă configurate anterior.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "Switch magnetic TTC KOM"
+  },
+  "common": {
+    "advance": "Avansat",
+    "basic": "De bază",
+    "beta_test_version": "Versiune beta",
+    "cancel": "Închideți",
+    "cancel_btn": "Anulați",
+    "clear": "Goliți",
+    "close": "Oprit",
+    "connected": "Conectat",
+    "connect_btn": "Conectați",
+    "connect_tip": "dorește să se conecteze la un dispozitiv HID",
+    "create": "Creați",
+    "delete": "Ștergeți",
+    "deleteConfirm": "Confirmați resetarea acestor date?",
+    "disconnected": "Neconectat",
+    "download": "Descărcați",
+    "empty": "Gol",
+    "error": "Eroare",
+    "export": "Exportați",
+    "general": "General",
+    "hide": "Ascundeți",
+    "iknow": "Am înțeles",
+    "import": "Importați",
+    "is": "Da",
+    "keyboard": "Tastatură",
+    "key_back": "Reveniți",
+    "key_confirm": "Confirmați",
+    "loading": "Se încarcă...",
+    "matrix": "Testare matrice",
+    "max_string_length": "Textul depășește limita maximă de lungime",
+    "min": "Minut",
+    "mouse": "Mouse",
+    "noResult": "Niciun rezultat",
+    "not": "Nu",
+    "notSubmit": "Există date netrimise. Le trimiteți acum?",
+    "on": "Pornit",
+    "open": "Deschideți",
+    "paired": "împerecheat",
+    "plugged_in": "Conectat prin cablu",
+    "plug_and_ret": "Conectați dispozitivul prin cablu și încercați din nou.",
+    "plug_and_retry": "Conectați dispozitivul prin cablu și încercați din nou",
+    "recover": "Recuperați",
+    "reset": "Resetați",
+    "resetLayout": "Resetați aranjamentul",
+    "reset_single": "Resetare individuală",
+    "resolution_not_support": "Harta tastaturii nu poate fi afișată deoarece fereastra browserului este prea mică.",
+    "results": "Rezultate",
+    "save": "Salvați",
+    "search": "Căutați",
+    "select": "Selectați",
+    "selectall": "Selectați tot",
+    "status": {
+      "update_success": "Actualizat cu succes"
+    },
+    "submit": "Confirmați",
+    "timeSync": "Calibrați ora ecranului",
+    "turnoff": "OPRIȚI",
+    "turnon": "PORNIȚI",
+    "type": "Tip",
+    "upload": "Confirmați încărcarea",
+    "view": "Vizualizați",
+    "warring": "Avertisment",
+    "window_too_small": "Previzualizarea nu poate fi afișată deoarece fereastra este prea mică."
+  },
+  "connecting": "Se conectează...",
+  "cross": {
+    "btn": {
+      "active": "Tastatură/Mouse între ecrane",
+      "agree": "De acord",
+      "cancel": "Anulați",
+      "close": "Închideți",
+      "connect": "Conectați",
+      "disconnect": "Deconectați",
+      "minimize": "Minimizați",
+      "quick": {
+        "connect": "Conectare rapidă"
+      },
+      "reject": "Respingeți",
+      "reject_cancel": "Anulați",
+      "trust": "Aveți încredere în dispozitiv",
+      "waiting": "Se așteaptă…"
+    },
+    "disconnect_confirm": {
+      "content": "Deconectarea va opri transferurile de fișiere. Transferurile începute vor fi salvate în istoric, iar fișierele în așteptare vor fi eliminate.",
+      "title": "Transfer de fișiere în curs"
+    },
+    "file_transfer": {
+      "average_speed": "Viteză medie",
+      "change": "Modificați",
+      "clear": "Ștergeți",
+      "clear_failed_desc": "Nu se poate șterge istoricul local al transferurilor",
+      "clear_failed_title": "Ștergere eșuată",
+      "connected": "Conectat",
+      "delete": "Ștergeți",
+      "desc": "Orice tip de fișier · Transfer stabil către computerele conectate",
+      "direction": {
+        "receive": "Primire",
+        "send": "Trimitere"
+      },
+      "dir_err_desc": "Folderul de primire selectat nu poate fi utilizat",
+      "dir_err_title": "Actualizarea folderului a eșuat",
+      "dir_ok_desc": "Fișierele noi vor fi salvate în folderul selectat",
+      "dir_ok_title": "Folderul de salvare a fost actualizat",
+      "drop_unavailable_desc": "Folosiți butonul „Selectați” pentru a alege acest fișier",
+      "drop_unavailable_title": "Nu se poate citi calea fișierului",
+      "elapsed_label": "Timp scurs",
+      "enable": "Activați transferul de fișiere",
+      "file_missing_desc": "Fișierul original a fost mutat sau șters și nu poate fi retrimis.",
+      "file_missing_title": "Fișierul original nu există",
+      "history": "Istoric transferuri",
+      "no_active": "Niciun transfer activ",
+      "no_history": "Niciun istoric al transferurilor",
+      "open": "Setări",
+      "open_err_desc": "Nu se poate deschide folderul de primire",
+      "open_err_title": "Nu se poate deschide folderul",
+      "open_folder": "Deschideți",
+      "peer_cancelled": "Celălalt dispozitiv a anulat transferul",
+      "quick_send": "Trimitere rapidă",
+      "quick_send_desc": "Selectați fișiere și trimiteți-le direct către PC-ul conectat",
+      "receive_failed_desc": "Fișier incomplet sau nu a putut fi salvat local",
+      "receive_failed_title": "Primirea fișierului a eșuat",
+      "receiving": "Se primește",
+      "receiving_path": "Cale de salvare locală",
+      "resend": "Retrimiteți",
+      "select_button": "Selectați fișiere",
+      "select_desc": "Alegeți anumite fișiere pentru transfer",
+      "select_title": "Faceți clic pentru a selecta fișiere",
+      "sending": "Se trimite",
+      "send_failed_desc": "Nu se poate trimite fișierul selectat",
+      "send_failed_title": "Transferul fișierului a eșuat",
+      "send_to": "Trimiteți către",
+      "status": {
+        "cancelled": "Anulat",
+        "failed": "Eșuat",
+        "received": "Primit",
+        "receive_error": "Eroare la primire",
+        "sent": "Trimis"
+      },
+      "title": "Transfer de fișiere",
+      "transfer_time": "Ora transferului",
+      "transmitting": "Se transferă",
+      "unsupported_file": "Formatul fișierului nu este acceptat pentru transfer",
+      "waiting": "În așteptare"
+    },
+    "notification": {
+      "conn_end_t": "Deconectat",
+      "conn_err_t": "Conectare eșuată",
+      "conn_lost_t": "Conexiune pierdută",
+      "conn_reject_t": "Cerere de conectare respinsă",
+      "conn_req_err": "Trimiterea cererii de conectare a eșuat",
+      "hist_clear_err": "Ștergerea istoricului de conexiuni a eșuat",
+      "hist_clear_ok": "Istoricul de conexiuni a fost șters",
+      "id_err_t": "Verificare eșuată",
+      "network_lost": "Conexiunea la rețea a fost pierdută. Sesiunea între ecrane s-a încheiat.",
+      "op_err_t": "Operațiune eșuată",
+      "op_ok_t": "Reușită",
+      "pair_id_err": "Verificarea dispozitivului împerecheat a eșuat",
+      "pair_ok": "Dispozitivul a fost împerecheat cu succes",
+      "pair_ok_t": "Împerecheat",
+      "peer_end": "Celălalt dispozitiv a încheiat sesiunea între ecrane",
+      "peer_reject": "Celălalt dispozitiv a refuzat cererea",
+      "reconfirm_t": "Este necesară reconfirmarea",
+      "sync_err_t": "Sincronizarea a eșuat",
+      "trust_id_changed": "Identitatea dispozitivului de încredere s-a schimbat. Reconfirmați cererea de conectare.",
+      "trust_id_err": "Verificarea dispozitivului de încredere a eșuat",
+      "trust_rm_err": "Eliminarea dispozitivului de încredere a eșuat",
+      "trust_sync_err": "Acreditările de încredere nu au fost sincronizate cu celălalt dispozitiv"
+    },
+    "page": {
+      "sub_desc": "Conectați două PC-uri · Tastatură/mouse pe mai multe ecrane · Sincronizare manuală a clipboardului · Glisare directă a fișierelor — la fel de natural ca un singur PC",
+      "sub_title": "Previzualizarea funcției",
+      "title": "Între ecrane"
+    },
+    "panel": {
+      "desc": "Până la 2 PC-uri conectate (inclusiv cel local) · Funcțiile dispozitivului sunt disponibile după împerechere",
+      "found": "dispozitive găsite",
+      "history": {
+        "active": "Ieșite",
+        "passive": "Primite",
+        "subtitle": "Conectate recent",
+        "title": "Istoric conexiuni"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Altele",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Se scanează toate PC-urile de pe același router Wi-Fi",
+        "start": "Începeți scanarea",
+        "stop": "Opriți scanarea",
+        "title": "Se scanează rețeaua locală…"
+      },
+      "tag_1": "De încredere",
+      "title": "Conectare PC"
+    },
+    "scan": {
+      "incoming_notice": "După acceptare, celălalt dispozitiv va putea stabili o conexiune între ecrane cu acest computer",
+      "incoming_subtitle": "Cereri de conectare la acest computer",
+      "incoming_title": "Cerere de conectare primită",
+      "network_changed_cancel": "Nu acum",
+      "network_changed_confirm": "Rescanați",
+      "network_changed_desc": "Mediul de rețea s-a schimbat. Rescanați?",
+      "network_changed_title": "Rețea schimbată",
+      "rejected": "Cererea de conectare a fost respinsă de celălalt dispozitiv",
+      "request_confirm": "Se așteaptă confirmarea de la celălalt dispozitiv... Cererea expiră în",
+      "request_tip": "Solicită conectarea la",
+      "trust": "Acordă încredere acestui dispozitiv pentru conexiunile viitoare.",
+      "unavailable": "Celălalt dispozitiv este temporar indisponibil"
+    },
+    "settings": {
+      "automatic_connection": "Dispozitiv cu conectare automată",
+      "automatic_connection_help": "Conectare automată: selectați un dispozitiv din lista de dispozitive de încredere ale acestui computer. Ambele dispozitive trebuie configurate reciproc pentru a se conecta automat după pornirea Assistant.",
+      "automatic_connection_hint": "(Ambele dispozitive trebuie configurate)",
+      "clear_automatic_device": "Ștergeți dispozitivul cu conectare automată",
+      "close": "Închideți",
+      "confirm": "Confirmați",
+      "disconnect_shortcut": "Deconectare între ecrane",
+      "disconnect_shortcut_help": "Dacă funcția între ecrane nu mai funcționează, utilizați această combinație de taste pentru a deconecta. Această combinație poate fi modificată, dar nu poate fi ștearsă.",
+      "enter_shortcut_key": "Introduceți tasta personalizată",
+      "no_trusted_devices": "Niciun dispozitiv de încredere",
+      "remove_confirmation": "Nu mai acordați încredere dispozitivului {device}?",
+      "remove_device": "Eliminați dispozitivul de încredere",
+      "select_device": "Selectați dispozitivul de încredere",
+      "shortcut_hint": "(Acceptă litere, cifre și F1–F12; apăsați Backspace sau Delete pentru a șterge)",
+      "shortcut_keys": "Comenzi rapide",
+      "system_lock_shortcut": "Blocare ecran",
+      "title": "Încredere și conectare automată",
+      "trusted_count": "Dispozitive de încredere ({count})",
+      "trust_help": "Încredere: un dispozitiv de încredere se poate conecta data viitoare fără a necesita aprobarea pe acest computer."
+    },
+    "step": {
+      "collapse": "Restrângeți",
+      "connected": "Conectat",
+      "desc": "Scanați și împerecheați un alt PC în Keychron Assistant · După conectare, devin disponibile controlul tastaturii și mouse-ului între ecrane și transferul de fișiere",
+      "desc_1": "Descoperă automat PC-urile din aceeași rețea locală și trimite cererea",
+      "desc_2": "Celălalt dispozitiv apasă „Permite” pentru a finaliza împerecherea",
+      "desc_3": "Toate funcțiile între ecrane sunt disponibile",
+      "expand": "Extindeți",
+      "local": "Local",
+      "network_changed_cancel": "Nu acum",
+      "network_changed_confirm": "Rescanați",
+      "network_changed_desc": "Mediul de rețea s-a schimbat. Rescanați?",
+      "network_changed_title": "Rețea schimbată",
+      "title": "Procesul de conectare",
+      "title_1": "Scanare și cerere",
+      "title_2": "Celălalt dispozitiv confirmă",
+      "title_3": "Conectat",
+      "trust": "Conectat · De încredere",
+      "wait_1": "Se așteaptă",
+      "wait_2": "să apese „Permite”",
+      "wait_3": "Împerechere cu un alt PC"
+    },
+    "tabs": {
+      "file_transfer": "Transfer de fișiere",
+      "settings": "Setări"
+    },
+    "time": {
+      "ago": "în urmă",
+      "days": "zile",
+      "hours": "ore",
+      "just_now": "chiar acum",
+      "last": "Ultimele",
+      "last_connection": "Ultima conexiune",
+      "minutes": "minute",
+      "months": "luni",
+      "seconds": "s"
+    },
+    "view": {
+      "bottom": "Jos",
+      "desc": "Când cursorul mouse-ului traversează marginea de ecran specificată, tastatura și mouse-ul vor controla dispozitivul conectat.",
+      "left": "Stânga",
+      "off": "Dezactivat",
+      "right": "Dreapta",
+      "title": "Setați marginea de traversare a ecranului",
+      "top": "Sus"
+    },
+    "web": {
+      "auto_connect_target": "Țintă pentru conectare automată",
+      "center_cursor": "Centrare cursor",
+      "clipboard": "Clipboard",
+      "clipboard_desc": "Sincronizați manual conținutul copiat între PC-uri",
+      "connect_assistant": "Deschideți Assistant",
+      "connect_hint": "Funcția de conectare trebuie realizată în Assistant.",
+      "custom_screenshot": "Captură de ecran personalizată",
+      "direction": "Direcție",
+      "drop_box_key": "Comandă rapidă pentru caseta de plasare",
+      "exit_application": "Deconectare",
+      "file_transfer": "Transfer de fișiere",
+      "file_transfer_desc": "Selectați fișiere sau apăsați comanda rapidă pentru a deschide caseta de plasare",
+      "hold_ctrl": "Țineți apăsat Ctrl pentru a trece între ecrane",
+      "in_progress": "sarcini",
+      "items": "elemente",
+      "keyboard_mouse": "Partajare tastatură / mouse",
+      "keyboard_mouse_desc": "Comută controlul când cursorul traversează marginea ecranului",
+      "loading": "Se obține starea între ecrane de la Assistant…",
+      "lock_pc": "Blocați PC-ul",
+      "max": "Max",
+      "not_set": "Nu",
+      "off": "Dezactivat",
+      "on": "Activat",
+      "ongoing": "În curs",
+      "read_only": "Doar vizualizare · Modificați setările în Keychron Assistant",
+      "recent_items": "Elemente recente",
+      "save_dir": "Folder de salvare",
+      "settings": "Setări",
+      "settings_desc": "Dispozitive de încredere · Conectare automată · Comenzi rapide",
+      "shortcut_mapping": "Asocierea comenzilor rapide",
+      "switch_pc": "Comutați PC-ul",
+      "sync_mode": "Mod de sincronizare",
+      "target_device": "Dispozitiv țintă",
+      "title": "Stare între ecrane",
+      "trusted_devices": "Dispozitive de încredere",
+      "trust_auto_connect": "Încredere și conectare automată"
+    }
+  },
+  "debounce": {
+    "backlight": "Timpul de repaus al iluminării de fundal nu poate fi mai mic de 5 secunde.",
+    "mode": "Mod debounce",
+    "press": "Secunde la apăsare",
+    "release": "Secunde la eliberare",
+    "response": "Timp de răspuns",
+    "scan": "Rată de scanare",
+    "setting": "Setări timp de debounce al tastaturii",
+    "sleep_limit": "Timpul de repaus nu poate fi mai mic de 1 minut.",
+    "tip": "Timpul de activare a stingerii automate a iluminării de fundal trebuie să fie mai mic decât cel al modului de repaus automat.",
+    "warning": {
+      "content": "(Notă: setarea sub 10 ms poate cauza dublu-clicuri. Setați cu atenție.)",
+      "title": "Sigur doriți să aplicați setarea?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Demo tastatură",
+    "device_mouse": "Demo mouse",
+    "exit": "Ieșiți din modul demo",
+    "keyboard": "Încercați fără tastatură ",
+    "mode": "Mod demo",
+    "mouse": "Încercați fără mouse",
+    "tip": "Rețineți: aceasta este momentan în mod demonstrativ și servește doar ca prezentare, fără funcționalitate reală",
+    "title": "Demo"
+  },
+  "device": {
+    "version": "Versiune dispozitiv"
+  },
+  "device_add": "Conectați",
+  "device_select": {
+    "notify": "Selectați un dispozitiv din listă pentru a continua.",
+    "select": "Continuați",
+    "un_select": "Niciun dispozitiv selectat"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Test de tastare"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Conectați",
+      "2": "Următorul",
+      "3": "Anterior",
+      "6": "Mergeți la actualizare",
+      "enterBootloaderMode": "Intrați în modul de actualizare",
+      "flash": "Instalați firmware-ul",
+      "matchDevice": "Asociați dispozitivul",
+      "retry": "Reîncercați",
+      "startUpgrading": "Începeți actualizarea"
+    },
+    "description": "Descriere",
+    "downloadFailed": "Descărcarea fișierului de firmware a eșuat",
+    "error": {
+      "diff_model": "Modelele de firmware ale dispozitivelor nu corespund",
+      "get_dfu_version": "Nu s-a putut obține versiunea de actualizare a firmware-ului dispozitivului"
+    },
+    "flashError": "Actualizarea firmware-ului a eșuat",
+    "flashSuccess": "Firmware-ul a fost actualizat cu succes",
+    "info": {
+      "currentVersion": "Versiunea actuală",
+      "latestVersion": "Cea mai recentă versiune",
+      "updateSize": "Dimensiunea firmware-ului",
+      "updateTime": "Ultima actualizare"
+    },
+    "mouse": {
+      "step1_hid_device": "Apăsați pe rând tastele K, E, Y de pe tastatură și continuați la pasul următor de îndată ce apare solicitarea de conectare a dispozitivului HID."
+    },
+    "notFound": "Nu a fost găsit cel mai recent firmware al dispozitivului",
+    "productNotExist": "Nu s-au obținut informații despre dispozitiv",
+    "requestFail": "Nu s-a putut accesa dispozitivul; verificați dacă este utilizat de alte programe.",
+    "syncQuickStart": "Sincronizați pornirea rapidă",
+    "tip": {
+      "confirm": "Confirmați",
+      "currentSelect": "Selectat momentan"
+    },
+    "tips": {
+      "0": "Nu este disponibilă nicio actualizare de firmware pentru acest dispozitiv.",
+      "4": "Urmați pașii de mai jos dacă utilizați un dispozitiv Windows și nu ați instalat Toolbox Driver. Dacă ați instalat deja Toolbox Driver, faceți clic pe Următorul.",
+      "5": "Faceți clic pe butonul „Descărcați Toolbox” de mai jos pentru a descărca și dezarhiva Toolbox.",
+      "6": "După dezarhivarea Toolbox, faceți clic dreapta pe pictograma Toolbox și faceți clic pe „Executare ca administrator” pentru a-l deschide.",
+      "7": "Deschideți-l și faceți clic pe meniul „Tool”.",
+      "8": "Faceți clic pe „Install Drivers”, apoi faceți clic pe „yes” pentru a începe instalarea driverelor de firmware și așteptați finalizarea instalării.",
+      "9": "După finalizarea instalării, puteți face clic pe Următorul pentru a începe procesul de instalare a firmware-ului.",
+      "10": "Notă: puteți face clic",
+      "11": "Urmați pașii de mai jos.",
+      "12": "În starea curentă, deconectați cablul USB al tastaturii și lăsați tastatura să se deconecteze.",
+      "13": "Cât timp tastatura este deconectată, țineți apăsată tasta ESC sau „○” a tastaturii și, în același timp, conectați tastatura la computer cu cablul USB. Lăsați tastatura să intre în starea de pregătire pentru actualizarea firmware-ului.",
+      "15": "După asocierea reușită, va apărea butonul „Instalați firmware-ul”; faceți clic pe acesta pentru a începe actualizarea firmware-ului.",
+      "16": "Nu deconectați dispozitivul în timpul actualizării firmware-ului.",
+      "18": "Descărcați Toolbox",
+      "19": "Videoclip instructiv pentru instalarea Toolbox Driver",
+      "20": "pentru a înțelege procesul detaliat de instalare a Toolbox Driver.",
+      "22": "Faceți clic pe butonul „Conectați” pentru a conecta dispozitivul curent, iar sistemul va găsi automat cea mai recentă versiune de firmware a dispozitivului",
+      "23": "Țineți apăsate tastele Fn și - de pe tastatură timp de cel puțin 5 secunde pentru a pregăti tastatura pentru actualizarea firmware-ului, până când indicatorul albastru se aprinde.",
+      "24": "După asocierea reușită, va apărea butonul „Instalați firmware-ul”; faceți clic pentru a începe actualizarea firmware-ului.",
+      "25": "Faceți clic pe butonul Asociați dispozitivul de mai jos, selectați dispozitivul care începe cu ({{ mode }}) și asociați-l.",
+      "26": "Actualizați modulul Bluetooth în modul USB.",
+      "27": "Apăsați butonul de mai jos pentru a obține cea mai recentă versiune de firmware.",
+      "28": "Cu tastatura deconectată, țineți apăsată tasta din colțul din stânga sus al tastaturii și, simultan, conectați tastatura la computer cu cablul USB. Lăsați tastatura să intre în starea de pregătire pentru actualizarea firmware-ului.",
+      "29": "Cu tastatura deconectată, scoateți capacul tastei și localizați orificiul butonului de resetare de lângă switch. Folosiți un ac pentru a apăsa butonul din orificiu în timp ce conectați tastatura la computer prin USB. Tastatura va intra în modul de actualizare a firmware-ului.",
+      "bl-exceeded": "S-a depășit numărul de reîncercări. Reconectați cablul de date.",
+      "clickMatchBtn": "Apăsați butonul „Împerechere dispozitiv” de mai jos, selectați dispozitivul care începe cu {{dfuName}} și împerecheați-l",
+      "currentDongle": "(Utilizați o conexiune cu fir pentru a actualiza tastatura/mouse-ul. Această pagină afișează momentan receptorul.)",
+      "link_wired_content": "Mouse-ul intră în modul de repaus în timpul actualizării firmware-ului fără fir, devenind inutilizabil",
+      "link_wired_title": "Conectați printr-o conexiune cu fir înainte de actualizare",
+      "longPress": "Apăsați mai întâi ESC, apoi țineți apăsată simultan tasta Tab timp de 3 secunde.",
+      "matchErr": "Momentan neîmperecheat. Selectați manual dispozitivul care trebuie actualizat.",
+      "mouseTip2": "2. Dacă este deja conectat și asociat, faceți clic pe Instalați firmware-ul pentru a începe instalarea.",
+      "mouseTip4": "Faceți clic pe butonul „Conectați” de mai jos, selectați „dispozitivul Bootloader” și conectați-l.",
+      "mouseTip6": "(Nu deconectați receptorul de la computer în timpul instalării firmware-ului.)",
+      "mouseTip7": "Așteptați finalizarea actualizării – va apărea un mesaj de succes.",
+      "patch": {
+        "1": "Această actualizare este un patch de securitate. Urmați mai întâi pașii de mai jos pentru a actualiza.",
+        "2": "În starea actuală, scoateți cablul USB al tastaturii pentru a întrerupe conexiunea.",
+        "3": "Cât timp tastatura este deconectată, scoateți capacul tastei Space și localizați micul buton metalic de lângă switch.",
+        "4": "Țineți apăsat butonul și reconectați tastatura la computer folosind cablul USB.",
+        "5": "Apăsați butonul „Împerechere dispozitiv” de mai jos, apoi selectați dispozitivul etichetat (DFU) și împerecheați-l.",
+        "6": "După împerecherea reușită, va apărea butonul „Scrie firmware”. Apăsați-l pentru a începe actualizarea patch-ului de securitate."
+      },
+      "toFlash": "După o împerechere reușită, va apărea butonul „Scrie firmware”. Apăsați-l pentru a începe actualizarea firmware-ului"
+    },
+    "update": {
+      "dfu_check": "Verificați dacă dispozitivul DFU selectat este corect"
+    },
+    "update_available": "Există o versiune de firmware care poate fi actualizată",
+    "update_latest": "Aceasta este cea mai recentă versiune de firmware",
+    "update_success": "Actualizare reușită; faceți clic pe butonul „Conectați” pentru a conecta dispozitivul curent.",
+    "warning": "Nu scoateți dispozitivul și nu reîmprospătați pagina, pentru a preveni orice deteriorare potențială a dispozitivului.",
+    "write": "În timpul scrierii firmware-ului"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Manualul dispozitivului",
+      "tutorial": "Tutorial",
+      "user_feedback": "Feedback utilizatori"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Cum se setează modul de repaus automat și ora de stingere a iluminării de fundal în Launcher?",
+        "set_keyboard_bounce_time": "Cum se setează timpul de debounce al tastaturii în Launcher?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Cum se setează tastele de iluminare de fundal în Launcher?",
+        "set_mix_rgb": "Cum se setează Mix RGB în Launcher?",
+        "set_per_key_rgb": "Cum se setează RGB per tastă în Launcher?"
+      },
+      "bridge_firmware_update": "Cum să scrieți firmware-ul pentru receptorul Keychron",
+      "create_mouse_macro": "Cum să creați un macro de mouse în Launcher",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Cum se restabilesc setările din fabrică și se actualizează firmware-ul în Launcher?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Cum vă gestionați profilul HE în Launcher?",
+        "set_gamepad_analog_and_curves": "Cum se setează modul analogic al gamepad-ului și curbele gamepad-ului în Launcher?",
+        "set_long_press_switch": "Cum se setează comutatorul de apăsare lungă în Launcher?",
+        "set_one_key_multiple_commands": "Cum se atribuie mai multe comenzi unei singure taste?",
+        "set_snap_click": "Cum se setează Snap Click în Launcher?",
+        "use_he_mode": "Cum se utilizează modul HE în Keychron Launcher?"
+      },
+      "keymap": {
+        "fn_keys_function": "Cum funcționează combinațiile de taste Fn pe tastaturile Keychron?",
+        "remap_key": "Cum se remapează o tastă în Launcher?",
+        "set_keymap_language": "Cum se setează limba tastelor în Launcher?",
+        "use_different_function_layers": "Comutarea și alternarea straturilor: personalizare eficientă a tastaturii?"
+      },
+      "key_test": {
+        "custom_sounds": "Cum să personalizați sunetul tastaturii?",
+        "perform_keyboard_key_testing": "Cum se efectuează testarea tastelor tastaturii în Launcher?"
+      },
+      "macro": {
+        "create_macro": "Cum se creează un macro în Launcher?"
+      },
+      "make_mouse_factory_reset_setting": "Cum să resetați mouse-ul la setările din fabrică în Launcher",
+      "mouse_angle_adjustment": "Cum să utilizați reglarea unghiului în Launcher",
+      "mouse_firmware_update": "Tutorial de actualizare a firmware-ului mouse-ului",
+      "mouse_receiver_firmware_update": "Cum să scrieți firmware-ul pentru receptorul Keychron",
+      "quick_start": {
+        "download_and_install_assistant": "Cum se descarcă și se instalează Keychron Assist?",
+        "set_quick_start": "Cum se utilizează Pornire rapidă în Launcher?"
+      },
+      "set_mouse_customize_buttons": "Cum să configurați butoanele personalizate ale mouse-ului în Launcher",
+      "set_mouse_debounce_time": "Cum să setați timpul de debounce al mouse-ului în Launcher",
+      "set_mouse_dpi_and_polling_rate": "Cum să setați DPI-ul și rata de raportare a mouse-ului în Launcher",
+      "set_mouse_system_features_setting": "Cum să configurați funcțiile de sistem ale mouse-ului în Launcher"
+    },
+    "user_manual": "Manual de utilizare"
+  },
+  "issue": {
+    "content": "Conținut",
+    "device": "Dispozitiv",
+    "email": "E-mail",
+    "tips": {
+      "content": "Conținutul este obligatoriu",
+      "device": "Dispozitivul este obligatoriu",
+      "email": "Adresă de e-mail nevalidă",
+      "input": "Introduceți conținutul",
+      "send": "Raport trimis",
+      "title": "Titlul este obligatoriu"
+    },
+    "type": {
+      "1": "Tastă defectă/fără răspuns",
+      "2": "Probleme de conectare",
+      "3": "Defecțiune hardware",
+      "4": "Aspect/dimensiune neadecvate",
+      "5": "Problemă de driver",
+      "6": "Altele",
+      "7": "Selectați tipul de întrebare"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Reglați unghiul senzorului trackball-ului tastaturii, astfel încât mișcarea pe axa orizontală să rămână precisă chiar și la o ușoară înclinare.",
+    "menu": "Reglare unghi",
+    "preview": "Înainte și după",
+    "reset": "Resetare la 0°",
+    "title": "Reglare unghi"
+  },
+  "keycap": {
+    "character": "Taste cu litere",
+    "fnc": "Taste funcționale",
+    "general": "General",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Taste numerice",
+    "symbol": "Taste de simboluri",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": " Apăsare lungă = tasta superioară (modificator) · Atingere = tasta inferioară "
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Combinație de taste",
+      "combo_description": "Comandă rapidă personalizată",
+      "launch_app": "Lansare aplicație",
+      "launch_app_description": "Lansarea aplicației cu un clic",
+      "launch_web": "Lansare pagină web",
+      "launch_web_description": "Lansarea paginii web cu un clic",
+      "macro": "Macro",
+      "macro_description": "O serie de acțiuni",
+      "remap": "Remapare",
+      "remap_description": "Atribuiți o altă tastă",
+      "title": "Remapați {{key}}",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Introduceți o apăsare de tastă",
+    "knob_not_support": "Firmware-ul actual nu acceptă personalizarea butonului rotativ; actualizați firmware-ul.",
+    "layer": {
+      "1": "1. Apăsați și mențineți apăsat pentru a activa temporar stratul țintă; valoarea originală este restabilită la eliberarea tastei.",
+      "2": "2. Are efect doar când este aplicat de la un strat inferior către unul superior; aplicarea de la un strat superior către unul inferior nu funcționează.",
+      "3": "1. Faceți clic pentru a dezactiva/activa stratul țintă; după dezactivarea stratului țintă, va fi selectat cel mai înalt strat activ.",
+      "4": "2. Stratul implicit nu poate fi dezactivat; dacă toate straturile sunt dezactivate, se folosește stratul implicit.",
+      "5": "Funcția de apăsare lungă este identică cu MO; funcția de 5 clicuri este identică cu TG",
+      "6": "1. Faceți clic/apăsați lung pentru a activa un strat; activarea este posibilă doar de la un nivel inferior către unul superior.",
+      "7": "Snap Tap acceptă doar tastele cu switch magnetic",
+      "8": "Faceți clic pentru a activa stratul țintă în mod unidirecțional, fără a distinge între straturile superioare și inferioare.",
+      "9": "Un singur clic activează temporar stratul implicit al țintei, fără a distinge între straturile superioare și inferioare.",
+      "10": "1. După întreruperea alimentării tastaturii, aceasta revine la stratul implicit corespunzător setării comutatorului de sistem (de ex., Windows corespunde stratului 2, iar macOS stratului 0).",
+      "11": "2. Unele modele de tastatură nu au un comutator fizic de sistem; de obicei revin la un strat implicit fix, cum ar fi stratul 0.",
+      "error_info": "Setarea de sistem a tastaturii nu corespunde cu sistemul computerului; funcțiile tastelor modificatoare se pot schimba.",
+      "tip": "Sfat:"
+    },
+    "modal": {
+      "combo": {
+        "description": "Selectați una sau mai multe taste modificatoare și o tastă principală, apoi declanșați cu o singură tastă.",
+        "modifier_keys": "Taste modificatoare",
+        "press_primary_key": "Apăsați tasta principală",
+        "primary_key": "Tastă principală",
+        "title": "Combinație de taste"
+      },
+      "launch_app": {
+        "app": "Aplicație",
+        "description": "Apăsați acest buton pentru a deschide aplicația atribuită.",
+        "no_available_apps": "Nicio aplicație disponibilă",
+        "search_apps": "Căutați aplicații",
+        "title": "Lansare aplicație"
+      },
+      "launch_web": {
+        "description": "Apăsați acest buton pentru a deschide pagina web atribuită.",
+        "title": "Lansare pagină web",
+        "web_page_url": "URL pagină web"
+      },
+      "macro": {
+        "description": "Înregistrați un macro direct în câmpul de introducere: tastele pe care le apăsați vor fi înregistrate ca o secvență de acțiuni.",
+        "macro_keys": "Taste macro",
+        "press_key": "Apăsați tasta pentru a înregistra",
+        "title": "Înregistrare macro"
+      },
+      "remap": {
+        "description": "În ce doriți să transformați „{{key}}”?",
+        "press_key": "Apăsați tasta de atribuit",
+        "primary_keys": "Taste principale",
+        "title": "Remapare taste"
+      }
+    },
+    "modtap": {
+      "double": "Atingere dublă",
+      "held": "Apăsare lungă",
+      "heldTip": "La apăsare lungă",
+      "heldUnsupported": "Cu firmware-ul actual, apăsarea lungă acceptă doar taste modificatoare (sau o combinație de modificatoare) și straturi MO(n)",
+      "noKey": "Selectați mai întâi o tastă de pe tastatură",
+      "selectKey": "Selectați o tastă",
+      "tap": "Atingere",
+      "tapTip": "La atingere"
+    },
+    "reset": {
+      "all": "Confirmați resetarea tuturor setărilor?",
+      "single": "Confirmați resetarea setărilor acestei taste?",
+      "title": "Sigur doriți să resetați?"
+    },
+    "scrollWheel": {
+      "scroll": "Derulare la stânga și la dreapta",
+      "title": "Rotiță de derulare",
+      "volume": "Reglare volum"
+    },
+    "sidePad": {
+      "scroll": "Derulare în sus și în jos",
+      "selectFirst": "Selectați mai întâi un pad lateral de pe tastatură",
+      "title": "Pad lateral",
+      "volume": "Reglare volum"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Confirmați conținutul curent al listei înainte de a adăuga altele",
+      "alreadyExists": "Această combinație de taste există deja",
+      "bindList": "Comenzi asociate",
+      "disTapLayer": "Stratul poate fi setat doar la apăsare lungă",
+      "duplicateKey": "Această tastă este deja înregistrată",
+      "emptyList": "Faceți clic pe + de mai jos pentru a adăuga o asociere de apăsare simultană",
+      "emptyOutput": "Setați o tastă de ieșire pentru atingere sau apăsare lungă",
+      "held": "Apăsare lungă",
+      "maxLen": "Se pot înregistra maximum patru taste",
+      "maxList": "S-a depășit capacitatea maximă de stocare",
+      "minLen": "Înregistrați cel puțin două taste",
+      "noRow": "Adăugați sau selectați mai întâi o asociere din listă",
+      "selectKey": "Selectați o tastă",
+      "tap": "Atingere",
+      "titlePlaceholder": "Introduceți un titlu"
+    },
+    "tabs": {
+      "assist": "Pornire rapidă",
+      "basic": "De bază",
+      "custom": "Personalizat",
+      "layers": "Strat",
+      "macro": "Macro",
+      "media": "Media",
+      "modtap": "Apăsare lungă / Atingere",
+      "mouse": "Mouse",
+      "qmk_lighting": "Iluminare",
+      "scroll_wheel": "Rotiță de derulare",
+      "side_pad": "Pad lateral",
+      "simultaneous": "Apăsare simultană",
+      "special": "Taste speciale",
+      "touchpad": "Pad de derulare",
+      "trackball": "Trackball",
+      "wt_lighting": "Iluminare"
+    },
+    "touchpad": {
+      "minScrollStep": "Pas minim de derulare",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Forțare gesturi",
+      "forceGestureDesc": "Declanșați gesturile de mai sus mișcând trackball-ul, fără a ține apăsată tasta de gest",
+      "forceScroll": "Forțare derulare",
+      "forceScrollDesc": "Mișcarea trackball-ului declanșează derularea; nu se poate activa simultan cu Forțare gesturi",
+      "gestureNotConfigured": "Setați și salvați mai întâi gesturile",
+      "layer": {
+        "distance": "Distanță de derulare",
+        "distanceDesc": "Distanța de derulare care declanșează comutarea (1-80px)",
+        "distancePlaceholder": "Introduceți 1-80px",
+        "idleTime": "Timp de inactivitate",
+        "idleTimeDesc": "Revenire automată după inactivitate (s)",
+        "idleTimePlaceholder": "Introduceți 0.1-3s",
+        "layer": "Strat țintă",
+        "layerDesc": "La rotirea trackball-ului, se comută la acest strat de taste",
+        "layerPlaceholder": "Introduceți 0-{{max}}",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Resetare la valorile implicite",
+        "tip": "Rotirea trackball-ului peste distanța setată comută la stratul țintă; după timpul de inactivitate, revenirea se face automat",
+        "title": "Comutare straturi cu trackball"
+      },
+      "maxMods": "Puteți selecta cel mult două taste modificatoare",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Acceptă / Aprobă",
+    "capture_hint": "Fă clic pe zona de mai jos și apasă simultan tastele scurtăturii.",
+    "choose_tool": "Alege-ți instrumentul de programare AI",
+    "choose_tool_desc": "Selectează codex, claude sau un profil personalizat pentru a-ți explora tastatura cu macrocomenzi.",
+    "confirm": "Confirmă",
+    "custom": "Personalizat {{index}}",
+    "custom_shortcut": "Scurtătură personalizată",
+    "dictation": "Configurări dictare",
+    "dictation_desc": "Folosește această tastă pentru introducerea vocală. Alege o metodă:",
+    "dictation_key": "Dictare",
+    "dictation_title": "Tasta {{index}}: Dictare",
+    "finish": "Finalizează",
+    "got_it": "Am înțeles",
+    "guide": "Ghid de utilizare",
+    "guide_preview_done": "Ghid finalizat.",
+    "mac_dictation_image_alt": "Configurări tastatură pe Mac: activează Dictare, alege o scurtătură personalizată și apasă Command și H.",
+    "mac_dictation_step1": "Deschide Configurări sistem › Tastatură și activează Dictare.",
+    "mac_dictation_step2": "La Scurtătură, alege Personalizează…",
+    "mac_dictation_step3": "Apasă",
+    "mac_dictation_title": "Configurează dictarea pe Mac",
+    "mac_setup": "Pe Mac este necesară o configurare la prima utilizare.",
+    "main_key": "Tastă principală",
+    "manual_hint": "Selectează tastele modificatoare, apoi apasă tasta principală.",
+    "manual_select": "Nu se poate înregistra? Selectează manual",
+    "microphone_notice": "Înainte de a folosi dictarea, conectează un microfon și acordă permisiunile cerute de sistemul tău de operare.",
+    "modifiers": "Taste modificatoare",
+    "new_chat_key": "Conversație nouă",
+    "next": "Înainte",
+    "open_system_settings": "Deschide Configurări sistem",
+    "previous": "Înapoi",
+    "profiles": "Profiluri",
+    "profile_keys": "Previzualizare taste {{profile}}",
+    "profile_keys_desc": "Vezi ce face fiecare tastă, apoi alege o metodă de dictare. Acestea sunt exemple de scurtături recomandate.",
+    "reject_key": "Respinge / Întrerupe",
+    "rerecord": "Înregistrează din nou",
+    "skip_dictation": "Omite tasta de dictare",
+    "skip_guide": "Omite ghidul",
+    "system_dictation": "Dictare de sistem",
+    "view_method": "Vezi instrucțiunile",
+    "waiting_key": "Se așteaptă tastele…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Personalizat",
+      "default_layer": "Strat implicit",
+      "display": "Selectați stratul de afișare",
+      "functional": "Strat funcțional real",
+      "funtional": "Curent",
+      "warn": "Dacă tastele nu funcționează, comutați comutatorul de sistem și porniți din nou alimentarea."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": ". Doriți să comutați la...",
+    "connect": {
+      "1": "Conectați dispozitivul folosind un cablu sau un receptor 2.4G. \n(unele modele acceptă doar modul cu fir)",
+      "2": "Faceți clic pe butonul „Conectare” din colțul din stânga sus și selectați dispozitivul pe care doriți să îl configurați."
+    },
+    "detectedKeyboardLanguage": "Am detectat că limba tastaturii dvs. este...",
+    "guide_tip": "Urmați ghidul de mai jos pentru a conecta dispozitivul dvs.",
+    "keepCurrentSetting": "Păstrați setările curente",
+    "lang": "Limba aspectului",
+    "resetSuccessContent": "Aspectul tastaturii dvs. a fost resetat cu succes",
+    "resetSuccessTitle": "Resetare reușită",
+    "select_device": "Selectați dispozitivul pe care doriți să îl conectați",
+    "switchImmediately": "Comutați acum"
+  },
+  "light": {
+    "ai": {
+      "generate": "Generați",
+      "generating": "se generează",
+      "han_not_allowed": "Introduceți caractere valide.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Introduceți o literă / o cifră / un simbol",
+      "tip": "Introduceți un caracter și faceți clic pe Generați. Glifa va fi centrată în zona principală a tastelor, conform aspectului actual al tastaturii."
+    },
+    "brightness": "Luminozitate",
+    "color": "Culoare",
+    "common": {
+      "setting_color": "Setare culoare"
+    },
+    "commonColor": "Culori uzuale",
+    "customColor": "Definiți culorile",
+    "decorate_light": {
+      "0": "Niciunul",
+      "1": "Uniform",
+      "2": "Respirație",
+      "3": "Ciclare de nuanțe",
+      "4": "Cursă de cai"
+    },
+    "effect": "Efect",
+    "effect speed": "Viteză",
+    "hue": "Cromaticitate",
+    "layer2": "Zonă RGB",
+    "led": {
+      "sub": {
+        "title": "Sfat: Selectați banda LED de mai jos când îi setați culoarea."
+      },
+      "title": "Bandă luminoasă"
+    },
+    "level": "Nivel",
+    "mix": {
+      "config": "Setări efect de iluminare",
+      "hxxg": {
+        "hue": "Nuanță",
+        "saturability": "Saturație",
+        "speed": "Viteză"
+      },
+      "rk": "Această funcție vă permite să configurați 2 zone de taste diferite pe aceeași tastatură pentru efecte de lumină RGB diferite. Pentru fiecare zonă, puteți seta perioade de timp diferite într-o buclă, iar fiecare perioadă de timp poate fi setată cu efecte de lumină RGB diferite.",
+      "timeLine": {
+        "second_tips": "Valoarea introdusă pentru secunde este prea mare sau prea mică.",
+        "title": "Cronologie"
+      },
+      "verify_duration": {
+        "tip1": "Valoarea introdusă trebuie să fie un număr și trebuie să fie mai mare decât 1 și mai mică decât 99!",
+        "tip2": "Se pot introduce doar două zecimale",
+        "tip3": "Valoarea introdusă este prea mare",
+        "tip4": "Valoarea introdusă este prea mică"
+      }
+    },
+    "notSupport": "Dispozitivul nu acceptă setările de iluminare",
+    "perkey": {
+      "effect": "Selectare efect",
+      "effects": {
+        "0": "General",
+        "1": "Respirație",
+        "2": "Răspuns la o singură tastă",
+        "3": "Răspuns la tastele învecinate",
+        "4": "Întreaga tastatură"
+      },
+      "redo": "Refaceți",
+      "region": "Selectare zonă",
+      "region_select": "Selectați zona",
+      "region_tip": "Selectați zona din tastele tastaturii și setați culoarea. Faceți clic pe Salvare pentru a schimba culoarea zonei corespunzătoare.",
+      "rk": "Culoarea fiecărei taste poate fi setată individual. Puteți schimba culoarea unei taste selectând-o, făcând clic pe zona în care se setează culoarea, schimbând culoarea și salvând-o.",
+      "save_warn": "Prea multe zone RGB, ștergeți câteva zone RGB și încercați din nou.",
+      "select_tip": "Tasta selectată nu creează o zonă",
+      "select_warn": "Selectați o tastă",
+      "undo": "Anulare"
+    },
+    "saturation": "Saturație",
+    "settingAllBrightnessArea": "Setarea luminozității tuturor zonelor",
+    "tabs": {
+      "ai_light": "Efecte de lumină AI",
+      "decorate_light": "Lumină decorativă",
+      "indication": "Lumină indicatoare",
+      "led_light": "Control bandă luminoasă",
+      "mix_rgb": "RGB mixt",
+      "perkey_rgb": "RGB per tastă",
+      "screen": "Reglare ecran",
+      "selection": "Iluminare de fundal",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Luminozitate"
+  },
+  "lights": {
+    "0. None": "Niciunul",
+    "1. Solid Color": "Culoare uniformă",
+    "10. Cycle Pinwheel": "Morișcă ciclică",
+    "11. Cycle Spiral": "Spirală ciclică",
+    "12. Dual Beacon": "Far dublu",
+    "13. Rainbow Beacon": "Far curcubeu",
+    "14. Jellybean Raindrops": "Picături de bomboane",
+    "15. Pixel Rain": "Ploaie de pixeli",
+    "16. Typing Heatmap": "Hartă termică de tastare",
+    "17. Digital Rain": "Ploaie digitală",
+    "18. Reactive Simple": "Reactiv simplu",
+    "19. Reactive Multiwide": "Reactiv multi-larg",
+    "2. Breathing": "Respirație",
+    "20. Reactive Multinexus": "Reactiv Multinexus",
+    "21. Splash": "Stropire",
+    "22. Solid Splash": "Stropire uniformă",
+    "23. Per Key Rgb": "RGB per tastă",
+    "3. Band Spiral Val": "Bandă spirală Val",
+    "4. Cycle All": "Ciclare completă",
+    "5. Cycle Left Right": "Ciclare stânga-dreapta",
+    "6. Cycle Up Down": "Ciclare sus-jos",
+    "7. Rainbow Moving Chevron": "Chevron curcubeu în mișcare",
+    "8. Cycle Out In": "Ciclare exterior-interior",
+    "9. Cycle Out In Dual": "Ciclare exterior-interior dublă"
+  },
+  "macro": {
+    "allchar": "Toate caracterele",
+    "anyKey": "Oprire la orice tastă",
+    "closeDelay": "Dezactivare întârziere",
+    "code": "Introducere cod",
+    "common": {
+      "flash": "Flash",
+      "title": "Pentru a atribui un macro, selectați-l, apoi faceți clic pe un buton al mouse-ului de mai sus."
+    },
+    "config": "Configurație",
+    "delay": "Întârzieri",
+    "delaySet": "Întârziere de timp",
+    "dynamicDelay": "Întârziere dinamică",
+    "endREC": "Oprire înregistrare",
+    "enterDown": "Inserare în jos",
+    "enterUp": "Inserare în sus",
+    "fixedDelay": "Întârziere fixă",
+    "hold": "Oprire la eliberare",
+    "inputdelay": "Introduceți durata întârzierii",
+    "inputtexct": "Introduceți text",
+    "insertDelay": "Inserare întârziere",
+    "keydown": "Apăsare",
+    "keyup": "Eliberare",
+    "loopCount": "Număr de repetări",
+    "loopCurrentDown": "Oprire la apăsare",
+    "loopDown": "Oprire la orice tastă",
+    "loopOne": "O singură dată",
+    "loopSet": "Setări buclă",
+    "loopUp": "Oprire la eliberare",
+    "macroReccord": "Înregistrare",
+    "macroSetup": "Macro",
+    "mouse": "Mouse",
+    "notEqual": "S-a detectat că următoarele taste nu au fost eliberate. Continuați să salvați?",
+    "record": "Înregistrare",
+    "rename": "Redenumire",
+    "save": "Salvare",
+    "setRepeatCount": "Număr de repetări",
+    "specialText": "Text special",
+    "startREC": "Începere înregistrare",
+    "stop": "Oprire",
+    "text": "Text",
+    "texttype": "Se pot introduce doar caractere englezești, cifre și simboluri de bază.",
+    "tip": {
+      "clickCopy": "Faceți clic pentru a copia textul",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Aici, întârzierea fixă indică faptul că este integrată în fiecare eveniment, iar evenimentul conține evenimentul întârziat.",
+      "keyDelay": "Întârziere: {200}, Unitate: MS",
+      "keyDown": "Resetare: {-KC_A}",
+      "keyText": "Text: ABCDEF",
+      "keyUp": "Apăsare: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Introduceți macroul pe care doriți să îl executați..",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Oprire la o nouă apăsare"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Magnetic",
+      "mechanical": "Mecanic",
+      "tip": "sfat",
+      "title": "Statistici switch-uri"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Începeți calibrarea",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Anumite comenzi, precum butonul rotativ cu cinci direcții, nu necesită calibrare.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Profil de curbă analogică",
+      "save": "Salvați curbura",
+      "title": "Setări curbă joystick"
+    },
+    "directive": {
+      "bottomBack": "Revenire",
+      "bottomIn": "Intrare la bază",
+      "bottomOut": "Atingerea bazei",
+      "trigger": "Declanșare inițială"
+    },
+    "distance": {
+      "advance_mode": "Avansat",
+      "basic_mode": "De bază",
+      "current": "Taste curente",
+      "globalDis": "Selectați tot",
+      "globalRt": "Setați declanșarea tuturor tastelor",
+      "limitTip": "Valoarea a depășit limita. Introduceți din nou.",
+      "magnet_calibrate": "Demonstrație declanșare",
+      "magnet_calibrate_point": "Punct de declanșare",
+      "magnet_calibrate_tip": "Demonstrația declanșării acceptă doar o singură tastă",
+      "magnet_calibrate_tip_desc": "Selectați o tastă și activați butonul comutator din dreapta sus pentru a demonstra declanșarea tastei selectate.",
+      "magnet_calibrate_tip_empty": "Selectați o tastă",
+      "profile_help": "apăsați „fn” + „p” + „z / x / c” pentru a comuta rapid între profilurile 1 / 2 / 3",
+      "result": "Valori de intrare taste",
+      "sensitive": "Sensibilitate",
+      "setting": "Setați distanța de acționare",
+      "show_mode_dis": "Distanță de acționare",
+      "show_mode_hide": "Fără date",
+      "show_mode_rt": "Declanșare rapidă",
+      "speed_trigger": "Declanșare rapidă",
+      "trigger_distance": "(Apăsare) Distanță de declanșare",
+      "trigger_distance_reset": "(Eliberare) Distanță de resetare",
+      "trigger_distance_twice": "(Apăsare) Distanță de declanșare"
+    },
+    "dkr": {
+      "desc": "Număr maxim de declanșări: (6-100)",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Ștergere mapare",
+      "left_emu": "Emulare stânga",
+      "reflect": {
+        "conflict": "Această tastă a fost deja setată"
+      },
+      "titles": {
+        "1": "Selectarea butoanelor joystickului",
+        "2": "Setarea butoanelor joystickului",
+        "4": "Activați sau dezactivați tastele tastaturii",
+        "5": "Activați dacă puteți scrie în timp ce joystickul este simulat; dezactivați dacă nu puteți scrie în timp ce joystickul este simulat.",
+        "6": "Demonstrație efect joystick",
+        "7": "Funcție de recunoaștere a controllerului",
+        "8": "1. După dezactivare, tastatura nu va mai fi recunoscută ca un controller.",
+        "9": "2. După orice operațiune legată de această funcție, trebuie să deconectați și să reconectați cablul pentru ca modificările să aibă efect.",
+        "10": "Controller standard",
+        "11": "Controller Xbox",
+        "12": "Selectare mod controller",
+        "13": "După comutarea la modul controller, trebuie să deconectați și să reconectați cablul pentru ca modificarea să aibă efect.",
+        "xbox": "1. Modificările vor avea efect doar după ce cablul este deconectat și reconectat, la activarea sau dezactivarea Xbox.</br>2. Xbox nu este compatibil cu sistemul macOS."
+      }
+    },
+    "mode": {
+      "default": "Implicit",
+      "gamepad": "Gamepad",
+      "gaming": "Gaming"
+    },
+    "multi_cmd": {
+      "b": "Intrare la bază",
+      "fulfilled": "Spațiu plin. Ștergeți o comandă existentă pentru a seta una nouă.",
+      "list": "Comenzi asociate",
+      "setting": "O tastă, mai multe comenzi",
+      "test": "Testați tastele"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy acceptă doar tastele cu switch magnetic",
+      "only_support_magnetic": "Sunt selectate taste cu switch mecanic. Acest meniu acceptă doar tastele cu switch magnetic."
+    },
+    "profile": "Profil",
+    "rename": "Redenumire",
+    "simulate": "Simulare",
+    "snap_tap": {
+      "absolute_priority": "Prioritate absolută",
+      "AP": "Atribuiți o prioritate de declanșare mai mare uneia dintre cele două taste când sunt apăsate simultan.</br>*Faceți clic pe pictograma centrală a tastei pentru a comuta prioritatea.",
+      "cancel_mode": "Neutru",
+      "CM": "Puteți seta două taste. Când cele două taste sunt apăsate simultan, niciuna dintre ele nu se va declanșa.",
+      "create": "Creare",
+      "key_exist": "Tasta configurată există deja",
+      "last_key_priority": "Prioritatea ultimei taste",
+      "LKP": "Puteți seta două taste astfel încât, atunci când ambele sunt apăsate simultan, ultima tastă declanșată să se declanșeze în timp ce cealaltă tastă se resetează.",
+      "SC": "Puteți seta două taste astfel încât, atunci când ambele sunt apăsate simultan, cea apăsată mai adânc să se declanșeze, iar cealaltă să se reseteze.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Sigur doriți să comutați?",
+    "sure_switch_gamepad_desc": "După comutarea la modul controller de joc, unele taste nu vor mai funcționa.",
+    "tab": {
+      "calibration": "Calibrare",
+      "curve": "Curbă",
+      "distance": "Distanță de acționare",
+      "exit_calibration": "Ieșire din calibrare",
+      "joystick_reflect": "Analogic gamepad",
+      "multi_cmd": "O tastă, mai multe comenzi",
+      "snap_tap": "SOCD",
+      "toggle": "Comutator apăsare lungă",
+      "toggle_tip": "Această funcție vă permite să declanșați o tastă în succesiune rapidă cu o singură apăsare.",
+      "turbo": "Turbo",
+      "turbo_tip": "Produce un efect de clic continuu la apăsarea unei taste"
+    },
+    "toggle": {
+      "drk_guide_tip": "Această funcție vă permite ca, cu cât apăsați o tastă mai adânc, cu atât să se declanșeze de mai multe ori.",
+      "keySpeed": {
+        "times": "Număr maxim de declanșări",
+        "title": "Viteză de apăsare a tastelor",
+        "unit": "ori"
+      },
+      "selected": "Taste selectate",
+      "set": "Taste setate",
+      "title": "Activare"
+    }
+  },
+  "menu": {
+    "addconnect": "Adăugare dispozitiv",
+    "assist": "Pornire rapidă",
+    "bluetooth_firmware": "Firmware wireless",
+    "disconnect": "Deconectare",
+    "expTools": "Instrumente de extindere",
+    "fr_firmware": "Actualizare receptor",
+    "help": "Centru de ajutor",
+    "issue": "Feedback",
+    "keyboard_advance": "Mod avansat",
+    "keyboard_firmware": "Actualizare firmware",
+    "keyboard_he": "Mod HE",
+    "keyboard_light": "Iluminare de fundal",
+    "keyboard_macro": "Macro",
+    "keyboard_map": "Mapare taste",
+    "keyboard_test": "Test taste",
+    "keyset": "Action",
+    "scroll": "Derulare îmbunătățită",
+    "setting": "Setări",
+    "switchSetting": "Setări comutatoare"
+  },
+  "mouse": {
+    "batteryLife": "autonomie baterie",
+    "common": {
+      "disableKey": "Sigur doriți să dezactivați acest buton?",
+      "resetAll": "Această operațiune va șterge toate datele salvate. Continuați?",
+      "resetBtn": "Restabiliți setările implicite?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Cu fir",
+      "customDPITips": "Puteți seta valori DPI personalizate și le puteți atribui anumitor taste; ținând apăsată tasta, se declanșează setarea corespunzătoare.",
+      "dpiTip": "DPI (puncte pe inch) setează sensibilitatea cursorului — o valoare mai mare deplasează cursorul mai departe la aceeași mișcare a mâinii.",
+      "gear": "Niveluri",
+      "previousSetting": "Dacă nu efectuați nicio acțiune timp de {{time}} secunde, se va confirma automat. Faceți clic pe „Reveniți” pentru a reveni la setările anterioare.",
+      "properties": "Setări de sistem pentru mouse",
+      "properties_open": "Deschidere setări de sistem pentru mouse",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Frecvență de raportare",
+      "reportRateDesc": "Acceptă până la 8000 Hz",
+      "reportTip": "Reglați cât de des trimite dispozitivul rapoarte către computer.",
+      "title": "Setări DPI",
+      "wireless": "2.4GHz",
+      "xyTip": "DPI-ul pe axa X controlează sensibilitatea cursorului pe direcția orizontală, iar DPI-ul pe axa Y controlează sensibilitatea pe direcția verticală. Valorile mai mari fac cursorul mai reactiv în direcția corespunzătoare.",
+      "xy_split_label": "Separare X/Y"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Standard",
+      "custom_mode": "Personalizat",
+      "desc": "Ajustează dinamic sensibilitatea cursorului în funcție de viteza de mișcare a mouse-ului în timp real.",
+      "jump_mode": "Salt",
+      "mode": "Selectare mod",
+      "multiplier": "Multiplicator de ieșire",
+      "natural_mode": "Gradual",
+      "speed": "Viteză de intrare",
+      "title": "DPI dinamic"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Adânc",
+      "distinguish_key": "Butoane stânga/dreapta independente",
+      "gear": "treaptă",
+      "left_btn": "Buton stânga",
+      "light_blocked": "Cale optică blocată",
+      "light_desc": "În repaus, fasciculul de lumină este blocat, deci nu se înregistrează niciun clic. Apăsați butonul pentru a elibera calea — lumina ajunge la senzor și declanșează clicul, fără contacte metalice care să se uzeze sau să provoace dublu-clic în timp.",
+      "light_led": "LED",
+      "light_mode": "Optic",
+      "light_pd": "Senzor optic",
+      "light_triggered": "Declanșat",
+      "magnet_desc": "Alegeți cât de adânc să apăsați înainte de înregistrarea unui clic.",
+      "magnet_mode": "Magnetic",
+      "motor_desc": "Setați intensitatea vibrației.",
+      "motor_tip": "Setați intensitatea vibrației.",
+      "motor_trigger": "Feedback haptic",
+      "off": "OFF",
+      "right_btn": "Buton dreapta",
+      "rt_desc": "Setați distanța de deplasare necesară pentru eliberare și redeclanșare.",
+      "rt_tip1": "Rapid Trigger:</br>După înregistrarea primului clic, ridicați butonul pe distanța setată pentru a-l elibera, apoi apăsați-l din nou pe distanța setată pentru a declanșa un nou clic. Nu este nevoie să eliberați complet butonul.</br>Acționarea stabilește cât de adânc apăsați pentru primul clic. Rapid Trigger stabilește distanța de deplasare necesară pentru eliberare și redeclanșare.",
+      "rt_tip2": "Limita cursei comune:</br>Suma setărilor pentru cursa de acționare și cursa Rapid Trigger nu poate depăși cursa totală (de exemplu, dacă cursa totală este de 12 trepte, iar cursa de acționare este setată la 5 trepte, valoarea maximă pentru cursa Rapid Trigger este de 7 trepte).",
+      "shared_btn": "Butoane mouse",
+      "title": "Setări de declanșare a butoanelor mouse-ului",
+      "travel_easy": "Ușor de declanșat",
+      "travel_easy_tip": "O apăsare ușoară este suficientă pentru a înregistra un clic. Sprijinirea degetului pe buton poate provoca clicuri accidentale (de ex., tragere neintenționată într-un joc sau clic pe un element din greșeală). Dacă se întâmplă acest lucru, măriți distanța de acționare.",
+      "travel_hard": "Greu de declanșat",
+      "travel_hard_tip": "Este necesară o apăsare mai adâncă pentru a înregistra un clic. Apăsările ușoare pot să nu fie înregistrate (de ex., un foc ratat într-un joc sau necesitatea de a apăsa din nou pentru a selecta un element). Dacă se întâmplă acest lucru, micșorați distanța de acționare.",
+      "travel_recommend": "recomandat",
+      "travel_recommend_tip": "Recomandat",
+      "travel_tip": "Predispus la activări accidentale",
+      "trigger_point": "Setări cursă de declanșare",
+      "trigger_travel": "Acționare"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "Clicuri: {{count}}",
+      "current_level": "Nivel",
+      "hold": "Apăsare",
+      "idle": "Apăsați un buton al mouse-ului pentru a încerca",
+      "last_hold": "Ultima apăsare",
+      "optical_title": "Semnal optic",
+      "press_level": "Declanșare: nivelul {{level}}",
+      "reset": "Faceți clic pentru a reseta",
+      "travel_title": "Cursă în timp real"
+    },
+    "key": {
+      "backward": "Înapoi",
+      "brightnessDown": "Reducere luminozitate",
+      "brightnessUp": "Creștere luminozitate",
+      "calculate": "Calculator",
+      "colorSwitch": "Comutare culoare iluminare",
+      "copy": "Copiere",
+      "customDpi": "DPI personalizat",
+      "cut": "Decupare",
+      "default": "Implicit",
+      "dock": "Dock activat/dezactivat",
+      "downScroll": "Derulare în jos",
+      "dpiLoop": "Ciclare DPI",
+      "email": "E-mail",
+      "fn": "Fn",
+      "forward": "Înainte",
+      "he": "Microcomutator optic / magnetic",
+      "home": "Afișare desktop",
+      "homePage": "Deschidere pagină principală",
+      "launchPad": "Launchpad",
+      "left": "Clic stânga",
+      "leftClick": "Clic stânga",
+      "leftDouble": "Dublu-clic stânga",
+      "leftLock": "Blocare clic stânga",
+      "leftScroll": "Derulare la stânga",
+      "leftScrollSustain": "Derulare continuă la stânga",
+      "leftTilt": "Înclinare la stânga",
+      "left_lock": "Blocare clic stânga",
+      "lickDoubleClick": "Dublu-clic stânga",
+      "light": "Efect de iluminare",
+      "lightModeSwitch": "Ciclare respirație multicoloră",
+      "loop": "Buclă",
+      "loopColorfulBreathing": "Ciclare respirație multicoloră",
+      "loopDpi": "Ciclare DPI",
+      "loopOpticalMagnetic": "Ciclare optic / magnetic",
+      "loopPollingRate": "Ciclare rată de raportare",
+      "middle": "Clic mijloc",
+      "middleClick": "Clic mijloc",
+      "modeToggleAll": "Ciclare optic / magnetic",
+      "mute": "Dezactivare sunet",
+      "myComputer": "Computerul meu",
+      "next": "Piesa următoare",
+      "nextDpi": "DPI următor",
+      "nextPollingRate": "Următoarea rată de raportare",
+      "pageDown": "Page Down",
+      "pageUp": "Page Up",
+      "paste": "Lipire",
+      "pause": "Redare/Pauză",
+      "player": "Player",
+      "prevDpi": "DPI anterior",
+      "previous": "Piesa anterioară",
+      "prevPollingRate": "Frecvență de raportare anterioară",
+      "refresh": "Reîmprospătare",
+      "restoreFactory": "Resetare la valorile din fabrică",
+      "right": "Clic dreapta",
+      "rightClick": "Clic dreapta",
+      "rightScroll": "Derulare la dreapta",
+      "rightScrollSustain": "Derulare continuă la dreapta",
+      "rightTilt": "Înclinare la dreapta",
+      "screenshot": "Captură de ecran",
+      "scrollLeftClick": "Înclinare la dreapta",
+      "scrollRightClick": "Înclinare la stânga",
+      "sideKey": "Tastă laterală",
+      "speedSwitch": "Comutare viteză iluminare",
+      "stop": "Oprire",
+      "swichLight": "Comutare efect de iluminare",
+      "switchApp": "Comutare aplicație",
+      "task": "Mission Control",
+      "trackballToScroll": "Trackball în derulare",
+      "upScroll": "Derulare în sus",
+      "volumeDown": "Reducere volum",
+      "volumeUp": "Creștere volum",
+      "webLessen": "Micșorare",
+      "webMagnify": "Mărire"
+    },
+    "keyboard": "Tastatură",
+    "key_fun": {
+      "basic": "Butoane de bază",
+      "disable": "Dezactivare buton",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Taste pentru gaming",
+      "game_tip": "Mențineți apăsată tasta mapată pentru a emite repetat apăsările de taste selectate, cu număr și rată reglabile.",
+      "keyboard": "Combinații de taste",
+      "keyboard_tip": "Selectați una sau mai multe taste modificatoare, apoi adăugați o tastă standard. Faceți clic pe câmp și apăsați o tastă sau alegeți una din dreapta.",
+      "macro": "Macrocomandă",
+      "media": "Taste multimedia",
+      "pollingRate": "Frecvență de raportare",
+      "profile": "Profil",
+      "sensitive": "Sensibilitate",
+      "shortCut": "Taste de comandă rapidă"
+    },
+    "key_game": {
+      "count": "Număr",
+      "infinite": "Nelimitat",
+      "rate": "Rată"
+    },
+    "light": {
+      "colorFlowing": "Culori curgătoare",
+      "flashLight": "Neon intermitent",
+      "fullColorCycle": "Ciclu complet de culori",
+      "soleBreathe": "Respirație monocromă",
+      "soleFlowing": "Lumină rulantă monocromă",
+      "soleLight": "Lumină constantă monocromă"
+    },
+    "macro": {
+      "isEmpty": "Înregistrările nu pot fi goale"
+    },
+    "menu": {
+      "angle": "Reglare unghi",
+      "dpi": "Setări DPI",
+      "gestures": "Gesture",
+      "he": "Mod MagOptic",
+      "key": "Personalizare",
+      "light": "Iluminare",
+      "macro": "Macrocomandă",
+      "poll_rate": "Rată de raportare",
+      "profile": "Profil",
+      "sys": "Avansat"
+    },
+    "mouse": "Mouse",
+    "polling_rate": {
+      "daily": "Birou",
+      "fps20k": "Mod de eșantionare a senzorului",
+      "game": "Gaming",
+      "office_mode": "Mod standard",
+      "office_mode_desc": "Funcționare fluidă cu scanare stabilă.",
+      "rage_content": "Consumul de energie va crește când modul competitiv este activat.",
+      "rage_desc": "Rată de scanare a senzorului ≥20K pentru latență mai mică și precizie mai mare. Consumă mai multă energie.",
+      "rage_mode": "Mod competitiv",
+      "rage_title": "Confirmați activarea modului competitiv?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Schimbare pictogramă",
+      "selectMode": "Selectare mod"
+    },
+    "scroll": {
+      "acceleration": "Accelerare a vitezei",
+      "consecutive_times": "Număr de derulări continue",
+      "demo": "Demonstrație derulare",
+      "direction": "Direcție de derulare",
+      "duration": "Durată de derulare",
+      "interval": "Interval de derulare (ms)",
+      "scroll": "Derulare orizontală",
+      "speed": "Viteză de derulare",
+      "step": "Pas minim de derulare",
+      "tip_acceleration": "Setați accelerarea derulării la un multiplu al valorii curente.",
+      "tip_consecutive_times": "După derularea continuă, se va comuta automat la derularea fluidă",
+      "tip_demo": "Puteți testa aici setarea de derulare îmbunătățită",
+      "tip_direction": "Schimbați direcția de derulare a mouse-ului",
+      "tip_disconnect": "Derularea îmbunătățită necesită descărcarea Assist pentru a putea fi utilizată",
+      "tip_interval": "Timpul de interval al derulării continue",
+      "tip_speed": "Măriți viteza de derulare"
+    },
+    "shortcut_tooltip": {
+      "general": "Setările funcțiilor de mai jos vor avea efect doar pe laptopurile Mac și Windows (nu și pe desktopuri).",
+      "mac": "Următoarele setări de funcții vor fi active doar pe sistemul Mac.",
+      "win": "Următoarele setări de funcții vor fi active doar pe sistemul Windows."
+    },
+    "sys": {
+      "angle": "Reglare unghi",
+      "angle_correction_after": "După reglare",
+      "angle_correction_no": "Înainte de reglare",
+      "angle_preview": "Înainte și după",
+      "angle_reset_btn": "Resetare la 0°",
+      "backward": "Inversat",
+      "battery_indicator": "Indicator baterie",
+      "delay": "Timp de debounce",
+      "forward": "Standard",
+      "funConfig": "Funcții de sistem",
+      "keyResponseTime": "Timp de răspuns al tastelor",
+      "leftLock": "Blocare clic stânga",
+      "line": "Corecție unghi",
+      "lock": "Blocare",
+      "lod": "Distanță de ridicare",
+      "motion": "Motion Sync",
+      "pairBond": "Comandă rapidă de împerechere",
+      "pairLimit": "Tastele de împerechere acceptă doar 1-3 taste.",
+      "power": "Gestionare a energiei",
+      "respSeconds": "Timp de răspuns (ms)",
+      "scroll": "Direcție de derulare",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Performanță senzor",
+      "sleep": "Repaus dispozitiv",
+      "unlock": "Deblocare",
+      "wave": "Control ondulații"
+    },
+    "tip": {
+      "leftLock": "Configurația clicului stânga este blocată și nu poate fi modificată."
+    },
+    "tips": {
+      "advanceDelayDesc": "În modul avansat, puteți seta o întârziere de răspuns independentă pentru fiecare tastă în parte.",
+      "angleDesc": "Reglați unghiul senzorului mouse-ului astfel încât un mouse ținut ușor înclinat să urmărească în continuare cu precizie pe axa orizontală.",
+      "delayDesc": "Setați o întârziere pentru a evita declanșările false cauzate de clicurile rapide/tremurul mouse-ului.",
+      "factorySetDesc": "Făcând clic aici, veți șterge setările curente ale dispozitivului și îl veți restabili la valorile implicite din fabrică",
+      "fps20kDesc": "Senzorul mouse-ului captează 20.000 de cadre pe secundă ale imaginii suprafeței mouse pad-ului, oferind o urmărire precisă și fără întârzieri a mișcărilor mouse-ului.",
+      "indicatorDesc": "Acest comutator controlează doar afișarea stării normale a bateriei în modul 2.4G",
+      "leftLockDesc": "Când Blocarea clicului stânga este activată, butonul stânga nu poate fi remapat.",
+      "lineDesc": "Filtrează inteligent micile tremurături ale mâinii pentru a reduce abaterea traiectoriei pe axele orizontală și verticală.",
+      "lodCurr": "Distanța curentă de ridicare a mouse-ului",
+      "lodDesc": "Înălțimea maximă la care mișcarea mouse-ului este încă detectată și urmărită.",
+      "motionDesc": "Sincronizează datele senzorului cu răspunsul sistemului pentru a reduce sacadarea sau întârzierea cursorului.",
+      "pairBondDesc": "Personalizați combinația de taste și apăsați-o simultan timp de 4 secunde pentru a intra în modul de împerechere Bluetooth/2.4G.",
+      "scrollDirDesc": "Direcția în care se deplasează conținutul de pe ecran atunci când rotița mouse-ului este derulată în sus sau în jos",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Îmbunătățește precizia și stabilitatea mouse-ului la trasarea traiectoriilor liniare, circulare și de alte tipuri.",
+      "sleepDesc": "Permite intrarea automată în repaus atunci când dispozitivul este inactiv o perioadă, în modul wireless.",
+      "waveDesc": "Reduce urmele ondulate ale cursorului cauzate de tremurul mâinii, pentru o mișcare mai fină."
+    },
+    "wheel": {
+      "adjustTimeout": "Expirare calibrare",
+      "sensitivity": "Sensibilitate"
+    }
+  },
+  "notify": {
+    "emptyHid": "Niciun dispozitiv HID selectat",
+    "fail": "Operațiune eșuată",
+    "fr_not_connect": "Driverul nu poate fi utilizat după ce dispozitivul intră în repaus; puteți reactiva dispozitivul atingând oricare dintre butoanele sale",
+    "hidAlreadyConnected": "Dispozitiv HID conectat",
+    "hidConfNotBrand": "Această marcă nu este acceptată momentan",
+    "hidConfNotFound": "Nu s-a găsit nicio configurație validă de dispozitiv HID",
+    "hidDeviceNotFount": "Dispozitivul HID nu este prezent",
+    "hidUnconnected": "Dispozitiv HID neconectat",
+    "import": {
+      "layout": "Aspectul tastaturii dvs. a fost importat cu succes",
+      "title": "Import reușit"
+    },
+    "invalid_macro_json": "Configurație de macrocomandă nevalidă",
+    "invalid_rgb_json": "Configurație nevalidă",
+    "keyboard_not_support_wireless": "Firmware-ul tastaturii nu acceptă conexiunea wireless",
+    "keycodeNotFound": "Eroare de configurare a codului de tastă",
+    "limited": "Limita maximă a fost depășită",
+    "macroSizeLimit": "Dimensiunea macrocomenzii depășește spațiul disponibil",
+    "notSupportHid": "Acest browser nu acceptă conexiunea HID. Utilizați browserul Chrome, Edge sau Opera pentru a vă conecta.",
+    "select_key": "Please select a button first",
+    "sleep": "Niciun dispozitiv conectat sau dispozitivul este în modul de repaus",
+    "success": "Operațiune reușită",
+    "success_competitive": "S-a comutat la modul Competitiv",
+    "success_connect": "Conectare reușită",
+    "success_office": "S-a comutat la modul Standard",
+    "unknownErr": "Eroare necunoscută"
+  },
+  "onboarding": {
+    "completed": "Ghid finalizat 🎉",
+    "connect": {
+      "description": "Conectați tastatura la computer cu un cablu USB, faceți clic pe „Conectare”, apoi selectați dispozitivul în fereastra de dialog.",
+      "title": "Conectați-vă tastatura"
+    },
+    "entry": "Primii pași",
+    "flow": {
+      "connect": "Conectați dispozitivul",
+      "keymap": "Remapați tastele",
+      "light": "Efecte de iluminare de fundal"
+    },
+    "hint": "Faceți clic pe zona evidențiată pentru a finaliza acțiunea sau faceți clic pe „Omiteți turul”.",
+    "keymap": {
+      "select_a": {
+        "description": "Faceți clic pe „A” în panoul de funcții de mai jos pentru a remapa tasta Space la A. Turul se va închide automat la finalizare.",
+        "title": "Pasul 2 · Remapați-o la „A”"
+      },
+      "select_space": {
+        "description": "Faceți clic pe tasta Space din partea de jos a tastaturii pentru a o selecta.",
+        "title": "Pasul 1 · Selectați tasta Space"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Folosiți selectorul de culori din dreapta pentru a seta culoarea la verde (trageți selectorul sau introduceți RGB 0, 255, 0). Turul se va închide automat la finalizare.",
+        "title": "Pasul 2 · Setați-o la verde"
+      },
+      "select_static": {
+        "description": "Selectați „Culoare uniformă” dintre efectele de iluminare de mai jos pentru a seta tastatura la un efect static monocolor.",
+        "title": "Pasul 1 · Selectați „Culoare uniformă”"
+      }
+    },
+    "skip": "Omiteți turul",
+    "step": "PAS"
+  },
+  "os_key_switch": {
+    "cancel": "Anulare",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Sistem de operare curent: {{os}}",
+    "desc": {
+      "mac": "Doriți să schimbați tastele Alt și Win în Opt și Cmd?",
+      "win": "Doriți să schimbați tastele Opt și Cmd în Alt și Win?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Comutare hartă de taste",
+    "title": {
+      "mac": "S-a detectat macOS pe acest computer",
+      "win": "S-a detectat Windows pe acest computer"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "Formatul imaginii poate fi doar PNG, JPG sau GIF"
+    },
+    "resolution": {
+      "limit": "Dimensiunea imaginii nu poate depăși 240×240"
+    },
+    "size": {
+      "limit": "Dimensiunea fișierului imagine nu poate depăși 300 KB"
+    },
+    "upload": {
+      "format": "PNG sau JPG (max. 500 KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Această funcție permite selectarea a maximum {{count}} taste."
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Interval de scanare"
+    },
+    "file_extra_properties_not_supported": "Fișierul conține atribute neacceptate",
+    "file_import_failed": "Importul fișierului a eșuat",
+    "file_upload_no_config_file": "Nu s-a detectat niciun fișier de configurare. Vă rugăm să îl încărcați.",
+    "info": "Informații despre dispozitiv",
+    "infos": {
+      "bluVersion": "Versiune Bluetooth",
+      "deviceDesc": "Versiune firmware",
+      "name": "Nume"
+    },
+    "json_config": "Setare JSON",
+    "lng": "Limbă",
+    "log": "Note de lansare",
+    "onlyview": "Configurația acestei tastaturi nu poate fi modificată.",
+    "other": "Altele",
+    "others": {
+      "debounce": {
+        "name": "Răspuns cu întârziere la taste",
+        "tip": "După activare, răspunsul minim cu întârziere poate fi setat la 0 ms",
+        "title": "Ajustați valoarea minimă",
+        "warning": {
+          "title": "Sigur doriți să activați această funcție?"
+        }
+      }
+    },
+    "theme": "Aspect",
+    "updateLog": "Istoric versiuni"
+  },
+  "snap": {
+    "list": "Comenzi asociate"
+  },
+  "test": {
+    "btn": {
+      "reset": "Testați din nou",
+      "reset_bindings": "Ștergeți asocierile"
+    },
+    "msg": {
+      "bind_success": "{{count}} taste au fost asociate cu {{audioName}}",
+      "bind_success_single": "Tasta {{keyName}} a fost asociată cu {{audioName}}",
+      "no_key_selected": "Selectați mai întâi tasta de asociat",
+      "reset_success": "Resetare reușită",
+      "storage_full": "Spațiu de stocare insuficient",
+      "unsupported_format": "Format audio neacceptat. Utilizați MP3, WAV, OGG sau M4A.",
+      "upload_success": "Fișierul audio a fost încărcat cu succes"
+    },
+    "per_key_sound": {
+      "desc": "Atribuiți un sunet unic fiecărei taste. Când această funcție este dezactivată, toate tastele vor utiliza implicit sunetul selectat.",
+      "tip": "Când modul Matrice de testare nu este activ, puteți seta doar un sunet unic de răspuns pentru taste."
+    },
+    "sound": {
+      "tip": "Când comutatorul este activat, testarea tastelor va oferi feedback sonor și puteți alege sunetul preferat."
+    },
+    "sound_btn": {
+      "Balloon": "Balon",
+      "CarHorn": "Claxon",
+      "Cartoon": "Desen animat",
+      "CoinCollecting": "Colectare monede",
+      "custom": "Personalizat",
+      "default": "Implicit",
+      "DogBarking": "Lătrat de câine",
+      "Donkey": "Măgar",
+      "Glass": "Sticlă",
+      "PartyHorn": "Trompetă de petrecere",
+      "PhoneDial": "Ton de telefon",
+      "Punch": "Lovitură",
+      "RubberChicken": "Găină de cauciuc",
+      "RubberToy": "Jucărie de cauciuc",
+      "Sneeze": "Strănut"
+    },
+    "title": {
+      "custom_sound": "Bibliotecă de sunete personalizate",
+      "per_key_sound": "Atribuire sunet per tastă",
+      "reset_custom_bindings": "Sigur doriți să resetați asocierile audio?",
+      "sound": "Activare efecte sonore",
+      "sound_effect": "Selectarea efectului sonor",
+      "uploaded_sounds": "Sunete încărcate"
+    },
+    "upload": {
+      "browse": "răsfoiți pentru a încărca",
+      "info": "Acceptate: MP3, WAV, OGG, M4A · Limită totală: 25 MB · Audio recomandat: 1-2 secunde",
+      "placeholder": "Trageți și plasați fișierele audio aici sau"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Selectați mai întâi o tastă."
+    },
+    "key": {
+      "direction": "Fixare unghi în 8 direcții",
+      "gesture": "Mod gesturi",
+      "held": "Apăsare lungă",
+      "scroll": "Derulare",
+      "scrollLock": "Blocare derulare",
+      "tap": "Atingere"
+    },
+    "keycode": {
+      "key": "Tastă",
+      "modifiers": "Modificatori"
+    },
+    "key_fun": {
+      "basic": "De bază",
+      "comb": "Combinație de taste",
+      "feature": "Corecție unghi",
+      "keyCombination": "Combinație de taste",
+      "layer": "Strat",
+      "macro": "Macrocomandă",
+      "simulate": "Apăsare simultană",
+      "single": "Atingere / Menținere",
+      "special": "Taste speciale",
+      "trackball": "Trackball"
+    },
+    "onlyOneNormalKey": "Puteți seta doar o singură tastă standard.",
+    "placeholder": {
+      "selectionKeys": "Taste de selecție"
+    },
+    "selectInputFirst": "Selectați mai întâi un câmp de introducere.",
+    "slide": {
+      "leftSlide": "Glisare la stânga",
+      "rightSlide": "Glisare la dreapta",
+      "underSlide": "Glisare în jos",
+      "upSlide": "Glisare în sus"
+    },
+    "tips": {
+      "angleGearsDesc": "De exemplu, dacă atribuiți „90°” tastei 4, apăsarea tastei 4 va seta orientarea stratului curent la 90° (orizontal).",
+      "directionDesc": "De exemplu: când tasta 4 este asociată cu funcția „navigare în opt direcții”, apăsarea tastei 4 va roti trackball-ul cu 45 de grade în sensul acelor de ceasornic. Apăsările repetate vor produce câte o nouă rotație de 45 de grade și așa mai departe.",
+      "disTapLayer": "Stratul poate fi setat doar prin apăsare lungă",
+      "disTwoMs": "Nu se pot seta simultan două taste de mouse",
+      "gestureDesc": "De exemplu: când tasta 4 este atribuită „modului gesturi”, iar valoarea de tastă dorită este asociată în coloana „trackball”, apăsând tasta 4 și glisând trackball-ul în sus, în jos, la stânga sau la dreapta, se poate transmite valoarea de tastă setată.",
+      "held": "Cât timp este ținut apăsat",
+      "heldTerm": "Țineți apăsat mai mult de {{ms}} ms",
+      "knobNotSupportSet": "Butonul rotativ nu poate seta această funcție",
+      "layerDesc1": "Acceptă straturile 0-7, iar tastele fiecărui strat pot fi setate pentru a asocia unghiuri și funcții diferite.",
+      "layerDesc2": "De exemplu, tasta 4 din stratul 0 poate fi asociată cu „derulare în sus și în jos”, iar tasta 4 din stratul 1 poate fi asociată cu „comutare în opt direcții”.",
+      "layerHeaderDesc": "Stratul implicit este 0. Comenzile de mai jos activează și dezactivează straturile. Dacă mai multe straturi sunt active simultan, are prioritate harta de taste a stratului cu numărul cel mai mare. Se recomandă `MO(n)` pentru straturile temporare și `TO(n)` pentru comutare. *Notă: deoarece `TG(n)` necesită gestionarea manuală a stării activ/inactiv, un strat nedorit poate rămâne activ.",
+      "layerMODesc": "Această tastă activează stratul n doar cât timp este apăsată. Când eliberați tasta, sistemul revine la starea inițială. Această funcție este foarte utilă când doriți să folosiți temporar un alt strat, similar tastei Fn.",
+      "layerTGDesc": "Comută starea de activare/dezactivare a stratului n. Dacă stratul n este dezactivat, îl activează; dacă este activat, îl dezactivează. Starea rămâne neschimbată după eliberarea tastei, până la o nouă apăsare. Deoarece este necesară monitorizarea continuă a stării de activare/dezactivare a straturilor, utilizarea MO(n) sau TO(n) este de obicei mai convenabilă.",
+      "layerTODesc": "Apăsați această tastă o dată pentru a comuta la stratul n. În acest moment, toate straturile — cu excepția stratului implicit — vor fi dezactivate. Această funcție este ideală când doriți să desemnați un anumit strat ca strat principal de lucru.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "De exemplu: când tasta 4 este asociată cu „derulare în sus și în jos”, apăsarea tastei 4 permite trackball-ului să controleze deplasarea verticală a ferestrei. De exemplu: când tasta 4 este asociată cu „derulare în sus și în jos”, apăsarea tastei 4 permite trackball-ului să controleze deplasarea verticală a ferestrei.",
+      "selectKey": "Taste de selecție",
+      "simulateAlreadyAddRow": "Trimiteți mai întâi conținutul listei curente înainte de a adăuga altele.",
+      "simulateAlreadyExists": "Această combinație de taste numerice există deja.",
+      "simulateAntiGhosting": "Această combinație de taste este rezervată funcției de resetare. Setați alte combinații",
+      "simulateMaxLen": "Se pot selecta cel mult patru taste",
+      "simulateMaxList": "S-a depășit numărul maxim de elemente stocate",
+      "simulateMinLen": "Selectați cel puțin două taste",
+      "tap": "La atingere",
+      "tapTerm": "Eliberați în decurs de {{ms}} ms",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Introduceți un titlu"
+    },
+    "title": {
+      "advanceFeatures": "Controale avansate pentru straturi",
+      "basickey": "Taste de bază",
+      "bindList": "Comenzi asociate",
+      "defaultFeatures": "Unghi de fixare",
+      "dpiReturnRate": "DPI / Rată de raportare",
+      "gesture": "Gesturi trackball",
+      "modifierKey": "Modificatori"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Launcher necesită fișierul VIA json al dispozitivului selectat. Faceți clic pe butonul „Confirmare” de mai jos și încărcați fișierul json al dispozitivului selectat pentru a utiliza Launcher. Puteți obține fișierul VIA json de la furnizorul produsului.",
+      "title": "Încărcare fișier VIA JSON"
+    }
+  }
+}

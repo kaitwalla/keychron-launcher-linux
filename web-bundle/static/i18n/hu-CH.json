@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Megjegyzés:"
+    },
+    "debounce": {
+      "defer_global": "Billentyűzet szintű visszapattanás-kezelés. Bármely változásnál globális időzítő indul; ha DEBOUNCE ms-ig nincs változás, az összes bemenet érvényesül. Leggyorsabb és legzajállóbb algoritmus.",
+      "defer_per_key": "Egyedi billentyű-visszapattanás. Minden állapotváltozáskor időzítő indul. Ha a DEBOUNCE ezredmásodpercig nem történik változás, a billentyű állapotváltozása érvényesül.",
+      "eager_defer_per_key": "Billentyűnkénti visszapattanás-kezelés. Lenyomáskor azonnali válasz, majd DEBOUNCE ms ideig nincs további bevitel. Felengedéskor billentyűnkénti időzítő indul; ha DEBOUNCE ms-ig nincs változás, a felengedés érvényesül.",
+      "eager_per_key": "Billentyűnkénti visszapattanás: bármely változásra azonnali válasz, majd DEBOUNCE ms.",
+      "none": "Nincs visszapattanás-feldolgozás.",
+      "tip": {
+        "1": "Az „EAGER PER KEY” az ajánlott visszapattanásgátló mód, amelyben a gomb megnyomásakor a gomb azonnal reagál, de az Ön által választott másodpercek alatt a gomb további beviteleit a rendszer figyelmen kívül hagyja.",
+        "2": "Ha más visszapattanási módokat szeretne választani, kattintson a \"?\" gombra, hogy megkapja a többi visszapattanási mód magyarázatát.",
+        "3": "Ha a válaszidő közel 0 ms, dupla kattintás jelentkezhet."
+      }
+    },
+    "macro": {
+      "gesture": "Gesztus mód mindig bekapcsolva",
+      "gesture_description": "Ha engedélyezve van, nem kell gesztusgombot hozzárendelnie.",
+      "gesture_not_configured": "Nem nyitható meg. Kérjük, először állítsa be a kimeneti értéket a „Gombfunkció – Trackball” beállításnál.",
+      "scroll": "Görgetés mód mindig bekapcsolva",
+      "scroll_description": "Aktiválás után nincs szükség a gesztusgombokhoz való társításra.",
+      "title": "Gesztusviselkedés (válasszon egyet)"
+    },
+    "nkro": {
+      "desc": "Az NKRO (N-Key Rollover) egy billentyűzet beviteli technológia, amely korlátlan számú billentyű egyidejű megnyomását teszi lehetővé bemeneti ütközések vagy elmaradt jelek nélkül. Az NKRO letiltása azt jelenti, hogy a billentyűzet akár 6 egyidejű billentyűlenyomást is helyesen regisztrál.",
+      "title": "NKRO beállítás"
+    },
+    "performance": {
+      "mode_battery": "Akkumulátor üzemmód",
+      "mode_high": "Nagy teljesítményű mód",
+      "mode_normal": "Alapértelmezett mód",
+      "title": "Teljesítménymód váltás"
+    },
+    "poll_rate": "Lekérdezési gyakoriság beállítása",
+    "poll_rate_tip": {
+      "bt": "Bluetooth csatlakozási mód",
+      "bt_desc": "Bluetooth-kapcsolat módban a lekérdezési gyakoriság 125 Hz-re van beállítva. Ez a beállítás a kapcsolat korlátai miatt nem módosítható.",
+      "fr": "2,4 GHz-es csatlakozási mód",
+      "usb": "Kábeles kapcsolat mód"
+    },
+    "sleep": {
+      "backlight": "Automatikus háttérfény kikapcsolásának kezdőideje",
+      "magnet": "Billentyűzetmátrix szkennelési üresjárati idő",
+      "magnet_range": "A mátrixszkennelés üresjárati idejének nagyobbnak kell lennie, mint a háttérvilágítás kikapcsolási késleltetése, és kisebbnek kell lennie, mint az alvó üzemmód időtúllépési időszaka.",
+      "magnet_tip": "Hall-effektusos billentyűzet: a mátrix szkennelés üresjárata legalább 60 mp legyen",
+      "time": "Automatikus alvó mód kezdőideje"
+    },
+    "tips": {
+      "keepLayer_close": "2. Ha ez a beállítás le van tiltva, a NapePro az 1. réteggel együtt vált, amikor az 1. réteg szerkesztési képernyőjére lép.",
+      "keepLayer_enable": "1. Ha ez a beállítás engedélyezve van, például ha a NapePro a „0. rétegen” fut, a NapePro megtartja a „0. réteg” billentyűkiosztását akkor is, ha átvált az „1. réteg” szerkesztési képernyőjére."
+    },
+    "title": {
+      "keepLayer": "Rétegszerkesztési mód"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. Alapértelmezés szerint a trackball a kurzort vezérli\\n2. Bekapcsolt állapotban a trackball beállított távolságnyi elforgatásával válthat réteget; bizonyos ideig tartó tétlenség után a rendszer automatikusan visszavált a normál rétegre\\n    (A „Snap Action” → Trackball menüpontban szabhatja testre)",
+      "title": "Rétegváltás trackballal"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Eszköz csatlakoztatva",
+        "idle": "Koppintson az eszköz csatlakoztatásához",
+        "pending": "Engedélyezés indítása..."
+      },
+      "download_assistant": {
+        "idle": "Kattintson a legújabb Assistant letöltéséhez"
+      },
+      "resume_assistant": {
+        "done": "Feldolgozás folytatása",
+        "idle": "Assistant engedélyezve",
+        "pending": "A feldolgozás folytatódik…",
+        "prompt": "Megnyitottam"
+      },
+      "undo_remap": {
+        "done": "Billentyű-újrakiosztás visszavonva",
+        "idle": "Ennek a billentyű-újrakiosztásnak a visszavonása",
+        "pending": "Visszavonás..."
+      }
+    },
+    "clear_tooltip": "Beszélgetés törlése",
+    "close_tooltip": "bezárva",
+    "deep_thinking": "Mélyreható gondolkodás",
+    "generated_content_notice": "Az AI által generált tartalom hibákat tartalmazhat. Kérjük, ellenőrizze.",
+    "input_placeholder": "Kérdezze meg a Keychron AI-t",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Gyors válaszra összpontosít",
+        "label": "Gyorsabb"
+      },
+      "deepseek-v4-pro": {
+        "description": "Összetettebb feladatokhoz",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Kiegyensúlyozott",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Normál",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "A végrehajtás befejeződött, de nem érkezett megjeleníthető válasz.",
+    "pin": {
+      "tooltip_off": "Feloldás",
+      "tooltip_on": "A csevegőablak rögzítése"
+    },
+    "pinned_success": "A párbeszédablak rögzítve lett, és nem húzható át.",
+    "quick": {
+      "connect_keyboard": "A Szóköz billentyű újrakiosztása A-ra",
+      "remap_space": "A fényeffekt módosítása Band Spiral Val értékre",
+      "set_light": "Segíts megnyitni a Discordot"
+    },
+    "result": {
+      "connect_failed": "Csatlakozás sikertelen: {{error}}",
+      "device_connected": "Eszköz csatlakoztatva",
+      "no_device_undo": "Nincs csatlakoztatott eszköz, ezért az újrakiosztás nem vonható vissza.",
+      "no_remap_to_undo": "Nincs visszavonandó újrakiosztás.",
+      "undo_failed": "Az újrakiosztás visszavonása sikertelen: {{error}}",
+      "undo_success": "Az utolsó újrakiosztás visszavonva, {{count}} billentyű visszaállítva."
+    },
+    "select_model": "Modell kiválasztása",
+    "status": {
+      "answering": "Válaszol",
+      "executing": "Végrehajtás",
+      "loading": "Betöltés",
+      "thinking": "Gondolkodik",
+      "verifying": "Ellenőrzés"
+    },
+    "stopped": "Leállítva",
+    "title": "Keychron AI",
+    "unpinned_success": "Rögzítés feloldva",
+    "welcome": "Üdv! A „Keychron AI Assistant” segíthet eszközök csatlakoztatásában, billentyűk újrakiosztásában, fényeffektek testreszabásában, makrók létrehozásában és sok másban. Kérdezz bátran bármit!"
+  },
+  "application": {
+    "addr": "Weboldal gyorsindítása",
+    "add_addr": "Cím hozzáadása",
+    "apple_silicon_version": "Letöltés Apple Silicon rendszerhez (.pkg)",
+    "app_duplicate": "Az alkalmazás már létezik, nem kell újra hozzáadni.",
+    "app_hint": "Beállíthat egy gyorsbillentyűt, kiválaszthatja a gyorsan megnyitni kívánt szoftvert, majd hozzárendelheti azt egy billentyűhöz.",
+    "app_placeholder": "Kérjük, válasszon egy alkalmazást",
+    "clear_all": "Összes törlése",
+    "desktop_old_content": "A funkció használatához töltse le és telepítse az asztali szolgáltatás legújabb verzióját.",
+    "desktop_old_title": "Elavult asztali szolgáltatás észlelve.",
+    "download_keychron_assistant": "Ha nincs telepítve, kattintson a letöltéshez",
+    "download_new_assistant_tip": "Töltse le a legújabb Keychron Assistant alkalmazást az összes funkció használatához.",
+    "download_zip_tip": "Figyelem: A Keychron Assist telepítése előtt ki kell csomagolnia a letöltött fájlt.",
+    "file_not_found": "A fájl nem létezik",
+    "intel_version": "Letöltés Intel Mac gépekre (.dmg)",
+    "keySetting": "Ehhez a billentyűhöz már van gyorsbillentyű!",
+    "key_no_conf": "Nincs beállítva gyorsbillentyű",
+    "limited": "A maximális határ túllépése. Jelenleg a gyorsindítások száma 5-re van korlátozva. A jövőben tervezzük ennek a számnak a növelését.",
+    "need_keychron_assistant": "Ez a funkció a Keychron Assistant futását igényli",
+    "no_key_selected": "Nincs kiválasztott billentyű",
+    "open_assistant_no_response_tip": "Ha az „Megnyitás” gombra kattintva nem történik semmi, töltse le a legújabb Assistant alkalmazást, és próbálja újra.",
+    "open_tip1": "1. A gyorsindítás funkció azt jelenti, hogy a gyorsan elindítani kívánt alkalmazást egy adott gombhoz köti, majd a gombra kattintva gyorsan elindíthatja azt.",
+    "open_tip2": "2. Kérjük, először töltse le az Assist alkalmazást, majd adja hozzá a gyorsan elindítani kívánt alkalmazást. Végül térjen vissza a Launcher alkalmazásba a billentyű hozzárendeléséhez és az indításhoz.",
+    "select_key_to_bind": "Kérjük, válassza ki a billentyűzetről a gombokat, amelyekhez ezt a beállítást szeretné rendelni.",
+    "soft": "Gyorsindító alkalmazás",
+    "submit_hint": "Kérjük, válassza ki a gyorsan megnyitni kívánt szoftvert, majd kattintson a [Küldés] gombra. A küldés után a gyors megnyitás aktiválható és használható.",
+    "title_placeholder": "Egyéni cím (opcionális)",
+    "unsupported_feature": "Nem támogatott funkció",
+    "unsupported_feature_download_new_version": "Ez a funkció nem támogatott. Kérjük, töltse le a legújabb verziót a kipróbáláshoz.",
+    "url": "Weboldal gyors megnyitása",
+    "url_hint": "Beállíthat egy gyorsbillentyűt, kiválaszthatja a gyorsan megnyitni kívánt webcímet, majd egy billentyűhöz kötheti.",
+    "url_placeholder": "Kérjük, adjon meg egy érvényes URL-t"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Folytatás",
+      "later": "Később",
+      "openSystemPreferences": "Rendszerbeállítások megnyitása",
+      "restartMessage": "A kisegítő lehetőségek engedélye sikeresen megadva. Az alkalmazást újra kell indítani a változtatások érvénybe lépéséhez.",
+      "restartNow": "Újraindítás most",
+      "restartTitle": "Engedély megadva",
+      "step1": "Kattintson az alábbi gombra a rendszer kisegítő lehetőségek engedélyezési oldalára lépéshez",
+      "step2": "Keresse meg és kapcsolja be a Launcher Assistant kapcsolót az engedélyezéshez",
+      "step3": "Kérjük, adja meg a jelszavát",
+      "step4": "Az engedélyezés után lépjen ki az alkalmazásból, és nyissa meg újra a változtatások érvénybe lépéséhez\"",
+      "welcomeTitle": "Üdv az Assistantban"
+    },
+    "click_no_response_tip": "Nyissa meg a számítógép egérbeállításait a mutató, görgetés és kattintás beállításaihoz.",
+    "common": {
+      "add": "Hozzáadás",
+      "back": "Vissza",
+      "delete": "Törlés",
+      "info": "Információ",
+      "refresh": "Frissítés",
+      "settings": "Beállítások"
+    },
+    "hint_reset": "Eszközváltást észleltünk. Az eltérő kiosztás miatt előfordulhat, hogy a Gyorsindító egyes billentyűi nem működnek. Visszaállítja a beállításokat az új kiosztáshoz?",
+    "hint_reset_1": "Észleltük, hogy másik eszközre váltott. Szeretné visszaállítani a beállításokat?",
+    "hint_reset_2": "(Megjegyzés: Modelltől függő kiosztás-különbségek miatt a Gyorsindító képe eltérhet, egyes billentyűk nem működhetnek.)",
+    "home": {
+      "addAddress": "Cím hozzáadása",
+      "addSoftwareDescription": "Adja hozzá a gyorsan megnyitni kívánt szoftvert alább, majd kattintson a 「Gyors indítás」 gombra a gomb összekapcsolásához az indítóban",
+      "delete": "Törlés",
+      "onceAddedDescription": "Miután hozzáadta az alkalmazást az alábbiakban, kattintson a gombra a visszatéréshez.",
+      "quickStartApplication": "Gyorsindító alkalmazás",
+      "search": "Keresés",
+      "setUpQuickStart": "Gyorsindítás beállítása",
+      "tooltipText1": "1. A gyorsindítás funkció azt jelenti, hogy az alkalmazást, amelyet gyorsan el szeretne indítani, egy bizonyos gombhoz köti, és a gomb megnyomásával gyorsan elindíthatja.",
+      "tooltipText2": "2. Kattintson a \\\"+\\\" jelre az elindítani kívánt gyorsindítás kiválasztásához, majd kattintson a \"Gyorsindítás megnyitása\" gombra, hogy visszatérjen az indítóhoz a billentyűkötéshez és az indításhoz."
+    },
+    "license": {
+      "agree": "Elfogad",
+      "disagreeAndWithdraw": "Elutasítás és visszavonás",
+      "userLicenseAgreement": "Felhasználói licencszerződés",
+      "welcomeDescription": "Kérjük, fogadja el a",
+      "welcomeDescriptionEnd": "hogy jobban ki tudjuk szolgálni Önt",
+      "welcomeTitle": "Üdv az Assistantban"
+    },
+    "open_title": "1. A gyorsindítás használatához le kell töltenie az Assist alkalmazást",
+    "open_title2": "2. A szoftverfrissítés miatt javasoljuk az Assist legújabb verziójának letöltését és telepítését.",
+    "settings": {
+      "aikeyUpdate": "AIKey fejlesztések: testreszabható sablonok és gyors aktiválás, továbbfejlesztett parancsküldés és válaszkezelés, jobb stabilitást és használhatóságot biztosítva.",
+      "autostart": "Automatikus indítás rendszerindításkor",
+      "currentLatestVersion": "Aktuális legújabb verzió",
+      "endUserLicenseAgreement": "Végfelhasználói licencszerződés",
+      "fixedKnownIssues": "Kijavított ismert problémák",
+      "interfaceOptimization": "Interfész optimalizálás",
+      "language": "Nyelv",
+      "mosUpdate": "MOS görgetés/gyorsulás optimalizálás: átdolgozott gyorsulási görbe és mintavételi stratégia a simább, egyenletesebb vezérlésért alacsony és magas sebességnél egyaránt, csökkentett rezgéssel és késleltetéssel.",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. A Keychron Assistant védjegy a Keychron tulajdonát képezi, vagy az illetékes hatóságoknál bejegyzett. Minden egyéb védjegy a megfelelő tulajdonosok tulajdona.",
+      "nkroDescription2": "Az NKRO letiltása azt jelenti, hogy a billentyűzet akár 6 egyidejű billentyűlenyomást is helyesen regisztrál.",
+      "selectLanguage": "Nyelv kiválasztás",
+      "title": "Beállítások",
+      "updateLog": "Frissítési napló"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Gateron Jade mágneses kapcsoló",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Lime-gyors mágneses kapcsoló",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Néhány gomb kalibrálása nem sikerült, ellenőrizze a billentyűzet kapcsolóját és a gomb beállítását!",
+    "set_successfully": "A kapcsoló konfigurációja sikeresen megváltozott.",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Ellenőrizze, hogy a cserélt mágneses kapcsoló megegyezik-e a kiválasztott típussal.",
+    "sure_content2": "Kattintson az alábbi \"Megerősítés\" gombra, és belép a kalibrációs oldalra a gombok kalibrálásához.",
+    "sure_title": "Biztosan módosítani szeretné a kapcsoló típusát?",
+    "switch_type_settings": "Kapcsoló típusának beállításai",
+    "tip": {
+      "1": "Ez a funkció a billentyűzet teljes mágneses kapcsolótípusát állítja. Beállítás után a billentyűkeret színe a választott típus szerint változik. A sorrend a következő:",
+      "2": "Először cserélje ki az összes mágneses kapcsolót a billentyűzeten (az egész billentyűzet csak egy típusú mágneses kapcsolót támogat), majd ellenőrizze, hogy a kicserélt kapcsolók szerepelnek-e az alábbi listában.",
+      "3": "Válasza ki lent a mágneses kapcsoló típusát, majd kattints a „Minden billentyű beállítása” gombra a konfiguráláshoz.",
+      "4": "Kalibrálja újra az összes billentyűt a mágneskapcsolók közti különbségek hatásának elkerülésére."
+    },
+    "tip_reset": "Ezen a visszaállítási gombra kattintva az összes korábban beállított gyorsindító elem törlődik.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC KOM mágneses kapcsoló"
+  },
+  "common": {
+    "advance": "Haladó",
+    "basic": "Alap",
+    "beta_test_version": "Béta teszt",
+    "cancel": "Bezárás",
+    "cancel_btn": "Mégse",
+    "clear": "Törlés",
+    "close": "Ki",
+    "connected": "Csatlakoztatva",
+    "connect_btn": "Kapcsolódás",
+    "connect_tip": "HID-eszközhöz szeretne csatlakozni",
+    "create": "létrehozás",
+    "delete": "Törlés",
+    "deleteConfirm": "Biztosan visszaállítja ezeket az adatokat?",
+    "disconnected": "Nincs csatlakoztatva",
+    "download": "Letöltés",
+    "empty": "Üres",
+    "error": "Hiba",
+    "export": "Exportálás",
+    "general": "Általános",
+    "hide": "Elrejtés",
+    "iknow": "Tudomásul vettem",
+    "import": "Importálás",
+    "is": "Igen",
+    "keyboard": "Billentyűzet",
+    "key_back": "Visszaállítás",
+    "key_confirm": "Megerősítés",
+    "loading": "Betöltés...",
+    "matrix": "Mátrix teszt",
+    "max_string_length": "A szöveg túllépi a maximális hosszkorlátot",
+    "min": "Perc",
+    "mouse": "Egér",
+    "noResult": "Nincs találat",
+    "not": "Nem",
+    "notSubmit": "Be nem küldött adatok. Beküldi most?",
+    "on": "Be",
+    "open": "Be",
+    "paired": "párosítva",
+    "plugged_in": "Csatlakoztatva",
+    "plug_and_ret": "Kérjük, csatlakoztassa az eszközt, és próbálja újra.",
+    "plug_and_retry": "Kérjük, csatlakoztassa az eszközt, és próbálja újra",
+    "recover": "Helyreállítás",
+    "reset": "Visszaállítás",
+    "resetLayout": "Elrendezés visszaállítása",
+    "reset_single": "Egyszeres visszaállítás",
+    "resolution_not_support": "A billentyűzetkiosztás nem jeleníthető meg, mert a böngészőablak túl kicsi.",
+    "results": "Eredmények",
+    "save": "Mentés",
+    "search": "Keresés",
+    "select": "Kiválasztás",
+    "selectall": "Összes kijelölése",
+    "status": {
+      "update_success": "Sikeres frissítés"
+    },
+    "submit": "Megerősítés",
+    "timeSync": "Képernyőidő kalibrálása",
+    "turnoff": "Kikapcsolás",
+    "turnon": "Bekapcsolás",
+    "type": "Típus",
+    "upload": "Feltöltés",
+    "view": "Megtekintés",
+    "warring": "Figyelmeztetés",
+    "window_too_small": "Az előnézet nem jeleníthető meg, mert az ablak túl kicsi"
+  },
+  "connecting": "Csatlakozás folyamatban",
+  "cross": {
+    "btn": {
+      "active": "Billentyűzet/egér képernyőn átívelő",
+      "agree": "Elfogadom",
+      "cancel": "Mégse",
+      "close": "Bezárás",
+      "connect": "Csatlakozás",
+      "disconnect": "Leválasztás",
+      "minimize": "Kis méret",
+      "quick": {
+        "connect": "Gyors csatlakozás"
+      },
+      "reject": "Elutasítás",
+      "reject_cancel": "cancel",
+      "trust": "Eszköz megbízhatóvá tétele",
+      "waiting": "Várakozás..."
+    },
+    "disconnect_confirm": {
+      "content": "A leválasztás leállítja a fájlátviteleket. A megkezdett átvitelek az előzményekbe kerülnek, a várakozó fájlok elvetésre kerülnek.",
+      "title": "Fájlátvitel folyamatban"
+    },
+    "file_transfer": {
+      "average_speed": "Átl. sebesség",
+      "change": "Módosítás",
+      "clear": "Törlés",
+      "clear_failed_desc": "A helyi átviteli előzmények nem törölhetők",
+      "clear_failed_title": "Törlés sikertelen",
+      "connected": "Csatlakozva",
+      "delete": "Törlés",
+      "desc": "Bármilyen fájltípus · Stabil átvitel a csatlakoztatott számítógépekre",
+      "direction": {
+        "receive": "Fogadás",
+        "send": "Küldés"
+      },
+      "dir_err_desc": "A kiválasztott fogadó mappa nem használható",
+      "dir_err_title": "Mappa frissítése sikertelen",
+      "dir_ok_desc": "Az új fájlok a kiválasztott mappába kerülnek mentésre",
+      "dir_ok_title": "Mentési mappa frissítve",
+      "drop_unavailable_desc": "Kérjük, használja a „Kiválasztás” gombot a fájl kiválasztásához",
+      "drop_unavailable_title": "A fájl elérési útja nem olvasható",
+      "elapsed_label": "Eltelt idő",
+      "enable": "Fájlátvitel engedélyezése",
+      "file_missing_desc": "Az eredeti fájlt áthelyezték vagy törölték, ezért nem küldhető el újra.",
+      "file_missing_title": "Az eredeti fájl nem létezik",
+      "history": "Átviteli előzmények",
+      "no_active": "Nincs aktív átvitel",
+      "no_history": "Nincs átviteli előzmény",
+      "open": "Beállítások",
+      "open_err_desc": "A fogadó mappa nem nyitható meg",
+      "open_err_title": "A mappa nem nyitható meg",
+      "open_folder": "Megnyitás",
+      "peer_cancelled": "A másik eszköz megszakította az átvitelt",
+      "quick_send": "Gyors küldés",
+      "quick_send_desc": "Válasszon fájlokat, és küldje közvetlenül a csatlakoztatott PC-re",
+      "receive_failed_desc": "A fájl hiányos, vagy nem menthető helyben",
+      "receive_failed_title": "Fájlfogadás sikertelen",
+      "receiving": "Fogadás",
+      "receiving_path": "Helyi mentési útvonal",
+      "resend": "Újraküldés",
+      "select_button": "Fájlok kiválasztása",
+      "select_desc": "Válasszon ki adott fájlokat az átvitelhez",
+      "select_title": "Kattintson a fájlok kiválasztásához",
+      "sending": "Küldés",
+      "send_failed_desc": "A kiválasztott fájl nem küldhető el",
+      "send_failed_title": "Fájlátvitel sikertelen",
+      "send_to": "Címzett",
+      "status": {
+        "cancelled": "Megszakítva",
+        "failed": "Sikertelen",
+        "received": "Fogadva",
+        "receive_error": "Fogadási hiba",
+        "sent": "Elküldve"
+      },
+      "title": "Fájlátvitel",
+      "transfer_time": "Átvitel ideje",
+      "transmitting": "Átvitel folyamatban",
+      "unsupported_file": "A fájlformátum nem támogatott az átvitelhez",
+      "waiting": "Várakozás"
+    },
+    "notification": {
+      "conn_end_t": "Leválasztva",
+      "conn_err_t": "Csatlakozás sikertelen",
+      "conn_lost_t": "Kapcsolat megszakadt",
+      "conn_reject_t": "Csatlakozási kérés elutasítva",
+      "conn_req_err": "A csatlakozási kérés küldése sikertelen",
+      "hist_clear_err": "A csatlakozási előzmények törlése sikertelen",
+      "hist_clear_ok": "Csatlakozási előzmények törölve",
+      "id_err_t": "Ellenőrzés sikertelen",
+      "network_lost": "A hálózati kapcsolat megszakadt. A képernyőn átívelő munkamenet befejeződött.",
+      "op_err_t": "Művelet sikertelen",
+      "op_ok_t": "Sikeres",
+      "pair_id_err": "A párosított eszköz ellenőrzése sikertelen",
+      "pair_ok": "Eszköz sikeresen párosítva",
+      "pair_ok_t": "Párosítva",
+      "peer_end": "A másik eszköz befejezte a képernyőn átívelő munkamenetet",
+      "peer_reject": "A másik eszköz elutasította a kérést",
+      "reconfirm_t": "Ismételt megerősítés szükséges",
+      "sync_err_t": "Szinkr. hiba",
+      "trust_id_changed": "A megbízható eszköz azonosítója megváltozott. Kérjük, erősítse meg újra a csatlakozási kérést.",
+      "trust_id_err": "A megbízható eszköz ellenőrzése sikertelen",
+      "trust_rm_err": "A megbízható eszköz eltávolítása sikertelen",
+      "trust_sync_err": "A megbízhatósági hitelesítő adatok nem lettek szinkronizálva a másik eszközre"
+    },
+    "page": {
+      "sub_desc": "Két PC összekötése · Billentyűzet/egér a képernyők között · Vágólap kézi szinkronizálása · Közvetlen fájlhúzás — természetes, mint egyetlen PC-n",
+      "sub_title": "Funkció előnézete",
+      "title": "Képernyőn átívelő"
+    },
+    "panel": {
+      "desc": "Legfeljebb 2 PC csatlakoztatva (a helyivel együtt) · Az eszközfunkciók párosítás után érhetők el",
+      "found": "eszköz található",
+      "history": {
+        "active": "Kimenő",
+        "passive": "Bejövő",
+        "subtitle": "Nemrég csatlakoztatva",
+        "title": "Csatlakozási előzmények"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Egyéb",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Az ugyanazon Wi-Fi routeren lévő összes PC keresése",
+        "start": "Keresés indítása",
+        "stop": "Keresés leállítása",
+        "title": "Helyi hálózat keresése.."
+      },
+      "tag_1": "Megbízható",
+      "title": "PC csatlakoztatása"
+    },
+    "scan": {
+      "incoming_notice": "A jóváhagyás után a másik fél képernyők közötti kapcsolatot létesíthet ezzel a számítógéppel",
+      "incoming_subtitle": "Kérések a számítógéphez való csatlakozáshoz",
+      "incoming_title": "Bejövő csatlakozási kérés",
+      "network_changed_cancel": "Most nem",
+      "network_changed_confirm": "Újrakeresés",
+      "network_changed_desc": "A hálózati környezet megváltozott. Újrakeresés?",
+      "network_changed_title": "Hálózat megváltozott",
+      "rejected": "A csatlakozási kérést a másik eszköz elutasította",
+      "request_confirm": "Várakozás a másik fél megerősítésére... A kérés lejár",
+      "request_tip": "Csatlakozási kérés ide",
+      "trust": "Bízzon meg ebben az eszközben a jövőbeli csatlakozásokhoz.",
+      "unavailable": "A másik eszköz átmenetileg nem elérhető"
+    },
+    "settings": {
+      "automatic_connection": "Automatikus csatlakozás eszközhöz",
+      "automatic_connection_help": "Automatikus kapcsolat: Válasszon egy eszközt erről a számítógépről, hogy a következő indításkor automatikusan csatlakozzon.",
+      "automatic_connection_hint": "(Mindkét eszközt be kell állítani)",
+      "clear_automatic_device": "Automatikus csatlakozás eszközének törlése",
+      "close": "Bezárás",
+      "confirm": "Megerősítés",
+      "disconnect_shortcut": "Képernyőn átívelő leválasztása",
+      "disconnect_shortcut_help": "Ha a képernyők közötti kapcsolat nem működik, ezzel a billentyűparanccsal bonthatja a kapcsolatot.",
+      "enter_shortcut_key": "Egyéni billentyű megadása",
+      "no_trusted_devices": "Nincsenek megbízható eszközök",
+      "remove_confirmation": "Megszünteti a(z) {device} eszköz megbízhatóságát?",
+      "remove_device": "Megbízható eszköz eltávolítása",
+      "select_device": "Megbízható eszköz kiválasztása",
+      "shortcut_hint": "Supports letters, numbers, and F1–F12; press Backspace or Delete to clear",
+      "shortcut_keys": "Gyorsbillentyűk",
+      "system_lock_shortcut": "Képernyőzár",
+      "title": "Megbízhatóság és automatikus csatlakozás",
+      "trusted_count": "Megbízható eszközök ({count})",
+      "trust_help": "Megbízhatóság: A megbízható eszköz legközelebb megerősítés nélkül csatlakozhat."
+    },
+    "step": {
+      "collapse": "Összecsukás",
+      "connected": "Csatlakozva",
+      "desc": "Keressen és párosítson egy másik PC-t a Keychron Assistant alkalmazásban · Csatlakozás után elérhetővé válik a képernyőn átívelő billentyűzet- és egérvezérlés, valamint a fájlátvitel",
+      "desc_1": "Az ugyanazon helyi hálózaton lévő PC-k automatikus felderítése és kérés küldése",
+      "desc_2": "A másik fél az „Engedélyezés” gombra kattint a párosítás befejezéséhez",
+      "desc_3": "Az összes képernyőn átívelő funkció elérhető",
+      "expand": "Kibontás",
+      "local": "Helyi",
+      "network_changed_cancel": "Most nem",
+      "network_changed_confirm": "Újrakeresés",
+      "network_changed_desc": "A hálózati környezet megváltozott. Újrakeresés?",
+      "network_changed_title": "Hálózat megváltozott",
+      "title": "Csatlakozási folyamat",
+      "title_1": "Keresés és kérés",
+      "title_2": "A másik fél megerősít",
+      "title_3": "Connection Established",
+      "trust": "Csatlakozva · Megbízható",
+      "wait_1": "Várakozás erre:",
+      "wait_2": "Kattintson az „Engedélyezés” gombra",
+      "wait_3": "Párosítás egy másik PC-vel"
+    },
+    "tabs": {
+      "file_transfer": "Fájlátvitel",
+      "settings": "Beállítások"
+    },
+    "time": {
+      "ago": "ezelőtt",
+      "days": "nap",
+      "hours": "óra",
+      "just_now": "épp most",
+      "last": "Utolsó",
+      "last_connection": "Utolsó csatlakozás",
+      "minutes": "perc",
+      "months": "hónap",
+      "seconds": "seconds"
+    },
+    "view": {
+      "bottom": "Alul",
+      "desc": "Amikor az egérmutató átlépi a megadott képernyőszélt, a billentyűzet és az egér a csatlakoztatott eszközt vezérli.",
+      "left": "Balra",
+      "off": "Ki",
+      "right": "Jobbra",
+      "title": "Képernyőátlépési él beállítása",
+      "top": "Felül"
+    },
+    "web": {
+      "auto_connect_target": "Automatikus csatlakozás célja",
+      "center_cursor": "Kurzor középre",
+      "clipboard": "Vágólap",
+      "clipboard_desc": "A másolt tartalom kézi szinkronizálása a PC-k között",
+      "connect_assistant": "Assistant megnyitása",
+      "connect_hint": "A csatlakozási funkciót az Assistant alkalmazáson belül kell elvégezni.",
+      "custom_screenshot": "Egyéni képernyőkép",
+      "direction": "Irány",
+      "drop_box_key": "Ejtődoboz gyorsbillentyű",
+      "exit_application": "Leválasztás",
+      "file_transfer": "Fájlátvitel",
+      "file_transfer_desc": "Válasszon fájlokat, vagy nyomja meg a gyorsbillentyűt az ejtődoboz megnyitásához",
+      "hold_ctrl": "Tartsa nyomva a Ctrl billentyűt a képernyők közötti váltáshoz",
+      "in_progress": "feladat",
+      "items": "elem",
+      "keyboard_mouse": "Billentyűzet / egér megosztása",
+      "keyboard_mouse_desc": "Vezérlésváltás, amikor a kurzor átlépi a képernyő szélét",
+      "loading": "Képernyőn átívelő állapot lekérése az Assistant alkalmazásból…",
+      "lock_pc": "PC zárolása",
+      "max": "Max.",
+      "not_set": "Nincs",
+      "off": "Ki",
+      "on": "Be",
+      "ongoing": "Folyamatban",
+      "read_only": "Csak megtekintés · A beállítások a Keychron Assistant alkalmazásban módosíthatók",
+      "recent_items": "Legutóbbi elemek",
+      "save_dir": "Mentési mappa",
+      "settings": "Beállítások",
+      "settings_desc": "Megbízható eszközök · Automatikus csatlakozás · Gyorsbillentyűk",
+      "shortcut_mapping": "Gyorsbillentyű-kiosztás",
+      "switch_pc": "PC váltása",
+      "sync_mode": "Szinkronizálási mód",
+      "target_device": "Céleszköz",
+      "title": "Képernyőn átívelő állapot",
+      "trusted_devices": "Megbízható eszközök",
+      "trust_auto_connect": "Megbízhatóság és automatikus csatlakozás"
+    }
+  },
+  "debounce": {
+    "backlight": "A háttérvilágítás alvási ideje nem lehet kevesebb 5 másodpercnél.",
+    "mode": "Visszapattanási mód",
+    "press": "Lenyomás ideje (mp)",
+    "release": "Felengedési idő",
+    "response": "Reakcióidő",
+    "scan": "Szkennelési sebesség",
+    "setting": "Billentyű visszapattanási idő beállításai",
+    "sleep_limit": "Az alvási idő nem lehet kevesebb 1 percnél.",
+    "tip": "Az automatikus háttérfény-kikapcsolás kezdőideje legyen kisebb az alvó mód kezdőidejénél.",
+    "warning": {
+      "content": "(Megjegyzés: A 10 ms alatti beállítás dupla kattintást okozhat. Kérjük, óvatosan állítsa be.)",
+      "title": "Biztosan be szeretné állítani?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Billentyűzet bemutató",
+    "device_mouse": "Egér bemutató",
+    "exit": "Bemutató mód kilépése",
+    "keyboard": "Kipróbálás billentyűzet nélkül ",
+    "mode": "Bemutató mód",
+    "mouse": "Kipróbálás egér nélkül",
+    "tip": "Kérjük, vegye figyelembe: ez jelenleg bemutató módban van, és csak demonstrációként szolgál, tényleges funkció nélkül",
+    "title": "Bemutató"
+  },
+  "device": {
+    "version": "Eszköz verzió"
+  },
+  "device_add": "Kapcsolódás",
+  "device_select": {
+    "notify": "A folytatáshoz válasszon egy eszközt a listából.",
+    "select": "Folytasd",
+    "un_select": "Nincs eszköz kiválasztva"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Gépelési teszt"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Kapcsolódás",
+      "2": "Következő",
+      "3": "Előző",
+      "6": "Következő frissítés",
+      "enterBootloaderMode": "Belépés a frissítési módba",
+      "flash": "Firmware írása",
+      "matchDevice": "Eszköz illesztése",
+      "retry": "Újrapróbálás",
+      "startUpgrading": "Frissítés indítása"
+    },
+    "description": "Verzió megjegyzések",
+    "downloadFailed": "A firmware fájl letöltése sikertelen",
+    "error": {
+      "diff_model": "Az eszközök firmware-modelljei nem egyeznek meg egymással.",
+      "get_dfu_version": "Nem sikerült beszerezni az eszköz firmware-frissítésének verzióját"
+    },
+    "flashError": "A firmware letöltése sikertelen",
+    "flashSuccess": "A firmware sikeresen frissült",
+    "info": {
+      "currentVersion": "Jelenlegi verzió",
+      "latestVersion": "Legújabb verzió",
+      "updateSize": "Firmware mérete",
+      "updateTime": "Utolsó frissítés"
+    },
+    "mouse": {
+      "step1_hid_device": "Nyomja meg a K, E, Y billentyűket a billentyűzeten sorrendben, és folytassa a következő lépéssel, amint megjelenik a HID-eszköz csatlakoztatására vonatkozó üzenet."
+    },
+    "notFound": "Az eszközhöz nem található legújabb firmware",
+    "productNotExist": "Az eszköz információi nem érhetők el",
+    "requestFail": "Nem sikerült beszerezni az eszközt. Ellenőrizze, hogy más programok használják-e.",
+    "syncQuickStart": "Gyorsindítás szinkronizálása",
+    "tip": {
+      "confirm": "Kérjük, erősítse meg",
+      "currentSelect": "Jelenleg kiválasztva"
+    },
+    "tips": {
+      "0": "Az aktuális eszközhöz nincs firmware-frissítés.",
+      "4": "Kérjük, kövesse az alábbi lépéseket, ha Windows-eszközt használ, és még nem telepítette a QMK Toolbox Driver programot. Ha már telepítette a QMK Toolbox Driver programot, kattintson a Tovább gombra.",
+      "5": "Kattintson az alábbi „Eszköztár letöltése” gombra az Eszköztár letöltéséhez és kicsomagolásához.",
+      "6": "A fájlok kicsomagolása után kattintson jobb gombbal a Toolbox ikonra, vagy keressen rá a „driver” kifejezésre a rendszer keresősávjában, majd a megnyitáshoz válassza a „Futtatás rendszergazdaként” lehetőséget.",
+      "7": "Nyissa meg, és kattintson az „Eszköz” menüre.",
+      "8": "Kattintson az „Install Drivers” (Illesztőprogramok telepítése) gombra, majd kattintson az „Yes” (Igen) gombra a firmware illesztőprogramok telepítésének megkezdéséhez, és várja meg a telepítést.",
+      "9": "A telepítés befejezése után kattintson a Tovább gombra a firmware írásának elindításához.",
+      "10": "Megjegyzés: Rákattinthat",
+      "11": "Kövesse az alábbi lépéseket.",
+      "12": "Jelenlegi állapotban húzza ki a billentyűzet USB-kábelét, és hagyja leválasztani a billentyűzetet.",
+      "13": "Amíg a billentyűzet nincs csatlakoztatva, tartsa lenyomva a billentyűzet ESC vagy „?” gombját, és egyidejűleg csatlakoztassa a billentyűzetet a számítógéphez az USB-kábellel. Hagyja, hogy a billentyűzet belépjen a firmware frissítés előkészítésének állapotába.",
+      "15": "A sikeres illesztés után megjelenik a „Flash Firmware” gomb, kattintson rá a firmware frissítésének megkezdéséhez.",
+      "16": "Ne válassza le az eszközt a firmware frissítése közben.",
+      "18": "Eszközkészlet letöltése",
+      "19": "A Toolbox illesztőprogram telepítésének oktatóvideója",
+      "20": "a Toolbox Driver telepítésének részletes folyamatának megértéséhez",
+      "22": "Kattintson a \"Csatlakozás\" gombra az aktuális eszköz csatlakoztatásához, és a rendszer automatikusan megtalálja az eszköz legújabb firmware-verzióját",
+      "23": "Nyomja meg és tartsa lenyomva a billentyűzet Fn és - billentyűit legalább 5 másodpercig, hogy a billentyűzet készen álljon a firmware frissítésére, amíg a kék jelzőfény ki nem gyullad.",
+      "24": "Sikeres egyeztetés után megjelenik a „Firmware írása” gomb; kattintson a frissítéshez.",
+      "25": "Kattintson az „Eszköz egyeztetése” gombra, válassza a ({{ mode }}) kezdetű eszközt, és párosítsa.",
+      "26": "Kérjük, USB módban frissítse a Bluetooth modult.",
+      "27": "Kattintson az alábbi gombra a legújabb firmware verzió letöltéséhez.",
+      "28": "Amíg a billentyűzet nincs csatlakoztatva, tartsa lenyomva a bal felső sarokban lévő billentyűt, majd csatlakoztassa a billentyűzetet a számítógéphez USB-kábellel a firmware-frissítési mód aktiválásához.",
+      "29": "Amíg a billentyűzet nincs csatlakoztatva, vegye le a billentyűsapkát, és keresse meg a kapcsoló melletti visszaállító gomb nyílását. Egy tűvel nyomja meg a nyílásban lévő gombot, miközben USB-kábellel csatlakoztatja a billentyűzetet a számítógéphez. A billentyűzet firmware-frissítési módba lép.",
+      "bl-exceeded": "Az újrapróbálkozások száma túllépve, kérjük, csatlakoztassa újra az adatkábelt",
+      "clickMatchBtn": "Kattintson az alábbi „Eszköz párosítása” gombra, válassza ki a {{dfuName}} kezdetű eszközt, és párosítsa",
+      "currentDongle": "(A billentyűzet/egér frissítéséhez használjon vezetékes kapcsolatot. Ez az oldal jelenleg a vevőegységet jeleníti meg.)",
+      "link_wired_content": "Az egér a vezeték nélküli firmware frissítés közben alvó módba lép, így használhatatlanná válik",
+      "link_wired_title": "Kérjük, a frissítés előtt csatlakozzon vezetékes kapcsolaton keresztül",
+      "longPress": "Először nyomja meg az ESC gombot, majd egyidejűleg tartsa lenyomva a Tab billentyűt 3 másodpercig.",
+      "matchErr": "Jelenleg nincs párosítva. Kérjük, kézzel válassza ki a frissítendő eszközt.",
+      "mouseTip2": "2. Ha az egér már csatlakoztatva van, és a megfelelő verzió elérhető, kattintson a Firmware frissítés gombra a frissítés elindításához.",
+      "mouseTip4": "Kattintson az alábbi \"Csatlakozás\" gombra, válassza ki a \"Bootloader eszközt\", és csatlakoztassa azt.",
+      "mouseTip6": "(Ne húzza ki a vevőt a frissítés közben.)",
+      "mouseTip7": "Várja meg a frissítés befejezését – egy sikeres üzenet jelenik meg.",
+      "patch": {
+        "1": "Ez a frissítés egy biztonsági javítás. Kérjük, először kövesse az alábbi lépéseket a frissítéshez.",
+        "2": "A jelenlegi állapotban húzza ki a billentyűzet USB kábelét a leválasztáshoz.",
+        "3": "Miközben a billentyűzet le van választva, vegye le a Szóköz billentyű billentyűsapkáját, és keresse meg a kapcsoló melletti kis fém gombot.",
+        "4": "Tartsa lenyomva a gombot, és csatlakoztassa újra a billentyűzetet a számítógéphez az USB kábellel.",
+        "5": "Kattintson az alábbi Eszköz párosítása gombra, majd válassza ki a (DFU) jelölésű eszközt, és párosítsa.",
+        "6": "Sikeres párosítás után megjelenik a Firmware feltöltése gomb. Kattintson rá a biztonsági javítás frissítésének megkezdéséhez."
+      },
+      "toFlash": "Sikeres párosítás után megjelenik egy „Firmware feltöltése” gomb. Kattintson rá a firmware frissítésének megkezdéséhez"
+    },
+    "update": {
+      "dfu_check": "Kérjük, ellenőrizze, hogy a kiválasztott DFU eszköz helyes-e"
+    },
+    "update_available": "Van egy frissíthető firmware-verzió",
+    "update_latest": "Ez a legújabb firmware-verzió",
+    "update_success": "Frissítés sikeresen, kattintson a \"Csatlakozás\" gombra az aktuális eszköz csatlakoztatásához.",
+    "warning": "Kérjük, ne távolítsa el a készüléket, és ne frissítse az oldalt, hogy elkerülje a készülék esetleges károsodását.",
+    "write": "Firmware írása folyamatban"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Eszköz kézikönyv",
+      "tutorial": "Oktatóanyag",
+      "user_feedback": "Felhasználói visszajelzés"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Hogyan állítsuk be az automatikus alvó módot és a háttérvilágítás kikapcsolási idejét a Launcher-en?",
+        "set_keyboard_bounce_time": "Hogyan állítsuk be a billentyűzet pergésmentesítési idejét a Launcher-en?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Hogyan állítsuk be a háttérvilágítás billentyűit a Launcher-en?",
+        "set_mix_rgb": "Hogyan állítsuk be a Mix RGB-t a Launcher-en?",
+        "set_per_key_rgb": "Hogyan állítsuk be a billentyűnkénti RGB-t a Launcher-en?"
+      },
+      "bridge_firmware_update": "Hogyan töltsük fel a firmware-t a Keychron vevőegységhez",
+      "create_mouse_macro": "Hogyan hozzunk létre egérmakrót a Launcherben",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Hogyan állítsuk vissza a gyári beállításokat és frissítsük a firmware-t a Launcher-en?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Hogyan kezeljük a HE profilt a Launcher-en?",
+        "set_gamepad_analog_and_curves": "Hogyan állítsuk be a Gamepad Analógot és görbéket a Launcher-en?",
+        "set_long_press_switch": "Hogyan állítsuk be a hosszú megnyomás kapcsolót a Launcher-en?",
+        "set_one_key_multiple_commands": "Hogyan állítsunk be egy billentyűhöz több parancsot a Launcher-en?",
+        "set_snap_click": "Hogyan állítsuk be a Snap Click-et a Launcher-en?",
+        "use_he_mode": "Hogyan használjuk a HE módot a Keychron Launcher-en?"
+      },
+      "keymap": {
+        "fn_keys_function": "Hogyan működnek az Fn billentyűk a Keychron billentyűzeteken?",
+        "remap_key": "Hogyan programozzunk át egy billentyűt a Launcher-en?",
+        "set_keymap_language": "Hogyan állítsuk be a billentyűzetkiosztás nyelvét a Launcher-en?",
+        "use_different_function_layers": "Hogyan használjuk a különböző funkciórétegeket?"
+      },
+      "key_test": {
+        "custom_sounds": "Hogyan szabhatja testre a billentyűzet hangját?",
+        "perform_keyboard_key_testing": "Hogyan végezzünk billentyűzet tesztet a Launcher-en?"
+      },
+      "macro": {
+        "create_macro": "Hogyan hozzunk létre makrót a Launcher-en?"
+      },
+      "make_mouse_factory_reset_setting": "Hogyan állítsuk be az egér gyári visszaállítását a Launcherben",
+      "mouse_angle_adjustment": "Hogyan használjuk a szögbeállítást a Launcherben",
+      "mouse_firmware_update": "Egér firmware frissítési útmutató",
+      "mouse_receiver_firmware_update": "Hogyan töltsük fel a firmware-t a Keychron vevőegységhez",
+      "quick_start": {
+        "download_and_install_assistant": "Hogyan töltsük le és telepítsük a Keychron-Assistant-ot?",
+        "set_quick_start": "Hogyan állítsuk be a gyorsindítást a Launcher-en?"
+      },
+      "set_mouse_customize_buttons": "Hogyan állítsuk be az egér testreszabott gombjait a Launcherben",
+      "set_mouse_debounce_time": "Hogyan állítsuk be az egér pergésmentesítési idejét a Launcherben",
+      "set_mouse_dpi_and_polling_rate": "Hogyan állítsuk be az egér DPI és lekérdezési gyakoriságát a Launcherben",
+      "set_mouse_system_features_setting": "Hogyan állítsuk be az egér rendszerfunkcióit a Launcherben"
+    },
+    "user_manual": "Használati útmutató"
+  },
+  "issue": {
+    "content": "Tartalom",
+    "device": "Eszköz",
+    "email": "E-mail",
+    "tips": {
+      "content": "Tartalom szükséges",
+      "device": "Eszköz szükséges",
+      "email": "Érvénytelen e-mail cím",
+      "input": "Kérjük, adjon meg tartalmat.",
+      "send": "Jelentés elküldve",
+      "title": "Cím szükséges"
+    },
+    "type": {
+      "1": "Hibás gomb / nincs válasz",
+      "2": "Csatlakozási problémák",
+      "3": "Hardverhiba",
+      "4": "Nem megfelelő elrendezés / méretek",
+      "5": "Illesztőprogram-probléma",
+      "6": "Egyéb",
+      "7": "Válassza ki a visszajelzés típusát"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Állítsa be a billentyűzet trackball-érzékelőjének szögét, hogy enyhén megdöntve is pontosan kövesse a vízszintes tengely menti mozgást.",
+    "menu": "Szögbeállítás",
+    "preview": "Előtte és utána",
+    "reset": "Visszaállítás 0°-ra",
+    "title": "Szögbeállítás"
+  },
+  "keycap": {
+    "character": "Betűbillentyűk",
+    "fnc": "Funkcióbillentyűk",
+    "general": "Általános",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Számbillentyűk",
+    "symbol": "Szimbólumbillentyűk",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": "Lenyomva tartás = a felső billentyű (módosító) · Koppintás = az alsó billentyű"
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Billentyűkombináció",
+      "combo_description": "Egyéni billentyűparancs",
+      "launch_app": "Alkalmazás indítása",
+      "launch_app_description": "Alkalmazásindítás egy kattintással",
+      "launch_web": "Weboldal megnyitása",
+      "launch_web_description": "Weboldal megnyitása egy kattintással",
+      "macro": "Makró",
+      "macro_description": "Műveletek sorozata",
+      "remap": "Átdefiniálás",
+      "remap_description": "Másik billentyű hozzárendelése",
+      "title": "{{key}} átdefiniálása",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Adjon meg egy billentyűleütést",
+    "knob_not_support": "A jelenlegi firmware nem támogatja a gombok testreszabását, kérjük, frissítse a firmware-t.",
+    "layer": {
+      "1": "1. Tartsa lenyomva a célréteg ideiglenes aktiválásához; a billentyű felengedésekor az eredeti érték visszaáll.",
+      "2": "2. Csak akkor lép érvénybe, ha alacsonyabb rétegről magasabb rétegre alkalmazzák; magasabb rétegről alacsonyabb rétegre alkalmazva nem működik.",
+      "3": "1. Kattintson a célréteg kikapcsolásához/aktiválásához; a célréteg kikapcsolása után a legmagasabb aktív réteg kerül kiválasztásra.",
+      "4": "2. Az alapértelmezett réteg nem kapcsolható ki; ha minden réteg ki van kapcsolva, az alapértelmezett réteg lesz használatban.",
+      "5": "A hosszú lenyomás funkciója megegyezik az MO-val; az 5-szörös kattintás funkciója megegyezik a TG-vel",
+      "6": "1. Kattintson/tartsa lenyomva egy réteg aktiválásához; az aktiválás csak alacsonyabb szintről magasabb szintre lehetséges.",
+      "7": "A Snap Tap csak mágneses kapcsolós billentyűket támogat",
+      "8": "Kattintson a célréteg egyirányú aktiválásához, felső és alsó rétegek megkülönböztetése nélkül.",
+      "9": "Egyetlen elemre kattintva ideiglenesen aktiválja a cél alapértelmezett rétegét, felső és alsó rétegek megkülönböztetése nélkül.",
+      "10": "1. Miután a billentyűzet áramtalanodik, visszaáll a rendszerkapcsoló beállításának megfelelő alapértelmezett rétegre (pl. a Windows a 2. réteghez, a macOS a 0. réteghez tartozik).",
+      "11": "2. Néhány billentyűzetmodellen nincs fizikai rendszerkapcsoló; ezek jellemzően egy fix alapértelmezett rétegre állnak vissza, például a 0. rétegre.",
+      "error_info": "A billentyűzet rendszerbeállítása nem egyezik a számítógép rendszerével; a módosító billentyűk funkciói megváltozhatnak.",
+      "tip": "tipp:"
+    },
+    "modal": {
+      "combo": {
+        "description": "Válasszon ki egy vagy több módosítóbillentyűt és egy fő billentyűt.",
+        "modifier_keys": "Módosítóbillentyűk",
+        "press_primary_key": "Nyomja le a fő billentyűt",
+        "primary_key": "Fő billentyű",
+        "title": "Billentyűkombináció"
+      },
+      "launch_app": {
+        "app": "Alkalmazás",
+        "description": "Nyomja meg ezt a gombot a hozzárendelt alkalmazás megnyitásához.",
+        "no_available_apps": "Nincs elérhető alkalmazás",
+        "search_apps": "Alkalmazások keresése",
+        "title": "Alkalmazás indítása"
+      },
+      "launch_web": {
+        "description": "Nyomja meg ezt a gombot a hozzárendelt weboldal megnyitásához.",
+        "title": "Weboldal megnyitása",
+        "web_page_url": "Weboldal URL-címe"
+      },
+      "macro": {
+        "description": "Vegyen fel makrót közvetlenül a beviteli mezőben: a lenyomott billentyűk sorrendben rögzülnek.",
+        "macro_keys": "Makróbillentyűk",
+        "press_key": "Nyomja le a rögzítendő billentyűt",
+        "title": "Makró rögzítése"
+      },
+      "remap": {
+        "description": "Mire cserélje a(z) „{{key}}” billentyűt?",
+        "press_key": "Nyomja le a hozzárendelendő billentyűt",
+        "primary_keys": "Fő billentyűk",
+        "title": "Billentyűk átdefiniálása"
+      }
+    },
+    "modtap": {
+      "double": "Dupla koppintás",
+      "held": "Lenyomva tartás",
+      "heldTip": "Lenyomva tartáskor",
+      "heldUnsupported": "A jelenlegi firmware-rel a lenyomva tartás csak módosítóbillentyűket (vagy módosítókombinációt) és MO(n) rétegeket támogat",
+      "noKey": "Először válasszon ki egy billentyűt a billentyűzeten",
+      "selectKey": "Billentyű kiválasztása",
+      "tap": "Koppintás",
+      "tapTip": "Koppintáskor"
+    },
+    "reset": {
+      "all": "Megerősíti az összes beállítás visszaállítását?",
+      "single": "Megerősíti a gomb beállításainak visszaállítását?",
+      "title": "Biztosan vissza szeretné állítani?"
+    },
+    "scrollWheel": {
+      "scroll": "Görgetés balra és jobbra",
+      "title": "Görgetőkerék",
+      "volume": "Hangerő-szabályozás"
+    },
+    "sidePad": {
+      "scroll": "Görgetés felfelé és lefelé",
+      "selectFirst": "Először válasszon ki egy oldalsó panelt a billentyűzeten",
+      "title": "Oldalsó panel",
+      "volume": "Hangerő-szabályozás"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Újabb elem hozzáadása előtt véglegesítse a lista jelenlegi tartalmát",
+      "alreadyExists": "Ez a billentyűkombináció már létezik",
+      "bindList": "Hozzárendelt parancsok",
+      "disTapLayer": "A réteg csak lenyomva tartásra állítható be",
+      "duplicateKey": "Ez a billentyű már rögzítve van",
+      "emptyList": "Kattintson a lenti + gombra egy egyidejű lenyomásos hozzárendelés hozzáadásához",
+      "emptyOutput": "Állítson be kimeneti billentyűt koppintásra vagy lenyomva tartásra",
+      "held": "Lenyomva tartás",
+      "maxLen": "Legfeljebb négy billentyű rögzíthető",
+      "maxList": "Túllépte a tárolható elemek maximális számát",
+      "minLen": "Legalább két billentyűt rögzítsen",
+      "noRow": "Először adjon hozzá vagy válasszon ki egy hozzárendelést a listában",
+      "selectKey": "Billentyű kiválasztása",
+      "tap": "Koppintás",
+      "titlePlaceholder": "Adja meg a címet"
+    },
+    "tabs": {
+      "assist": "Gyorsindítás",
+      "basic": "Alap",
+      "custom": "Egyedi",
+      "layers": "Réteg",
+      "macro": "Makró",
+      "media": "Média",
+      "modtap": "Lenyomva tartás / Koppintás",
+      "mouse": "Egér",
+      "qmk_lighting": "Világítás",
+      "scroll_wheel": "Görgetőkerék",
+      "side_pad": "Oldalsó panel",
+      "simultaneous": "simultaneous",
+      "special": "Speciális billentyű",
+      "touchpad": "Görgetőpad",
+      "trackball": "trackball",
+      "wt_lighting": "Világítás"
+    },
+    "touchpad": {
+      "minScrollStep": "Minimális görgetési lépés",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Kényszerített gesztus",
+      "forceGestureDesc": "A fenti gesztusokat a trackball mozgatásával aktiválja, a gesztusbillentyű lenyomva tartása nélkül",
+      "forceScroll": "Kényszerített görgetés",
+      "forceScrollDesc": "A trackball mozgatása görgetést vált ki; nem kapcsolható be a kényszerített gesztussal egyszerre",
+      "gestureNotConfigured": "Először állítsa be és mentse a gesztusokat",
+      "layer": {
+        "distance": "Görgetési távolság",
+        "distanceDesc": "A váltáshoz szükséges görgetési távolság (1-80px)",
+        "distancePlaceholder": "Adjon meg 1-80px közötti értéket",
+        "idleTime": "Tétlenségi idő",
+        "idleTimeDesc": "Automatikus visszaállás tétlenség után (s)",
+        "idleTimePlaceholder": "Adjon meg 0.1-3s közötti értéket",
+        "layer": "Célréteg",
+        "layerDesc": "A trackball forgatásakor erre a billentyűrétegre vált",
+        "layerPlaceholder": "Adjon meg 0-{{max}} közötti értéket",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Alapértelmezés visszaállítása",
+        "tip": "Ha a trackballt a beállított távolságnál tovább forgatja, a célréteg aktiválódik; a tétlenségi idő elteltével automatikusan visszaáll az eredeti réteg",
+        "title": "Rétegváltás trackballal"
+      },
+      "maxMods": "Legfeljebb két módosítóbillentyűt választhat",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Elfogadás / Jóváhagyás",
+    "capture_hint": "Kattintson az alábbi területre, és nyomja le egyszerre a billentyűparancs billentyűit.",
+    "choose_tool": "Válassza ki az AI-kódolóeszközét",
+    "choose_tool_desc": "Válassza a codex, a claude vagy egy egyéni profil lehetőséget, és fedezze fel a makrobillentyűzetét.",
+    "confirm": "Megerősítés",
+    "custom": "Egyéni {{index}}",
+    "custom_shortcut": "Egyéni billentyűparancs",
+    "dictation": "Diktálási beállítások",
+    "dictation_desc": "Használja ezt a billentyűt hangbevitelhez. Válasszon egy módot:",
+    "dictation_key": "Diktálás",
+    "dictation_title": "{{index}}. billentyű: Diktálás",
+    "finish": "Befejezés",
+    "got_it": "Értettem",
+    "guide": "Felhasználói útmutató",
+    "guide_preview_done": "Az útmutató befejeződött.",
+    "mac_dictation_image_alt": "A Mac billentyűzetének beállításai: kapcsolja be a Diktálást, válasszon egyéni billentyűparancsot, majd nyomja le a Command és a H billentyűt.",
+    "mac_dictation_step1": "Nyissa meg a Rendszerbeállítások › Billentyűzet menüpontot, és kapcsolja be a Diktálást.",
+    "mac_dictation_step2": "A Billentyűparancs résznél válassza a Testreszabás… lehetőséget.",
+    "mac_dictation_step3": "Nyomja le",
+    "mac_dictation_title": "Diktálás beállítása Macen",
+    "mac_setup": "Macen egyszeri beállítás szükséges.",
+    "main_key": "Fő billentyű",
+    "manual_hint": "Válassza ki a módosítóbillentyűket, majd nyomja le a fő billentyűt.",
+    "manual_select": "Nem sikerül a rögzítés? Válassza ki kézzel",
+    "microphone_notice": "A diktálás használata előtt csatlakoztasson mikrofont, és adja meg az operációs rendszer által kért engedélyeket.",
+    "modifiers": "Módosítóbillentyűk",
+    "new_chat_key": "Új beszélgetés",
+    "next": "Tovább",
+    "open_system_settings": "Rendszerbeállítások megnyitása",
+    "previous": "Vissza",
+    "profiles": "Profilok",
+    "profile_keys": "{{profile}} billentyűk előnézete",
+    "profile_keys_desc": "Nézze meg az egyes billentyűk funkcióját, majd válasszon diktálási módot. Ezek példák az ajánlott billentyűparancsokra.",
+    "reject_key": "Elutasítás / Szünet",
+    "rerecord": "Újrarögzítés",
+    "skip_dictation": "Diktálásbillentyű kihagyása",
+    "skip_guide": "Útmutató kihagyása",
+    "system_dictation": "Rendszerdiktálás",
+    "view_method": "Útmutató megtekintése",
+    "waiting_key": "Várakozás a billentyűkre…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Egyéni",
+      "default_layer": "Alapértelmezett réteg",
+      "display": "Megjelenítendő réteg kiválasztása",
+      "functional": "Tényleges funkcionális réteg",
+      "funtional": "Jelenlegi",
+      "warn": "Ha a gombok nem működnek, kérjük, kapcsolja át a rendszerkapcsolót, és kapcsolja be újra."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": ". Szeretne váltani...",
+    "connect": {
+      "1": "Csatlakoztassa az eszközt kábellel vagy 2.4G vevőegységgel. \n(egyes modellek csak vezetékes módot támogatnak)",
+      "2": "Kattintson a bal felső sarokban lévő „Csatlakozás” gombra, és válassza ki a beállítani kívánt eszközt."
+    },
+    "detectedKeyboardLanguage": "Észleltük, hogy a billentyűzet nyelve...",
+    "guide_tip": "Kövesse az alábbi útmutatót az eszköz csatlakoztatásához",
+    "keepCurrentSetting": "Jelenlegi beállítások megtartása",
+    "lang": "Elrendezés nyelve",
+    "resetSuccessContent": "A billentyűzetkiosztás sikeresen visszaállítva",
+    "resetSuccessTitle": "Sikeres visszaállítás",
+    "select_device": "Kérjük, válassza ki a csatlakoztatni kívánt eszközt",
+    "switchImmediately": "Váltson most"
+  },
+  "light": {
+    "ai": {
+      "generate": "Generálás",
+      "generating": "generálás folyamatban",
+      "han_not_allowed": "Adjon meg érvényes karaktereket.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Írjon be egy betűt / számot / szimbólumot",
+      "tip": "Írjon be egy karaktert, és kattintson a Generálás gombra. A karakter a jelenlegi billentyűzetkiosztás szerint a fő billentyűterület közepén jelenik meg."
+    },
+    "brightness": "Fényerő",
+    "color": "Szín",
+    "common": {
+      "setting_color": "Szín beállítása"
+    },
+    "commonColor": "Általános színek",
+    "customColor": "Színek meghatározása",
+    "decorate_light": {
+      "0": "Nincs",
+      "1": "Szilárd",
+      "2": "Légzés",
+      "3": "Színciklus (Hue)",
+      "4": "Lóverseny"
+    },
+    "effect": "Effekt",
+    "effect speed": "Sebesség",
+    "hue": "Kromatikusság",
+    "layer2": "RGB zóna",
+    "led": {
+      "sub": {
+        "title": "Tipp: A szín beállításához kérjük, válassza ki alább a LED szalagot."
+      },
+      "title": "Fénysáv"
+    },
+    "level": "Szint",
+    "mix": {
+      "config": "Fényhatás beállítások",
+      "hxxg": {
+        "hue": "Árnyalat",
+        "saturability": "Telítettség",
+        "speed": "Sebesség"
+      },
+      "rk": "E funkcióval 2 külön billentyűzónát állíthat be külön RGB-effektekkel és időszakokkal.",
+      "timeLine": {
+        "second_tips": "A másodperc értéke túl nagy vagy túl kicsi.",
+        "title": "Idővonal"
+      },
+      "verify_duration": {
+        "tip1": "A bemeneti értéknek számnak kell lennie, és 1-nél nagyobbnak és 99-nél kisebbnek kell lennie!",
+        "tip2": "Csak két tizedesjegy adható meg",
+        "tip3": "A megadott érték túl nagy",
+        "tip4": "A megadott érték túl kicsi"
+      }
+    },
+    "notSupport": "Az eszköz nem támogatja a világítási beállításokat",
+    "perkey": {
+      "effect": "Effekt kiválasztás",
+      "effects": {
+        "0": "Általános",
+        "1": "Légzés",
+        "2": "Egybillentyűs válasz",
+        "3": "Szomszédos billentyű válasz",
+        "4": "Teljes billentyűzet"
+      },
+      "redo": "újra",
+      "region": "Terület kiválasztása",
+      "region_select": "Terület kiválasztása",
+      "region_tip": "Válassza ki a billentyűzet gombjain a területet, és állítsa be a színt. Kattintson a Mentés gombra a megfelelő terület színének megváltoztatásához.",
+      "rk": "Minden billentyű színe külön állítható. Válasza ki a billentyűt, kattintson a színterületre, módosítsa és mentse.",
+      "save_warn": "Túl sok rgb zóna, kérjük, töröljön néhány rgb zónát, és próbálja újra.",
+      "select_tip": "A kiválasztott gomb nem hoz létre területet",
+      "select_warn": "Kérjük, válassza ki a gombot",
+      "undo": "Visszavonás"
+    },
+    "saturation": "Telítettség",
+    "settingAllBrightnessArea": "Az összes zóna fényerejének beállítása",
+    "tabs": {
+      "ai_light": "AI fényhatások",
+      "decorate_light": "Fénydekoráció",
+      "indication": "Jelzőfény",
+      "led_light": "Fényszalag vezérlése",
+      "mix_rgb": "RGB keverés",
+      "perkey_rgb": "Billentyűnkénti RGB",
+      "screen": "Képernyő beállítása",
+      "selection": "Háttérvilágítás",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Fényerő"
+  },
+  "lights": {
+    "0. None": "Nincs",
+    "1. Solid Color": "Egyszínű",
+    "10. Cycle Pinwheel": "Ciklusos forgókerék",
+    "11. Cycle Spiral": "Spirál ciklus",
+    "12. Dual Beacon": "Kettős jelzőfény",
+    "13. Rainbow Beacon": "Szivárvány jelzőfény",
+    "14. Jellybean Raindrops": "Zselés esőcseppek",
+    "15. Pixel Rain": "Pixel eső",
+    "16. Typing Heatmap": "Gépelés hőtérkép",
+    "17. Digital Rain": "Digitális eső",
+    "18. Reactive Simple": "Reaktív egyszerű",
+    "19. Reactive Multiwide": "Reaktív Multiwide",
+    "2. Breathing": "Légzés",
+    "20. Reactive Multinexus": "Reaktív multinexus",
+    "21. Splash": "Fröccsenés",
+    "22. Solid Splash": "Szilárd fröccsenés",
+    "23. Per Key Rgb": "Billentyűnkénti RGB",
+    "3. Band Spiral Val": "Szalag spirál érték",
+    "4. Cycle All": "Teljes ciklus",
+    "5. Cycle Left Right": "Balra-jobbra ciklus",
+    "6. Cycle Up Down": "Fel/le",
+    "7. Rainbow Moving Chevron": "Szivárványos mozgó sáv",
+    "8. Cycle Out In": "Kifelé és befelé ciklus",
+    "9. Cycle Out In Dual": "Kettős kifelé-befelé ciklus"
+  },
+  "macro": {
+    "allchar": "Minden karakter",
+    "anyKey": "Leállítás bármely billentyűre",
+    "closeDelay": "Késleltetés letiltása",
+    "code": "Kódbevitel",
+    "common": {
+      "flash": "Feltöltés",
+      "title": "Makró hozzárendeléséhez válassza ki, majd kattintson a fenti egéren egy gombra."
+    },
+    "config": "Konfiguráció",
+    "delay": "Késleltetések",
+    "delaySet": "Időkésleltetés",
+    "dynamicDelay": "Dinamikus késleltetés",
+    "endREC": "Felvétel leállítása",
+    "enterDown": "Beszúrás lefelé",
+    "enterUp": "Beillesztés fel",
+    "fixedDelay": "Rögzített késleltetés",
+    "hold": "Leállítás felengedéskor",
+    "inputdelay": "Adja meg a késleltetési időt",
+    "inputtexct": "Szöveg beírása",
+    "insertDelay": "Késleltetés beszúrása",
+    "keydown": "Nyomja a LE gombot",
+    "keyup": "Felengedés",
+    "loopCount": "Ciklus számláló",
+    "loopCurrentDown": "Nyomja meg a Stop gombot",
+    "loopDown": "Tetszőleges billentyű megállítása",
+    "loopOne": "Egyszeri ismétlés",
+    "loopSet": "Ismétlési beállítások",
+    "loopUp": "Leállítás felengedéskor",
+    "macroReccord": "Makrófelvétel",
+    "macroSetup": "Makróbeállítás",
+    "mouse": "Egér",
+    "notEqual": "Észlelt folyamatos lenyomás. Folytatja?",
+    "record": "Makrófelvétel",
+    "rename": "Átnevezés",
+    "save": "Mentés",
+    "setRepeatCount": "Ismétlésszám",
+    "specialText": "Szöveges specifikusság",
+    "startREC": "Felvétel indítása",
+    "stop": "Leállítás",
+    "text": "Szöveg",
+    "texttype": "Csak angol, számok és alapszimbólumok adhatók meg.",
+    "tip": {
+      "clickCopy": "Kattintson a szöveg másolásához",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Itt a rögzített késleltetés azt jelzi, hogy minden eseménybe be van ágyazva, és az esemény tartalmazza a késleltetett eseményt.",
+      "keyDelay": "Késleltetés: {200}, mértékegység: ms",
+      "keyDown": "Visszaállítás: {-KC_A}",
+      "keyText": "Szöveg: ABCDEF",
+      "keyUp": "Nyomja meg: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Írja be a végrehajtani kívánt makrót.",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Leállítás újbóli lenyomáskor"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Mágneses",
+      "mechanical": "Mechanikus",
+      "tip": "tipp",
+      "title": "Kapcsoló statisztika"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Kalibráció Indítása",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Egyes kezelőszervek, például az ötirányú forgatógomb, nem igényelnek kalibrálást.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Anológ görbe profil",
+      "save": "Görbe mentése",
+      "title": "Rocker görbe beállítások"
+    },
+    "directive": {
+      "bottomBack": "Visszapattanatás",
+      "bottomIn": "Bejövás alulról",
+      "bottomOut": "Alsóhoz ér",
+      "trigger": "Indító eszköz"
+    },
+    "distance": {
+      "advance_mode": "Haladó",
+      "basic_mode": "Alap",
+      "current": "Jelenlegi billentyűk",
+      "globalDis": "Összes kijelölése",
+      "globalRt": "Minden billentyű aktiválási pontjának beállítása",
+      "limitTip": "Az érték túllépte a határértéket. Kérjük, adja meg újra.",
+      "magnet_calibrate": "Bemutató indítása",
+      "magnet_calibrate_point": "Aktiválási pont",
+      "magnet_calibrate_tip": "A Trigger demó csak egy billentyűt támogat",
+      "magnet_calibrate_tip_desc": "Válasszon egy billentyűt, kapcsolja be a jobb felső kapcsolót a kiválasztott billentyű aktivációjának demonstrálásához.",
+      "magnet_calibrate_tip_empty": "Kérjük, válasszon egy billentyűt",
+      "profile_help": "Nyomja meg az „fn” + „p” + „z / x / c” billentyűkombinációt, így gyorsan átválthat a 1 / 2 / 3 profilra.",
+      "result": "Billentyűkód értékek bevitele",
+      "sensitive": "Érzékenység",
+      "setting": "Aktiválási távolság beállítása",
+      "show_mode_dis": "Működtetési távolság",
+      "show_mode_hide": "Nincs adat",
+      "show_mode_rt": "Gyors kioldás",
+      "speed_trigger": "Gyors kioldás",
+      "trigger_distance": "(Lenyomás) Aktiválási távolság",
+      "trigger_distance_reset": "(Felengedés) Távolság visszaállítása",
+      "trigger_distance_twice": "(Lenyomás) Aktiválási távolság"
+    },
+    "dkr": {
+      "desc": "Max trigger count",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Leképezés törlése",
+      "left_emu": "Bal emulálása",
+      "reflect": {
+        "conflict": "Ez a billentyű már be van állítva"
+      },
+      "titles": {
+        "1": "Joystick gomb kiválasztása",
+        "2": "Joystick gomb beállítása",
+        "4": "Billentyűk engedélyezése vagy letiltása",
+        "5": "Engedélyezés, ha a joystick szimulációja közben is gépelhet, letilthatja, ha nem tud gépelni a joystick szimulációja közben.",
+        "6": "Joystick Hatás Demó",
+        "7": "Kontroller felismerési funkció",
+        "8": "1.Letiltás után a billentyűzet többé nem lesz kontrollerként felismerve.",
+        "9": "2.A funkcióhoz kapcsolódó bármely művelet elvégzése után a kábelt ki kell húznia és újra be kell dugnia, hogy a változások érvénybe lépjenek.",
+        "10": "Standard kontroller",
+        "11": "Xbox kontroller",
+        "12": "Kontroller mód kiválasztása",
+        "13": "A kontroller módra váltás után a kábelt ki kell húznia és újra be kell dugnia, hogy a változás érvénybe lépjen.",
+        "xbox": "1.A változások csak akkor lépnek érvénybe, ha az Xbox be- vagy kikapcsolásakor a kábelt kihúzza és újra bedugja.</br>2.Az Xbox nem kompatibilis a macOS rendszerrel."
+      }
+    },
+    "mode": {
+      "default": "Alapértelmezett",
+      "gamepad": "Játékvezérlő",
+      "gaming": "Játékmód"
+    },
+    "multi_cmd": {
+      "b": "Alulról be",
+      "fulfilled": "A tárhely megtelt. Töröljön egy meglévő parancsot egy új beállításához.",
+      "list": "Parancskötések listája",
+      "setting": "Egy billentyű több parancs",
+      "test": "Billentyűk tesztelése"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "A Rappy Snappy csak mágneses kapcsolós billentyűket támogat",
+      "only_support_magnetic": "Mechanikus kapcsolós billentyűk vannak kiválasztva. Ez a menü csak mágneses kapcsolós billentyűket támogat."
+    },
+    "profile": "Profil",
+    "rename": "Átnevezés",
+    "simulate": "Szimuláció",
+    "snap_tap": {
+      "absolute_priority": "Abszolút prioritás",
+      "AP": "Rendeljen magasabb triggerprioritást a két billentyű egyikéhez, amikor egyszerre nyomja le őket.</br>*Kattintson a billentyű középső ikonjára a prioritás váltásához.",
+      "cancel_mode": "Semleges",
+      "CM": "Két gombot állíthat be. Amikor a két gombot egyszerre nyomja le, egyik gomb sem aktiválódik.",
+      "create": "létrehozás",
+      "key_exist": "A konfigurációs billentyű már létezik",
+      "last_key_priority": "Utolsó billentyű prioritása",
+      "LKP": "Beállítható két billentyű úgy, hogy egyidejű lenyomáskor az utoljára aktivált billentyű aktivál, a másik pedig visszaáll.",
+      "SC": "Beállíthat két billentyűt: egyidejű lenyomáskor a mélyebben nyomott aktivál, a másik visszaáll.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Biztosan váltani szeretne?",
+    "sure_switch_gamepad_desc": "A játékkontroller módra váltás után egyes gombok többé nem működnek.",
+    "tab": {
+      "calibration": "Kalibrálás",
+      "curve": "Görbe",
+      "distance": "Működtetési távolság",
+      "exit_calibration": "Kilépés a kalibrálásból",
+      "joystick_reflect": "Analóg gamepad",
+      "multi_cmd": "Egy billentyű több parancs",
+      "snap_tap": "Gyorskapcsolás",
+      "toggle": "Hosszan nyomva tartott kapcsoló",
+      "toggle_tip": "Ez a funkció lehetővé teszi, hogy egyetlen gombnyomással gyors egymásutánban aktiváljon egy billentyűt.",
+      "turbo": "Turbósított",
+      "turbo_tip": "Egy gomb lenyomásakor folyamatos kattintási hatást hoz létre"
+    },
+    "toggle": {
+      "drk_guide_tip": "Ez a funkció azt eredményezi, hogy minél mélyebbre nyomja a billentyűt, annál többször indul el.",
+      "keySpeed": {
+        "times": "Maximális triggerszám",
+        "title": "Billentyűlenyomási sebesség",
+        "unit": "alkalom"
+      },
+      "selected": "Kiválasztott billentyűk",
+      "set": "Gombok beállítása",
+      "title": "Megnyitás"
+    }
+  },
+  "menu": {
+    "addconnect": "Eszköz hozzáadása",
+    "assist": "Gyorsindító",
+    "bluetooth_firmware": "Vezeték nélküli firmware",
+    "disconnect": "Kapcsolat bontása",
+    "expTools": "Bővítő eszközök",
+    "fr_firmware": "Vevőegység frissítése",
+    "help": "Súgóközpont",
+    "issue": "Felhasználói visszajelzés",
+    "keyboard_advance": "Haladó mód",
+    "keyboard_firmware": "Firmware frissítés",
+    "keyboard_he": "Mágneses funkciók",
+    "keyboard_light": "Háttérvilágítás",
+    "keyboard_macro": "Billentyűzet-makrók",
+    "keyboard_map": "Billentyűkiosztás",
+    "keyboard_test": "Billentyűteszt",
+    "keyset": "Action",
+    "scroll": "Továbbfejlesztett görgetés",
+    "setting": "Beállítások",
+    "switchSetting": "Kapcsoló beállítása"
+  },
+  "mouse": {
+    "batteryLife": "akkumulátor-üzemidő",
+    "common": {
+      "disableKey": "Biztosan le szeretné tiltani ezt a gombot?",
+      "resetAll": "Ez a művelet az összes mentett adatot törli. Folytatni kívánja?",
+      "resetBtn": "Visszaállítás az alapértelmezett beállításokra?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Vezetékes",
+      "customDPITips": "Egyéni DPI-értékeket állíthat be és rendelhet adott gombokhoz; a gomb lenyomva tartásakor a megfelelő beállítás lép életbe.",
+      "dpiTip": "A DPI (pont per hüvelyk) a kurzor érzékenységét állítja be — magasabb érték esetén a kurzor ugyanakkora kézmozdulatra messzebb mozdul.",
+      "gear": "Szintek",
+      "previousSetting": "Ha {{time}} másodpercig nem történik művelet, a rendszer automatikusan megerősíti. Kattintson a \"Visszaállítás\" gombra az előző beállításokhoz való visszatéréshez.",
+      "properties": "Rendszer egérbeállításai",
+      "properties_open": "Rendszer egérbeállításainak megnyitása",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Lekérdezési gyakoriság",
+      "reportRateDesc": "Akár 8000Hz-ig támogatott",
+      "reportTip": "Állítsa be, hogy a készülék milyen gyakran küldjön jelentéseket a számítógépnek.",
+      "title": "DPI beállítások",
+      "wireless": "2.4GHz",
+      "xyTip": "Az X tengely DPI-értéke a kurzor vízszintes irányú érzékenységét szabályozza; az Y tengely DPI-értéke a függőleges irányt.",
+      "xy_split_label": "X/Y szétválasztás"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Tipikus",
+      "custom_mode": "Egyéni",
+      "desc": "Az egér valós idejű mozgási sebessége alapján dinamikusan módosítja a kurzor érzékenységét.",
+      "jump_mode": "Ugrás",
+      "mode": "Módválasztás",
+      "multiplier": "Kimeneti szorzó",
+      "natural_mode": "Fokozatos",
+      "speed": "Bemeneti sebesség",
+      "title": "Dinamikus DPI"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Mély",
+      "distinguish_key": "Független bal/jobb gombok",
+      "gear": "fokozat",
+      "left_btn": "Bal gomb",
+      "light_blocked": "Fényút elzárva",
+      "light_desc": "Nyugalmi állapotban a fénysugár el van zárva, így nem regisztrálódik kattintás. A gomb lenyomásakor felszabadul az útvonal — a fény eléri az érzékelőt, és aktiválja a kattintást, fém érintkezők nélkül, amelyek idővel elkopnának vagy dupla kattintást okoznának.",
+      "light_led": "LED",
+      "light_mode": "Optikai",
+      "light_pd": "Fényérzékelő",
+      "light_triggered": "Aktiválva",
+      "magnet_desc": "Válassza ki, milyen mélyre kell lenyomni a kattintás regisztrálásához.",
+      "magnet_mode": "Mágneses",
+      "motor_desc": "Állítsa be a rezgés erősségét.",
+      "motor_tip": "Állítsa be a rezgés erősségét.",
+      "motor_trigger": "Haptikus visszajelzés",
+      "off": "OFF",
+      "right_btn": "Jobb gomb",
+      "rt_desc": "Állítsa be, mekkora elmozdulás szükséges a felengedéshez és az újbóli aktiváláshoz.",
+      "rt_tip1": "Rapid Trigger:</br>Az első kattintás regisztrálása után a gomb felengedettnek számít, ha a beállított távolsággal felemelkedik, és ha ezután a beállított távolsággal ismét lenyomja, újabb kattintás történik. A gombot nem kell teljesen felengednie.</br>Az aktiválási távolság azt határozza meg, milyen mélyre kell lenyomni a gombot az első kattintáshoz, a Rapid Trigger pedig azt, mekkora elmozdulás kell a felengedéshez és az újbóli aktiváláshoz.",
+      "rt_tip2": "Közös úthossz-korlát:</br>A beállított aktiválási távolság és Rapid Trigger-távolság összege nem haladhatja meg a teljes úthosszt (például ha a teljes úthossz 12 fokozat, és az aktiválási távolság 5 fokozatra van állítva, a Rapid Trigger legfeljebb 7 fokozatra állítható).",
+      "shared_btn": "Egérgombok",
+      "title": "Egérgomb trigger beállításai",
+      "travel_easy": "Könnyen aktiválható",
+      "travel_easy_tip": "Már egy enyhe nyomás is kattintást válthat ki. Ha az ujja a gombon pihen, véletlen kattintások fordulhatnak elő (pl. akaratlan lövés egy játékban vagy véletlen kattintás egy elemre). Ilyenkor növelje az aktiválási távolságot.",
+      "travel_hard": "Nehezen aktiválható",
+      "travel_hard_tip": "A kattintáshoz mélyebb lenyomás szükséges. Az enyhe lenyomások nem mindig regisztrálódnak (pl. elmarad a lövés egy játékban, vagy egy elem kiválasztásához újra meg kell nyomni a gombot). Ilyenkor csökkentse az aktiválási távolságot.",
+      "travel_recommend": "ajánlott",
+      "travel_recommend_tip": "Ajánlott",
+      "travel_tip": "Hajlamos a véletlen aktiválásra",
+      "trigger_point": "Aktiválási beállítások",
+      "trigger_travel": "Aktiválási távolság"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "{{count}} kattintás",
+      "current_level": "Szint",
+      "hold": "Tartás",
+      "idle": "Próbálja ki egy egérgomb lenyomásával",
+      "last_hold": "Előző tartás",
+      "optical_title": "Optikai jel",
+      "press_level": "Aktiválás: {{level}}. szint",
+      "reset": "Kattintson a nullázáshoz",
+      "travel_title": "Élő úthossz"
+    },
+    "key": {
+      "backward": "Vissza",
+      "brightnessDown": "Fényerő csökkentése",
+      "brightnessUp": "Fényerő növelése",
+      "calculate": "Számológép",
+      "colorSwitch": "Fényhatás színének váltása",
+      "copy": "Másolás",
+      "customDpi": "Egyéni DPI",
+      "cut": "Kivágás",
+      "default": "Alapértelmezett",
+      "dock": "Dokkoló be/ki",
+      "downScroll": "Görgetés lefelé",
+      "dpiLoop": "DPI váltogatása",
+      "email": "Levelezés",
+      "fn": "Fn",
+      "forward": "Előre",
+      "he": "Optikai / mágneses mikrokapcsoló",
+      "home": "Asztal megjelenítése",
+      "homePage": "Kezdőlap megnyitása",
+      "launchPad": "Launchpad",
+      "left": "Bal kattintás",
+      "leftClick": "Bal kattintás",
+      "leftDouble": "Dupla bal kattintás",
+      "leftLock": "Bal gomb zárolása",
+      "leftScroll": "Görgetés balra",
+      "leftScrollSustain": "Folyamatos görgetés balra",
+      "leftTilt": "Balra döntés",
+      "left_lock": "Bal kattintás zárolása",
+      "lickDoubleClick": "Dupla bal kattintás",
+      "light": "Lámpaeffektus",
+      "lightModeSwitch": "Színes lélegző fény váltása",
+      "loop": "Ciklus",
+      "loopColorfulBreathing": "Színes lélegző fény váltása",
+      "loopDpi": "DPI váltogatása",
+      "loopOpticalMagnetic": "Optikai/mágneses üzemmód váltása",
+      "loopPollingRate": "Lekérdezési gyakoriság váltogatása",
+      "middle": "Középső kattintás",
+      "middleClick": "Középső kattintás",
+      "modeToggleAll": "Optikai/mágneses mód váltogatása",
+      "mute": "Némítás",
+      "myComputer": "Számítógépem",
+      "next": "Következő",
+      "nextDpi": "Következő DPI",
+      "nextPollingRate": "Következő lekérdezési gyakoriság",
+      "pageDown": "Oldal lefelé",
+      "pageUp": "Oldal fel",
+      "paste": "Beillesztés",
+      "pause": "Lejátszás/Szünet",
+      "player": "lejátszó",
+      "prevDpi": "Előző DPI",
+      "previous": "Előző",
+      "prevPollingRate": "Előző lekérdezési gyakoriság",
+      "refresh": "Frissítés",
+      "restoreFactory": "Gyári visszaállítás",
+      "right": "Jobb kattintás",
+      "rightClick": "Jobb kattintás",
+      "rightScroll": "Görgetés jobbra",
+      "rightScrollSustain": "Folyamatos görgetés jobbra",
+      "rightTilt": "Jobbra döntés",
+      "screenshot": "Képernyőkép",
+      "scrollLeftClick": "Jobbra döntés",
+      "scrollRightClick": "Balra döntés",
+      "sideKey": "Oldalsó gomb",
+      "speedSwitch": "Fényhatás sebességének váltása",
+      "stop": "Állj",
+      "swichLight": "Fényhatás váltás",
+      "switchApp": "Alkalmazás váltása",
+      "task": "Küldetésvezérlés",
+      "trackballToScroll": "Trackball görgetéshez",
+      "upScroll": "Görgetés felfelé",
+      "volumeDown": "Hangerő csökkentése",
+      "volumeUp": "Hangerő növelése",
+      "webLessen": "Kicsinyítés",
+      "webMagnify": "Nagyítás"
+    },
+    "keyboard": "Billentyűzet",
+    "key_fun": {
+      "basic": "Alapgombok",
+      "disable": "Gomb letiltása",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Játékbillentyűk",
+      "game_tip": "Tartsa lenyomva a leképezett billentyűt a kiválasztott billentyűleütések ismételt kiadásához, állítható számmal és gyakorisággal.",
+      "keyboard": "Billentyűkombinációk",
+      "keyboard_tip": "Válasszon egy vagy több módosító billentyűt, majd adjon hozzá egy standard billentyűt. Kattintson a mezőbe és nyomjon meg egy billentyűt, vagy válasszon egyet a jobb oldalról.",
+      "macro": "Makró",
+      "media": "Multimédiás gombok",
+      "pollingRate": "Lekérdezési gyakoriság",
+      "profile": "Profil",
+      "sensitive": "Érzékenység",
+      "shortCut": "Gyorsbillentyűk"
+    },
+    "key_game": {
+      "count": "Számolás",
+      "infinite": "Korlátlan",
+      "rate": "Ráta"
+    },
+    "light": {
+      "colorFlowing": "Warwick Streamer",
+      "flashLight": "Villogó neonfényekről",
+      "fullColorCycle": "Teljes színciklus",
+      "soleBreathe": "Egyszínű lélegző effekt",
+      "soleFlowing": "Lóverseny",
+      "soleLight": "Monokróm állandó fény"
+    },
+    "macro": {
+      "isEmpty": "A felvétel nem lehet üres"
+    },
+    "menu": {
+      "angle": "Szögbeállítás",
+      "dpi": "DPI beállítások",
+      "gestures": "Gesture",
+      "he": "MagOptic mód",
+      "key": "Testreszabás",
+      "light": "Fény",
+      "macro": "Makróbeállítás",
+      "poll_rate": "Lekérdezési gyakoriság",
+      "profile": "Profil",
+      "sys": "Haladó"
+    },
+    "mouse": "Egér",
+    "polling_rate": {
+      "daily": "Iroda",
+      "fps20k": "Érzékelő mintavételi mód",
+      "game": "Játék",
+      "office_mode": "Standard mód",
+      "office_mode_desc": "Zökkenőmentes működés stabil szkenneléssel.",
+      "rage_content": "A Versenymód engedélyezésekor az energiafogyasztás megnő.",
+      "rage_desc": "≥20K érzékelő szkennelési sebesség az alacsonyabb késleltetés és nagyobb pontosság érdekében. Több energiát fogyaszt.",
+      "rage_mode": "Versenymód",
+      "rage_title": "Megerősíti a Versenymód engedélyezését?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Ikon módosítása",
+      "selectMode": "Mód kiválasztása"
+    },
+    "scroll": {
+      "acceleration": "Sebesség gyorsítása",
+      "consecutive_times": "Folyamatos görgetések száma",
+      "demo": "Görgetési demó",
+      "direction": "Görgetési irány",
+      "duration": "Görgetési időtartam",
+      "interval": "Görgetési intervallum (ms)",
+      "scroll": "Vízszintes görgetés",
+      "speed": "Görgetési sebesség",
+      "step": "Minimális görgetési lépés",
+      "tip_acceleration": "Állítsa a görgetési gyorsítást a jelenlegi érték többszörösére.",
+      "tip_consecutive_times": "Folyamatos görgetés után automatikusan sima görgetésre vált",
+      "tip_demo": "Itt kipróbálhatja a továbbfejlesztett hullám beállítást",
+      "tip_direction": "Az egérgörgetés irányának megváltoztatása",
+      "tip_disconnect": "A Továbbfejlesztett görgetés használatához le kell töltenie az Assist alkalmazást",
+      "tip_interval": "Folyamatos görgetés intervallumideje",
+      "tip_speed": "A görgetési sebesség növelése"
+    },
+    "shortcut_tooltip": {
+      "general": "Az alábbi funkcióbeállítások csak Mac és Windows laptopokon lépnek érvénybe (asztali gépeken nem).",
+      "mac": "A konfigurálás után a következő funkciók csak Mac rendszeren érvényesek.",
+      "win": "A konfigurálás után a következő funkciók csak Windows rendszeren érvényesek."
+    },
+    "sys": {
+      "angle": "Szögbeállítás",
+      "angle_correction_after": "Beállítás után",
+      "angle_correction_no": "Beállítás előtt",
+      "angle_preview": "Előtte és utána",
+      "angle_reset_btn": "Visszaállítás 0°-ra",
+      "backward": "Fordított",
+      "battery_indicator": "Töltöttségjelző",
+      "delay": "Visszapattanási idő",
+      "forward": "Standard",
+      "funConfig": "Rendszerfunkciók",
+      "keyResponseTime": "Billentyű válaszideje",
+      "leftLock": "Bal kattintás zárolása",
+      "line": "Szögkorrigálás",
+      "lock": "Zár",
+      "lod": "Felemelési távolság",
+      "motion": "Mozgás szinkronizálás",
+      "pairBond": "Párosítási gyorsbillentyű",
+      "pairLimit": "Párosítási billentyűk csak 1–3 billentyűt támogatnak",
+      "power": "Energiagazdálkodás",
+      "respSeconds": "Válaszidő (ms)",
+      "scroll": "Görgetési irány",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Érzékelő teljesítménye",
+      "sleep": "Eszköz alvó módja",
+      "unlock": "Feloldás",
+      "wave": "Hullámzásvezérlés"
+    },
+    "tip": {
+      "leftLock": "A bal egérgombbal történő konfigurálás zárolva van, és nem konfigurálható."
+    },
+    "tips": {
+      "advanceDelayDesc": "Speciális módban minden billentyűhöz külön válaszkésleltetést állíthat be egyenként.",
+      "angleDesc": "Állítsa be az egérérzékelő szögét, hogy a kissé megdöntve tartott egér is pontosan kövesse a vízszintes tengelyt.",
+      "delayDesc": "Állítson be késleltetést a gyors egérkattintásokból/rezgésből eredő téves aktiválások elkerülése érdekében.",
+      "factorySetDesc": "Erre kattintva törli az eszköz jelenlegi beállításait, és visszaállítja a gyári alapértékekre",
+      "fps20kDesc": "Az egérérzékelő másodpercenként 20 000 képkockát rögzít az egérpad felületéről, pontos és késleltetésmentes követést biztosítva az egérmozgásoknak.",
+      "indicatorDesc": "Ez a kapcsoló csak a normál töltöttségi szint megjelenítését vezérli, és nem befolyásolja az alacsony töltöttségre figyelmeztetést.",
+      "leftLockDesc": "Amíg a Bal kattintás zárolása be van kapcsolva, a bal gomb nem képezhető át.",
+      "lineDesc": "Intelligensen szűri a kisebb kézrezgéseket, hogy csökkentse a pályaeltérést a vízszintes és függőleges tengelyeken.",
+      "lodCurr": "Aktuális egér felemelési távolság",
+      "lodDesc": "A maximális magasság, amelynél az egérmozgás még érzékelhető és követhető.",
+      "motionDesc": "Szinkronizálja az érzékelő bemenetét a rendszer válaszával a kurzor akadozásának vagy késésének csökkentése érdekében.",
+      "pairBondDesc": "Szabja testre a billentyűkombinációt, és nyomja le egyszerre 4 másodpercig a Bluetooth/2.4G párosítási módba lépéshez.",
+      "scrollDirDesc": "A képernyőn megjelenő tartalom mozgásának iránya az egérgörgő felfelé vagy lefelé görgetésekor",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Növeli az egér pontosságát és stabilitását egyenes, körkörös és egyéb pályák rajzolásakor.",
+      "sleepDesc": "Vezeték nélküli módban támogatja az automatikus alvó módot, ha az eszköz egy időtúllépésig tétlen.",
+      "waveDesc": "Csökkenti a kézremegés okozta hullámos kurzornyomokat a simább mozgás érdekében."
+    },
+    "wheel": {
+      "adjustTimeout": "Kalibrálás időtúllépés",
+      "sensitivity": "Érzékenység"
+    }
+  },
+  "notify": {
+    "emptyHid": "Nincs kiválasztott HID-eszköz",
+    "fail": "Sikertelen",
+    "fr_not_connect": "A meghajtó nem használható, miután az eszköz alvó módba lép; az eszközt bármelyik gombjának megérintésével felébresztheti",
+    "hidAlreadyConnected": "HID eszköz csatlakoztatva",
+    "hidConfNotBrand": "Ez a márka jelenleg nem támogatott",
+    "hidConfNotFound": "Nem található érvényes HID eszközkonfiguráció",
+    "hidDeviceNotFount": "Nincs HID eszköz",
+    "hidUnconnected": "A HID-eszköz nincs csatlakoztatva",
+    "import": {
+      "layout": "A billentyűzetkiosztás sikeresen importálva",
+      "title": "Importálás sikeres"
+    },
+    "invalid_macro_json": "Érvénytelen makrókonfiguráció",
+    "invalid_rgb_json": "Érvénytelen konfiguráció",
+    "keyboard_not_support_wireless": "A billentyűzet firmware-je nem támogatja a vezeték nélküli kapcsolatot",
+    "keycodeNotFound": "Billentyűkód-konfigurációs hiba",
+    "limited": "Túllépte a maximális határt",
+    "macroSizeLimit": "A Makró mérete meghaladja a rendelkezésre álló méretet",
+    "notSupportHid": "Ez a böngésző nem támogatja a HID-kapcsolatot, kérjük, használja a Chrome, az Edge vagy az Opera böngészőt a csatlakozáshoz",
+    "select_key": "Please select a button first",
+    "sleep": "Nincs csatlakoztatott eszköz, vagy a készülék alvó üzemmódban van",
+    "success": "Sikerült",
+    "success_competitive": "Váltás Versenymódra",
+    "success_connect": "Sikeres csatlakozás",
+    "success_office": "Váltás Standard módra",
+    "unknownErr": "Ismeretlen hiba"
+  },
+  "onboarding": {
+    "completed": "Az útmutató befejeződött 🎉",
+    "connect": {
+      "description": "Csatlakoztassa a billentyűzetet a számítógéphez USB-kábellel.",
+      "title": "Csatlakoztassa a billentyűzetet"
+    },
+    "entry": "Első lépések",
+    "flow": {
+      "connect": "Eszköz csatlakoztatása",
+      "keymap": "Billentyűk átdefiniálása",
+      "light": "Háttérvilágítás-effektek"
+    },
+    "hint": "Kattintson a kiemelt területre a művelet befejezéséhez, vagy hagyja ki a bemutatót.",
+    "keymap": {
+      "select_a": {
+        "description": "Kattintson az „A” gombra az alábbi funkciópanelen a Szóköz billentyű átdefiniálásához.",
+        "title": "2. lépés · Átdefiniálás „A” billentyűre"
+      },
+      "select_space": {
+        "description": "Kattintson a billentyűzet alján lévő Szóköz billentyűre a kijelöléséhez.",
+        "title": "1. lépés · Válassza ki a Szóköz billentyűt"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "A jobb oldali színválasztóval állítsa a színt zöldre.",
+        "title": "2. lépés · Állítsa zöldre"
+      },
+      "select_static": {
+        "description": "Válassza az „Egyszínű” lehetőséget az alábbi fényeffektek közül.",
+        "title": "1. lépés · Válassza az „Egyszínű” lehetőséget"
+      }
+    },
+    "skip": "Bemutató kihagyása",
+    "step": "LÉPÉS"
+  },
+  "os_key_switch": {
+    "cancel": "Mégse",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Jelenlegi rendszer: {{os}}",
+    "desc": {
+      "mac": "Lecseréli az Alt és a Win billentyűt az Opt és a Cmd billentyűre?",
+      "win": "Lecseréli az Opt és a Cmd billentyűt az Alt és a Win billentyűre?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Billentyűkiosztás váltása",
+    "title": {
+      "mac": "macOS rendszer észlelve ezen a számítógépen",
+      "win": "Windows rendszer észlelve ezen a számítógépen"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "A kép formátuma csak PNG, JPG vagy GIF lehet"
+    },
+    "resolution": {
+      "limit": "A kép mérete nem haladhatja meg a 240×240-et"
+    },
+    "size": {
+      "limit": "A képfájl mérete nem haladhatja meg a 300KB-ot"
+    },
+    "upload": {
+      "format": "PNG vagy JPG (max. 500KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Ez a funkció legfeljebb {{count}} billentyűt választhat ki"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Szkennelési Intervallum"
+    },
+    "file_extra_properties_not_supported": "A fájl nem támogatott attribútumokat tartalmaz",
+    "file_import_failed": "Fájl importálása sikertelen",
+    "file_upload_no_config_file": "A konfigurációs fájl nem észlelhető. Kérjük, töltse fel",
+    "info": "Eszközinformáció",
+    "infos": {
+      "bluVersion": "Bluetooth verzió",
+      "deviceDesc": "Firmware verzió",
+      "name": "Név"
+    },
+    "json_config": "Json beállítás",
+    "lng": "Nyelv",
+    "log": "Jegyzetek futtatása",
+    "onlyview": "Ennek a billentyűzetnek a konfigurációja nem módosítható.",
+    "other": "Egyéb",
+    "others": {
+      "debounce": {
+        "name": "Billentyű késleltetett válasz",
+        "tip": "Engedélyezés után a minimális válaszkésleltetés 0ms-ra állítható",
+        "title": "Minimális érték beállítása",
+        "warning": {
+          "title": "Biztosan engedélyezni szeretné?"
+        }
+      }
+    },
+    "theme": "Megjelenés",
+    "updateLog": "Verzióelőzmények"
+  },
+  "snap": {
+    "list": "Parancskötések listája"
+  },
+  "test": {
+    "btn": {
+      "reset": "Újratesztelés",
+      "reset_bindings": "Hozzárendelések törlése"
+    },
+    "msg": {
+      "bind_success": "{{count}} billentyű hozzá lett rendelve ehhez: {{audioName}}",
+      "bind_success_single": "A(z) {{keyName}} billentyű hozzá lett rendelve ehhez: {{audioName}}",
+      "no_key_selected": "Kérjük, először válassza ki a hozzárendelendő billentyűt",
+      "reset_success": "Sikeres visszaállítás",
+      "storage_full": "Nincs elég tárhely",
+      "unsupported_format": "Nem támogatott hangformátum. Kérjük, használjon MP3, WAV, OGG vagy M4A formátumot.",
+      "upload_success": "A hang sikeresen feltöltve"
+    },
+    "per_key_sound": {
+      "desc": "Rendeljen egyedi hangot minden billentyűhöz. Ha ez a funkció le van tiltva, minden billentyű alapértelmezés szerint a kiválasztott hangot használja.",
+      "tip": "Nem Tesztmátrix módban csak egységes billentyűválasz-hangot állíthat be."
+    },
+    "sound": {
+      "tip": "Bekapcsolva a billentyűteszt hangvisszajelzést ad; kiválaszthatja a kívánt hangot."
+    },
+    "sound_btn": {
+      "Balloon": "Légballon",
+      "CarHorn": "Autókürt",
+      "Cartoon": "Rajzfilm",
+      "CoinCollecting": "Érmegyűjtés",
+      "custom": "Egyéni",
+      "default": "Alapértelmezett",
+      "DogBarking": "Kutya ugatás",
+      "Donkey": "Szamár",
+      "Glass": "Üveg",
+      "PartyHorn": "Parti kürt",
+      "PhoneDial": "Telefon tárcsázó",
+      "Punch": "Ütés",
+      "RubberChicken": "Gumi csirke",
+      "RubberToy": "Gumi játék",
+      "Sneeze": "Tüsszentés"
+    },
+    "title": {
+      "custom_sound": "Egyéni hangkönyvtár",
+      "per_key_sound": "Billentyűnkénti hang-hozzárendelés",
+      "reset_custom_bindings": "Biztosan visszaállítja a hang-hozzárendeléseket?",
+      "sound": "Hanghatások engedélyezése",
+      "sound_effect": "Hanghatás kiválasztása",
+      "uploaded_sounds": "Feltöltött hangok"
+    },
+    "upload": {
+      "browse": "tallózás a feltöltéshez",
+      "info": "Támogatott: MP3, WAV, OGG, M4A ·  Teljes korlát: 25 MB  ·  Ajánlott hang: 1-2 másodperc",
+      "placeholder": "Húzza ide a hangfájlokat, vagy"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Kérjük, először válasszon ki egy billentyűt."
+    },
+    "key": {
+      "direction": "8 irányú szögrögzítés",
+      "gesture": "Gesztus mód",
+      "held": "Tartás",
+      "scroll": "Görgetés",
+      "scrollLock": "Görgetés zárolása",
+      "tap": "Koppintás"
+    },
+    "keycode": {
+      "key": "billentyű",
+      "modifiers": "Módosítóbillentyűk"
+    },
+    "key_fun": {
+      "basic": "Alap",
+      "comb": "Kombinációs billentyű",
+      "feature": "Szögrögzítés",
+      "keyCombination": "Billentyűkombináció",
+      "layer": "Réteg",
+      "macro": "Makró",
+      "simulate": "Egyidejű lenyomás",
+      "single": "Koppintás / Tartás",
+      "special": "Speciális billentyűk",
+      "trackball": "Trackball"
+    },
+    "onlyOneNormalKey": "Csak egy standard billentyűt állíthat be.",
+    "placeholder": {
+      "selectionKeys": "Kiválasztási billentyűk"
+    },
+    "selectInputFirst": "Kérjük, először válasszon ki egy beviteli mezőt.",
+    "slide": {
+      "leftSlide": "Csúsztatás balra",
+      "rightSlide": "Csúsztatás jobbra",
+      "underSlide": "Csúsztatás lefelé",
+      "upSlide": "Csúsztatás felfelé"
+    },
+    "tips": {
+      "angleGearsDesc": "Például, ha a „90°”-ot rendeli a 4-es billentyűhöz, a 4-es billentyűre kattintva az aktuális réteg tájolása 90°-ra (vízszintes) áll.",
+      "directionDesc": "Például: Amikor a 4-es billentyűt a „nyolcirányú navigáció” funkcióhoz rendeli, akkor a 4-es billentyűre kattintva a trackball 45 fokkal az óramutató járásával megegyező irányba fordul. Ismételt kattintások további 45 fokos elfordulást okoznak, és így tovább.",
+      "disTapLayer": "A réteg csak hosszú lenyomással állítható be",
+      "disTwoMs": "Két egérgomb nem állítható be egyszerre",
+      "gestureDesc": "Például: Amikor a 4-es billentyűt a „gesztus módhoz” rendeli, és a kívánt kimeneti billentyűértéket a „trackball” oszlopban köti hozzá, akkor a 4-es billentyű lenyomásával és a trackball felfelé, lefelé, balra vagy jobbra csúsztatásával a beállított billentyűérték adható ki.",
+      "held": "Tartás közben",
+      "heldTerm": "Tartsa lenyomva {{ms}} ms-nál tovább",
+      "knobNotSupportSet": "A forgatógomb nem tudja beállítani ezt a funkciót",
+      "layerDesc1": "0-7 réteget támogat, és minden réteg billentyűi különböző szögekhez és funkciókhoz rendelhetők.",
+      "layerDesc2": "Például a 0. réteg 4-es billentyűje a „fel-le görgetéshez”, az 1. réteg 4-es billentyűje pedig a „nyolcirányú váltáshoz” köthető.",
+      "layerHeaderDesc": "Az alapértelmezett réteg a 0. Az alább felsorolt parancsok a rétegek engedélyezésére és letiltására szolgálnak. Ha több réteg is egyszerre aktív, a legmagasabb számú réteg billentyűkiosztása élvez elsőbbséget. Általános szabályként az ideiglenes használatra szánt rétegekhez az `MO(n)`, a váltásra szánt rétegekhez a `TO(n)` használata ajánlott. *Megjegyzés: Mivel a `TG(n)` be/ki állapotát manuálisan kell kezelnie, egy nem kívánt réteg aktív maradhat.",
+      "layerMODesc": "Ez a billentyű csak lenyomva aktiválja az n. réteget. Engedje fel a billentyűt, és a rendszer visszatér a kiindulási állapotába. Ez a funkció nagyon hasznos, ha ideiglenesen egy másik réteget szeretne használni, hasonlóan az Fn billentyűhöz.",
+      "layerTGDesc": "Az n. réteg be/ki állapotának átkapcsolása. Ha az n. réteg ki van kapcsolva, engedélyezi; ha engedélyezve van, letiltja. Az állapot a gomb felengedése után változatlan marad, amíg újra le nem nyomja. Mivel folyamatosan figyelni kell a rétegek be/ki állapotát, általában kényelmesebb az MO(n) vagy a TO(n) használata.",
+      "layerTODesc": "Nyomja meg egyszer ezt a gombot az n. rétegre váltáshoz. Ekkor minden réteg — az alapértelmezett réteg kivételével — letiltásra kerül. Ez a funkció ideális, ha egy adott réteget szeretne elsődleges munkarétegként kijelölni.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "Például: Amikor a 4-es billentyűt a „fel-le görgetéshez” köti, akkor a 4-es billentyű lenyomásakor a trackball vezérelheti az ablak függőleges mozgatását.Például: Amikor a 4-es billentyűt a „fel-le görgetéshez” köti, akkor a 4-es billentyű lenyomásakor a trackball vezérelheti az ablak függőleges mozgatását.",
+      "selectKey": "Kiválasztási billentyűk",
+      "simulateAlreadyAddRow": "Kérjük, először küldje be az aktuális lista tartalmát, mielőtt továbbiakat adna hozzá.",
+      "simulateAlreadyExists": "Ez a számbillentyű-kombináció már létezik.",
+      "simulateAntiGhosting": "Ez a billentyűkombináció a visszaállítási funkcióhoz tartozik. Kérjük, állítson be más kombinációkat",
+      "simulateMaxLen": "Legfeljebb négy billentyű választható ki",
+      "simulateMaxList": "Túllépte a maximális tárolható mennyiséget",
+      "simulateMinLen": "Kérjük, válasszon ki legalább két billentyűt",
+      "tap": "Koppintáskor",
+      "tapTerm": "Engedje fel {{ms}} ms-on belül",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Adjon meg egy címet"
+    },
+    "title": {
+      "advanceFeatures": "Speciális rétegvezérlők",
+      "basickey": "Alapbillentyűk",
+      "bindList": "Hozzárendelt parancsok",
+      "defaultFeatures": "Szögrögzítés",
+      "dpiReturnRate": "DPI / lekérdezési frekvencia",
+      "gesture": "Trackball gesztus",
+      "modifierKey": "Módosítóbillentyűk"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Az indítóhoz a kiválasztott eszköz VIA json-ja szükséges. Kérjük, kattintson az alábbi \"Megerősítés\" gombra, és töltse fel a kiválasztott eszköz json fájlját az indító használatához. A VIA json fájlt a termékszolgáltatótól szerezheti be.",
+      "title": "VIA Json fájl feltöltése"
+    }
+  }
+}

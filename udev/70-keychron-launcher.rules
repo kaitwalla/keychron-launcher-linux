@@ -1,0 +1,50 @@
+# Keychron Launcher Native Linux udev rules (70- runs BEFORE 73-seat-late.rules so TAG+="uaccess" applies ACLs!)
+# Grants active desktop user read/write access (uaccess) to Keychron, Lemokey, QMK/VIA, and DFU bootloaders
+# WITHOUT detaching kernel usbhid/hid-generic drivers and WITHOUT touching ASUS Aura / OpenRGB / USB Display devices.
+
+# ---------------------------------------------------------------------------
+# 1. Keychron (VID 3434) & Lemokey (VID 362d) — ALL current & future PIDs!
+# ---------------------------------------------------------------------------
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3434", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="3434", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="362d", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="362d", MODE="0660", TAG+="uaccess"
+
+# ---------------------------------------------------------------------------
+# 2. QMK / VIA & Sonix keyboards (future-proof vendor support)
+# ---------------------------------------------------------------------------
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="feed", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="feed", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="320f", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0c45", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3553", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3727", MODE="0660", TAG+="uaccess"
+
+# ---------------------------------------------------------------------------
+# 3. Keychron / QMK Firmware Update Bootloaders (WebHID / WebUSB / WebSerial)
+# ---------------------------------------------------------------------------
+# STM32 DFU Bootloader
+SUBSYSTEM=="usb", ATTR{idVendor}=="0483", ATTR{idProduct}=="df11", MODE="0660", TAG+="uaccess"
+# Artery AT32 DFU Bootloader (DFU in FS Mode)
+SUBSYSTEM=="usb", ATTR{idVendor}=="2e3c", ATTR{idProduct}=="df11", MODE="0660", TAG+="uaccess"
+# Westberry WB32 DFU Bootloader
+SUBSYSTEM=="usb", ATTR{idVendor}=="342d", ATTR{idProduct}=="dfa0", MODE="0660", TAG+="uaccess"
+# XJ HID Bootloader (0x34b7 / 13495)
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="34b7", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="34b7", MODE="0660", TAG+="uaccess"
+# Nations N32 HID Bootloader (0x19f5 / 6645)
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="19f5", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="19f5", MODE="0660", TAG+="uaccess"
+# Realtek CFU Mouse/Receiver Bootloader (0x0bda:0x4762)
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="4762", MODE="0660", TAG+="uaccess"
+# NXP LPC5516 / BLHost Bootloader
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1fc9", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="1fc9", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="15a2", MODE="0660", TAG+="uaccess"
+# Atmel / Maple / QMK DFU Bootloaders
+SUBSYSTEM=="usb", ATTR{idVendor}=="03eb", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="1eaf", ATTR{idProduct}=="0003", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="1c11", ATTR{idProduct}=="b007", MODE="0660", TAG+="uaccess"
+# PCA / Nordic Serial Bootloader (WebSerial /dev/ttyACM*)
+SUBSYSTEM=="tty", ATTRS{idVendor}=="3434", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1915", MODE="0660", TAG+="uaccess"

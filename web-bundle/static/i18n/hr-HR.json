@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Napomena:"
+    },
+    "debounce": {
+      "defer_global": "Debounce po tipkovnici. Pri svakoj promjeni stanja postavlja se globalni mjerač vremena. Kada protekne DEBOUNCE milisekundi bez ijedne promjene, prosljeđuju se sve promjene unosa. Ovo je algoritam s najvišim performansama i najnižom potrošnjom memorije te je otporan na smetnje.",
+      "defer_per_key": "Debounce po tipki. Pri svakoj promjeni stanja postavlja se mjerač vremena za tu tipku. Kada za tu tipku protekne DEBOUNCE milisekundi bez promjena, prosljeđuje se promjena stanja tipke.",
+      "eager_defer_per_key": "Debounce po tipki. Pri promjeni stanja pritiska tipke odziv je trenutačan, nakon čega slijedi DEBOUNCE milisekundi bez daljnjeg unosa za tu tipku. Pri promjeni stanja otpuštanja tipke postavlja se mjerač vremena za tu tipku. Kada za tu tipku protekne DEBOUNCE milisekundi bez promjena, prosljeđuje se promjena stanja otpuštanja tipke.",
+      "eager_per_key": "Debounce po tipki. Pri svakoj promjeni stanja odziv je trenutačan, nakon čega slijedi DEBOUNCE milisekundi bez daljnjeg unosa za tu tipku.",
+      "none": "Ne provodi se obrada debouncea.",
+      "tip": {
+        "1": "„Eager Per Key” preporučeni je način debouncea: kada pritisnete tipku, odmah reagira, no svi daljnji unosi te tipke bit će zanemareni tijekom broja sekundi odziva koji odaberete.",
+        "2": "Ako želite smanjiti vrijeme odziva na manje od 10 ms, prilagodbu izvršite u Postavke – Ostalo.",
+        "3": "Kada je vrijeme odziva blizu 0 ms, može doći do problema dvostrukog pritiska."
+      }
+    },
+    "macro": {
+      "gesture": "Uvijek drži uključen Način gesta",
+      "gesture_description": "Kada je omogućeno, ne morate dodijeliti tipku za geste.",
+      "gesture_not_configured": "Nije moguće otvoriti. Najprije otvorite postavku „Funkcija tipke – Trackball” i postavite izlaznu vrijednost.",
+      "scroll": "Uvijek drži uključen Način pomicanja",
+      "scroll_description": "Nakon aktivacije nije potrebno povezivanje s tipkama za geste.",
+      "title": "Ponašanje geste (odaberite jedno)"
+    },
+    "nkro": {
+      "desc": "NKRO (N-Key Rollover) tehnologija je unosa na tipkovnici koja omogućuje istodobno pritiskanje neograničenog broja tipki bez ikakvih sukoba unosa ili izgubljenih signala. Onemogućavanjem NKRO-a tipkovnica će ispravno registrirati najviše 6 istodobnih pritisaka tipki.",
+      "title": "Postavka NKRO-a"
+    },
+    "performance": {
+      "mode_battery": "Način štednje baterije",
+      "mode_high": "Način visokih performansi",
+      "mode_normal": "Zadani način rada",
+      "title": "Prebacivanje načina performansi"
+    },
+    "poll_rate": "Postavke brzine očitavanja",
+    "poll_rate_tip": {
+      "bt": "Način Bluetooth povezivanja",
+      "bt_desc": "U načinu Bluetooth veze brzina očitavanja fiksirana je na 125 Hz. Ova se postavka ne može promijeniti zbog ograničenja veze.",
+      "fr": "Način veze 2,4 GHz",
+      "usb": "Žičani način rada"
+    },
+    "sleep": {
+      "backlight": "Vrijeme automatskog gašenja pozadinskog osvjetljenja",
+      "magnet": "Vrijeme neaktivnosti skeniranja matrice tipkovnice",
+      "magnet_range": "Vrijeme neaktivnosti skeniranja matrice mora biti veće od odgode gašenja pozadinskog osvjetljenja, a manje od vremena isteka za prelazak u stanje mirovanja.",
+      "magnet_tip": "Vrijeme neaktivnosti skeniranja matrice tipkovnice s Hallovim efektom ne smije biti manje od 60 sekundi.",
+      "time": "Vrijeme do automatskog mirovanja"
+    },
+    "tips": {
+      "keepLayer_close": "2. Ako je ova opcija onemogućena, NapePro će se prebaciti zajedno sa Slojem 1 kada otvorite zaslon za uređivanje Sloja 1.",
+      "keepLayer_enable": "1. Ako je ova opcija omogućena, primjerice ako NapePro radi na „Sloju 0”, NapePro će zadržati preslikavanje tipki „Sloja 0” čak i ako se prebacite na zaslon za uređivanje „Sloja 1”."
+    },
+    "title": {
+      "keepLayer": "Način uređivanja slojeva"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. Trackball prema zadanim postavkama upravlja pokazivačem\\n2. Kada je značajka uključena, slojeve možete prebacivati okretanjem trackballa za postavljenu udaljenost; nakon određenog razdoblja neaktivnosti automatski se vraća uobičajeni sloj\\n    (Prilagodite u izborniku „Snap Action” → Trackball)",
+      "title": "Prebacivanje slojeva trackballom"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Uređaj povezan",
+        "idle": "Dodirnite za povezivanje uređaja",
+        "pending": "Pokretanje autorizacije…"
+      },
+      "download_assistant": {
+        "idle": "Kliknite za preuzimanje najnovijeg Assistanta"
+      },
+      "resume_assistant": {
+        "done": "Nastavi obradu",
+        "idle": "Assistant omogućen",
+        "pending": "Obrada se nastavlja…",
+        "prompt": "Otvorio sam ga"
+      },
+      "undo_remap": {
+        "done": "Preslikavanje tipke poništeno",
+        "idle": "Poništi ovo preslikavanje tipke",
+        "pending": "Poništavanje…"
+      }
+    },
+    "clear_tooltip": "Očisti razgovor",
+    "close_tooltip": "zatvoreno",
+    "deep_thinking": "Duboko razmišljanje",
+    "generated_content_notice": "Sadržaj koji generira AI može sadržavati pogreške. Molimo provjerite.",
+    "input_placeholder": "Pitajte Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Usredotočeno na brzi odgovor",
+        "label": "Brže"
+      },
+      "deepseek-v4-pro": {
+        "description": "Za složenije zadatke",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Uravnoteženo",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Normalno",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Izvršenje dovršeno, ali nije primljen odgovor koji se može prikazati.",
+    "pin": {
+      "tooltip_off": "Otkvači",
+      "tooltip_on": "Prikvači prozor razgovora"
+    },
+    "pinned_success": "Prozor razgovora je fiksiran i ne može se povlačiti.",
+    "quick": {
+      "connect_keyboard": "Preslikaj tipku Space na A",
+      "remap_space": "Promijeni svjetlosni efekt u Band Spiral Val",
+      "set_light": "Pomozi mi otvoriti Discord"
+    },
+    "result": {
+      "connect_failed": "Povezivanje nije uspjelo: {{error}}",
+      "device_connected": "Uređaj povezan",
+      "no_device_undo": "Nijedan uređaj nije povezan pa se preslikavanje ne može poništiti.",
+      "no_remap_to_undo": "Nema preslikavanja za poništavanje.",
+      "undo_failed": "Poništavanje preslikavanja nije uspjelo: {{error}}",
+      "undo_success": "Poništeno je zadnje preslikavanje i vraćeno {{count}} tipki."
+    },
+    "select_model": "Odaberite model",
+    "status": {
+      "answering": "Odgovaranje",
+      "executing": "Izvršavanje",
+      "loading": "Učitavanje",
+      "thinking": "Razmišljanje",
+      "verifying": "Provjeravanje"
+    },
+    "stopped": "Zaustavljeno",
+    "title": "Keychron AI",
+    "unpinned_success": "Otkvačeno",
+    "welcome": "Bok! „Keychron AI Assistant” može vam pomoći povezati uređaje, preslikati tipke, prilagoditi svjetlosne efekte, izraditi makronaredbe i još mnogo toga. Slobodno me pitajte bilo što!"
+  },
+  "application": {
+    "addr": "Web-stranica za brzo pokretanje",
+    "add_addr": "Dodaj adresu",
+    "apple_silicon_version": "Preuzmi za Apple Silicon (.pkg)",
+    "app_duplicate": "Aplikacija već postoji, nije ju potrebno ponovno dodavati.",
+    "app_hint": "Možete postaviti tipkovni prečac, odabrati softver koji želite brzo otvoriti i zatim ga povezati s tipkom.",
+    "app_placeholder": "Odaberite aplikaciju",
+    "clear_all": "Očisti sve",
+    "desktop_old_content": "Preuzmite i instalirajte najnoviju verziju usluge za stolno računalo kako biste koristili ovu značajku.",
+    "desktop_old_title": "Otkrivena je zastarjela usluga za stolno računalo.",
+    "download_keychron_assistant": "Ako još nije instaliran, kliknite za preuzimanje.",
+    "download_new_assistant_tip": "Preuzmite najnoviji Keychron Assistant kako biste koristili sve značajke.",
+    "download_zip_tip": "Napomena: prije instalacije aplikacije Keychron Assist morate raspakirati preuzetu datoteku.",
+    "file_not_found": "Datoteka ne postoji",
+    "intel_version": "Preuzmi za Intel Mac računala (.dmg)",
+    "keySetting": "Ova tipka već ima prečac!",
+    "key_no_conf": "Nije postavljena nijedna tipka prečaca",
+    "limited": "Premašeno je najveće ograničenje. Trenutačno je ograničenje za brza pokretanja 5. U budućnosti planiramo povećati taj broj.",
+    "need_keychron_assistant": "Ova značajka zahtijeva da Keychron Assistant bude pokrenut.",
+    "no_key_selected": "Nije odabrana nijedna tipka",
+    "open_assistant_no_response_tip": "Ako se ništa ne dogodi nakon klika na „Otvori”, preuzmite najnoviji Assistant i pokušajte ponovno.",
+    "open_tip1": "1. Funkcija brzog pokretanja odnosi se na povezivanje aplikacije koju želite brzo pokrenuti s određenom tipkom; klikom na tu tipku aplikacija se brzo pokreće.",
+    "open_tip2": "2. Najprije preuzmite Assist, a zatim dodajte aplikaciju koju želite brzo pokrenuti. Naposljetku se vratite u Launcher radi dodjele tipke i pokretanja.",
+    "select_key_to_bind": "Odaberite tipke s tipkovnice za povezivanje ove postavke",
+    "soft": "Aplikacija za brzo pokretanje",
+    "submit_hint": "Odaberite softver koji želite brzo otvoriti, a zatim kliknite [Pošalji]. Nakon slanja brzo otvaranje može se aktivirati i koristiti.",
+    "title_placeholder": "Prilagođeni naslov (neobavezno)",
+    "unsupported_feature": "Nepodržana značajka",
+    "unsupported_feature_download_new_version": "Ova značajka nije podržana. Preuzmite najnoviju verziju da biste je isprobali.",
+    "url": "Brzo otvaranje web-stranice",
+    "url_hint": "Možete postaviti tipkovni prečac, odabrati web-adresu koju želite brzo otvoriti i zatim je povezati s tipkom.",
+    "url_placeholder": "Unesite valjani URL"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Nastavi",
+      "later": "Kasnije",
+      "openSystemPreferences": "Otvori Postavke sustava",
+      "restartMessage": "Dozvola za pristupačnost uspješno je dodijeljena. Aplikaciju je potrebno ponovno pokrenuti da bi promjena stupila na snagu.",
+      "restartNow": "Ponovno pokreni sada",
+      "restartTitle": "Dozvola dodijeljena",
+      "step1": "Kliknite gumb u nastavku za otvaranje stranice sustava s dozvolama za pristupačnost",
+      "step2": "Pronađite i uključite autorizacijski prekidač za Launcher Assistant",
+      "step3": "Unesite svoju lozinku",
+      "step4": "Nakon autorizacije zatvorite aplikaciju i ponovno je otvorite da bi promjena stupila na snagu",
+      "welcomeTitle": "Dobro došli u Assistant"
+    },
+    "click_no_response_tip": "Otvorite postavke miša na računalu za opcije pokazivača, pomicanja i klika.",
+    "common": {
+      "add": "Dodaj",
+      "back": "Natrag",
+      "delete": "Izbriši",
+      "info": "Informacije",
+      "refresh": "Osvježi",
+      "settings": "Postavke"
+    },
+    "hint_reset": "Otkrivena je promjena uređaja. Zbog razlika u rasporedu neke tipke možda neće raditi kako je prikazano u Brzom pokretanju. Želite li ponovno postaviti postavke prema novom rasporedu?",
+    "hint_reset_1": "Otkriveno je da ste prešli na drugi uređaj. Želite li ponovno postaviti postavke?",
+    "hint_reset_2": "(Napomena: zbog razlika u rasporedu tipki između modela, prikaz Brzog pokretanja možda neće odgovarati stvarnim funkcijama, što može rezultirati nefunkcionalnim tipkama.)",
+    "home": {
+      "addAddress": "Dodaj adresu",
+      "addSoftwareDescription": "Ispod dodajte softver koji želite brzo otvoriti, a zatim kliknite „Brzo pokretanje” za povezivanje gumba u pokretaču",
+      "delete": "izbriši",
+      "onceAddedDescription": "Nakon što ispod dodate svoju aplikaciju, kliknite gumb za povratak",
+      "quickStartApplication": "Aplikacija za brzo pokretanje",
+      "search": "Pretraži",
+      "setUpQuickStart": "Postavi brzo pokretanje",
+      "tooltipText1": "1. Funkcija brzog pokretanja odnosi se na povezivanje aplikacije koju želite brzo pokrenuti s određenim gumbom; kliknite gumb za brzo pokretanje.",
+      "tooltipText2": "2. Kliknite znak \\\"+\\\" u nastavku da biste odabrali brzo pokretanje koje želite pokrenuti i kliknite \\\"Otvori brzo pokretanje\\\" za povratak u pokretač radi povezivanja tipki i pokretanja."
+    },
+    "license": {
+      "agree": "Prihvaćam",
+      "disagreeAndWithdraw": "Ne prihvaćam i izlazim",
+      "userLicenseAgreement": "Korisnički ugovor o licenci",
+      "welcomeDescription": "Molimo, prihvatite",
+      "welcomeDescriptionEnd": "kako bismo vam mogli pružiti bolju uslugu",
+      "welcomeTitle": "Dobro došli u Assistant"
+    },
+    "open_title": "1. Za korištenje brzog pokretanja potrebno je preuzeti Assist",
+    "open_title2": "2. Zbog ažuriranja softvera preporučuje se preuzimanje i instalacija najnovije verzije Assista.",
+    "settings": {
+      "aikeyUpdate": "Poboljšanja značajke AIKey: prilagodljivi predlošci i brzo okidanje, poboljšano slanje naredbi i obrada odgovora za bolju stabilnost i upotrebljivost.",
+      "autostart": "Automatsko pokretanje pri pokretanju sustava",
+      "currentLatestVersion": "Trenutačno imate najnoviju verziju",
+      "endUserLicenseAgreement": "Ugovor o licenci za krajnjeg korisnika",
+      "fixedKnownIssues": "Ispravljeni poznati problemi",
+      "interfaceOptimization": "Optimizacija sučelja",
+      "language": "jezik",
+      "mosUpdate": "Optimizacija MOS pomicanja/ubrzanja: preuređena krivulja ubrzanja i strategija uzorkovanja za glatku i dosljedniju kontrolu pri niskim i visokim brzinama, uz smanjeno podrhtavanje i kašnjenje.",
+      "nkroDescription1": "Autorska prava © 2025 Keychron Assistant. Žig Keychron Assistant u vlasništvu je tvrtke Keychron ili je registriran kod nadležnih tijela. Svi ostali žigovi vlasništvo su svojih odgovarajućih vlasnika.",
+      "nkroDescription2": "Onemogućavanjem NKRO-a tipkovnica će ispravno registrirati najviše 6 istodobnih pritisaka tipki.",
+      "selectLanguage": "Odaberite jezik",
+      "title": "Postavke",
+      "updateLog": "Zapisnik ažuriranja"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Gateron Jade magnetski prekidač",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Lime-fast magnetski prekidač",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Neka tipka nije uspjela s kalibracijom, provjerite prekidač na tipkovnici i postavke te tipke!",
+    "set_successfully": "Konfiguracija prekidača uspješno je promijenjena.",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Provjerite odgovara li zamijenjeni magnetski prekidač na tipkovnici odabranoj opciji magnetskog prekidača.",
+    "sure_content2": "Klikom na gumb „Potvrdi” u nastavku ući ćete na stranicu za kalibraciju kako biste kalibrirali te tipke.",
+    "sure_title": "Jeste li sigurni da želite promijeniti vrstu prekidača?",
+    "switch_type_settings": "Postavke vrste prekidača",
+    "tip": {
+      "1": "Ova značajka omogućuje postavljanje vrste magnetskog prekidača za cijelu tipkovnicu. Nakon konfiguracije, boja obruba tipke mijenjat će se prema vrsti magnetskog prekidača koju odaberete. Koraci su sljedeći:",
+      "2": "Najprije zamijenite sve magnetske prekidače na tipkovnici (cijela tipkovnica može podržavati samo jednu vrstu magnetskog prekidača), a zatim provjerite pojavljuju li se zamijenjeni prekidači na popisu u nastavku.",
+      "3": "Odaberite opciju vrste magnetskog prekidača u nastavku i kliknite gumb \"Postavi sve tipke\" za dovršetak konfiguracije.",
+      "4": "Ponovno kalibrirajte sve tipke kako biste izbjegli utjecaj razlika u vrstama magnetskih prekidača."
+    },
+    "tip_reset": "Klikom na ovaj gumb za ponovno postavljanje izbrisat će se sve prethodno konfigurirane stavke brzog pokretanja.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC KOM magnetski prekidač"
+  },
+  "common": {
+    "advance": "Napredno",
+    "basic": "Osnovno",
+    "beta_test_version": "Beta testiranje",
+    "cancel": "Zatvori",
+    "cancel_btn": "Odustani",
+    "clear": "Očisti",
+    "close": "Isključeno",
+    "connected": "Povezano",
+    "connect_btn": "Poveži",
+    "connect_tip": "želi se povezati s HID uređajem",
+    "create": "Stvori",
+    "delete": "Izbriši",
+    "deleteConfirm": "Potvrditi ponovno postavljanje ovih podataka?",
+    "disconnected": "Nije povezano",
+    "download": "Preuzmi",
+    "empty": "Prazno",
+    "error": "Pogreška",
+    "export": "Izvezi",
+    "general": "Općenito",
+    "hide": "Sakrij",
+    "iknow": "Razumijem",
+    "import": "Uvezi",
+    "is": "Da",
+    "keyboard": "Tipkovnica",
+    "key_back": "Vrati",
+    "key_confirm": "Potvrdi",
+    "loading": "Učitavanje...",
+    "matrix": "Testiranje matrice",
+    "max_string_length": "Tekst premašuje najveću dopuštenu duljinu",
+    "min": "Minuta",
+    "mouse": "Miš",
+    "noResult": "Nema rezultata",
+    "not": "Ne",
+    "notSubmit": "Postoje nepredani podaci. Predati sada?",
+    "on": "Uključeno",
+    "open": "Otvori",
+    "paired": "upareno",
+    "plugged_in": "Priključeno",
+    "plug_and_ret": "Priključite uređaj i pokušajte ponovno.",
+    "plug_and_retry": "Priključite uređaj i pokušajte ponovno",
+    "recover": "Oporavi",
+    "reset": "Ponovno postavi",
+    "resetLayout": "Ponovno postavi raspored",
+    "reset_single": "Pojedinačno poništavanje",
+    "resolution_not_support": "Raspored tipkovnice ne može se prikazati jer je prozor preglednika premalen.",
+    "results": "rezultata",
+    "save": "Spremi",
+    "search": "Pretraži",
+    "select": "Odaberi",
+    "selectall": "Odaberi sve",
+    "status": {
+      "update_success": "Uspješno ažurirano"
+    },
+    "submit": "Potvrdi",
+    "timeSync": "Kalibriraj vrijeme na zaslonu",
+    "turnoff": "ISKLJUČI",
+    "turnon": "UKLJUČI",
+    "type": "Vrsta",
+    "upload": "Potvrdi prijenos",
+    "view": "Prikaži",
+    "warring": "Upozorenje",
+    "window_too_small": "Pretpregled se ne može prikazati jer je prozor premalen."
+  },
+  "connecting": "Povezivanje...",
+  "cross": {
+    "btn": {
+      "active": "Tipkovnica/miš preko zaslona",
+      "agree": "Prihvati",
+      "cancel": "Odustani",
+      "close": "Zatvori",
+      "connect": "Poveži",
+      "disconnect": "Prekini vezu",
+      "minimize": "Smanji",
+      "quick": {
+        "connect": "Brzo povezivanje"
+      },
+      "reject": "Odbij",
+      "reject_cancel": "Odustani",
+      "trust": "Vjeruj uređaju",
+      "waiting": "Čekanje…"
+    },
+    "disconnect_confirm": {
+      "content": "Prekid veze zaustavit će prijenos datoteka. Započeti prijenosi spremit će se u povijest, a datoteke na čekanju bit će odbačene.",
+      "title": "Prijenos datoteka u tijeku"
+    },
+    "file_transfer": {
+      "average_speed": "Prosj. brzina",
+      "change": "Promijeni",
+      "clear": "Očisti",
+      "clear_failed_desc": "Nije moguće očistiti lokalnu povijest prijenosa",
+      "clear_failed_title": "Čišćenje nije uspjelo",
+      "connected": "Povezano",
+      "delete": "Izbriši",
+      "desc": "Bilo koja vrsta datoteke · Stabilan prijenos na povezana računala",
+      "direction": {
+        "receive": "Primi",
+        "send": "Pošalji"
+      },
+      "dir_err_desc": "Odabrana mapa za primanje ne može se koristiti",
+      "dir_err_title": "Ažuriranje mape nije uspjelo",
+      "dir_ok_desc": "Nove datoteke spremat će se u odabranu mapu",
+      "dir_ok_title": "Mapa za spremanje ažurirana",
+      "drop_unavailable_desc": "Upotrijebite gumb „Odaberi” za odabir ove datoteke",
+      "drop_unavailable_title": "Nije moguće pročitati putanju datoteke",
+      "elapsed_label": "Proteklo vrijeme",
+      "enable": "Omogući prijenos datoteka",
+      "file_missing_desc": "Izvorna datoteka premještena je ili izbrisana i ne može se ponovno poslati.",
+      "file_missing_title": "Izvorna datoteka ne postoji",
+      "history": "Povijest prijenosa",
+      "no_active": "Nema aktivnih prijenosa",
+      "no_history": "Nema povijesti prijenosa",
+      "open": "Postavke",
+      "open_err_desc": "Nije moguće otvoriti mapu za primanje",
+      "open_err_title": "Nije moguće otvoriti mapu",
+      "open_folder": "Otvori",
+      "peer_cancelled": "Drugi uređaj otkazao je prijenos",
+      "quick_send": "Brzo slanje",
+      "quick_send_desc": "Odaberite datoteke i pošaljite ih izravno na povezano računalo",
+      "receive_failed_desc": "Datoteka je nepotpuna ili je nije bilo moguće spremiti lokalno",
+      "receive_failed_title": "Primanje datoteke nije uspjelo",
+      "receiving": "Primanje",
+      "receiving_path": "Lokalna putanja spremanja",
+      "resend": "Pošalji ponovno",
+      "select_button": "Odaberi datoteke",
+      "select_desc": "Odaberite određene datoteke za prijenos",
+      "select_title": "Kliknite za odabir datoteka",
+      "sending": "Slanje",
+      "send_failed_desc": "Nije moguće poslati odabranu datoteku",
+      "send_failed_title": "Prijenos datoteke nije uspio",
+      "send_to": "Pošalji na",
+      "status": {
+        "cancelled": "Otkazano",
+        "failed": "Nije uspjelo",
+        "received": "Primljeno",
+        "receive_error": "Pogreška pri primanju",
+        "sent": "Poslano"
+      },
+      "title": "Prijenos datoteka",
+      "transfer_time": "Vrijeme prijenosa",
+      "transmitting": "Prijenos u tijeku",
+      "unsupported_file": "Format datoteke nije podržan za prijenos",
+      "waiting": "Čekanje"
+    },
+    "notification": {
+      "conn_end_t": "Veza prekinuta",
+      "conn_err_t": "Povezivanje nije uspjelo",
+      "conn_lost_t": "Veza izgubljena",
+      "conn_reject_t": "Zahtjev za povezivanje odbijen",
+      "conn_req_err": "Slanje zahtjeva za povezivanje nije uspjelo",
+      "hist_clear_err": "Čišćenje povijesti povezivanja nije uspjelo",
+      "hist_clear_ok": "Povijest povezivanja očišćena",
+      "id_err_t": "Provjera nije uspjela",
+      "network_lost": "Mrežna veza izgubljena. Sesija preko zaslona je završena.",
+      "op_err_t": "Operacija nije uspjela",
+      "op_ok_t": "Uspjeh",
+      "pair_id_err": "Provjera uparenog uređaja nije uspjela",
+      "pair_ok": "Uređaj je uspješno uparen",
+      "pair_ok_t": "Upareno",
+      "peer_end": "Drugi uređaj je završio sesiju preko zaslona",
+      "peer_reject": "Drugi uređaj odbio je zahtjev",
+      "reconfirm_t": "Potrebna je ponovna potvrda",
+      "sync_err_t": "Sinkronizacija nije uspjela",
+      "trust_id_changed": "Identitet pouzdanog uređaja promijenio se. Ponovno potvrdite zahtjev za povezivanje.",
+      "trust_id_err": "Provjera pouzdanog uređaja nije uspjela",
+      "trust_rm_err": "Uklanjanje pouzdanog uređaja nije uspjelo",
+      "trust_sync_err": "Vjerodajnice povjerenja nisu sinkronizirane s drugim uređajem"
+    },
+    "page": {
+      "sub_desc": "Povežite dva računala · tipkovnica/miš preko zaslona · ručna sinkronizacija međuspremnika · izravno povlačenje datoteka — prirodno kao jedno računalo",
+      "sub_title": "Pregled značajke",
+      "title": "Rad preko zaslona"
+    },
+    "panel": {
+      "desc": "Povezano do 2 računala (uklj. lokalno) · značajke uređaja dostupne nakon uparivanja",
+      "found": "pronađenih uređaja",
+      "history": {
+        "active": "Odlazno",
+        "passive": "Dolazno",
+        "subtitle": "Nedavno povezano",
+        "title": "Povijest povezivanja"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Ostalo",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Pretraživanje svih računala na istom Wi-Fi usmjerivaču",
+        "start": "Pokreni pretraživanje",
+        "stop": "Zaustavi pretraživanje",
+        "title": "Pretraživanje lokalne mreže…"
+      },
+      "tag_1": "Pouzdano",
+      "title": "Poveži računalo"
+    },
+    "scan": {
+      "incoming_notice": "Nakon prihvaćanja, drugi uređaj može uspostaviti vezu između zaslona s ovim računalom",
+      "incoming_subtitle": "Zahtjevi za povezivanje s ovim računalom",
+      "incoming_title": "Dolazni zahtjev za povezivanje",
+      "network_changed_cancel": "Ne sada",
+      "network_changed_confirm": "Ponovno skeniraj",
+      "network_changed_desc": "Mrežno okruženje se promijenilo. Ponovno skenirati?",
+      "network_changed_title": "Mreža promijenjena",
+      "rejected": "Drugi uređaj odbio je zahtjev za povezivanje",
+      "request_confirm": "Čekanje potvrde druge strane… zahtjev istječe za",
+      "request_tip": "Zatraži povezivanje s",
+      "trust": "Vjeruj ovom uređaju za buduća povezivanja.",
+      "unavailable": "Drugi uređaj privremeno je nedostupan"
+    },
+    "settings": {
+      "automatic_connection": "Uređaj za automatsko povezivanje",
+      "automatic_connection_help": "Automatsko povezivanje: odaberite uređaj s popisa pouzdanih uređaja ovog računala. Oba uređaja moraju međusobno konfigurirati automatsko povezivanje nakon pokretanja aplikacije Assistant.",
+      "automatic_connection_hint": "(Oba uređaja moraju biti postavljena)",
+      "clear_automatic_device": "Poništi uređaj za automatsko povezivanje",
+      "close": "Zatvori",
+      "confirm": "Potvrdi",
+      "disconnect_shortcut": "Prekini rad preko zaslona",
+      "disconnect_shortcut_help": "Ako veza između zaslona prestane raditi, upotrijebite ovaj tipkovni prečac za prekid veze. Ovaj se prečac može promijeniti, ali ne i izbrisati.",
+      "enter_shortcut_key": "Unesi prilagođenu tipku",
+      "no_trusted_devices": "Nema pouzdanih uređaja",
+      "remove_confirmation": "Prestati vjerovati uređaju {device}?",
+      "remove_device": "Ukloni pouzdani uređaj",
+      "select_device": "Odaberi pouzdani uređaj",
+      "shortcut_hint": "(Podržava slova, brojeve i F1–F12; pritisnite Backspace ili Delete za brisanje)",
+      "shortcut_keys": "Prečaci",
+      "system_lock_shortcut": "Zaključaj zaslon",
+      "title": "Povjerenje i automatsko povezivanje",
+      "trusted_count": "Pouzdani uređaji ({count})",
+      "trust_help": "Povjerenje: pouzdani uređaj sljedeći se put može povezati bez potrebe za odobrenjem na ovom računalu."
+    },
+    "step": {
+      "collapse": "Sažmi",
+      "connected": "Povezano",
+      "desc": "Pretražite i uparite drugo računalo u aplikaciji Keychron Assistant · nakon povezivanja dostupni su upravljanje tipkovnicom i mišem preko zaslona te prijenos datoteka",
+      "desc_1": "Automatski otkrij računala na istoj lokalnoj mreži i pošalji zahtjev",
+      "desc_2": "Druga strana klikne „Dopusti” za dovršetak uparivanja",
+      "desc_3": "Sve značajke rada preko zaslona dostupne su",
+      "expand": "Proširi",
+      "local": "Lokalno",
+      "network_changed_cancel": "Ne sada",
+      "network_changed_confirm": "Ponovno pretraži",
+      "network_changed_desc": "Mrežno okruženje se promijenilo. Ponovno pretražiti?",
+      "network_changed_title": "Mreža je promijenjena",
+      "title": "Tijek povezivanja",
+      "title_1": "Pretraži i zatraži",
+      "title_2": "Druga strana potvrđuje",
+      "title_3": "Veza uspostavljena",
+      "trust": "Povezano · pouzdano",
+      "wait_1": "Čekanje na",
+      "wait_2": "da klikne „Dopusti”",
+      "wait_3": "Uparivanje s drugim računalom"
+    },
+    "tabs": {
+      "file_transfer": "Prijenos datoteka",
+      "settings": "Postavke"
+    },
+    "time": {
+      "ago": "prije",
+      "days": "dana",
+      "hours": "sati",
+      "just_now": "upravo sada",
+      "last": "Posljednjih",
+      "last_connection": "Posljednje povezivanje",
+      "minutes": "minuta",
+      "months": "mjeseci",
+      "seconds": "s"
+    },
+    "view": {
+      "bottom": "Dolje",
+      "desc": "Kada pokazivač miša prijeđe navedeni rub zaslona, vaša tipkovnica i miš upravljat će povezanim uređajem.",
+      "left": "Lijevo",
+      "off": "Isključeno",
+      "right": "Desno",
+      "title": "Postavi rub za prelazak zaslona",
+      "top": "Gore"
+    },
+    "web": {
+      "auto_connect_target": "Cilj automatskog povezivanja",
+      "center_cursor": "Centriraj pokazivač",
+      "clipboard": "Međuspremnik",
+      "clipboard_desc": "Ručno sinkroniziraj kopirani sadržaj između računala",
+      "connect_assistant": "Otvori Assistant",
+      "connect_hint": "Funkcija povezivanja mora se izvršiti unutar aplikacije Assistant.",
+      "custom_screenshot": "Prilagođena snimka zaslona",
+      "direction": "Smjer",
+      "drop_box_key": "Prečac za okvir za ispuštanje",
+      "exit_application": "Prekini vezu",
+      "file_transfer": "Prijenos datoteka",
+      "file_transfer_desc": "Odaberite datoteke ili pritisnite prečac za otvaranje okvira za ispuštanje",
+      "hold_ctrl": "Držite Ctrl za prelazak između zaslona",
+      "in_progress": "zadataka",
+      "items": "stavki",
+      "keyboard_mouse": "Dijeljenje tipkovnice / miša",
+      "keyboard_mouse_desc": "Prebaci upravljanje kada pokazivač prijeđe rub zaslona",
+      "loading": "Dohvaćanje statusa rada preko zaslona iz aplikacije Assistant…",
+      "lock_pc": "Zaključaj računalo",
+      "max": "Maks.",
+      "not_set": "Ne",
+      "off": "Isključeno",
+      "on": "Uključeno",
+      "ongoing": "U tijeku",
+      "read_only": "Samo za pregled · promijenite postavke u aplikaciji Keychron Assistant",
+      "recent_items": "Nedavne stavke",
+      "save_dir": "Mapa za spremanje",
+      "settings": "Postavke",
+      "settings_desc": "Pouzdani uređaji · automatsko povezivanje · prečaci",
+      "shortcut_mapping": "Mapiranje prečaca",
+      "switch_pc": "Prebaci računalo",
+      "sync_mode": "Način sinkronizacije",
+      "target_device": "Ciljni uređaj",
+      "title": "Status rada preko zaslona",
+      "trusted_devices": "Pouzdani uređaji",
+      "trust_auto_connect": "Povjerenje i automatsko povezivanje"
+    }
+  },
+  "debounce": {
+    "backlight": "Vrijeme mirovanja pozadinskog osvjetljenja ne smije biti kraće od 5 sekundi.",
+    "mode": "Način debouncea",
+    "press": "Sekunde pritiska",
+    "release": "Sekunde otpuštanja",
+    "response": "Vrijeme odziva",
+    "scan": "Brzina skeniranja",
+    "setting": "Postavke vremena odbijanja tipki",
+    "sleep_limit": "Vrijeme mirovanja ne može biti kraće od 1 minute.",
+    "tip": "Vrijeme početka automatskog isključivanja pozadinskog osvjetljenja mora biti kraće od vremena početka automatskog načina mirovanja.",
+    "warning": {
+      "content": "(Napomena: postavljanje ispod 10 ms može uzrokovati dvostruke klikove. Postavljajte oprezno.)",
+      "title": "Jeste li sigurni da to želite postaviti?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Demo tipkovnice",
+    "device_mouse": "Demo miša",
+    "exit": "Izađi iz demo načina",
+    "keyboard": "Isprobajte bez tipkovnice",
+    "mode": "Demo način",
+    "mouse": "Isprobajte bez miša",
+    "tip": "Napomena: trenutačno je u demo načinu i služi samo za prikaz, bez stvarne funkcionalnosti",
+    "title": "Demo"
+  },
+  "device": {
+    "version": "Verzija uređaja"
+  },
+  "device_add": "Poveži",
+  "device_select": {
+    "notify": "Odaberite uređaj s popisa za nastavak.",
+    "select": "Nastavi",
+    "un_select": "Nijedan uređaj nije odabran"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Test tipkanja"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Poveži",
+      "2": "Dalje",
+      "3": "Natrag",
+      "6": "Idi na ažuriranje",
+      "enterBootloaderMode": "Uđi u način nadogradnje",
+      "flash": "Zapiši firmver",
+      "matchDevice": "Upari uređaj",
+      "retry": "Pokušaj ponovno",
+      "startUpgrading": "Započni nadogradnju"
+    },
+    "description": "Opis",
+    "downloadFailed": "Preuzimanje datoteke firmvera nije uspjelo",
+    "error": {
+      "diff_model": "Modeli firmvera uređaja nisu usklađeni",
+      "get_dfu_version": "Neuspješno dohvaćanje verzije ažuriranja firmvera uređaja"
+    },
+    "flashError": "Nadogradnja firmvera nije uspjela",
+    "flashSuccess": "Firmver je uspješno ažuriran",
+    "info": {
+      "currentVersion": "Trenutačna verzija",
+      "latestVersion": "Najnovija verzija",
+      "updateSize": "Veličina firmvera",
+      "updateTime": "Zadnje ažuriranje"
+    },
+    "mouse": {
+      "step1_hid_device": "Pritisnite tipke K, E, Y na tipkovnici redom i prijeđite na sljedeći korak kada se pojavi obavijest o povezivanju HID uređaja."
+    },
+    "notFound": "Najnoviji firmver za ovaj uređaj nije pronađen",
+    "productNotExist": "Informacije o uređaju nisu dohvaćene",
+    "requestFail": "Neuspješno dohvaćanje uređaja; provjerite koristi li ga neki drugi program.",
+    "syncQuickStart": "Sinkroniziraj brzo pokretanje",
+    "tip": {
+      "confirm": "Molimo potvrdite",
+      "currentSelect": "Trenutačno odabrano"
+    },
+    "tips": {
+      "0": "Za ovaj uređaj nije dostupno ažuriranje firmvera.",
+      "4": "Ako koristite Windows uređaj i niste instalirali Toolbox Driver, slijedite korake u nastavku. Ako ste već instalirali Toolbox Driver, kliknite Dalje.",
+      "5": "Kliknite gumb „Download Toolbox” u nastavku za preuzimanje i raspakiravanje aplikacije Toolbox.",
+      "6": "Nakon raspakiravanja aplikacije Toolbox, desnom tipkom miša kliknite ikonu Toolbox i kliknite „Run as administrator” za otvaranje.",
+      "7": "Otvorite je i kliknite izbornik „Tool”.",
+      "8": "Kliknite „Install Drivers”, zatim kliknite „yes” za početak instalacije upravljačkih programa firmvera i pričekajte da instalacija završi.",
+      "9": "Nakon što instalacija završi, možete kliknuti Dalje za pokretanje postupka zapisivanja firmvera.",
+      "10": "Napomena: Možete kliknuti",
+      "11": "Slijedite korake u nastavku.",
+      "12": "U trenutnom stanju iskopčajte USB kabel tipkovnice i pustite da se tipkovnica odspoji.",
+      "13": "Dok je tipkovnica odspojena, pritisnite i držite tipku ESC ili „○” na tipkovnici te je istovremeno povežite s računalom pomoću USB kabela. Pustite da tipkovnica uđe u stanje pripreme za ažuriranje firmvera.",
+      "15": "Nakon uspješnog uparivanja pojavit će se gumb „Zapiši firmver”, kliknite ga za početak ažuriranja firmvera.",
+      "16": "Ne isključujte uređaj tijekom ažuriranja firmvera.",
+      "18": "Preuzmi Toolbox",
+      "19": "Videovodič za instalaciju Toolbox Drivera",
+      "20": "kako biste razumjeli detaljan postupak instalacije Toolbox Drivera.",
+      "22": "Kliknite gumb „Poveži” za povezivanje trenutnog uređaja i sustav će automatski pronaći najnoviju verziju firmvera uređaja",
+      "23": "Pritisnite i držite tipke Fn i - na tipkovnici najmanje 5 sekundi kako biste pripremili tipkovnicu za ažuriranje firmvera, dok se ne upali plavi indikator.",
+      "24": "Nakon uspješnog uparivanja pojavit će se gumb „Zapiši firmver”, kliknite za početak ažuriranja firmvera.",
+      "25": "Kliknite gumb Upari uređaj u nastavku, odaberite uređaj koji počinje s ({{ mode }}) i uparite ga.",
+      "26": "Nadogradite Bluetooth modul u USB načinu.",
+      "27": "Kliknite gumb u nastavku za dohvaćanje najnovije verzije firmvera.",
+      "28": "Dok je tipkovnica odspojena, pritisnite i držite tipku u gornjem lijevom kutu tipkovnice te istodobno spojite tipkovnicu s računalom pomoću USB kabela. Time tipkovnica ulazi u stanje pripreme za ažuriranje firmvera.",
+      "29": "Dok je tipkovnica odspojena, uklonite kapicu tipke i pronađite otvor prekidača za resetiranje pokraj prekidača tipke. Iglom pritisnite prekidač u otvoru i istodobno spojite tipkovnicu s računalom pomoću USB kabela. Tipkovnica će ući u način ažuriranja firmvera.",
+      "bl-exceeded": "Premašen broj pokušaja, ponovno spojite podatkovni kabel.",
+      "clickMatchBtn": "Kliknite gumb „Uparivanje uređaja” u nastavku, odaberite uređaj koji počinje s {{dfuName}} i uparite ga",
+      "currentDongle": "(Za nadogradnju tipkovnice/miša upotrijebite žičanu vezu. Ova stranica trenutačno prikazuje prijamnik.)",
+      "link_wired_content": "Miš tijekom bežične nadogradnje firmvera prelazi u stanje mirovanja i postaje neupotrebljiv",
+      "link_wired_title": "Prije nadogradnje povežite se putem žičane veze",
+      "longPress": "Prvo pritisnite ESC, zatim istodobno držite tipku Tab 3 sekunde.",
+      "matchErr": "Trenutačno nije upareno. Ručno odaberite uređaj za nadogradnju.",
+      "mouseTip2": "2. Ako je veza već uspostavljena i uparivanje dostupno, kliknite Zapiši firmver za početak zapisivanja.",
+      "mouseTip4": "Kliknite gumb „Poveži” u nastavku, odaberite „Bootloader uređaj” i povežite ga.",
+      "mouseTip6": "(Nemojte odspajati prijamnik od računala tijekom zapisivanja firmvera.)",
+      "mouseTip7": "Pričekajte da se ažuriranje dovrši – pojavit će se poruka o uspjehu.",
+      "patch": {
+        "1": "Ovo je ažuriranje sigurnosna zakrpa. Najprije slijedite korake u nastavku za ažuriranje.",
+        "2": "U trenutačnom stanju iskopčajte USB kabel tipkovnice da biste je odspojili.",
+        "3": "Dok je tipkovnica odspojena, uklonite kapicu tipke Space i pronađite mali metalni gumb pokraj prekidača.",
+        "4": "Držite gumb pritisnutim i ponovno spojite tipkovnicu na računalo pomoću USB kabela.",
+        "5": "Kliknite gumb „Uparivanje uređaja” u nastavku, zatim odaberite uređaj označen s (DFU) i uparite ga.",
+        "6": "Nakon uspješnog uparivanja pojavit će se gumb „Upiši firmver”. Kliknite ga za početak ažuriranja sigurnosne zakrpe."
+      },
+      "toFlash": "Nakon uspješnog uparivanja pojavit će se gumb „Upiši firmver”. Kliknite ga za početak ažuriranja firmvera"
+    },
+    "update": {
+      "dfu_check": "Provjerite je li odabrani DFU uređaj ispravan."
+    },
+    "update_available": "Dostupna je verzija firmvera za nadogradnju",
+    "update_latest": "Ovo je najnovija verzija firmvera",
+    "update_success": "Ažuriranje je uspješno, kliknite gumb „Poveži” za povezivanje trenutnog uređaja.",
+    "warning": "Nemojte uklanjati uređaj ni osvježavati stranicu kako biste spriječili moguća oštećenja uređaja.",
+    "write": "Tijekom zapisivanja firmvera"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Priručnik uređaja",
+      "tutorial": "Vodič",
+      "user_feedback": "Povratne informacije korisnika"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Kako postaviti automatski način mirovanja i vrijeme početka isključivanja pozadinskog osvjetljenja u Launcheru?",
+        "set_keyboard_bounce_time": "Kako postaviti vrijeme odbijanja tipki u Launcheru?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Kako postaviti tipke pozadinskog osvjetljenja u Launcheru?",
+        "set_mix_rgb": "Kako postaviti Mix RGB u Launcheru?",
+        "set_per_key_rgb": "Kako postaviti RGB po tipki u Launcheru?"
+      },
+      "bridge_firmware_update": "Kako upisati firmver za Keychron prijamnik",
+      "create_mouse_macro": "Kako izraditi makronaredbu miša u Launcheru",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Kako vratiti tvorničke postavke i ažurirati firmver u Launcheru?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Kako upravljati svojim HE profilom u Launcheru?",
+        "set_gamepad_analog_and_curves": "Kako postaviti analogni gamepad i krivulje gamepada u Launcheru?",
+        "set_long_press_switch": "Kako postaviti prekidač dugog pritiska u Launcheru?",
+        "set_one_key_multiple_commands": "Kako dodijeliti više naredbi jednoj tipki?",
+        "set_snap_click": "Kako postaviti Snap Click u Launcheru?",
+        "use_he_mode": "Kako koristiti HE način na Keychron Launcheru?"
+      },
+      "keymap": {
+        "fn_keys_function": "Kako funkcioniraju kombinacije Fn tipki na Keychron tipkovnicama?",
+        "remap_key": "Kako premapirati tipku u Launcheru?",
+        "set_keymap_language": "Kako postaviti jezik rasporeda tipki u Launcheru?",
+        "use_different_function_layers": "Prebacivanje i uključivanje slojeva: učinkovita prilagodba tipkovnice?"
+      },
+      "key_test": {
+        "custom_sounds": "Kako prilagoditi zvuk tipkovnice?",
+        "perform_keyboard_key_testing": "Kako izvršiti testiranje tipki tipkovnice u Launcheru?"
+      },
+      "macro": {
+        "create_macro": "Kako stvoriti makronaredbu u Launcheru?"
+      },
+      "make_mouse_factory_reset_setting": "Kako vratiti miša na tvorničke postavke u Launcheru",
+      "mouse_angle_adjustment": "Kako koristiti prilagodbu kuta u Launcheru",
+      "mouse_firmware_update": "Vodič za ažuriranje firmvera miša",
+      "mouse_receiver_firmware_update": "Kako upisati firmver za Keychron prijamnik",
+      "quick_start": {
+        "download_and_install_assistant": "Kako preuzeti i instalirati Keychron Assist?",
+        "set_quick_start": "Kako koristiti Brzo pokretanje u Launcheru?"
+      },
+      "set_mouse_customize_buttons": "Kako postaviti prilagođene tipke miša u Launcheru",
+      "set_mouse_debounce_time": "Kako postaviti vrijeme uklanjanja odskoka miša u Launcheru",
+      "set_mouse_dpi_and_polling_rate": "Kako postaviti DPI i brzinu očitavanja miša u Launcheru",
+      "set_mouse_system_features_setting": "Kako postaviti sustavske funkcije miša u Launcheru"
+    },
+    "user_manual": "Korisnički priručnik"
+  },
+  "issue": {
+    "content": "Sadržaj",
+    "device": "Uređaj",
+    "email": "E-pošta",
+    "tips": {
+      "content": "Sadržaj je obavezan",
+      "device": "Uređaj je obavezan",
+      "email": "Nevažeća adresa e-pošte",
+      "input": "Unesite sadržaj",
+      "send": "Izvješće poslano",
+      "title": "Naslov je obavezan"
+    },
+    "type": {
+      "1": "Kvar tipke/nema odziva",
+      "2": "Problemi s povezivanjem",
+      "3": "Kvar hardvera",
+      "4": "Raspored/dimenzije nisu prikladni",
+      "5": "Problem s upravljačkim programom",
+      "6": "Ostalo",
+      "7": "Odaberite vrstu problema"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Prilagodite kut senzora trackballa na tipkovnici kako bi i pri blagom nagibu precizno pratio kretanje po vodoravnoj osi.",
+    "menu": "Prilagodba kuta",
+    "preview": "Prije i poslije",
+    "reset": "Vrati na 0°",
+    "title": "Prilagodba kuta"
+  },
+  "keycap": {
+    "character": "Slovne tipke",
+    "fnc": "Funkcijske tipke",
+    "general": "Općenito",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Brojčane tipke",
+    "symbol": "Simboličke tipke",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": " Držanje = gornja tipka (modifikator)  ·  Dodir = donja tipka "
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Kombinacija tipki",
+      "combo_description": "Prilagođeni tipkovni prečac",
+      "launch_app": "Pokreni aplikaciju",
+      "launch_app_description": "Pokretanje aplikacije jednim klikom",
+      "launch_web": "Pokreni web-stranicu",
+      "launch_web_description": "Otvaranje web-stranice jednim klikom",
+      "macro": "Makro",
+      "macro_description": "Niz radnji",
+      "remap": "Promijeni tipku",
+      "remap_description": "Dodijeli drugu tipku",
+      "title": "Promijeni tipku {{key}}",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Unesite pritisak tipke",
+    "knob_not_support": "Trenutni firmver ne podržava prilagodbu kotačića, ažurirajte firmver.",
+    "layer": {
+      "1": "1. Pritisnite i držite za privremeno aktiviranje ciljnog sloja; izvorna vrijednost vraća se čim se tipka otpusti.",
+      "2": "2. Djeluje samo kada se primjenjuje s nižeg sloja na viši sloj; primjena s višeg sloja na niži neće raditi.",
+      "3": "1. Kliknite za isključivanje/aktiviranje ciljnog sloja; nakon isključivanja ciljnog sloja, odabrat će se najviši aktivni sloj.",
+      "4": "2. Zadani sloj ne može se isključiti; ako su svi slojevi isključeni, koristi se zadani sloj.",
+      "5": "Funkcija dugog pritiska jednaka je MO; funkcija petostrukog klika jednaka je TG",
+      "6": "1. Kliknite/dugo pritisnite za aktiviranje sloja; aktivacija je moguća samo s niže razine na višu razinu.",
+      "7": "Snap Tap podržava samo magnetske tipke",
+      "8": "Kliknite za jednosmjerno aktiviranje ciljnog sloja, bez razlikovanja viših i nižih slojeva.",
+      "9": "Klik na pojedinačnu stavku privremeno aktivira zadani sloj cilja, bez razlikovanja viših i nižih slojeva.",
+      "10": "1. Nakon što tipkovnica izgubi napajanje, vraća se na zadani sloj koji odgovara postavci sustavskog prekidača (npr. Windows odgovara sloju 2, a macOS odgovara sloju 0).",
+      "11": "2. Neki modeli tipkovnica nemaju fizički sustavski prekidač; obično se vraćaju na fiksni zadani sloj, kao što je sloj 0.",
+      "error_info": "Postavka sustava vaše tipkovnice ne odgovara sustavu vašeg računala; funkcije modifikatorskih tipki mogu se promijeniti.",
+      "tip": "Savjet:"
+    },
+    "modal": {
+      "combo": {
+        "description": "Odaberite jedan ili više modifikatora i glavnu tipku, zatim okinite jednom tipkom.",
+        "modifier_keys": "Modifikatori",
+        "press_primary_key": "Pritisnite glavnu tipku",
+        "primary_key": "Glavna tipka",
+        "title": "Kombinacija tipki"
+      },
+      "launch_app": {
+        "app": "Aplikacija",
+        "description": "Pritisnite ovu tipku za otvaranje dodijeljene aplikacije.",
+        "no_available_apps": "Nema dostupnih aplikacija",
+        "search_apps": "Pretraži aplikacije",
+        "title": "Pokreni aplikaciju"
+      },
+      "launch_web": {
+        "description": "Pritisnite ovu tipku za otvaranje dodijeljene web-stranice.",
+        "title": "Pokreni web-stranicu",
+        "web_page_url": "URL web-stranice"
+      },
+      "macro": {
+        "description": "Snimite makro izravno u polju za unos: tipke koje pritisnete bit će zabilježene kao niz radnji.",
+        "macro_keys": "Tipke makroa",
+        "press_key": "Pritisnite tipku za snimanje",
+        "title": "Snimi makro"
+      },
+      "remap": {
+        "description": "U što promijeniti „{{key}}”?",
+        "press_key": "Pritisnite tipku za dodjelu",
+        "primary_keys": "Glavne tipke",
+        "title": "Promjena tipki"
+      }
+    },
+    "modtap": {
+      "double": "Dvostruki dodir",
+      "held": "Držanje",
+      "heldTip": "Tijekom držanja",
+      "heldUnsupported": "U trenutačnom firmveru držanje podržava samo modifikatorske tipke (ili kombinaciju modifikatora) i slojeve MO(n)",
+      "noKey": "Najprije odaberite tipku na tipkovnici",
+      "selectKey": "Odaberite tipku",
+      "tap": "Dodir",
+      "tapTip": "Pri dodiru"
+    },
+    "reset": {
+      "all": "Potvrditi resetiranje svih postavki?",
+      "single": "Potvrditi resetiranje postavki ove tipke?",
+      "title": "Jeste li sigurni da želite resetirati?"
+    },
+    "scrollWheel": {
+      "scroll": "Pomicanje ulijevo i udesno",
+      "title": "Kotačić za pomicanje",
+      "volume": "Podešavanje glasnoće"
+    },
+    "sidePad": {
+      "scroll": "Pomicanje prema gore i dolje",
+      "selectFirst": "Najprije odaberite bočnu ploču na tipkovnici",
+      "title": "Bočna ploča",
+      "volume": "Podešavanje glasnoće"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Prije dodavanja novih stavki najprije potvrdite trenutačni sadržaj popisa",
+      "alreadyExists": "Ova kombinacija tipki već postoji",
+      "bindList": "Dodijeljene naredbe",
+      "disTapLayer": "Sloj se može postaviti samo na držanje",
+      "duplicateKey": "Ova je tipka već snimljena",
+      "emptyList": "Kliknite + ispod za dodavanje dodjele istodobnog pritiska",
+      "emptyOutput": "Postavite izlaznu tipku za dodir ili držanje",
+      "held": "Držanje",
+      "maxLen": "Možete snimiti najviše četiri tipke",
+      "maxList": "Premašen je najveći broj spremljenih stavki",
+      "minLen": "Snimite najmanje dvije tipke",
+      "noRow": "Najprije dodajte ili odaberite dodjelu na popisu",
+      "selectKey": "Odaberite tipku",
+      "tap": "Dodir",
+      "titlePlaceholder": "Unesite naslov"
+    },
+    "tabs": {
+      "assist": "Brzo pokretanje",
+      "basic": "Osnovno",
+      "custom": "Prilagođeno",
+      "layers": "Sloj",
+      "macro": "Makronaredba",
+      "media": "Mediji",
+      "modtap": "Držanje / Dodir",
+      "mouse": "Miš",
+      "qmk_lighting": "Osvjetljenje",
+      "scroll_wheel": "Kotačić za pomicanje",
+      "side_pad": "Bočna ploča",
+      "simultaneous": "Istodobni pritisak",
+      "special": "Posebne tipke",
+      "touchpad": "Ploča za pomicanje",
+      "trackball": "Trackball",
+      "wt_lighting": "Osvjetljenje"
+    },
+    "touchpad": {
+      "minScrollStep": "Minimalni korak pomicanja",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Prisilna gesta",
+      "forceGestureDesc": "Pokrenite gornje geste pomicanjem trackballa, bez držanja tipke za geste",
+      "forceScroll": "Prisilno pomicanje",
+      "forceScrollDesc": "Pomicanjem trackballa pomiče se prikaz; ne može biti uključeno istodobno s prisilnom gestom",
+      "gestureNotConfigured": "Najprije postavite i spremite geste",
+      "layer": {
+        "distance": "Udaljenost pomicanja",
+        "distanceDesc": "Udaljenost pomicanja potrebna za prebacivanje (1-80px)",
+        "distancePlaceholder": "Unesite 1-80px",
+        "idleTime": "Vrijeme neaktivnosti",
+        "idleTimeDesc": "Automatski povratak nakon neaktivnosti (s)",
+        "idleTimePlaceholder": "Unesite 0.1-3s",
+        "layer": "Ciljni sloj",
+        "layerDesc": "Pri okretanju trackballa prebacuje se na ovaj sloj tipki",
+        "layerPlaceholder": "Unesite 0-{{max}}",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Vrati na zadano",
+        "tip": "Kada okrenete trackball za postavljenu udaljenost, prebacuje se na ciljni sloj; nakon isteka vremena neaktivnosti automatski se vraća prethodni sloj",
+        "title": "Prebacivanje slojeva trackballom"
+      },
+      "maxMods": "Možete odabrati najviše dvije modifikatorske tipke",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Prihvati / Odobri",
+    "capture_hint": "Kliknite područje u nastavku i istodobno pritisnite tipke svojeg prečaca.",
+    "choose_tool": "Odaberite svoj AI alat za kodiranje",
+    "choose_tool_desc": "Odaberite codex, claude ili prilagođeni profil i istražite svoju makro tipkovnicu.",
+    "confirm": "Potvrdi",
+    "custom": "Prilagođeno {{index}}",
+    "custom_shortcut": "Prilagođeni prečac",
+    "dictation": "Postavke diktiranja",
+    "dictation_desc": "Ovu tipku upotrijebite za glasovni unos. Odaberite način:",
+    "dictation_key": "Diktiranje",
+    "dictation_title": "Tipka {{index}}: Diktiranje",
+    "finish": "Završi",
+    "got_it": "Razumijem",
+    "guide": "Korisnički vodič",
+    "guide_preview_done": "Vodič je dovršen.",
+    "mac_dictation_image_alt": "Postavke tipkovnice na Macu: uključite Diktiranje, odaberite prilagođeni prečac i pritisnite Command i H.",
+    "mac_dictation_step1": "Otvorite Postavke sustava › Tipkovnica i uključite Diktiranje.",
+    "mac_dictation_step2": "U odjeljku Prečac odaberite Prilagodi…",
+    "mac_dictation_step3": "Pritisnite",
+    "mac_dictation_title": "Postavljanje diktiranja na Macu",
+    "mac_setup": "Na Macu je potrebno jednokratno postavljanje.",
+    "main_key": "Glavna tipka",
+    "manual_hint": "Odaberite modifikatorske tipke, zatim pritisnite glavnu tipku.",
+    "manual_select": "Snimanje ne radi? Odaberite ručno",
+    "microphone_notice": "Prije upotrebe diktiranja priključite mikrofon i dodijelite dopuštenja koja zahtijeva vaš operativni sustav.",
+    "modifiers": "Modifikatorske tipke",
+    "new_chat_key": "Novi razgovor",
+    "next": "Dalje",
+    "open_system_settings": "Otvori Postavke sustava",
+    "previous": "Natrag",
+    "profiles": "Profili",
+    "profile_keys": "Pregled tipki {{profile}}",
+    "profile_keys_desc": "Pogledajte što svaka tipka radi, a zatim odaberite način diktiranja. Ovo su primjeri preporučenih prečaca.",
+    "reject_key": "Odbij / Pauziraj",
+    "rerecord": "Snimi ponovno",
+    "skip_dictation": "Preskoči tipku za diktiranje",
+    "skip_guide": "Preskoči vodič",
+    "system_dictation": "Sustavsko diktiranje",
+    "view_method": "Prikaži upute",
+    "waiting_key": "Čekanje na tipke…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Prilagođeno",
+      "default_layer": "Zadani sloj",
+      "display": "Odaberite sloj za prikaz",
+      "functional": "Stvarni funkcionalni sloj",
+      "funtional": "Trenutačno",
+      "warn": "Ako tipke ne rade, prebacite sustavski prekidač i ponovno uključite napajanje."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": ". Želite li se prebaciti na...",
+    "connect": {
+      "1": "Povežite svoj uređaj pomoću kabela ili 2,4 GHz prijamnika.\n(neki modeli podržavaju samo žični način rada)",
+      "2": "Kliknite gumb „Poveži” u gornjem lijevom kutu i odaberite uređaj koji želite postaviti."
+    },
+    "detectedKeyboardLanguage": "Otkrili smo da je jezik vaše tipkovnice...",
+    "guide_tip": "Slijedite vodič u nastavku za povezivanje uređaja",
+    "keepCurrentSetting": "Zadrži trenutne postavke",
+    "lang": "Jezik rasporeda",
+    "resetSuccessContent": "Raspored vaše tipkovnice uspješno je resetiran",
+    "resetSuccessTitle": "Uspješno resetirano",
+    "select_device": "Odaberite uređaj koji želite povezati",
+    "switchImmediately": "Prebaci sada"
+  },
+  "light": {
+    "ai": {
+      "generate": "Generiraj",
+      "generating": "generiranje",
+      "han_not_allowed": "Unesite valjane znakove.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Unesite slovo / broj / simbol",
+      "tip": "Unesite znak i kliknite „Generiraj”. Znak će se prikazati centrirano u glavnom području tipki prema trenutačnom rasporedu tipkovnice."
+    },
+    "brightness": "Svjetlina",
+    "color": "Boja",
+    "common": {
+      "setting_color": "Postavljanje boje"
+    },
+    "commonColor": "Uobičajene boje",
+    "customColor": "Definiraj boje",
+    "decorate_light": {
+      "0": "Nema",
+      "1": "Jednobojno",
+      "2": "Disanje",
+      "3": "Ciklus nijansi",
+      "4": "Trkaća svjetla"
+    },
+    "effect": "Efekt",
+    "effect speed": "Brzina",
+    "hue": "Kromatičnost",
+    "layer2": "RGB zona",
+    "led": {
+      "sub": {
+        "title": "Savjet: Prilikom postavljanja boje odaberite LED traku u nastavku."
+      },
+      "title": "LED traka"
+    },
+    "level": "Razina",
+    "mix": {
+      "config": "Postavke svjetlosnog efekta",
+      "hxxg": {
+        "hue": "Nijansa",
+        "saturability": "Zasićenost",
+        "speed": "Brzina"
+      },
+      "rk": "Ova značajka omogućuje vam postavljanje 2 različite zone tipki na istoj tipkovnici za različite RGB svjetlosne efekte. Za svaku zonu možete postaviti različita vremenska razdoblja u petlji, a svako vremensko razdoblje može imati različite RGB svjetlosne efekte.",
+      "timeLine": {
+        "second_tips": "Unesena vrijednost sekundi je prevelika ili premalena.",
+        "title": "Vremenska crta"
+      },
+      "verify_duration": {
+        "tip1": "Unesena vrijednost mora biti broj te veća od 1 i manja od 99!",
+        "tip2": "Moguće je unijeti samo dva decimalna mjesta",
+        "tip3": "Unesena vrijednost je prevelika",
+        "tip4": "Unesena vrijednost je premalena"
+      }
+    },
+    "notSupport": "Uređaj ne podržava postavke osvjetljenja",
+    "perkey": {
+      "effect": "Odabir efekta",
+      "effects": {
+        "0": "Općenito",
+        "1": "Disanje",
+        "2": "Odziv jedne tipke",
+        "3": "Odziv susjednih tipki",
+        "4": "Cijela tipkovnica"
+      },
+      "redo": "Ponovi",
+      "region": "Odabir područja",
+      "region_select": "Odaberi područje",
+      "region_tip": "Odaberite područje na tipkama tipkovnice i postavite boju. Kliknite Spremi za promjenu boje odgovarajućeg područja.",
+      "rk": "Boja svake tipke može se postaviti pojedinačno. Boju tipke možete promijeniti tako da je odaberete, kliknete na područje na kojem se postavlja boja, promijenite boju i spremite je.",
+      "save_warn": "Previše RGB zona, izbrišite neke RGB zone i pokušajte ponovno.",
+      "select_tip": "Odabrana tipka ne stvara područje",
+      "select_warn": "Odaberite tipku",
+      "undo": "Poništi"
+    },
+    "saturation": "Zasićenost",
+    "settingAllBrightnessArea": "Postavljanje svjetline svih zona",
+    "tabs": {
+      "ai_light": "AI svjetlosni efekti",
+      "decorate_light": "Ukrasno svjetlo",
+      "indication": "Indikatorsko svjetlo",
+      "led_light": "Upravljanje LED trakom",
+      "mix_rgb": "Miješani RGB",
+      "perkey_rgb": "RGB po tipki",
+      "screen": "Prilagodba zaslona",
+      "selection": "Pozadinsko osvjetljenje",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Svjetlina"
+  },
+  "lights": {
+    "0. None": "Nema",
+    "1. Solid Color": "Puna boja",
+    "10. Cycle Pinwheel": "Kruženje vjetrenjače",
+    "11. Cycle Spiral": "Kruženje spirale",
+    "12. Dual Beacon": "Dvostruki svjetionik",
+    "13. Rainbow Beacon": "Dugin svjetionik",
+    "14. Jellybean Raindrops": "Šarene kapljice",
+    "15. Pixel Rain": "Kiša piksela",
+    "16. Typing Heatmap": "Toplinska karta tipkanja",
+    "17. Digital Rain": "Digitalna kiša",
+    "18. Reactive Simple": "Reaktivno jednostavno",
+    "19. Reactive Multiwide": "Reaktivno multiširoko",
+    "2. Breathing": "Disanje",
+    "20. Reactive Multinexus": "Reaktivno multinexus",
+    "21. Splash": "Pljusak",
+    "22. Solid Splash": "Puni pljusak",
+    "23. Per Key Rgb": "RGB po tipki",
+    "3. Band Spiral Val": "Spiralna traka – svjetlina",
+    "4. Cycle All": "Kruženje svih",
+    "5. Cycle Left Right": "Kruženje lijevo-desno",
+    "6. Cycle Up Down": "Kruženje gore-dolje",
+    "7. Rainbow Moving Chevron": "Dugina pomična strelica",
+    "8. Cycle Out In": "Kruženje izvana prema unutra",
+    "9. Cycle Out In Dual": "Dvostruko kruženje izvana prema unutra"
+  },
+  "macro": {
+    "allchar": "Svi znakovi",
+    "anyKey": "Zaustavi bilo kojom tipkom",
+    "closeDelay": "Onemogući kašnjenje",
+    "code": "Unos koda",
+    "common": {
+      "flash": "Flash",
+      "title": "Za dodjelu makronaredbe odaberite je, zatim kliknite gumb na mišu iznad."
+    },
+    "config": "Konfiguracija",
+    "delay": "Kašnjenja",
+    "delaySet": "Vremensko kašnjenje",
+    "dynamicDelay": "Dinamičko kašnjenje",
+    "endREC": "Zaustavi snimanje",
+    "enterDown": "Umetni ispod",
+    "enterUp": "Umetni iznad",
+    "fixedDelay": "Fiksno kašnjenje",
+    "hold": "Zaustavi pri otpuštanju",
+    "inputdelay": "Unesite vrijeme kašnjenja",
+    "inputtexct": "Unesite tekst",
+    "insertDelay": "Umetni kašnjenje",
+    "keydown": "Pritisni",
+    "keyup": "Otpusti",
+    "loopCount": "Broj ponavljanja",
+    "loopCurrentDown": "Zaustavi pri pritisku",
+    "loopDown": "Zaustavi na bilo koju tipku",
+    "loopOne": "Jednokratna petlja",
+    "loopSet": "Postavke petlje",
+    "loopUp": "Zaustavi pri otpuštanju",
+    "macroReccord": "Snimanje",
+    "macroSetup": "Makronaredba",
+    "mouse": "Miš",
+    "notEqual": "Otkriveno je da sljedeće tipke nisu otpuštene. Želite li nastaviti?",
+    "record": "Snimi",
+    "rename": "Preimenuj",
+    "save": "Spremi",
+    "setRepeatCount": "Broj ponavljanja",
+    "specialText": "Poseban tekst",
+    "startREC": "Započni snimanje",
+    "stop": "Zaustavi",
+    "text": "Tekst",
+    "texttype": "Mogu se unijeti samo engleski znakovi, brojevi i osnovni simboli.",
+    "tip": {
+      "clickCopy": "Kliknite za kopiranje teksta",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Ovdje fiksno kašnjenje označava da je ugrađeno u svaki događaj, a događaj sadrži događaj kašnjenja.",
+      "keyDelay": "Kašnjenje: {200}, jedinica: ms",
+      "keyDown": "Otpuštanje: {-KC_A}",
+      "keyText": "Tekst: ABCDEF",
+      "keyUp": "Pritisak: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Unesite makronaredbu koju želite izvršiti..",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Zaustavi ponovnim pritiskom"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Magnetski",
+      "mechanical": "Mehanički",
+      "tip": "Savjet",
+      "title": "Statistika prekidača"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Započni kalibraciju",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Neki upravljački elementi, poput petosmjernog okretnog gumba, ne zahtijevaju kalibraciju.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Profil analogne krivulje",
+      "save": "Spremi zakrivljenost",
+      "title": "Postavke krivulje palice"
+    },
+    "directive": {
+      "bottomBack": "Odskok",
+      "bottomIn": "Ulazak pri dnu",
+      "bottomOut": "Dodir dna",
+      "trigger": "Početni okidač"
+    },
+    "distance": {
+      "advance_mode": "Napredno",
+      "basic_mode": "Osnovno",
+      "current": "Trenutne tipke",
+      "globalDis": "Odaberi sve",
+      "globalRt": "Postavi okidače svih tipki",
+      "limitTip": "Vrijednost je premašila ograničenje. Ponovno je unesite.",
+      "magnet_calibrate": "Demonstracija okidanja",
+      "magnet_calibrate_point": "Točka okidanja",
+      "magnet_calibrate_tip": "Demonstracija okidanja podržava samo jednu tipku",
+      "magnet_calibrate_tip_desc": "Odaberite tipku i uključite preklopnik u gornjem desnom kutu za demonstraciju okidanja odabrane tipke.",
+      "magnet_calibrate_tip_empty": "Odaberite tipku",
+      "profile_help": "pritiskom na „fn” + „p” + „z / x / c” možete brzo prebaciti profil na profil 1 / 2 / 3",
+      "result": "Ulazne vrijednosti tipki",
+      "sensitive": "Osjetljivost",
+      "setting": "Postavi hod okidanja",
+      "show_mode_dis": "Hod okidanja",
+      "show_mode_hide": "Nema podataka",
+      "show_mode_rt": "Brzi okidač",
+      "speed_trigger": "Brzi okidač",
+      "trigger_distance": "(Pritisak) Udaljenost okidanja",
+      "trigger_distance_reset": "(Otpuštanje) Udaljenost resetiranja",
+      "trigger_distance_twice": "(Pritisak) Udaljenost okidanja"
+    },
+    "dkr": {
+      "desc": "Maksimalni broj okidanja: (6-100)",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Izbriši preslikavanje",
+      "left_emu": "Emuliraj lijevu palicu",
+      "reflect": {
+        "conflict": "Ova tipka je već postavljena"
+      },
+      "titles": {
+        "1": "Odabir gumba palice",
+        "2": "Postavljanje gumba palice",
+        "4": "Omogući ili onemogući tipke tipkovnice",
+        "5": "Omogućite ako možete tipkati dok se palica simulira, onemogućite ako ne možete tipkati dok se palica simulira.",
+        "6": "Demonstracija efekta palice",
+        "7": "Prepoznavanje kontrolera",
+        "8": "1. Nakon onemogućivanja, tipkovnica se više neće prepoznavati kao kontroler.",
+        "9": "2. Nakon svake radnje povezane s ovom značajkom morate iskopčati i ponovno ukopčati kabel kako bi promjene stupile na snagu.",
+        "10": "Standardni kontroler",
+        "11": "Xbox kontroler",
+        "12": "Odabir načina kontrolera",
+        "13": "Nakon prebacivanja na način kontrolera morate iskopčati i ponovno ukopčati kabel kako bi promjena stupila na snagu.",
+        "xbox": "1. Promjene stupaju na snagu tek nakon što se kabel iskopča i ponovno ukopča prilikom uključivanja ili isključivanja Xboxa.</br>2. Xbox nije kompatibilan sa sustavom macOS."
+      }
+    },
+    "mode": {
+      "default": "Zadano",
+      "gamepad": "Gamepad",
+      "gaming": "Gaming"
+    },
+    "multi_cmd": {
+      "b": "Ulazak pri dnu",
+      "fulfilled": "Prostor je pun. Izbrišite postojeću naredbu da biste postavili novu.",
+      "list": "Povezane naredbe",
+      "setting": "Više naredbi jednom tipkom",
+      "test": "Testiraj tipke"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy podržava samo magnetske tipke",
+      "only_support_magnetic": "Odabrane su mehaničke tipke. Ovaj izbornik podržava samo magnetske tipke."
+    },
+    "profile": "Profil",
+    "rename": "Preimenuj",
+    "simulate": "Simuliraj",
+    "snap_tap": {
+      "absolute_priority": "Apsolutni prioritet",
+      "AP": "Dodijelite viši prioritet okidanja jednoj od dviju tipki kada se pritisnu istovremeno.</br>*Kliknite ikonu u središtu tipke za promjenu prioriteta.",
+      "cancel_mode": "Neutralno",
+      "CM": "Možete postaviti dvije tipke. Kada se obje tipke pritisnu istovremeno, nijedna od njih neće okinuti.",
+      "create": "Stvori",
+      "key_exist": "Konfiguracijska tipka već postoji",
+      "last_key_priority": "Prioritet zadnje tipke",
+      "LKP": "Mogu se postaviti dvije tipke tako da, kada se obje pritisnu istovremeno, posljednja okinuta tipka okida u istom trenutku kada se druga tipka resetira.",
+      "SC": "Možete postaviti dvije tipke tako da, kada se obje pritisnu istovremeno, ona pritisnuta dublje okida, a druga se resetira.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Jeste li sigurni da želite prebaciti?",
+    "sure_switch_gamepad_desc": "Nakon prebacivanja na način igraćeg kontrolera neke tipke više neće raditi.",
+    "tab": {
+      "calibration": "Kalibracija",
+      "curve": "Krivulja",
+      "distance": "Hod okidanja",
+      "exit_calibration": "Izađi iz kalibracije",
+      "joystick_reflect": "Analogni gamepad",
+      "multi_cmd": "Više naredbi jednom tipkom",
+      "snap_tap": "SOCD",
+      "toggle": "Preklopnik dugim pritiskom",
+      "toggle_tip": "Ova značajka omogućuje vam brzo uzastopno okidanje tipke jednim pritiskom.",
+      "turbo": "Turbo",
+      "turbo_tip": "Pri pritisku tipke stvara učinak neprekidnog klikanja"
+    },
+    "toggle": {
+      "drk_guide_tip": "Ova značajka omogućuje da što dublje pritisnete tipku, to se više puta okida.",
+      "keySpeed": {
+        "times": "Najveći broj okidanja",
+        "title": "Brzina pritiska tipke",
+        "unit": "puta"
+      },
+      "selected": "Odabrane tipke",
+      "set": "Postavljene tipke",
+      "title": "Uključi"
+    }
+  },
+  "menu": {
+    "addconnect": "Dodaj uređaj",
+    "assist": "Brzo pokretanje",
+    "bluetooth_firmware": "Bežični firmver",
+    "disconnect": "Prekini vezu",
+    "expTools": "Alati za proširenje",
+    "fr_firmware": "Ažuriranje prijamnika",
+    "help": "Centar za pomoć",
+    "issue": "Povratne informacije",
+    "keyboard_advance": "Napredni način rada",
+    "keyboard_firmware": "Ažuriranje firmvera",
+    "keyboard_he": "HE način rada",
+    "keyboard_light": "Pozadinsko osvjetljenje",
+    "keyboard_macro": "Makronaredba",
+    "keyboard_map": "Raspored tipki",
+    "keyboard_test": "Test tipki",
+    "keyset": "Action",
+    "scroll": "Poboljšano pomicanje",
+    "setting": "Postavke",
+    "switchSetting": "Postavke prekidača"
+  },
+  "mouse": {
+    "batteryLife": "trajanje baterije",
+    "common": {
+      "disableKey": "Jeste li sigurni da želite onemogućiti ovu tipku?",
+      "resetAll": "Ova radnja izbrisat će sve spremljene podatke. Nastaviti?",
+      "resetBtn": "Vratiti na zadane postavke?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Žično",
+      "customDPITips": "Prilagođene vrijednosti DPI-ja možete postaviti i dodijeliti određenim tipkama; držanjem tipke aktivira se odgovarajuća postavka.",
+      "dpiTip": "DPI (točaka po inču) postavlja osjetljivost pokazivača — viša vrijednost pomiče pokazivač dalje pri istom pokretu ruke.",
+      "gear": "Razine",
+      "previousSetting": "Ako {{time}} sekundi nema radnje, automatski će se potvrditi. Kliknite „Vrati” za povratak na prethodne postavke.",
+      "properties": "Sustavske postavke miša",
+      "properties_open": "Otvori sustavske postavke miša",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Brzina očitavanja",
+      "reportRateDesc": "Podržava do 8000 Hz",
+      "reportTip": "Prilagodite koliko često uređaj šalje izvješća natrag računalu.",
+      "title": "Postavke DPI-ja",
+      "wireless": "2.4GHz",
+      "xyTip": "DPI osi X upravlja osjetljivošću pokazivača u vodoravnom smjeru, dok DPI osi Y upravlja osjetljivošću u okomitom smjeru. Veće vrijednosti čine pokazivač osjetljivijim u odgovarajućem smjeru.",
+      "xy_split_label": "Razdvajanje X/Y"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Tipično",
+      "custom_mode": "Prilagođeno",
+      "desc": "Dinamički prilagođava osjetljivost pokazivača prema trenutačnoj brzini kretanja miša.",
+      "jump_mode": "Skok",
+      "mode": "Odabir načina",
+      "multiplier": "Izlazni množitelj",
+      "natural_mode": "Postupno",
+      "speed": "Ulazna brzina",
+      "title": "Dinamički DPI"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Duboko",
+      "distinguish_key": "Neovisne lijeve/desne tipke",
+      "gear": "stupanj",
+      "left_btn": "Lijeva tipka",
+      "light_blocked": "Optički put blokiran",
+      "light_desc": "U mirovanju je svjetlosna zraka blokirana pa se klik ne registrira. Pritisnite tipku da oslobodite put — svjetlost dopire do senzora i pokreće klik, bez metalnih kontakata koji bi se s vremenom istrošili ili uzrokovali dvostruke klikove.",
+      "light_led": "LED",
+      "light_mode": "Optički",
+      "light_pd": "Svjetlosni senzor",
+      "light_triggered": "Okinuto",
+      "magnet_desc": "Odaberite koliko duboko treba pritisnuti prije nego što se klik registrira.",
+      "magnet_mode": "Magnetski",
+      "motor_desc": "Postavite jačinu vibracije.",
+      "motor_tip": "Postavite jačinu vibracije.",
+      "motor_trigger": "Haptička povratna informacija",
+      "off": "OFF",
+      "right_btn": "Desna tipka",
+      "rt_desc": "Postavite koliki je pomak potreban za otpuštanje i ponovno okidanje.",
+      "rt_tip1": "Rapid Trigger:</br>Nakon što se prvi klik registrira, tipka se otpušta čim se podigne za postavljenu udaljenost, a ponovnim pritiskom za postavljenu udaljenost okida se novi klik. Tipku ne morate potpuno otpustiti.</br>Hod okidanja određuje koliko duboko morate pritisnuti za prvi klik. Rapid Trigger određuje koliki je pomak potreban za otpuštanje i ponovno okidanje.",
+      "rt_tip2": "Zajedničko ograničenje hoda:</br>Zbroj postavki hoda okidanja i hoda za Rapid Trigger ne smije premašiti ukupni hod (na primjer, ako ukupni hod iznosi 12 stupnjeva, a hod okidanja postavljen je na 5 stupnjeva, Rapid Trigger može se postaviti najviše na 7 stupnjeva).",
+      "shared_btn": "Tipke miša",
+      "title": "Postavke okidanja tipki miša",
+      "travel_easy": "Lako okidanje",
+      "travel_easy_tip": "Već i lagani pritisak može izazvati klik. Ako prst miruje na tipki, mogu nastati nenamjerni klikovi (npr. nehotično pucanje u igri ili slučajan klik na stavku). Ako se to dogodi, povećajte hod okidanja.",
+      "travel_hard": "Teško okidanje",
+      "travel_hard_tip": "Za registraciju klika potreban je dublji pritisak. Lagani pritisci možda se neće registrirati (npr. u igri ne ispalite hitac ili morate ponovno pritisnuti za odabir stavke). Ako se to dogodi, smanjite hod okidanja.",
+      "travel_recommend": "preporučeno",
+      "travel_recommend_tip": "Preporučeno",
+      "travel_tip": "Sklono nenamjernom okidanju",
+      "trigger_point": "Postavke hoda okidanja",
+      "trigger_travel": "Hod okidanja"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "Klikovi: {{count}}",
+      "current_level": "Razina",
+      "hold": "Držanje",
+      "idle": "Pritisnite tipku miša za isprobavanje",
+      "last_hold": "Posljednje držanje",
+      "optical_title": "Optički signal",
+      "press_level": "Okidanje: razina {{level}}",
+      "reset": "Kliknite za nuliranje",
+      "travel_title": "Hod uživo"
+    },
+    "key": {
+      "backward": "Natrag",
+      "brightnessDown": "Smanji svjetlinu",
+      "brightnessUp": "Povećaj svjetlinu",
+      "calculate": "Kalkulator",
+      "colorSwitch": "Prebacivanje boje svjetlosnog efekta",
+      "copy": "Kopiraj",
+      "customDpi": "Prilagođeni DPI",
+      "cut": "Izreži",
+      "default": "Zadano",
+      "dock": "Dock uklj./isklj.",
+      "downScroll": "Pomicanje prema dolje",
+      "dpiLoop": "Kruži kroz DPI",
+      "email": "Pošta",
+      "fn": "Fn",
+      "forward": "Naprijed",
+      "he": "Optički / magnetski mikroprekidač",
+      "home": "Prikaži radnu površinu",
+      "homePage": "Otvori početnu stranicu",
+      "launchPad": "Launchpad",
+      "left": "Lijevi klik",
+      "leftClick": "Lijevi klik",
+      "leftDouble": "Dvostruki lijevi klik",
+      "leftLock": "Zaključavanje lijevog klika",
+      "leftScroll": "Pomicanje ulijevo",
+      "leftScrollSustain": "Neprekidno pomicanje ulijevo",
+      "leftTilt": "Naginjanje ulijevo",
+      "left_lock": "Zaključavanje lijevog klika",
+      "lickDoubleClick": "Dvostruki lijevi klik",
+      "light": "Svjetlosni efekt",
+      "lightModeSwitch": "Kruženje višebojnog disanja",
+      "loop": "Petlja",
+      "loopColorfulBreathing": "Kruženje višebojnog disanja",
+      "loopDpi": "Kruži kroz DPI",
+      "loopOpticalMagnetic": "Kruženje optičkog/magnetskog",
+      "loopPollingRate": "Kruži kroz brzinu očitavanja",
+      "middle": "Srednji klik",
+      "middleClick": "Srednji klik",
+      "modeToggleAll": "Prebaci optički/magnetski",
+      "mute": "Isključi zvuk",
+      "myComputer": "Moje računalo",
+      "next": "Sljedeća pjesma",
+      "nextDpi": "Sljedeći DPI",
+      "nextPollingRate": "Sljedeća brzina očitavanja",
+      "pageDown": "Page Down",
+      "pageUp": "Page Up",
+      "paste": "Zalijepi",
+      "pause": "Reprodukcija/Pauza",
+      "player": "Reproduktor",
+      "prevDpi": "Prethodni DPI",
+      "previous": "Prethodna pjesma",
+      "prevPollingRate": "Prethodna brzina očitavanja",
+      "refresh": "Osvježi",
+      "restoreFactory": "Vraćanje na tvorničke postavke",
+      "right": "Desni klik",
+      "rightClick": "Desni klik",
+      "rightScroll": "Pomicanje udesno",
+      "rightScrollSustain": "Neprekidno pomicanje udesno",
+      "rightTilt": "Naginjanje udesno",
+      "screenshot": "Snimka zaslona",
+      "scrollLeftClick": "Naginjanje udesno",
+      "scrollRightClick": "Naginjanje ulijevo",
+      "sideKey": "Bočna tipka",
+      "speedSwitch": "Prebacivanje brzine svjetlosnog efekta",
+      "stop": "Zaustavi",
+      "swichLight": "Prebacivanje svjetlosnih efekata",
+      "switchApp": "Prebaci aplikaciju",
+      "task": "Mission Control",
+      "trackballToScroll": "Trackball za pomicanje",
+      "upScroll": "Pomicanje prema gore",
+      "volumeDown": "Smanji glasnoću",
+      "volumeUp": "Povećaj glasnoću",
+      "webLessen": "Smanji prikaz",
+      "webMagnify": "Povećaj prikaz"
+    },
+    "keyboard": "Tipkovnica",
+    "key_fun": {
+      "basic": "Osnovne tipke",
+      "disable": "Onemogući tipku",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Igraće tipke",
+      "game_tip": "Držite preslikanu tipku za opetovano slanje odabranih pritisaka tipki, s podesivim brojem i brzinom.",
+      "keyboard": "Kombinacije tipki",
+      "keyboard_tip": "Odaberite jednu ili više modifikatorskih tipki, zatim dodajte standardnu tipku. Kliknite polje i pritisnite tipku ili je odaberite s desne strane.",
+      "macro": "Makro",
+      "media": "Multimedijske tipke",
+      "pollingRate": "Brzina očitavanja",
+      "profile": "Profil",
+      "sensitive": "Osjetljivost",
+      "shortCut": "Tipkovni prečaci"
+    },
+    "key_game": {
+      "count": "Broj",
+      "infinite": "Neograničeno",
+      "rate": "Brzina"
+    },
+    "light": {
+      "colorFlowing": "Prelijevanje boja",
+      "flashLight": "Neonsko treperenje",
+      "fullColorCycle": "Puni ciklus boja",
+      "soleBreathe": "Jednobojno disanje",
+      "soleFlowing": "Jednobojno pomicanje",
+      "soleLight": "Jednobojno stalno svjetlo"
+    },
+    "macro": {
+      "isEmpty": "Snimka ne smije biti prazna"
+    },
+    "menu": {
+      "angle": "Prilagodba kuta",
+      "dpi": "Postavke DPI-ja",
+      "gestures": "Gesture",
+      "he": "Način MagOptic",
+      "key": "Prilagodba",
+      "light": "Osvjetljenje",
+      "macro": "Makro",
+      "poll_rate": "Brzina očitavanja",
+      "profile": "Profil",
+      "sys": "Napredno"
+    },
+    "mouse": "Miš",
+    "polling_rate": {
+      "daily": "Ured",
+      "fps20k": "Način uzorkovanja senzora",
+      "game": "Igranje",
+      "office_mode": "Standardni način",
+      "office_mode_desc": "Glatko upravljanje uz stabilno skeniranje.",
+      "rage_content": "Potrošnja energije povećat će se kada je omogućen natjecateljski način.",
+      "rage_desc": "Brzina skeniranja senzora ≥20 K za manju latenciju i veću preciznost. Troši više energije.",
+      "rage_mode": "Natjecateljski način",
+      "rage_title": "Potvrditi omogućivanje natjecateljskog načina?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Promijeni ikonu",
+      "selectMode": "Odaberite način"
+    },
+    "scroll": {
+      "acceleration": "Ubrzanje brzine",
+      "consecutive_times": "Broj neprekidnih pomicanja",
+      "demo": "Demonstracija pomicanja",
+      "direction": "Smjer pomicanja",
+      "duration": "Trajanje pomicanja",
+      "interval": "Interval pomicanja (ms)",
+      "scroll": "Vodoravno pomicanje",
+      "speed": "Brzina pomicanja",
+      "step": "Minimalni korak pomicanja",
+      "tip_acceleration": "Postavite ubrzanje pomicanja na višekratnik trenutačne vrijednosti.",
+      "tip_consecutive_times": "Nakon neprekidnog pomicanja automatski se prebacuje na glatko pomicanje",
+      "tip_demo": "Ovdje možete isprobati poboljšanu postavku pomicanja",
+      "tip_direction": "Promijenite smjer pomicanja miša",
+      "tip_disconnect": "Za korištenje poboljšanog pomicanja morate preuzeti Assist",
+      "tip_interval": "Vrijeme intervala neprekidnog pomicanja",
+      "tip_speed": "Povećajte brzinu pomicanja"
+    },
+    "shortcut_tooltip": {
+      "general": "Sljedeće postavke značajki primjenjuju se samo na prijenosnim računalima Mac i Windows (ne na stolnim računalima).",
+      "mac": "Sljedeće postavke funkcija primjenjuju se samo na Mac sustavu",
+      "win": "Sljedeće postavke funkcija primjenjuju se samo na Windows sustavu"
+    },
+    "sys": {
+      "angle": "Prilagodba kuta",
+      "angle_correction_after": "Nakon prilagodbe",
+      "angle_correction_no": "Prije prilagodbe",
+      "angle_preview": "Prije i poslije",
+      "angle_reset_btn": "Poništi na 0°",
+      "backward": "Obrnuto",
+      "battery_indicator": "Pokazatelj baterije",
+      "delay": "Vrijeme uklanjanja odskoka",
+      "forward": "Standardno",
+      "funConfig": "Značajke sustava",
+      "keyResponseTime": "Vrijeme odziva tipke",
+      "leftLock": "Zaključavanje lijevog klika",
+      "line": "Poravnanje kuta",
+      "lock": "Zaključaj",
+      "lod": "Udaljenost podizanja",
+      "motion": "Motion Sync",
+      "pairBond": "Prečac za uparivanje",
+      "pairLimit": "Tipke za uparivanje podržavaju samo 1 – 3 tipke",
+      "power": "Upravljanje napajanjem",
+      "respSeconds": "Vrijeme odziva (ms)",
+      "scroll": "Smjer pomicanja",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Performanse senzora",
+      "sleep": "Mirovanje uređaja",
+      "unlock": "Otključaj",
+      "wave": "Kontrola valovitosti"
+    },
+    "tip": {
+      "leftLock": "Konfiguracija lijevog klika je zaključana i ne može se konfigurirati."
+    },
+    "tips": {
+      "advanceDelayDesc": "U naprednom načinu možete postaviti neovisno kašnjenje odziva za svaku tipku zasebno.",
+      "angleDesc": "Prilagodite kut senzora miša tako da miš držan pod blagim nagibom i dalje precizno prati vodoravnu os.",
+      "delayDesc": "Postavite kašnjenje kako biste izbjegli lažna okidanja zbog brzih klikova/podrhtavanja miša.",
+      "factorySetDesc": "Klik na ovo izbrisat će trenutačne postavke vašeg uređaja i vratiti ga na tvorničke postavke",
+      "fps20kDesc": "Senzor miša snima 20.000 sličica površine podloge za miša u sekundi, pružajući precizno praćenje pokreta miša bez kašnjenja.",
+      "indicatorDesc": "Ovaj prekidač upravlja samo prikazom normalnog stanja baterije u načinu rada 2.4G",
+      "leftLockDesc": "Dok je zaključavanje lijevog klika uključeno, lijeva tipka ne može se preslikati.",
+      "lineDesc": "Inteligentno filtrira sitne podrhtaje ruke kako bi smanjio odstupanje putanje po vodoravnoj i okomitoj osi.",
+      "lodCurr": "Trenutačna visina podizanja miša",
+      "lodDesc": "Najveća visina na kojoj se pomicanje miša još uvijek otkriva i prati.",
+      "motionDesc": "Sinkronizira ulaz senzora s odzivom sustava radi smanjenja trzanja ili kašnjenja pokazivača.",
+      "pairBondDesc": "Prilagodite kombinaciju tipki i istodobno je držite 4 sekunde za ulazak u način uparivanja Bluetooth/2.4G.",
+      "scrollDirDesc": "Smjer pomicanja sadržaja na zaslonu pri pomicanju kotačića miša gore ili dolje",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Poboljšava preciznost i stabilnost miša pri crtanju ravnih, kružnih i drugih putanja.",
+      "sleepDesc": "Podržava automatsko mirovanje kada je uređaj neaktivan određeno vrijeme u bežičnom načinu rada.",
+      "waveDesc": "Smanjuje valovite tragove pokazivača uzrokovane podrhtavanjem ruke za glađe kretanje."
+    },
+    "wheel": {
+      "adjustTimeout": "Istek vremena kalibracije",
+      "sensitivity": "Osjetljivost"
+    }
+  },
+  "notify": {
+    "emptyHid": "Nije odabran nijedan HID uređaj",
+    "fail": "Neuspješno",
+    "fr_not_connect": "Upravljački program ne može se koristiti nakon što uređaj uđe u mirovanje; uređaj možete probuditi dodirom bilo koje njegove tipke",
+    "hidAlreadyConnected": "HID uređaj povezan",
+    "hidConfNotBrand": "Ovaj brend trenutačno nije podržan",
+    "hidConfNotFound": "Nije pronađena valjana konfiguracija HID uređaja",
+    "hidDeviceNotFount": "HID uređaj nije prisutan",
+    "hidUnconnected": "HID uređaj nije povezan",
+    "import": {
+      "layout": "Raspored tipkovnice uspješno je uvezen",
+      "title": "Uvoz uspješan"
+    },
+    "invalid_macro_json": "Nevažeća konfiguracija makroa",
+    "invalid_rgb_json": "Nevažeća konfiguracija",
+    "keyboard_not_support_wireless": "Firmver tipkovnice ne podržava bežičnu vezu",
+    "keycodeNotFound": "Pogreška u konfiguraciji koda tipke",
+    "limited": "Premašeno je najveće ograničenje",
+    "macroSizeLimit": "Veličina makroa premašuje dostupnu veličinu",
+    "notSupportHid": "Ovaj preglednik ne podržava HID povezivanje. Za povezivanje upotrijebite preglednik Chrome, Edge ili Opera.",
+    "select_key": "Please select a button first",
+    "sleep": "Nema povezanog uređaja ili je uređaj u stanju mirovanja",
+    "success": "Uspješno",
+    "success_competitive": "Prebačeno na natjecateljski način rada",
+    "success_connect": "Uspješno povezivanje",
+    "success_office": "Prebačeno na standardni način rada",
+    "unknownErr": "Nepoznata pogreška"
+  },
+  "onboarding": {
+    "completed": "Vodič je dovršen 🎉",
+    "connect": {
+      "description": "Spojite tipkovnicu na računalo pomoću USB kabela, kliknite „Poveži” i zatim odaberite svoj uređaj u dijaloškom okviru.",
+      "title": "Povežite tipkovnicu"
+    },
+    "entry": "Početak rada",
+    "flow": {
+      "connect": "Povezivanje uređaja",
+      "keymap": "Promjena tipki",
+      "light": "Efekti pozadinskog osvjetljenja"
+    },
+    "hint": "Kliknite istaknuto područje za dovršetak radnje ili kliknite „Preskoči obilazak”.",
+    "keymap": {
+      "select_a": {
+        "description": "Kliknite „A” na donjoj funkcijskoj ploči da biste tipku razmaknicu promijenili u A. Obilazak će se automatski zatvoriti po dovršetku.",
+        "title": "2. korak · Promijeni u „A”"
+      },
+      "select_space": {
+        "description": "Kliknite razmaknicu na dnu tipkovnice da biste je odabrali.",
+        "title": "1. korak · Odaberi razmaknicu"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Pomoću alata za odabir boje s desne strane postavite boju na zelenu (povucite birač ili unesite RGB 0, 255, 0). Obilazak će se automatski zatvoriti po dovršetku.",
+        "title": "2. korak · Postavi na zelenu"
+      },
+      "select_static": {
+        "description": "Odaberite „Jednobojno” među donjim svjetlosnim efektima da biste tipkovnicu postavili na statični jednobojni efekt.",
+        "title": "1. korak · Odaberi „Jednobojno”"
+      }
+    },
+    "skip": "Preskoči obilazak",
+    "step": "KORAK"
+  },
+  "os_key_switch": {
+    "cancel": "Odustani",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Trenutačni sustav: {{os}}",
+    "desc": {
+      "mac": "Promijeniti tipke Alt i Win u Opt i Cmd?",
+      "win": "Promijeniti tipke Opt i Cmd u Alt i Win?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Promjena rasporeda tipki",
+    "title": {
+      "mac": "Na ovom računalu otkriven je sustav macOS",
+      "win": "Na ovom računalu otkriven je sustav Windows"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "Format slike može biti samo PNG, JPG ili GIF"
+    },
+    "resolution": {
+      "limit": "Veličina slike ne smije premašiti 240×240"
+    },
+    "size": {
+      "limit": "Veličina datoteke slike ne smije premašiti 300 KB"
+    },
+    "upload": {
+      "format": "PNG ili JPG (maks. 500 KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Ova značajka dopušta odabir najviše {{count}} tipki."
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Interval skeniranja"
+    },
+    "file_extra_properties_not_supported": "Datoteka sadrži nepodržane atribute",
+    "file_import_failed": "Uvoz datoteke nije uspio",
+    "file_upload_no_config_file": "Konfiguracijska datoteka nije otkrivena. Prenesite je.",
+    "info": "Informacije o uređaju",
+    "infos": {
+      "bluVersion": "Verzija Bluetootha",
+      "deviceDesc": "Verzija firmvera",
+      "name": "Naziv"
+    },
+    "json_config": "Json postavke",
+    "lng": "Jezik",
+    "log": "Bilješke o izdanju",
+    "onlyview": "Konfiguracija ove tipkovnice ne može se mijenjati.",
+    "other": "Ostalo",
+    "others": {
+      "debounce": {
+        "name": "Odgoda odziva tipke",
+        "tip": "Nakon omogućivanja, minimalni odgođeni odziv može se postaviti na 0 ms",
+        "title": "Prilagodi minimalnu vrijednost",
+        "warning": {
+          "title": "Jeste li sigurni da ga želite omogućiti?"
+        }
+      }
+    },
+    "theme": "Izgled",
+    "updateLog": "Povijest verzija"
+  },
+  "snap": {
+    "list": "Povezane naredbe"
+  },
+  "test": {
+    "btn": {
+      "reset": "Ponovno testiraj",
+      "reset_bindings": "Očisti dodjele"
+    },
+    "msg": {
+      "bind_success": "{{count}} tipki dodijeljeno je zvuku {{audioName}}",
+      "bind_success_single": "Tipka {{keyName}} dodijeljena je zvuku {{audioName}}",
+      "no_key_selected": "Najprije odaberite tipku za dodjelu",
+      "reset_success": "Resetiranje uspješno",
+      "storage_full": "Nedovoljno prostora za pohranu",
+      "unsupported_format": "Nepodržani audioformat. Koristite MP3, WAV, OGG ili M4A.",
+      "upload_success": "Audiozapis je uspješno prenesen"
+    },
+    "per_key_sound": {
+      "desc": "Dodijelite jedinstveni zvuk svakoj tipki. Kada je ova značajka onemogućena, sve tipke prema zadanom koriste odabrani zvuk.",
+      "tip": "Izvan načina testne matrice možete postaviti samo jedinstveni zvuk odziva tipki."
+    },
+    "sound": {
+      "tip": "Kada je prekidač uključen, testiranje tipki imat će zvučnu povratnu informaciju i možete odabrati željeni zvuk."
+    },
+    "sound_btn": {
+      "Balloon": "Balon",
+      "CarHorn": "Truba automobila",
+      "Cartoon": "Crtić",
+      "CoinCollecting": "Skupljanje novčića",
+      "custom": "Prilagođeno",
+      "default": "Zadano",
+      "DogBarking": "Lajanje psa",
+      "Donkey": "Magarac",
+      "Glass": "Staklo",
+      "PartyHorn": "Zabavna truba",
+      "PhoneDial": "Biranje telefona",
+      "Punch": "Udarac",
+      "RubberChicken": "Gumena kokoš",
+      "RubberToy": "Gumena igračka",
+      "Sneeze": "Kihanje"
+    },
+    "title": {
+      "custom_sound": "Biblioteka prilagođenih zvukova",
+      "per_key_sound": "Dodjela zvuka po tipki",
+      "reset_custom_bindings": "Jeste li sigurni da želite resetirati dodjele zvukova?",
+      "sound": "Omogući zvučne efekte",
+      "sound_effect": "Odabir zvučnog efekta",
+      "uploaded_sounds": "Preneseni zvukovi"
+    },
+    "upload": {
+      "browse": "pregledajte za prijenos",
+      "info": "Podržano: MP3, WAV, OGG, M4A · Ukupno ograničenje: 25 MB · Preporučeni zvuk: 1–2 sekunde",
+      "placeholder": "Povucite i ispustite audiodatoteke ovdje ili"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Najprije odaberite tipku."
+    },
+    "key": {
+      "direction": "Pripijanje kuta u 8 smjerova",
+      "gesture": "Način gesta",
+      "held": "Držanje",
+      "scroll": "Pomicanje",
+      "scrollLock": "Zaključavanje pomicanja",
+      "tap": "Dodir"
+    },
+    "keycode": {
+      "key": "tipka",
+      "modifiers": "Modifikatori"
+    },
+    "key_fun": {
+      "basic": "Osnovno",
+      "comb": "Kombinacijska tipka",
+      "feature": "Poravnanje kuta",
+      "keyCombination": "Kombinacija tipki",
+      "layer": "Sloj",
+      "macro": "Makro",
+      "simulate": "Istovremeni pritisak",
+      "single": "Dodir / Zadržavanje",
+      "special": "Posebne tipke",
+      "trackball": "Trackball"
+    },
+    "onlyOneNormalKey": "Možete postaviti samo jednu standardnu tipku.",
+    "placeholder": {
+      "selectionKeys": "Tipke za odabir"
+    },
+    "selectInputFirst": "Najprije odaberite polje za unos.",
+    "slide": {
+      "leftSlide": "Povlačenje ulijevo",
+      "rightSlide": "Povlačenje udesno",
+      "underSlide": "Povlačenje prema dolje",
+      "upSlide": "Povlačenje prema gore"
+    },
+    "tips": {
+      "angleGearsDesc": "Na primjer, ako tipki 4 dodijelite „90°”, klikom na tipku 4 orijentacija trenutačnog sloja postavit će se na 90° (vodoravno).",
+      "directionDesc": "Na primjer: kada je tipka 4 povezana s funkcijom „navigacija u osam smjerova”, klikom na tipku 4 trackball će se zakrenuti za 45 stupnjeva u smjeru kazaljke na satu. Ponovljeni klikovi uzrokovat će dodatni zakret od 45 stupnjeva i tako dalje.",
+      "disTapLayer": "Sloj se može postaviti samo dugim pritiskom",
+      "disTwoMs": "Ne mogu se istodobno postaviti dvije tipke miša",
+      "gestureDesc": "Na primjer: kada je tipki 4 dodijeljen „način gesta”, a željena vrijednost tipke za ispis povezana je u stupcu „trackball”, tada pritiskom na tipku 4 i povlačenjem trackballa gore, dolje, lijevo ili desno možete ispisati postavljenu vrijednost tipke.",
+      "held": "Dok je pritisnuto",
+      "heldTerm": "Držite dulje od {{ms}} ms",
+      "knobNotSupportSet": "Kotačić ne podržava ovu funkciju",
+      "layerDesc1": "Podržava slojeve 0–7, a tipke svakog sloja mogu se postaviti tako da povežu različite kutove i funkcije.",
+      "layerDesc2": "Na primjer, tipka 4 na sloju 0 može se povezati s „pomicanjem gore i dolje”, a tipka 4 na sloju 1 s „prebacivanjem u osam smjerova”.",
+      "layerHeaderDesc": "Zadani sloj je 0. Naredbe navedene u nastavku služe za omogućivanje i onemogućivanje slojeva. Ako je istodobno aktivno više slojeva, prednost ima raspored tipki sloja s najvećim brojem. Kao opće pravilo, preporučuje se `MO(n)` za slojeve namijenjene privremenoj uporabi i `TO(n)` za slojeve namijenjene prebacivanju. *Napomena: budući da `TG(n)` zahtijeva ručno upravljanje stanjem uključeno/isključeno, postoji mogućnost da nenamjeravani sloj ostane aktivan.",
+      "layerMODesc": "Ova tipka aktivira n-ti sloj samo dok je pritisnuta. Otpustite tipku i sustav će se vratiti u početno stanje. Ova je funkcija vrlo korisna kada želite privremeno koristiti drugi sloj, slično tipki Fn.",
+      "layerTGDesc": "Uključuje/isključuje stanje sloja n. Ako je sloj n isključen, omogućuje ga; ako je omogućen, onemogućuje ga. Stanje ostaje nepromijenjeno nakon otpuštanja tipke, sve dok se ponovno ne pritisne. Budući da je potrebno neprekidno pratiti stanje uključeno/isključeno slojeva, obično je praktičnije koristiti MO(n) ili TO(n).",
+      "layerTODesc": "Pritisnite ovu tipku jednom za prebacivanje na sloj n. U tom trenutku svi slojevi — osim zadanog sloja — bit će onemogućeni. Ova je značajka idealna kada želite određeni sloj odrediti kao svoj glavni radni sloj.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "Na primjer: kada je tipka 4 povezana s „pomicanjem gore i dolje”, pritiskom na tipku 4 trackball može upravljati okomitim pomicanjem prozora. Na primjer: kada je tipka 4 povezana s „pomicanjem gore i dolje”, pritiskom na tipku 4 trackball može upravljati okomitim pomicanjem prozora.",
+      "selectKey": "Tipke za odabir",
+      "simulateAlreadyAddRow": "Najprije pošaljite sadržaj trenutačnog popisa prije dodavanja novih.",
+      "simulateAlreadyExists": "Ova kombinacija numeričkih tipki već postoji.",
+      "simulateAntiGhosting": "Ova kombinacija tipki namijenjena je funkciji resetiranja. Postavite drugu kombinaciju",
+      "simulateMaxLen": "Može se odabrati najviše četiri tipke",
+      "simulateMaxList": "Premašena je maksimalna količina za pohranu",
+      "simulateMinLen": "Odaberite barem dvije tipke",
+      "tap": "Pri dodiru",
+      "tapTerm": "Otpustite unutar {{ms}} ms",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Unesite naslov"
+    },
+    "title": {
+      "advanceFeatures": "Napredne kontrole slojeva",
+      "basickey": "Osnovne tipke",
+      "bindList": "Povezane naredbe",
+      "defaultFeatures": "Pripijanje kuta",
+      "dpiReturnRate": "DPI / Brzina očitavanja",
+      "gesture": "Gesta trackballa",
+      "modifierKey": "Modifikatori"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Launcher zahtijeva VIA json odabranog uređaja. Kliknite gumb „Potvrdi” u nastavku i prenesite json datoteku odabranog uređaja kako biste koristili Launcher. VIA json datoteku možete dobiti od dobavljača proizvoda.",
+      "title": "Prijenos VIA Json datoteke"
+    }
+  }
+}

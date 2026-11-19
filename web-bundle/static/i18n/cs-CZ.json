@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Poznámka:"
+    },
+    "debounce": {
+      "defer_global": "Odskok klávesnice. Při jakékoli změně stavu se nastaví globální časovač. Po uplynutí patřičné doby bez změn se odešlou všechny změny vstupů. Jedná se o algoritmus s nejvyšším výkonem, nejnižší spotřebou paměti a odolností proti rušení.",
+      "defer_per_key": "Zdvih pro každou klávesu. Při každé změně stavu se nastaví časovač pro každou klávesu. Když po dobu zdvihu nedojde k žádné změně na dané klávese, odešle se změna stavu klávesy.",
+      "eager_defer_per_key": "Zdvih pro každé tlačítko. Při změně stavu stisknutého tlačítka je odezva okamžitá. Při změně stavu uvolněného tlačítka se nastaví časovač pro každé tlačítko. Pokud po stanovenou dobu nedojde k žádné změně na daném tlačítku, dojde ke změně stavu uvolněného tlačítka.",
+      "eager_per_key": "Zdvih pro každou klávesu. Při jakékoli změně stavu je odezva okamžitá, následovaná DEBOUNCE milisekundami bez dalšího vstupu pro danou klávesu.",
+      "none": "Není prováděno žádné zpracování zdvihu.",
+      "tip": {
+        "1": "„EAGER PER KEY“ je doporučený režim zdvihu, ve kterém klávesa reaguje okamžitě po stisknutí, ale všechny další stisky této klávesy budou ignorovány po dobu několika sekund, kterou si zvolíte.",
+        "2": "Pokud chcete vybrat jiné režimy potlačení zdvihu, klikněte na tlačítko „?“ v horní části, kde najdete vysvětlení ostatních režimů potlačení zdvihu.",
+        "3": "Pokud se délka odezvy blíží 0 ms, může dojít k problému s dvojitým kliknutím."
+      }
+    },
+    "macro": {
+      "gesture": "Vždy ponechat režim gest zapnutý",
+      "gesture_description": "Když je povoleno, nemusíte přiřazovat tlačítko gesta.",
+      "gesture_not_configured": "Nelze otevřít. Nejprve přejděte do nastavení „Funkce tlačítek – Trackball\" a nastavte výstupní hodnotu.",
+      "scroll": "Vždy ponechat režim posouvání zapnutý",
+      "scroll_description": "Po aktivaci není třeba přiřazovat tlačítka gest.",
+      "title": "Chování gest (vyberte jedno)"
+    },
+    "nkro": {
+      "desc": "NKRO (N-Key Rollover) je technologie klávesnice, která umožňuje současné stisknutí neomezeného počtu kláves bez konfliktů nebo ztráty signálu. Vypnutí NKRO znamená, že klávesnice správně zaregistruje nanejvýš 6 současných stisků kláves.",
+      "title": "Nastavení NKRO"
+    },
+    "performance": {
+      "mode_battery": "Režim baterie",
+      "mode_high": "Režim vysokého výkonu",
+      "mode_normal": "Výchozí režim",
+      "title": "Přepínání režimu výkonu"
+    },
+    "poll_rate": "Nastavení frekvence dotazování",
+    "poll_rate_tip": {
+      "bt": "Režim připojení Bluetooth",
+      "bt_desc": "V režimu připojení Bluetooth je frekvence dotazování pevně nastavena na 125 Hz. Toto nastavení nelze změnit z důvodu omezení připojení.",
+      "fr": "Režim připojení 2,4 GHz",
+      "usb": "Režim připojení kabelu"
+    },
+    "sleep": {
+      "backlight": "Čas automatického vypnutí podsvícení",
+      "magnet": "Doba nečinnosti při skenování matice klávesnice",
+      "magnet_range": "Doba nečinnosti při skenování matice musí být delší než zpoždění vypnutí podsvícení a kratší než doba časového limitu pro přechod do režimu spánku.",
+      "magnet_tip": "Doba nečinnosti při skenování matice klávesnice s Hallovým efektem musí být delší než 60 sekund.",
+      "time": "Čas spuštění automatického režimu spánku"
+    },
+    "tips": {
+      "keepLayer_close": "2. Pokud je tato možnost zakázána, NapePro se přepne spolu s vrstvou 1, když přejdete na obrazovku úprav vrstvy 1.",
+      "keepLayer_enable": "1. Pokud je tato možnost povolena, například pokud NapePro běží na „vrstvě 0\", NapePro zachová mapování kláves „vrstvy 0\", i když přepnete na obrazovku úprav „vrstvy 1\"."
+    },
+    "title": {
+      "keepLayer": "Režim úprav vrstev"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. Trackball ve výchozím nastavení ovládá kurzor\\n2. Po zapnutí můžete přepínat vrstvy otočením trackballu o nastavenou vzdálenost; po určité době nečinnosti se automaticky obnoví běžná vrstva\\n    (Nastavení upravíte v části „Snap Action“ → Trackball)",
+      "title": "Přepínání vrstev trackballem"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Zařízení připojeno",
+        "idle": "Klepnutím připojíte zařízení",
+        "pending": "Spouštění autorizace..."
+      },
+      "download_assistant": {
+        "idle": "Kliknutím stáhnete nejnovější Assistant"
+      },
+      "resume_assistant": {
+        "done": "Pokračovat ve zpracování",
+        "idle": "Assistant povolen",
+        "pending": "Zpracování pokračuje…",
+        "prompt": "Otevřel/a jsem to"
+      },
+      "undo_remap": {
+        "done": "Přemapování klávesy vráceno zpět",
+        "idle": "Vrátit zpět toto přemapování klávesy",
+        "pending": "Vracení zpět..."
+      }
+    },
+    "clear_tooltip": "Vymazat konverzaci",
+    "close_tooltip": "zavřeno",
+    "deep_thinking": "Hluboké přemýšlení",
+    "generated_content_notice": "Obsah generovaný AI může obsahovat chyby. Ověřte jej prosím.",
+    "input_placeholder": "Zeptat se Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Zaměřeno na rychlou odezvu",
+        "label": "Rychlejší"
+      },
+      "deepseek-v4-pro": {
+        "description": "Pro složitější úkoly",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Vyvážené",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Normální",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Provádění dokončeno, ale nebyla přijata žádná zobrazitelná odpověď.",
+    "pin": {
+      "tooltip_off": "Odepnout",
+      "tooltip_on": "Připnout okno chatu"
+    },
+    "pinned_success": "Okno dialogu bylo připnuto a nelze jej přetahovat.",
+    "quick": {
+      "connect_keyboard": "Přemapovat klávesu mezerník na A",
+      "remap_space": "Změnit světelný efekt na Band Spiral Val",
+      "set_light": "Pomoz mi otevřít Discord"
+    },
+    "result": {
+      "connect_failed": "Připojení se nezdařilo: {{error}}",
+      "device_connected": "Zařízení připojeno",
+      "no_device_undo": "Není připojeno žádné zařízení, takže přemapování nelze vrátit zpět.",
+      "no_remap_to_undo": "Není žádné přemapování k vrácení zpět.",
+      "undo_failed": "Vrácení přemapování se nezdařilo: {{error}}",
+      "undo_success": "Poslední přemapování vráceno zpět a obnoveno {{count}} kláves."
+    },
+    "select_model": "Vybrat model",
+    "status": {
+      "answering": "Odpovídání",
+      "executing": "Provádění",
+      "loading": "Načítání",
+      "thinking": "Přemýšlení",
+      "verifying": "Ověřování"
+    },
+    "stopped": "Zastaveno",
+    "title": "Keychron AI",
+    "unpinned_success": "Odepnuto",
+    "welcome": "Ahoj! „Keychron AI Assistant\" vám může pomoci připojit zařízení, přemapovat klávesy, přizpůsobit světelné efekty, vytvářet makra a mnoho dalšího. Neváhejte se mě na cokoli zeptat!"
+  },
+  "application": {
+    "addr": "Rychlé spuštění webové stránky",
+    "add_addr": "Přidat adresu",
+    "apple_silicon_version": "Stáhnout pro Apple Silicon (.pkg)",
+    "app_duplicate": "Aplikace již existuje, není třeba ji přidávat znovu.",
+    "app_hint": "Můžete nastavit klávesovou zkratku, vybrat software, který chcete rychle otevřít, a poté jej přiřadit ke klávese.",
+    "app_placeholder": "Vyberte prosím aplikaci",
+    "clear_all": "Vymazat vše",
+    "desktop_old_content": "Pro použití této funkce si prosím stáhněte a nainstalujte nejnovější verzi desktopové služby.",
+    "desktop_old_title": "Zjištěna zastaralá desktopová služba.",
+    "download_keychron_assistant": "Pokud není nainstalován, klikněte pro stažení",
+    "download_new_assistant_tip": "Stáhněte si nejnovější Keychron Assistant pro využití všech funkcí.",
+    "download_zip_tip": "Upozornění: Před instalací Keychron Assist je nutné rozbalit stažený soubor.",
+    "file_not_found": "Soubor neexistuje",
+    "intel_version": "Stáhnout pro počítače Intel Mac (.dmg)",
+    "keySetting": "Tato klávesa již má zkratku!",
+    "key_no_conf": "Nebyly nastaveny žádné klávesové zkratky",
+    "limited": "Překročen maximální limit. V současné době je limit pro rychlé spuštění 5. V budoucnu plánujeme tento počet zvýšit.",
+    "need_keychron_assistant": "Tato funkce vyžaduje spuštěnou aplikaci Keychron Assistant.",
+    "no_key_selected": "Není vybrána žádná klávesa",
+    "open_assistant_no_response_tip": "Pokud se po kliknutí na „Otevřít\" nic nestane, stáhněte si nejnovější Assistant a zkuste to znovu.",
+    "open_tip1": "1. Funkce rychlého spuštění spočívá v přiřazení aplikace, kterou chcete rychle spustit, k určitému tlačítku. Kliknutím na tlačítko ji rychle spustíte.",
+    "open_tip2": "2. Nejprve si prosím stáhněte Assist a poté přidejte aplikaci, kterou chcete rychle spustit. Nakonec se vraťte do Launcheru pro přiřazení kláves a spuštění.",
+    "select_key_to_bind": "Vyberte klávesy na klávesnici, které chcete přiřadit k tomuto nastavení.",
+    "soft": "Aplikace pro rychlý start",
+    "submit_hint": "Vyberte software, který chcete rychle otevřít, a klikněte na [Odeslat]. Po odeslání lze rychlé otevření aktivovat a používat.",
+    "title_placeholder": "Vlastní název (volitelné)",
+    "unsupported_feature": "Nepodporovaná funkce",
+    "unsupported_feature_download_new_version": "Tato funkce není podporována. Stáhněte si prosím nejnovější verzi a vyzkoušejte ji.",
+    "url": "Rychlé otevření webové stránky",
+    "url_hint": "Můžete nastavit klávesovou zkratku, vybrat webovou adresu, kterou chcete rychle otevřít, a poté ji přiřadit ke klávese.",
+    "url_placeholder": "Zadejte platnou adresu URL."
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Pokračovat",
+      "later": "Později",
+      "openSystemPreferences": "Otevřít předvolby systému",
+      "restartMessage": "Oprávnění zpřístupnění bylo úspěšně uděleno. Aby se změny projevily, je třeba aplikaci restartovat.",
+      "restartNow": "Restartovat nyní",
+      "restartTitle": "Oprávnění uděleno",
+      "step1": "Kliknutím na tlačítko níže přejdete na stránku oprávnění zpřístupnění systému",
+      "step2": "Najděte a zapněte autorizaci přepínače Launcher Assistant",
+      "step3": "Zadejte prosím své heslo",
+      "step4": "Po autorizaci prosím aplikaci ukončete a znovu otevřete, aby se změny projevily\"",
+      "welcomeTitle": "Vítejte v aplikaci Asistent"
+    },
+    "click_no_response_tip": "Otevřete nastavení myši v počítači pro možnosti ukazatele, posouvání a klikání.",
+    "common": {
+      "add": "Přidat",
+      "back": "Zpět",
+      "delete": "Smazat",
+      "info": "Informace",
+      "refresh": "Obnovit",
+      "settings": "Nastavení"
+    },
+    "hint_reset": "Byla zjištěna změna zařízení. Vzhledem k rozdílům v rozložení nemusí některé klávesy fungovat tak, jak je uvedeno v rychlém startu. Chcete resetovat nastavení, aby odpovídalo novému rozložení?",
+    "hint_reset_1": "Zjistili jsme, že jste přešli na jiné zařízení. Chcete obnovit nastavení?",
+    "hint_reset_2": "(Poznámka: Vzhledem k rozdílům v rozložení kláves mezi jednotlivými modely se může stát, že zobrazení v rychlém spuštění nebude odpovídat skutečným funkcím, což může mít za následek nefunkčnost některých kláves.)",
+    "home": {
+      "addAddress": "Přidat adresu",
+      "addSoftwareDescription": "Přidejte software, který chcete rychle otevřít, níže a poté klikněte na „Rychlý start“, abyste tlačítko v launcheru přiřadili.",
+      "delete": "smazat",
+      "onceAddedDescription": "Jakmile přidáte svou aplikaci níže, klikněte na tlačítko pro návrat zpět.",
+      "quickStartApplication": "Aplikace pro rychlý start",
+      "search": "Hledat",
+      "setUpQuickStart": "Nastavení rychlého spuštění",
+      "tooltipText1": "1. Funkce rychlého spuštění znamená přiřazení aplikace, kterou chcete rychle spustit, k určitému tlačítku. Kliknutím na tlačítko aplikaci rychle spustíte.",
+      "tooltipText2": "2. Klikněte na znaménko „+“ níže, abyste vybrali rychlý start, který chcete spustit, a klikněte na „Otevřít rychlý start“, abyste se vrátili do spouštěče, kde můžete přiřadit klávesovou zkratku a spustit program."
+    },
+    "license": {
+      "agree": "Souhlasím",
+      "disagreeAndWithdraw": "Nesouhlasit a odstoupit",
+      "userLicenseAgreement": "Licenční smlouva s uživatelem",
+      "welcomeDescription": "Prosím, souhlaste s",
+      "welcomeDescriptionEnd": "abychom vám mohli lépe sloužit",
+      "welcomeTitle": "Vítejte v aplikaci Asistent"
+    },
+    "open_title": "1. Pro použití rychlého spuštění je třeba stáhnout Assist",
+    "open_title2": "2. Kvůli aktualizaci softwaru doporučujeme stáhnout a nainstalovat nejnovější verzi Assist.",
+    "settings": {
+      "aikeyUpdate": "Vylepšení AIKey: přizpůsobitelné šablony a rychlé spuštění, vylepšené odesílání příkazů a zpracování odezvy, přinášející lepší stabilitu a použitelnost.",
+      "autostart": "Spustit automaticky při startu",
+      "currentLatestVersion": "Aktuální nejnovější verze",
+      "endUserLicenseAgreement": "Licenční smlouva s koncovým uživatelem",
+      "fixedKnownIssues": "Opraveny známé problémy",
+      "interfaceOptimization": "Optimalizace rozhraní",
+      "language": "jazyk",
+      "mosUpdate": "Optimalizace posouvání/akcelerace MOS: přepracovaná křivka akcelerace a strategie vzorkování pro plynulejší a konzistentnější ovládání při nízkých i vysokých rychlostech, se sníženým chvěním a latencí.",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. Ochranná známka Keychron Assistant je vlastněna společností Keychron nebo je registrována u příslušných úřadů. Všechny ostatní ochranné známky jsou majetkem jejich příslušných vlastníků.",
+      "nkroDescription2": "Zakázání NKRO znamená, že klávesnice bude správně registrovat až 6 současných stisků kláves.",
+      "selectLanguage": "vybrat jazyk",
+      "title": "Nastavení",
+      "updateLog": "Záznam aktualizací"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Magnetický spínač Gateron Jade",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Lime-fast magnetický spínač",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Některé klávesy se nepodařilo kalibrovat, zkontrolujte prosím přepínač na klávesnici a nastavení kláves!",
+    "set_successfully": "Konfigurace přepínače byla úspěšně změněna.",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Zkontrolujte, zda vyměněný magnetický spínač na klávesnici odpovídá vybrané možnosti magnetického spínače.",
+    "sure_content2": "Kliknutím na tlačítko „Potvrdit“ níže přejdete na stránku kalibrace, kde můžete tyto klávesy kalibrovat.",
+    "sure_title": "Jste si jisti, že chcete změnit typ spínače?",
+    "switch_type_settings": "Nastavení typu spínače",
+    "tip": {
+      "1": "Tato funkce umožňuje nastavit typ magnetického spínače celé klávesnice. Po konfiguraci se barva okraje kláves změní podle typu magnetického spínače, který vyberete. Pořadí nastavení je následující:",
+      "2": "Nejprve vyměňte všechny magnetické spínače na klávesnici (celá klávesnice podporuje pouze jeden typ magnetického spínače) a zkontrolujte, zda jsou vyměněné spínače uvedeny v seznamu níže.",
+      "3": "Vyberte níže možnost typu magnetického spínače a kliknutím na tlačítko „Nastavit všechny klávesy“ dokončete konfiguraci.",
+      "4": "Překalibrujte všechny klávesy, abyste zabránili vlivu rozdílů v typech magnetických spínačů."
+    },
+    "tip_reset": "Kliknutím na toto tlačítko pro resetování vymažete všechny dříve nakonfigurované položky rychlého spuštění.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "Magnetický spínač TTC KOM"
+  },
+  "common": {
+    "advance": "Pokročilý režim",
+    "basic": "Základní",
+    "beta_test_version": "Beta test",
+    "cancel": "Vypnuto",
+    "cancel_btn": "Zrušit",
+    "clear": "Vymazat",
+    "close": "Vypnuto",
+    "connected": "Připojeno",
+    "connect_btn": "Připojit",
+    "connect_tip": "chce se připojit k zařízení HID",
+    "create": "Vytvořit",
+    "delete": "Odstranit",
+    "deleteConfirm": "Potvrdit obnovení těchto údajů?",
+    "disconnected": "Nepřipojeno",
+    "download": "Stáhnout",
+    "empty": "Prázdný",
+    "error": "Chyba",
+    "export": "Exportovat",
+    "general": "Obecné",
+    "hide": "Skrýt",
+    "iknow": "Potvrzeno",
+    "import": "Importovat",
+    "is": "Ano",
+    "keyboard": "Klávesnice",
+    "key_back": "Vrátit zpět",
+    "key_confirm": "Potvrdit",
+    "loading": "Načítání...",
+    "matrix": "Testovací matice",
+    "max_string_length": "Text překračuje maximální povolenou délku",
+    "min": "Minuty",
+    "mouse": "Myš",
+    "noResult": "Žádné výsledky",
+    "not": "Ne",
+    "notSubmit": "Neodeslaná data. Odeslat nyní?",
+    "on": "Zapnuto",
+    "open": "Zapnuto",
+    "paired": "spárováno",
+    "plugged_in": "Připojeno",
+    "plug_and_ret": "Připojte prosím zařízení a zkuste to znovu.",
+    "plug_and_retry": "Připojte prosím zařízení a zkuste to znovu",
+    "recover": "Obnovit",
+    "reset": "Obnovit rozložení",
+    "resetLayout": "Obnovit rozložení",
+    "reset_single": "Jednotlivé resetování",
+    "resolution_not_support": "Mapu klávesnice nelze zobrazit, protože okno prohlížeče je příliš malé.",
+    "results": "Výsledky",
+    "save": "Uložit",
+    "search": "Hledat",
+    "select": "Výběr",
+    "selectall": "Vybrat vše",
+    "status": {
+      "update_success": "Aktualizace úspěšně dokončena"
+    },
+    "submit": "Potvrdit",
+    "timeSync": "Kalibrovat čas na obrazovce",
+    "turnoff": "VYPNOUT",
+    "turnon": "ZAPNOUT",
+    "type": "Typ",
+    "upload": "Nahrát",
+    "view": "Zobrazit",
+    "warring": "Varování",
+    "window_too_small": "Náhled nelze zobrazit, protože okno je příliš malé."
+  },
+  "connecting": "Připojování",
+  "cross": {
+    "btn": {
+      "active": "Klávesnice/myš napříč obrazovkami",
+      "agree": "Souhlasím",
+      "cancel": "Zrušit",
+      "close": "Zavřít",
+      "connect": "Připojit",
+      "disconnect": "Odpojit",
+      "minimize": "Minimalizovat",
+      "quick": {
+        "connect": "Rychlé připojení"
+      },
+      "reject": "Odmítnout",
+      "reject_cancel": "cancel",
+      "trust": "Důvěřovat zařízení",
+      "waiting": "Čekání..."
+    },
+    "disconnect_confirm": {
+      "content": "Odpojení zastaví přenosy souborů. Zahájené přenosy budou uloženy do historie a čekající soubory budou zahozeny.",
+      "title": "Probíhá přenos souborů"
+    },
+    "file_transfer": {
+      "average_speed": "Prům. rychlost",
+      "change": "Změnit",
+      "clear": "Vymazat",
+      "clear_failed_desc": "Nelze vymazat místní historii přenosů",
+      "clear_failed_title": "Vymazání se nezdařilo",
+      "connected": "Připojeno",
+      "delete": "Smazat",
+      "desc": "Jakýkoli typ souboru · Stabilní přenos do připojených počítačů",
+      "direction": {
+        "receive": "Přijmout",
+        "send": "Odeslat"
+      },
+      "dir_err_desc": "Vybranou složku pro příjem nelze použít",
+      "dir_err_title": "Aktualizace složky se nezdařila",
+      "dir_ok_desc": "Nové soubory budou uloženy do vybrané složky",
+      "dir_ok_title": "Složka pro ukládání aktualizována",
+      "drop_unavailable_desc": "Pro výběr tohoto souboru použijte tlačítko „Vybrat\"",
+      "drop_unavailable_title": "Nelze načíst cestu k souboru",
+      "elapsed_label": "Uplynulý čas",
+      "enable": "Povolit přenos souborů",
+      "file_missing_desc": "Původní soubor byl přesunut nebo smazán a nelze jej znovu odeslat.",
+      "file_missing_title": "Původní soubor neexistuje",
+      "history": "Historie přenosů",
+      "no_active": "Žádné aktivní přenosy",
+      "no_history": "Žádná historie přenosů",
+      "open": "Nastavení",
+      "open_err_desc": "Nelze otevřít složku pro příjem",
+      "open_err_title": "Nelze otevřít složku",
+      "open_folder": "Otevřít",
+      "peer_cancelled": "Druhé zařízení zrušilo přenos",
+      "quick_send": "Rychlé odeslání",
+      "quick_send_desc": "Vyberte soubory a odešlete je přímo do připojeného PC",
+      "receive_failed_desc": "Soubor je neúplný nebo jej nelze uložit místně",
+      "receive_failed_title": "Příjem souboru se nezdařil",
+      "receiving": "Přijímání",
+      "receiving_path": "Místní cesta pro uložení",
+      "resend": "Znovu odeslat",
+      "select_button": "Vybrat soubory",
+      "select_desc": "Vyberte konkrétní soubory k přenosu",
+      "select_title": "Kliknutím vyberete soubory",
+      "sending": "Odesílání",
+      "send_failed_desc": "Nelze odeslat vybraný soubor",
+      "send_failed_title": "Přenos souboru se nezdařil",
+      "send_to": "Odeslat do",
+      "status": {
+        "cancelled": "Zrušeno",
+        "failed": "Selhalo",
+        "received": "Přijato",
+        "receive_error": "Chyba příjmu",
+        "sent": "Odesláno"
+      },
+      "title": "Přenos souborů",
+      "transfer_time": "Čas přenosu",
+      "transmitting": "Přenášení",
+      "unsupported_file": "Formát souboru není podporován pro přenos",
+      "waiting": "Čekání"
+    },
+    "notification": {
+      "conn_end_t": "Odpojeno",
+      "conn_err_t": "Připojení se nezdařilo",
+      "conn_lost_t": "Připojení ztraceno",
+      "conn_reject_t": "Žádost o připojení odmítnuta",
+      "conn_req_err": "Odeslání žádosti o připojení se nezdařilo",
+      "hist_clear_err": "Vymazání historie připojení se nezdařilo",
+      "hist_clear_ok": "Historie připojení vymazána",
+      "id_err_t": "Ověření se nezdařilo",
+      "network_lost": "Síťové připojení ztraceno. Relace napříč obrazovkami byla ukončena.",
+      "op_err_t": "Operace se nezdařila",
+      "op_ok_t": "Úspěch",
+      "pair_id_err": "Ověření spárovaného zařízení se nezdařilo",
+      "pair_ok": "Zařízení úspěšně spárováno",
+      "pair_ok_t": "Spárováno",
+      "peer_end": "Druhé zařízení ukončilo relaci napříč obrazovkami",
+      "peer_reject": "Druhé zařízení odmítlo žádost",
+      "reconfirm_t": "Vyžadováno opětovné potvrzení",
+      "sync_err_t": "Synchr. selhala",
+      "trust_id_changed": "Identita důvěryhodného zařízení se změnila. Znovu prosím potvrďte žádost o připojení.",
+      "trust_id_err": "Ověření důvěryhodného zařízení se nezdařilo",
+      "trust_rm_err": "Odebrání důvěryhodného zařízení se nezdařilo",
+      "trust_sync_err": "Přihlašovací údaje důvěry nebyly synchronizovány s druhým zařízením"
+    },
+    "page": {
+      "sub_desc": "Propojte dvě PC · Klávesnice/myš napříč obrazovkami · Ruční synchronizace schránky · Přímé přetahování souborů — přirozené jako jedno PC",
+      "sub_title": "Náhled funkce",
+      "title": "Napříč obrazovkami"
+    },
+    "panel": {
+      "desc": "Připojeno až 2 PC (včetně místního) · Funkce zařízení dostupné po spárování",
+      "found": "nalezená zařízení",
+      "history": {
+        "active": "Odchozí",
+        "passive": "Příchozí",
+        "subtitle": "Nedávno připojeno",
+        "title": "Historie připojení"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Jiné",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Skenování všech PC na stejném Wi-Fi routeru",
+        "start": "Spustit skenování",
+        "stop": "Zastavit skenování",
+        "title": "Skenování místní sítě.."
+      },
+      "tag_1": "Důvěryhodné",
+      "title": "Připojit PC"
+    },
+    "scan": {
+      "incoming_notice": "Po souhlasu se druhé zařízení bude moci s tímto počítačem propojit přes obrazovky",
+      "incoming_subtitle": "Žádosti o připojení k tomuto počítači",
+      "incoming_title": "Příchozí žádost o připojení",
+      "network_changed_cancel": "Teď ne",
+      "network_changed_confirm": "Skenovat znovu",
+      "network_changed_desc": "Síťové prostředí se změnilo. Skenovat znovu?",
+      "network_changed_title": "Síť se změnila",
+      "rejected": "Žádost o připojení byla druhým zařízením odmítnuta",
+      "request_confirm": "Čekání na potvrzení protějšku... Žádost vyprší za",
+      "request_tip": "Žádost o připojení k",
+      "trust": "Důvěřovat tomuto zařízení pro budoucí připojení.",
+      "unavailable": "Druhé zařízení je dočasně nedostupné"
+    },
+    "settings": {
+      "automatic_connection": "Automaticky připojit zařízení",
+      "automatic_connection_help": "Automatické připojení: Vyberte zařízení z tohoto počítače pro automatické připojení při příštím spuštění.",
+      "automatic_connection_hint": "(Obě zařízení musí být nastavena)",
+      "clear_automatic_device": "Vymazat zařízení pro automatické připojení",
+      "close": "Zavřít",
+      "confirm": "Potvrdit",
+      "disconnect_shortcut": "Odpojit napříč obrazovkami",
+      "disconnect_shortcut_help": "Pokud propojení obrazovek přestane fungovat, odpojte je touto klávesovou zkratkou.",
+      "enter_shortcut_key": "Zadat vlastní klávesu",
+      "no_trusted_devices": "Žádná důvěryhodná zařízení",
+      "remove_confirmation": "Přestat důvěřovat {device}?",
+      "remove_device": "Odebrat důvěryhodné zařízení",
+      "select_device": "Vybrat důvěryhodné zařízení",
+      "shortcut_hint": "Supports letters, numbers, and F1–F12; press Backspace or Delete to clear",
+      "shortcut_keys": "Klávesové zkratky",
+      "system_lock_shortcut": "Uzamknout obrazovku",
+      "title": "Důvěra a automatické připojení",
+      "trusted_count": "Důvěryhodná zařízení ({count})",
+      "trust_help": "Důvěra: Důvěryhodné zařízení se příště připojí bez potvrzení."
+    },
+    "step": {
+      "collapse": "Sbalit",
+      "connected": "Připojeno",
+      "desc": "Naskenujte a spárujte další PC v Keychron Assistant · Po připojení bude k dispozici ovládání klávesnicí a myší napříč obrazovkami a přenos souborů",
+      "desc_1": "Automaticky objevte PC ve stejné místní síti a odešlete žádost",
+      "desc_2": "Druhá strana klikne na „Povolit\" pro dokončení párování",
+      "desc_3": "Všechny funkce napříč obrazovkami dostupné",
+      "expand": "Rozbalit",
+      "local": "Místní",
+      "network_changed_cancel": "Teď ne",
+      "network_changed_confirm": "Naskenovat znovu",
+      "network_changed_desc": "Síťové prostředí se změnilo. Naskenovat znovu?",
+      "network_changed_title": "Síť změněna",
+      "title": "Průběh připojení",
+      "title_1": "Skenovat a požádat",
+      "title_2": "Druhá strana potvrzuje",
+      "title_3": "Připojeno",
+      "trust": "Připojeno · Důvěryhodné",
+      "wait_1": "Čekání na",
+      "wait_2": "kliknutí na „Povolit\"",
+      "wait_3": "Párování s dalším PC"
+    },
+    "tabs": {
+      "file_transfer": "Přenos souborů",
+      "settings": "Nastavení"
+    },
+    "time": {
+      "ago": "před",
+      "days": "dní",
+      "hours": "hodin",
+      "just_now": "právě teď",
+      "last": "Poslední",
+      "last_connection": "Poslední připojení",
+      "minutes": "minut",
+      "months": "měsíců",
+      "seconds": "seconds"
+    },
+    "view": {
+      "bottom": "Dole",
+      "desc": "Když kurzor myši překročí určený okraj obrazovky, vaše klávesnice a myš budou ovládat připojené zařízení.",
+      "left": "Vlevo",
+      "off": "Vypnuto",
+      "right": "Vpravo",
+      "title": "Nastavit okraj pro přechod mezi obrazovkami",
+      "top": "Nahoře"
+    },
+    "web": {
+      "auto_connect_target": "Cíl automatického připojení",
+      "center_cursor": "Vycentrovat kurzor",
+      "clipboard": "Schránka",
+      "clipboard_desc": "Ručně synchronizovat zkopírovaný obsah mezi PC",
+      "connect_assistant": "Otevřít Assistant",
+      "connect_hint": "Funkci připojení je třeba provést v rámci Assistant.",
+      "custom_screenshot": "Vlastní snímek obrazovky",
+      "direction": "Směr",
+      "drop_box_key": "Zkratka schránky pro přetažení",
+      "exit_application": "Odpojit",
+      "file_transfer": "Přenos souborů",
+      "file_transfer_desc": "Vyberte soubory nebo stiskněte zkratku pro otevření schránky pro přetažení",
+      "hold_ctrl": "Podržte Ctrl pro přechod mezi obrazovkami",
+      "in_progress": "úloh",
+      "items": "položek",
+      "keyboard_mouse": "Sdílení klávesnice / myši",
+      "keyboard_mouse_desc": "Přepnout ovládání, když kurzor překročí okraj obrazovky",
+      "loading": "Získávání stavu napříč obrazovkami z Assistant…",
+      "lock_pc": "Uzamknout PC",
+      "max": "Max",
+      "not_set": "Ne",
+      "off": "Vypnuto",
+      "on": "Zapnuto",
+      "ongoing": "Probíhá",
+      "read_only": "Pouze zobrazení · Změňte nastavení v Keychron Assistant",
+      "recent_items": "Nedávné položky",
+      "save_dir": "Složka pro uložení",
+      "settings": "Nastavení",
+      "settings_desc": "Důvěryhodná zařízení · Automatické připojení · Zkratky",
+      "shortcut_mapping": "Mapování zkratek",
+      "switch_pc": "Přepnout PC",
+      "sync_mode": "Režim synchronizace",
+      "target_device": "Cílové zařízení",
+      "title": "Stav napříč obrazovkami",
+      "trusted_devices": "Důvěryhodná zařízení",
+      "trust_auto_connect": "Důvěra a automatické připojení"
+    }
+  },
+  "debounce": {
+    "backlight": "Doba spánku podsvícení nesmí být kratší než 5 sekund.",
+    "mode": "Režim zdvihu",
+    "press": "Doba stisku",
+    "release": "Zvednutí sekundy",
+    "response": "Odezva v sekundách",
+    "scan": "Rychlost skenování",
+    "setting": "Nastavení doby zdvihu klávesnice",
+    "sleep_limit": "Doba spánku nesmí být kratší než 1 minuta.",
+    "tip": "Čas spuštění automatického vypnutí podsvícení musí být kratší než čas spuštění automatického režimu spánku.",
+    "warning": {
+      "content": "(Poznámka: Nastavení pod 10 ms může způsobit riziko dvojitého kliknutí. Nastavujte prosím opatrně.)",
+      "title": "Opravdu to chcete nastavit?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Ukázka klávesnice",
+    "device_mouse": "Ukázka myši",
+    "exit": "Ukončit ukázkový režim",
+    "keyboard": "Vyzkoušet bez klávesnice ",
+    "mode": "Ukázkový režim",
+    "mouse": "Vyzkoušet bez myši",
+    "tip": "Upozornění: Toto je aktuálně v ukázkovém režimu a slouží pouze jako demonstrace bez skutečné funkčnosti",
+    "title": "Ukázka"
+  },
+  "device": {
+    "version": "Verze zařízení"
+  },
+  "device_add": "Připojení",
+  "device_select": {
+    "notify": "Vyberte zařízení ze seznamu a pokračujte.",
+    "select": "Tak do toho",
+    "un_select": "Není vybráno žádné zařízení"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Test psaní"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Připojení",
+      "2": "Další",
+      "3": "Předchozí",
+      "6": "Další aktualizace",
+      "enterBootloaderMode": "Vstoupit do režimu aktualizace",
+      "flash": "Flash firmwaru",
+      "matchDevice": "Shoda zařízení",
+      "retry": "Zkusit znovu",
+      "startUpgrading": "Spustit aktualizaci"
+    },
+    "description": "Poznámky k verzi",
+    "downloadFailed": "Stažení souboru firmwaru se nezdařilo",
+    "error": {
+      "diff_model": "Modely firmwaru zařízení se neshodují",
+      "get_dfu_version": "Nepodařilo se získat verzi aktualizace firmwaru zařízení"
+    },
+    "flashError": "Stažení firmwaru se nezdařilo",
+    "flashSuccess": "Firmware byl úspěšně aktualizován",
+    "info": {
+      "currentVersion": "Aktuální verze",
+      "latestVersion": "Nejnovější verze",
+      "updateSize": "Velikost firmwaru",
+      "updateTime": "Poslední aktualizace"
+    },
+    "mouse": {
+      "step1_hid_device": "Stiskněte postupně klávesy K, E, Y na klávesnici a pokračujte dalším krokem, jakmile se zobrazí výzva k připojení zařízení HID."
+    },
+    "notFound": "Nejnovější firmware zařízení nebyl nalezen.",
+    "productNotExist": "Informace o zařízení nebyly získány",
+    "requestFail": "Nepodařilo se získat zařízení; zkontrolujte, zda není používáno jinými programy.",
+    "syncQuickStart": "Synchronizovat Quick Start",
+    "tip": {
+      "confirm": "Potvrďte prosím",
+      "currentSelect": "Aktuálně vybráno"
+    },
+    "tips": {
+      "0": "Pro aktuální zařízení není k dispozici žádná aktualizace firmwaru.",
+      "4": "Pokud používáte zařízení se systémem Windows a nemáte nainstalovaný ovladač QMK Toolbox Driver, postupujte podle následujících kroků. Pokud jste již ovladač QMK Toolbox Driver nainstalovali, klikněte na tlačítko Další.",
+      "5": "Kliknutím na tlačítko „Download Toolbox“ (Stáhnout Toolbox) níže stáhněte a rozbalte aplikaci Toolbox.",
+      "6": "Po rozbalení souborů klikněte pravým tlačítkem na ikonu Toolbox nebo vyhledejte „driver“ v systémovém vyhledávacím poli a poté vyberte „Spustit jako správce“ pro jeho otevření.",
+      "7": "Otevřete jej a klikněte na nabídku 'Tool'.",
+      "8": "Klikněte na 'Install Drivers' (Instalovat ovladače), pokračujte kliknutím na 'yes' (Ano) pro zahájení instalace ovladačů firmwaru a vyčkejte na dokončení instalace.",
+      "9": "Po dokončení instalace můžete kliknutím na tlačítko Next (Další) zahájit proces flashování firmwaru.",
+      "10": "Poznámka: Můžete kliknout na tlačítko",
+      "11": "Postupujte podle níže uvedených kroků.",
+      "12": "V aktuálním stavu odpojte kabel USB klávesnice a nechte klávesnici odpojit.",
+      "13": "Zatímco je klávesnice odpojená, stiskněte a podržte klávesu ESC klávesnice a současně připojte klávesnici k počítači pomocí kabelu USB. nechte klávesnici přejít do stavu přípravy na aktualizaci firmwaru.",
+      "15": "Po úspěšném spárování se zobrazí tlačítko „Aktualizovat firmware“. Kliknutím na něj spustíte aktualizaci firmwaru.",
+      "16": "Během aktualizace firmwaru zařízení neodpojujte.",
+      "18": "Stáhněte si sadu nástrojů",
+      "19": "Nainstalujte instruktážní video Toolbox Driver",
+      "20": "abyste pochopili podrobný postup instalace ovladače Toolbox Driver.",
+      "22": "1.Toggle the keyboard switch to Windows mode.",
+      "23": "Stiskněte a podržte klávesy Fn a - na klávesnici po dobu nejméně 5 sekund, aby se klávesnice připravila na aktualizaci firmwaru, dokud se nerozsvítí modrá kontrolka.",
+      "24": "Po úspěšném spárování se zobrazí tlačítko „Aktualizovat firmware“. Kliknutím na něj spusťte aktualizaci firmwaru.",
+      "25": "Klikněte na tlačítko „Přiřadit zařízení“ níže, vyberte zařízení, které začíná ({{ mode }}), a přiřaďte jej.",
+      "26": "Modul Bluetooth aktualizujte prosím v režimu USB.",
+      "27": "Kliknutím na tlačítko níže získáte nejnovější verzi firmwaru.",
+      "28": "Při odpojené klávesnici podržte klávesu v levém horním rohu a poté připojte klávesnici k počítači USB kabelem pro vstup do režimu aktualizace firmwaru.",
+      "29": "Při odpojené klávesnici sejměte krytku klávesy a vedle spínače najděte otvor s resetovacím tlačítkem. Špendlíkem stiskněte tlačítko v otvoru a současně připojte klávesnici k počítači kabelem USB. Klávesnice přejde do režimu aktualizace firmwaru.",
+      "bl-exceeded": "Překročen počet pokusů, znovu prosím připojte datový kabel",
+      "clickMatchBtn": "Klikněte na tlačítko „Spárovat zařízení“ níže, vyberte zařízení začínající {{dfuName}} a spárujte je",
+      "currentDongle": "(Pro aktualizaci klávesnice/myši použijte kabelové připojení. Tato stránka aktuálně zobrazuje přijímač.)",
+      "link_wired_content": "Myš během bezdrátové aktualizace firmwaru přejde do režimu spánku a stane se nefunkční",
+      "link_wired_title": "Před aktualizací se prosím připojte kabelem",
+      "longPress": "Nejprve stiskněte ESC, poté současně na 3 sekundy stiskněte klávesu Tab.",
+      "matchErr": "Aktuálně nespárováno. Vyberte prosím ručně zařízení k aktualizaci.",
+      "mouseTip2": "2. Pokud je propojení již propojeno a shoda je již k dispozici. Klepnutím na firmware brush jej spustíte.",
+      "mouseTip4": "Klepněte na tlačítko Připojit zařízení a vyberte možnost Zavaděč.",
+      "mouseTip6": "(Během aktualizace firmwaru neodpojujte přijímač od počítače.)",
+      "mouseTip7": "Počkejte, až se aktualizace dokončí – zobrazí se zpráva o úspěšném dokončení.",
+      "patch": {
+        "1": "Tato aktualizace je bezpečnostní záplata. Nejprve prosím proveďte aktualizaci podle níže uvedených kroků.",
+        "2": "V aktuálním stavu odpojte USB kabel klávesnice a odpojte ji.",
+        "3": "Zatímco je klávesnice odpojena, sejměte keycap klávesy Space a najděte malé kovové tlačítko vedle switche.",
+        "4": "Podržte tlačítko a znovu připojte klávesnici k počítači pomocí USB kabelu.",
+        "5": "Klikněte na tlačítko Spárovat zařízení níže, poté vyberte zařízení označené (DFU) a spárujte je.",
+        "6": "Po úspěšném spárování se zobrazí tlačítko Nahrát firmware. Kliknutím na něj zahájíte aktualizaci bezpečnostní záplaty."
+      },
+      "toFlash": "Po úspěšném spárování se zobrazí tlačítko „Nahrát firmware“. Kliknutím na něj spustíte aktualizaci firmwaru"
+    },
+    "update": {
+      "dfu_check": "Zkontrolujte prosím, zda je vybrané zařízení DFU správné"
+    },
+    "update_available": "K dispozici je aktualizovatelná verze firmwaru.",
+    "update_latest": "Toto je nejnovější verze firmwaru.",
+    "update_success": "Aktualizace byla úspěšná, klikněte na tlačítko „Připojit“ pro připojení aktuálního zařízení.",
+    "warning": "Během procesu zápisu firmwaru nevyjímejte zařízení ani neobnovujte stránku, abyste zabránili případnému poškození zařízení.",
+    "write": "Zápis"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Návod k zařízení",
+      "tutorial": "Návod",
+      "user_feedback": "Uživatelská zpětná vazba"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Jak nastavit automatický režim spánku a čas začátku vypnutí podsvícení v Launcher?",
+        "set_keyboard_bounce_time": "Jak nastavit dobu odezvy klávesnice v Launcher?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Jak nastavit klávesy podsvícení v Launcher?",
+        "set_mix_rgb": "Jak nastavit Mix RGB v Launcher?",
+        "set_per_key_rgb": "Jak nastavit RGB pro každou klávesu v Launcher?"
+      },
+      "bridge_firmware_update": "Jak nahrát firmware pro přijímač Keychron",
+      "create_mouse_macro": "Jak vytvořit makro myši v Launcheru",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Jak obnovit tovární nastavení a aktualizovat firmware v Launcher?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Jak spravovat svůj HE profil v Launcher?",
+        "set_gamepad_analog_and_curves": "Jak nastavit analog gamepadu a křivky v Launcher?",
+        "set_long_press_switch": "Jak nastavit spínač dlouhého stisku v Launcher?",
+        "set_one_key_multiple_commands": "Jak nastavit více příkazů na jednu klávesu v Launcher?",
+        "set_snap_click": "Jak nastavit Snap Click v Launcher?",
+        "use_he_mode": "Jak používat režim HE v Keychron Launcher?"
+      },
+      "keymap": {
+        "fn_keys_function": "Jak fungují klávesy Fn na klávesnicích Keychron?",
+        "remap_key": "Jak přemapovat klávesu v Launcher?",
+        "set_keymap_language": "Jak nastavit jazyk mapování kláves v Launcher?",
+        "use_different_function_layers": "Jak používat různé funkční vrstvy?"
+      },
+      "key_test": {
+        "custom_sounds": "Jak přizpůsobit zvuk vaší klávesnice?",
+        "perform_keyboard_key_testing": "Jak provést test kláves klávesnice v Launcher?"
+      },
+      "macro": {
+        "create_macro": "Jak vytvořit makro v Launcher?"
+      },
+      "make_mouse_factory_reset_setting": "Jak provést obnovení továrního nastavení myši v Launcheru",
+      "mouse_angle_adjustment": "Jak použít úpravu úhlu v Launcheru",
+      "mouse_firmware_update": "Návod na aktualizaci firmwaru myši",
+      "mouse_receiver_firmware_update": "Jak nahrát firmware pro přijímač Keychron",
+      "quick_start": {
+        "download_and_install_assistant": "Jak stáhnout a nainstalovat Keychron-Assistant?",
+        "set_quick_start": "Jak nastavit rychlý start v Launcher?"
+      },
+      "set_mouse_customize_buttons": "Jak nastavit vlastní tlačítka myši v Launcheru",
+      "set_mouse_debounce_time": "Jak nastavit čas debounce myši v Launcheru",
+      "set_mouse_dpi_and_polling_rate": "Jak nastavit DPI a polling rate myši v Launcheru",
+      "set_mouse_system_features_setting": "Jak nastavit systémové funkce myši v Launcheru"
+    },
+    "user_manual": "Uživatelská příručka"
+  },
+  "issue": {
+    "content": "Obsah",
+    "device": "Zařízení",
+    "email": "E-mail",
+    "tips": {
+      "content": "Obsah je povinný",
+      "device": "Zařízení je povinné",
+      "email": "Neplatná e-mailová adresa",
+      "input": "Zadejte prosím obsah",
+      "send": "Odeslaná zpráva",
+      "title": "Název je povinný"
+    },
+    "type": {
+      "1": "Nefunkční tlačítko / žádná odezva",
+      "2": "Problémy s připojením",
+      "3": "Selhání hardwaru",
+      "4": "Nevhodné rozložení / rozměry",
+      "5": "Problém s ovladačem",
+      "6": "Jiné",
+      "7": "Vyberte prosím typ dotazu"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Upravte úhel senzoru trackballu klávesnice, aby i při mírném naklonění přesně snímal pohyb ve vodorovné ose.",
+    "menu": "Nastavení úhlu",
+    "preview": "Před a po",
+    "reset": "Resetovat na 0°",
+    "title": "Nastavení úhlu"
+  },
+  "keycap": {
+    "character": "Písmenné klávesy",
+    "fnc": "Funkční klávesy",
+    "general": "Obecné",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Číselné klávesy",
+    "symbol": "Symbolové klávesy",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": "Podržení = horní klávesa (modifikátor)  ·  Klepnutí = dolní klávesa"
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Kombinace kláves",
+      "combo_description": "Vlastní klávesová zkratka",
+      "launch_app": "Spustit aplikaci",
+      "launch_app_description": "Spuštění aplikace jedním kliknutím",
+      "launch_web": "Otevřít web",
+      "launch_web_description": "Otevření webu jedním kliknutím",
+      "macro": "Makro",
+      "macro_description": "Řada akcí",
+      "remap": "Přemapovat",
+      "remap_description": "Přiřadit jinou klávesu",
+      "title": "Přemapovat {{key}}",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Zadejte stisk klávesy",
+    "knob_not_support": "Aktuální firmware nepodporuje přizpůsobení knoflíku, aktualizujte firmware.",
+    "layer": {
+      "1": "1. Stisknutím a podržením dočasně aktivujete cílovou vrstvu; po uvolnění klávesy se obnoví původní hodnota.",
+      "2": "2. Funguje pouze při aplikaci z nižší vrstvy na vyšší; aplikace z vyšší vrstvy na nižší nebude fungovat.",
+      "3": "1. Kliknutím vypnete/aktivujete cílovou vrstvu; po vypnutí cílové vrstvy se vybere nejvyšší aktivní vrstva.",
+      "4": "2. Výchozí vrstvu nelze vypnout; pokud jsou všechny vrstvy vypnuty, použije se výchozí vrstva.",
+      "5": "Funkce dlouhého stisku je stejná jako MO; funkce pětinásobného kliknutí je stejná jako TG",
+      "6": "1. Kliknutím/dlouhým stiskem aktivujete vrstvu; aktivace je možná pouze z nižší úrovně na vyšší.",
+      "7": "Snap Tap podporuje pouze klávesy s magnetickými switchi",
+      "8": "Kliknutím jednosměrně aktivujete cílovou vrstvu, bez rozlišení mezi horní a dolní vrstvou.",
+      "9": "Kliknutím na jednu položku dočasně aktivujete výchozí vrstvu cíle, bez rozlišení mezi horní a dolní vrstvou.",
+      "10": "1. Po odpojení napájení se klávesnice vrátí na výchozí vrstvu odpovídající nastavení systémového přepínače (např. Windows odpovídá vrstvě 2 a macOS vrstvě 0).",
+      "11": "2. Některé modely klávesnic nemají fyzický systémový přepínač; obvykle se vracejí na pevnou výchozí vrstvu, například vrstvu 0.",
+      "error_info": "Nastavení systému vaší klávesnice neodpovídá systému vašeho počítače; funkce modifikačních kláves se mohou změnit.",
+      "tip": "tip："
+    },
+    "modal": {
+      "combo": {
+        "description": "Vyberte jednu nebo více modifikačních kláves a jednu hlavní klávesu.",
+        "modifier_keys": "Modifikační klávesy",
+        "press_primary_key": "Stiskněte hlavní klávesu",
+        "primary_key": "Hlavní klávesa",
+        "title": "Kombinace kláves"
+      },
+      "launch_app": {
+        "app": "Aplikace",
+        "description": "Stisknutím tohoto tlačítka otevřete přiřazenou aplikaci.",
+        "no_available_apps": "Žádné dostupné aplikace",
+        "search_apps": "Hledat aplikace",
+        "title": "Spustit aplikaci"
+      },
+      "launch_web": {
+        "description": "Stisknutím tohoto tlačítka otevřete přiřazenou webovou stránku.",
+        "title": "Otevřít web",
+        "web_page_url": "URL webové stránky"
+      },
+      "macro": {
+        "description": "Nahrajte makro přímo v poli: stisknuté klávesy se zaznamenávají v pořadí.",
+        "macro_keys": "Klávesy makra",
+        "press_key": "Stiskněte klávesu k nahrání",
+        "title": "Nahrát makro"
+      },
+      "remap": {
+        "description": "Na co změnit „{{key}}“?",
+        "press_key": "Stiskněte klávesu k přiřazení",
+        "primary_keys": "Hlavní klávesy",
+        "title": "Přemapovat klávesy"
+      }
+    },
+    "modtap": {
+      "double": "Dvojité klepnutí",
+      "held": "Podržení",
+      "heldTip": "Při podržení",
+      "heldUnsupported": "V aktuálním firmwaru podporuje podržení pouze modifikační klávesy (nebo jejich kombinaci) a vrstvy MO(n)",
+      "noKey": "Nejprve vyberte klávesu na klávesnici",
+      "selectKey": "Vyberte klávesu",
+      "tap": "Klepnutí",
+      "tapTip": "Při klepnutí"
+    },
+    "reset": {
+      "all": "Potvrdit resetování všech nastavení?",
+      "single": "Potvrdit resetování nastavení této klávesy?",
+      "title": "Opravdu chcete provést resetování?"
+    },
+    "scrollWheel": {
+      "scroll": "Posouvání doleva a doprava",
+      "title": "Rolovací kolečko",
+      "volume": "Nastavení hlasitosti"
+    },
+    "sidePad": {
+      "scroll": "Posouvání nahoru a dolů",
+      "selectFirst": "Nejprve vyberte boční panel na klávesnici",
+      "title": "Boční panel",
+      "volume": "Nastavení hlasitosti"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Nejprve potvrďte aktuální obsah seznamu a poté přidejte další položku",
+      "alreadyExists": "Tato kombinace kláves již existuje",
+      "bindList": "Seznam přiřazení příkazů",
+      "disTapLayer": "Vrstvu lze nastavit pouze pro podržení",
+      "duplicateKey": "Tato klávesa je již zaznamenána",
+      "emptyList": "Kliknutím na + níže přidáte přiřazení současného stisku",
+      "emptyOutput": "Nastavte výstupní klávesu pro klepnutí nebo podržení",
+      "held": "Podržení",
+      "maxLen": "Lze zaznamenat maximálně čtyři klávesy",
+      "maxList": "Překročen maximální počet uložených položek",
+      "minLen": "Zaznamenejte alespoň dvě klávesy",
+      "noRow": "Nejprve přidejte nebo vyberte přiřazení v seznamu",
+      "selectKey": "Vyberte klávesu",
+      "tap": "Klepnutí",
+      "titlePlaceholder": "Zadejte název"
+    },
+    "tabs": {
+      "assist": "Rychlé spuštění",
+      "basic": "Základní",
+      "custom": "Vlastní",
+      "layers": "Vrstva",
+      "macro": "Makro",
+      "media": "Média",
+      "modtap": "Podržení / Klepnutí",
+      "mouse": "Myš",
+      "qmk_lighting": "Osvětlení",
+      "scroll_wheel": "Rolovací kolečko",
+      "side_pad": "Boční panel",
+      "simultaneous": "simultaneous",
+      "special": "Speciální",
+      "touchpad": "Rolovací panel",
+      "trackball": "trackball",
+      "wt_lighting": "Osvětlení"
+    },
+    "touchpad": {
+      "minScrollStep": "Minimální krok posouvání",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Vynutit gesto",
+      "forceGestureDesc": "Spouštějte výše uvedená gesta pohybem trackballu bez držení klávesy gesta",
+      "forceScroll": "Vynutit posouvání",
+      "forceScrollDesc": "Pohyb trackballu slouží k posouvání; nelze zapnout současně s vynucením gesta",
+      "gestureNotConfigured": "Nejprve nastavte a uložte gesta",
+      "layer": {
+        "distance": "Vzdálenost posouvání",
+        "distanceDesc": "Vzdálenost posouvání potřebná k přepnutí (1-80px)",
+        "distancePlaceholder": "Zadejte 1-80px",
+        "idleTime": "Doba nečinnosti",
+        "idleTimeDesc": "Automatické obnovení po nečinnosti (s)",
+        "idleTimePlaceholder": "Zadejte 0.1-3s",
+        "layer": "Cílová vrstva",
+        "layerDesc": "Při otáčení trackballem se přepne na tuto vrstvu kláves",
+        "layerPlaceholder": "Zadejte 0-{{max}}",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Obnovit výchozí",
+        "tip": "Po otočení trackballu o nastavenou vzdálenost se přepne na cílovou vrstvu; po uplynutí doby nečinnosti se automaticky obnoví původní vrstva",
+        "title": "Přepínání vrstev trackballem"
+      },
+      "maxMods": "Můžete vybrat nejvýše dvě modifikační klávesy",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Přijmout/Schválit",
+    "capture_hint": "Klikněte na oblast níže a stiskněte klávesy zkratky současně.",
+    "choose_tool": "Vyberte nástroj AI pro programování",
+    "choose_tool_desc": "Vyberte codex, claude nebo vlastní profil a prozkoumejte svůj makropad.",
+    "confirm": "Potvrdit",
+    "custom": "Vlastní {{index}}",
+    "custom_shortcut": "Vlastní zkratka",
+    "dictation": "Nastavení diktování",
+    "dictation_desc": "Tuto klávesu použijte pro hlasové zadávání. Zvolte způsob:",
+    "dictation_key": "Diktování",
+    "dictation_title": "Klávesa {{index}}: diktování",
+    "finish": "Dokončit",
+    "got_it": "Rozumím",
+    "guide": "Uživatelský průvodce",
+    "guide_preview_done": "Průvodce dokončen.",
+    "mac_dictation_image_alt": "Nastavení klávesnice na Macu: zapněte diktování, zvolte vlastní zkratku a stiskněte Command a H.",
+    "mac_dictation_step1": "Otevřete Nastavení systému › Klávesnice a zapněte diktování.",
+    "mac_dictation_step2": "V nabídce „Zkratka” zvolte „Přizpůsobit…”",
+    "mac_dictation_step3": "Stiskněte",
+    "mac_dictation_title": "Nastavení diktování na Macu",
+    "mac_setup": "Na Macu je nutné počáteční nastavení.",
+    "main_key": "Hlavní klávesa",
+    "manual_hint": "Vyberte modifikátory a poté stiskněte hlavní klávesu.",
+    "manual_select": "Nelze nahrát? Vyberte ručně",
+    "microphone_notice": "Před použitím diktování připojte mikrofon a udělte oprávnění vyžadovaná operačním systémem.",
+    "modifiers": "Modifikátory",
+    "new_chat_key": "Nová konverzace",
+    "next": "Další",
+    "open_system_settings": "Otevřít Nastavení systému",
+    "previous": "Zpět",
+    "profiles": "Profily",
+    "profile_keys": "Náhled kláves {{profile}}",
+    "profile_keys_desc": "Podívejte se, co dělá každá klávesa, a poté zvolte způsob diktování. Toto jsou příklady doporučených zkratek.",
+    "reject_key": "Odmítnout/Pauza",
+    "rerecord": "Nahrát znovu",
+    "skip_dictation": "Přeskočit klávesu diktování",
+    "skip_guide": "Přeskočit průvodce",
+    "system_dictation": "Systémové diktování",
+    "view_method": "Zobrazit návod",
+    "waiting_key": "Čekání na klávesy…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Vlastní",
+      "default_layer": "Výchozí vrstva",
+      "display": "Vyberte zobrazenou vrstvu",
+      "functional": "Skutečná funkční vrstva",
+      "funtional": "Aktuální",
+      "warn": "Pokud tlačítka nefungují, přepněte prosím systémový přepínač a znovu zapněte napájení."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": "Chcete přejít na...",
+    "connect": {
+      "1": "Připojte zařízení pomocí kabelu nebo přijímače 2.4G. \n(některé modely podporují pouze kabelový režim)",
+      "2": "Klikněte na tlačítko „Připojit“ v levém horním rohu a vyberte zařízení, které chcete nastavit."
+    },
+    "detectedKeyboardLanguage": "Zjistili jsme, že jazyk vaší klávesnice je...",
+    "guide_tip": "Postupujte podle níže uvedeného návodu pro připojení zařízení",
+    "keepCurrentSetting": "Ponechat aktuální nastavení",
+    "lang": "Jazyk rozvržení",
+    "resetSuccessContent": "Rozložení klávesnice bylo úspěšně resetováno.",
+    "resetSuccessTitle": "Resetování úspěšné",
+    "select_device": "Vyberte prosím zařízení, které chcete připojit",
+    "switchImmediately": "Přepnout"
+  },
+  "light": {
+    "ai": {
+      "generate": "Generovat",
+      "generating": "Generování",
+      "han_not_allowed": "Zadejte platné znaky.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Zadejte písmeno / číslici / symbol",
+      "tip": "Zadejte znak a klikněte na Generovat. Znak se zobrazí uprostřed hlavního bloku kláves podle aktuálního rozložení klávesnice."
+    },
+    "brightness": "Jas",
+    "color": "Barva",
+    "common": {
+      "setting_color": "Nastavení barvy"
+    },
+    "commonColor": "Běžné barvy",
+    "customColor": "Definovat barvy",
+    "decorate_light": {
+      "0": "Žádné",
+      "1": "Stálý",
+      "2": "Dýchání",
+      "3": "Cyklus odstínů",
+      "4": "Dostihy"
+    },
+    "effect": "Efekt",
+    "effect speed": "Rychlost",
+    "hue": "Chromatičnost",
+    "layer2": "RGB zóna",
+    "led": {
+      "sub": {
+        "title": "Tip: Při nastavování barvy LED pásku jej prosím vyberte níže."
+      },
+      "title": "Světelný pásek"
+    },
+    "level": "Úroveň",
+    "mix": {
+      "config": "Nastavení světelných efektů",
+      "hxxg": {
+        "hue": "Odstín",
+        "saturability": "Sytost",
+        "speed": "Rychlost"
+      },
+      "rk": "Tato funkce umožňuje nastavit na stejné klávesnici 2 různé klávesové zóny pro různé RGB světelné efekty. Pro každou zónu můžete nastavit různé časové intervaly ve smyčce a každý časový interval lze nastavit s různými RGB světelnými efekty.",
+      "timeLine": {
+        "second_tips": "Nastavená doba je příliš krátká či příliš dlouhá.",
+        "title": "Časová osa"
+      },
+      "verify_duration": {
+        "tip1": "Vstupní hodnota by měla být číslo větší než 1 a menší než 99!",
+        "tip2": "Lze zadat pouze dvě desetinná místa",
+        "tip3": "Zadaná hodnota je příliš velká.",
+        "tip4": "Zadaná hodnota je příliš malá."
+      }
+    },
+    "notSupport": "Zařízení nepodporuje nastavení světla",
+    "perkey": {
+      "effect": "Výběr efektu",
+      "effects": {
+        "0": "Obecné",
+        "1": "Dýchání",
+        "2": "Odezva jednoho tlačítka",
+        "3": "Odezva sousedící klávesy",
+        "4": "Celá klávesnice"
+      },
+      "redo": "opakovat",
+      "region": "Výběr oblasti",
+      "region_select": "Vyberte oblast",
+      "region_tip": "Vyberte oblast na klávesnici a nastavte barvu. Kliknutím na tlačítko Uložit změníte barvu příslušné oblasti.",
+      "rk": "Barvu každého tlačítka lze nastavit individuálně. Barvu tlačítka můžete změnit tak, že jej vyberete, kliknete na oblast, kde je barva nastavena, změníte barvu a uložíte ji.",
+      "save_warn": "Příliš mnoho zón RGB, prosím, smažte některé zóny RGB a zkuste to znovu.",
+      "select_tip": "Vybrané tlačítko nevytvoří oblast",
+      "select_warn": "Vyberte tlačítko",
+      "undo": "zpět"
+    },
+    "saturation": "Sytost",
+    "settingAllBrightnessArea": "Nastavení jasu všech zón",
+    "tabs": {
+      "ai_light": "Světelné efekty AI",
+      "decorate_light": "Ozdobné světlo",
+      "indication": "Indikátorové lampy",
+      "led_light": "Ovládání světelného pásku",
+      "mix_rgb": "Mix RGB",
+      "perkey_rgb": "RGB pro každou klávesu",
+      "screen": "Úprava obrazovky",
+      "selection": "Podsvícení",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Jas"
+  },
+  "lights": {
+    "0. None": "Žádné",
+    "1. Solid Color": "Jednobarevné",
+    "10. Cycle Pinwheel": "Cyklus větrník",
+    "11. Cycle Spiral": "Cyklus spirála",
+    "12. Dual Beacon": "Dvojitý maják",
+    "13. Rainbow Beacon": "Duhový maják",
+    "14. Jellybean Raindrops": "Kapky deště",
+    "15. Pixel Rain": "Pixelový déšť",
+    "16. Typing Heatmap": "Teplotní mapa psaní",
+    "17. Digital Rain": "Digitální rain",
+    "18. Reactive Simple": "Reaktivní jednoduchý",
+    "19. Reactive Multiwide": "Reaktivní víceúrovňový",
+    "2. Breathing": "Dýchání",
+    "20. Reactive Multinexus": "Reaktivní multinexus",
+    "21. Splash": "Jednobarevný rozstřik",
+    "22. Solid Splash": "Stálý rozstřik",
+    "23. Per Key Rgb": "Jednotlivé klávesy RGB",
+    "3. Band Spiral Val": "Spirála",
+    "4. Cycle All": "Úplný cyklus",
+    "5. Cycle Left Right": "Cyklus vlevo-vpravo",
+    "6. Cycle Up Down": "Cyklus nahoru-dolů",
+    "7. Rainbow Moving Chevron": "Duhový přechod",
+    "8. Cycle Out In": "Cyklus ven a dovnitř",
+    "9. Cycle Out In Dual": "Cyklus duální vnějšek-vnitřek"
+  },
+  "macro": {
+    "allchar": "Všechny znaky",
+    "anyKey": "Zastavit libovolnou klávesou",
+    "closeDelay": "Zakázat zpoždění",
+    "code": "Zadání kódu",
+    "common": {
+      "flash": "Nahrát",
+      "title": "Chcete-li přiřadit makro, vyberte jej a poté klikněte na tlačítko myši výše."
+    },
+    "config": "Konfigurace",
+    "delay": "Zpoždění",
+    "delaySet": "Časové zpoždění",
+    "dynamicDelay": "Dynamické zpoždění",
+    "endREC": "Zastavit nahrávání",
+    "enterDown": "Vložit dolů",
+    "enterUp": "Vložit nahoru",
+    "fixedDelay": "Pevné zpoždění",
+    "hold": "Zastavit uvolněním",
+    "inputdelay": "Zadání doby zpoždění",
+    "inputtexct": "Zadejte text",
+    "insertDelay": "Vložení zpoždění",
+    "keydown": "Stisknout",
+    "keyup": "Uvolnit",
+    "loopCount": "Počet smyček",
+    "loopCurrentDown": "Stiskněte tlačítko Stop",
+    "loopDown": "Libovolná klávesa Stop",
+    "loopOne": "Jednorázová smyčka",
+    "loopSet": "Nastavení smyčky",
+    "loopUp": "Uvolněte tlačítko Stop",
+    "macroReccord": "Záznam makra",
+    "macroSetup": "Nastavení makra",
+    "mouse": "Myš",
+    "notEqual": "Nebylo detektováno, že byla klávesa uvolněna. Pokračovat?",
+    "record": "Nahrávání",
+    "rename": "Přejmenovat",
+    "save": "Uložit",
+    "setRepeatCount": "Počet opakování",
+    "specialText": "Textová specifičnost",
+    "startREC": "Spustit nahrávání",
+    "stop": "Zastavit",
+    "text": "Text",
+    "texttype": "Lze zadávat pouze anglická písmena, číslice a základní symboly.",
+    "tip": {
+      "clickCopy": "Kliknutím zkopírujete text",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Zde pevné zpoždění znamená, že je zabudováno do každé události a událost obsahuje zpožděnou událost.",
+      "keyDelay": "Zpoždění: {200}, Jednotka: MS",
+      "keyDown": "Resetovat: {-KC_A}",
+      "keyText": "Text: ABCDEF",
+      "keyUp": "Stiskněte: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Zadejte makro, které chcete spustit..",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Zastavit opětovným stiskem"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Magnetický",
+      "mechanical": "Mechanický",
+      "tip": "tip",
+      "title": "Statistika switchů"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Spuštění kalibrace",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Některé ovládací prvky, například pětisměrný knoflík, nevyžadují kalibraci.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Nastavení křivky analogu",
+      "save": "Uložit křivku",
+      "title": "Nastavení křivky joysticku"
+    },
+    "directive": {
+      "bottomBack": "Odraz zpět",
+      "bottomIn": "Vstup zespodu",
+      "bottomOut": "Dosáhnout dna",
+      "trigger": "Spouštěč spuštění"
+    },
+    "distance": {
+      "advance_mode": "Pokročilý režim",
+      "basic_mode": "Základní",
+      "current": "Aktuální klávesy",
+      "globalDis": "Nastavit všechny operační vzdálenosti",
+      "globalRt": "Nastavit všechny spouštěče kláves",
+      "limitTip": "Hodnota překročila limit. Zadejte ji prosím znovu.",
+      "magnet_calibrate": "Ukázka spouště",
+      "magnet_calibrate_point": "Bod spuštění",
+      "magnet_calibrate_tip": "Ukázka spouště podporuje pouze jednu klávesu",
+      "magnet_calibrate_tip_desc": "Vyberte klávesu a zapnutím spínacího tlačítka vpravo nahoře předveďte spuštění vybrané klávesy.",
+      "magnet_calibrate_tip_empty": "Vyberte klávesu",
+      "profile_help": "Stisknutím kláves „fn“ + „p“ + „z / x / c“ můžete rychle přepnout profil na profil 1 / 2 / 3.",
+      "result": "Hodnoty vstupních kláves",
+      "sensitive": "Citlivost",
+      "setting": "Nastavení vzdálenosti aktivace",
+      "show_mode_dis": "Aktivační vzdálenost",
+      "show_mode_hide": "Žádná data",
+      "show_mode_rt": "Rapid Trigger",
+      "speed_trigger": "Rychlá spoušť",
+      "trigger_distance": "(Stiskněte) Vzdálenost spouště",
+      "trigger_distance_reset": "(Uvolnění) Vzdálenost resetování",
+      "trigger_distance_twice": "(Stiskněte) Vzdálenost spouště"
+    },
+    "dkr": {
+      "desc": "Max trigger count",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Vymazat mapování",
+      "left_emu": "Emulovat levý",
+      "reflect": {
+        "conflict": "Klávesa je již nastavena"
+      },
+      "titles": {
+        "1": "Výběr tlačítka joysticku",
+        "2": "Nastavení tlačítka joysticku",
+        "4": "Povolení nebo zakázání tlačítek klávesnice",
+        "5": "Povolte, pokud můžete psát při simulaci joysticku, zakažte, pokud nemůžete psát při simulaci joysticku.",
+        "6": "Ukázka efektu joysticku",
+        "7": "Funkce rozpoznání ovladače",
+        "8": "1. Po deaktivaci již klávesnice nebude rozpoznána jako ovladač.",
+        "9": "2. Po provedení jakýchkoli operací souvisejících s touto funkcí je nutné odpojit a znovu připojit kabel, aby se změny projevily.",
+        "10": "Standardní ovladač",
+        "11": "Ovladač Xbox",
+        "12": "Výběr režimu ovladače",
+        "13": "Po přepnutí do režimu ovladače je nutné odpojit a znovu připojit kabel, aby se změna projevila.",
+        "xbox": "1. Změny se projeví až po odpojení a opětovném připojení kabelu při zapnutí nebo vypnutí Xboxu.</br>2. Xbox není kompatibilní se systémem macOS."
+      }
+    },
+    "mode": {
+      "default": "Výchozí",
+      "gamepad": "Herní ovladač",
+      "gaming": "Herní"
+    },
+    "multi_cmd": {
+      "b": "Dole vevnitř",
+      "fulfilled": "Nedostatek místa. Smažte existující příkaz pro možnost přidání nového.",
+      "list": "Seznam přidělených příkazů",
+      "setting": "Více příkazů jednou klávesou",
+      "test": "Testovací klávesy"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy podporuje pouze klávesy s magnetickými switchi",
+      "only_support_magnetic": "Jsou vybrány klávesy s mechanickými switchi. Tato nabídka podporuje pouze klávesy s magnetickými switchi."
+    },
+    "profile": "Konfigurace",
+    "rename": "Přejmenovat",
+    "simulate": "Simulovat",
+    "snap_tap": {
+      "absolute_priority": "Absolutní priorita",
+      "AP": "Přiřaďte jedné ze dvou kláves vyšší prioritu spuštění při současném stisknutí.</br>*Prioritu přepnete kliknutím na ikonu ve středu klávesy.",
+      "cancel_mode": "Neutrální",
+      "CM": "Můžete nastavit dvě tlačítka. Při současném stisknutí obou tlačítek se nespustí ani jedno z nich.",
+      "create": "vytvořit",
+      "key_exist": "Konfigurační klíč existuje",
+      "last_key_priority": "Priorita poslední klávesy",
+      "LKP": "Při výběru dvou kláves jsou dvě klávesy svázány tak, aby poslední spuštěná klávesa zůstala spuštěná a druhá klávesa byla uvolněna.",
+      "SC": "Dvě klávesy můžete nastavit tak, aby při současném stisknutí obou kláves bylo možné, aby se jedna stisknutá hlouběji spustila a druhá resetovala.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Opravdu chcete přepnout?",
+    "sure_switch_gamepad_desc": "Po přepnutí do režimu herního ovladače přestanou některá tlačítka fungovat.",
+    "tab": {
+      "calibration": "Kalibrace",
+      "curve": "Křivka",
+      "distance": "Vzdálenost aktivace",
+      "exit_calibration": "Ukončení kalibrace",
+      "joystick_reflect": "Analogový gamepad",
+      "multi_cmd": "Více příkazů jednou klávesou",
+      "snap_tap": "Akce přichycení",
+      "toggle": "Dlouhé stisknutí přepínače",
+      "toggle_tip": "Tato funkce umožňuje jedním stiskem spustit klávesu v rychlém sledu.",
+      "turbo": "Turbo",
+      "turbo_tip": "Při stisknutí tlačítka vytváří efekt nepřetržitého klikání"
+    },
+    "toggle": {
+      "drk_guide_tip": "Tato funkce umožňuje, aby čím hlouběji klávesu stisknete, tím vícekrát se spustí.",
+      "keySpeed": {
+        "times": "Maximální počet spuštění",
+        "title": "Rychlost stisku kláves",
+        "unit": "krát"
+      },
+      "selected": "Vybrané klávesy",
+      "set": "Nastavené klávesy",
+      "title": "Zapnuto"
+    }
+  },
+  "menu": {
+    "addconnect": "Přidat zařízení",
+    "assist": "Rychlý start",
+    "bluetooth_firmware": "Bezdrátový firmware",
+    "disconnect": "Odpojeno",
+    "expTools": "Rozšiřující nástroje",
+    "fr_firmware": "Aktualizace přijímače",
+    "help": "Centrum nápovědy",
+    "issue": "Nahlášení chyby",
+    "keyboard_advance": "Pokročilý režim",
+    "keyboard_firmware": "Aktualizace firmwaru",
+    "keyboard_he": "Magnetické funkce",
+    "keyboard_light": "Osvětlení",
+    "keyboard_macro": "Makra klávesnice",
+    "keyboard_map": "Klávesy",
+    "keyboard_test": "Test kláves",
+    "keyset": "Action",
+    "scroll": "Vylepšené rolování",
+    "setting": "Nastavení",
+    "switchSetting": "Nastavení přepínače"
+  },
+  "mouse": {
+    "batteryLife": "výdrž baterie",
+    "common": {
+      "disableKey": "Opravdu chcete toto tlačítko deaktivovat?",
+      "resetAll": "Tato operace odstraní všechna uložená data. Pokračovat?",
+      "resetBtn": "Obnovit výchozí nastavení?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Kabelové",
+      "customDPITips": "Vlastní hodnoty DPI lze nastavit a přiřadit konkrétním tlačítkům; podržením tlačítka se aktivuje příslušné nastavení.",
+      "dpiTip": "DPI (dots per inch) nastavuje citlivost kurzoru — vyšší hodnota posune kurzor dále při stejném pohybu ruky.",
+      "gear": "Úrovně",
+      "previousSetting": "Pokud po dobu {{time}} sekund nedojde k žádné akci, dojde k automatickému potvrzení. Kliknutím na „Zpět“ se vrátíte k předchozímu nastavení.",
+      "properties": "Systémové nastavení myši",
+      "properties_open": "Otevřít systémové nastavení myši",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Rychlost odezvy",
+      "reportRateDesc": "Podporuje až 8000Hz",
+      "reportTip": "Nastavte, jak často zařízení odesílá hlášení do počítače.",
+      "title": "Nastavení DPI",
+      "wireless": "2.4GHz",
+      "xyTip": "DPI osy X řídí citlivost kurzoru ve vodorovném směru; DPI osy Y řídí svislý směr.",
+      "xy_split_label": "Rozdělení X/Y"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Typický",
+      "custom_mode": "Vlastní",
+      "desc": "Dynamicky upravuje citlivost kurzoru podle aktuální rychlosti pohybu myši.",
+      "jump_mode": "Skokový",
+      "mode": "Výběr režimu",
+      "multiplier": "Výstupní násobitel",
+      "natural_mode": "Postupný",
+      "speed": "Vstupní rychlost",
+      "title": "Dynamické DPI"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Hluboký",
+      "distinguish_key": "Nezávislé levé/pravé tlačítko",
+      "gear": "stupeň",
+      "left_btn": "Levé tlačítko",
+      "light_blocked": "Optická dráha blokována",
+      "light_desc": "V klidu je světelný paprsek blokován, takže se nezaregistruje žádné kliknutí. Stisknutím tlačítka uvolníte dráhu — světlo dopadne na senzor a spustí kliknutí, bez kovových kontaktů, které by se opotřebovávaly nebo časem způsobovaly dvojité kliknutí.",
+      "light_led": "LED",
+      "light_mode": "Optický",
+      "light_pd": "Světelný senzor",
+      "light_triggered": "Spuštěno",
+      "magnet_desc": "Zvolte, jak hluboko je třeba stisknout, než se zaregistruje kliknutí.",
+      "magnet_mode": "Magnetický",
+      "motor_desc": "Nastavte sílu vibrací.",
+      "motor_tip": "Nastavte sílu vibrací.",
+      "motor_trigger": "Haptická odezva",
+      "off": "OFF",
+      "right_btn": "Pravé tlačítko",
+      "rt_desc": "Nastavte vzdálenost pohybu potřebnou k uvolnění a opětovnému spuštění.",
+      "rt_tip1": "Rapid Trigger:</br>Po zaregistrování prvního kliknutí se tlačítko uvolní, jakmile se zvedne o nastavenou vzdálenost, a opětovným stisknutím o nastavenou vzdálenost vyvoláte další kliknutí. Tlačítko není nutné zcela uvolnit.</br>Vzdálenost aktivace určuje, jak hluboko je třeba stisknout pro první kliknutí. Rapid Trigger určuje, o kolik je třeba tlačítkem pohnout k uvolnění a opětovnému spuštění.",
+      "rt_tip2": "Sdílený limit zdvihu:</br>Součet nastavené vzdálenosti aktivace a vzdálenosti Rapid Trigger nesmí překročit celkový zdvih (pokud je například celkový zdvih 12 stupňů a vzdálenost aktivace je nastavena na 5 stupňů, lze Rapid Trigger nastavit maximálně na 7 stupňů).",
+      "shared_btn": "Tlačítka myši",
+      "title": "Nastavení spuštění tlačítek myši",
+      "travel_easy": "Snadné spuštění",
+      "travel_easy_tip": "I lehký stisk se může zaregistrovat jako kliknutí. Prst položený na tlačítku může způsobit nechtěná kliknutí (např. nechtěný výstřel ve hře nebo kliknutí na položku omylem). V takovém případě zvětšete vzdálenost aktivace.",
+      "travel_hard": "Obtížné spuštění",
+      "travel_hard_tip": "K zaregistrování kliknutí je potřeba hlubší stisk. Lehké stisky se nemusí zaregistrovat (např. zmeškaný výstřel ve hře nebo nutnost stisknout znovu pro výběr položky). V takovém případě zmenšete vzdálenost aktivace.",
+      "travel_recommend": "Doporučeno",
+      "travel_recommend_tip": "Doporučeno",
+      "travel_tip": "Snadno dojde k nechtěnému spuštění",
+      "trigger_point": "Nastavení aktivace",
+      "trigger_travel": "Vzdálenost aktivace"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "{{count}} kliknutí",
+      "current_level": "Úroveň",
+      "hold": "Podržení",
+      "idle": "Pro vyzkoušení stiskněte tlačítko myši",
+      "last_hold": "Poslední podržení",
+      "optical_title": "Optický signál",
+      "press_level": "Aktivace: úroveň {{level}}",
+      "reset": "Kliknutím vynulujete",
+      "travel_title": "Aktuální zdvih"
+    },
+    "key": {
+      "backward": "Zpět",
+      "brightnessDown": "Snížit jas",
+      "brightnessUp": "Zvýšit jas",
+      "calculate": "Kalkulačka",
+      "colorSwitch": "Přepínání barvy světelného efektu",
+      "copy": "Kopírovat",
+      "customDpi": "Vlastní DPI",
+      "cut": "Vyjmout",
+      "default": "Výchozí",
+      "dock": "Dock Zap/Vyp",
+      "downScroll": "Posunout dolů",
+      "dpiLoop": "Procházet DPI",
+      "email": "Pošta",
+      "fn": "Fn",
+      "forward": "Vpřed",
+      "he": "Opticko/magnetický mikrospínač",
+      "home": "Zobrazit plochu",
+      "homePage": "Otevřít domovskou stránku",
+      "launchPad": "Launchpad",
+      "left": "Levé tlačítko myši",
+      "leftClick": "Kliknutí levým tlačítkem myši",
+      "leftDouble": "Dvojité levé kliknutí",
+      "leftLock": "Uzamčení levého tlačítka",
+      "leftScroll": "Posun doleva",
+      "leftScrollSustain": "Nepřetržité rolování vlevo",
+      "leftTilt": "Levý náklon",
+      "left_lock": "Uzamčení levého tlačítka",
+      "lickDoubleClick": "Dvojité levé kliknutí",
+      "light": "Efekt lampy",
+      "lightModeSwitch": "Cyklické barevné dýchání",
+      "loop": "Smyčka",
+      "loopColorfulBreathing": "Cyklické barevné dýchání",
+      "loopDpi": "Procházet DPI",
+      "loopOpticalMagnetic": "Cyklus opticko-magnetický",
+      "loopPollingRate": "Procházet polling rate",
+      "middle": "Prostřední tlačítko myši",
+      "middleClick": "Kliknutí kolečkem myši",
+      "modeToggleAll": "Přepínat optický/magnetický režim",
+      "mute": "Ztlumit",
+      "myComputer": "Můj počítač",
+      "next": "Další",
+      "nextDpi": "Další DPI",
+      "nextPollingRate": "Další polling rate",
+      "pageDown": "Stránka dolů",
+      "pageUp": "Stránka nahoru",
+      "paste": "Vložit",
+      "pause": "Přehrávání/pauza",
+      "player": "přehrávač",
+      "prevDpi": "Předchozí DPI",
+      "previous": "Předchozí",
+      "prevPollingRate": "Předchozí úroveň odezvy",
+      "refresh": "Obnovit",
+      "restoreFactory": "Obnovit tovární nastavení",
+      "right": "Pravé tlačítko myši",
+      "rightClick": "Kliknutí pravým tlačítkem myši",
+      "rightScroll": "Posunout doprava",
+      "rightScrollSustain": "Nepřetržité rolování vpravo",
+      "rightTilt": "Pravý náklon",
+      "screenshot": "Snímek obrazovky",
+      "scrollLeftClick": "Pravý náklon",
+      "scrollRightClick": "Levý náklon",
+      "sideKey": "Boční tlačítko",
+      "speedSwitch": "Přepínání rychlosti světelného efektu",
+      "stop": "Zastavit",
+      "swichLight": "Přepínání světelných efektů",
+      "switchApp": "Přepnutí aplikace",
+      "task": "Ovládací centrum",
+      "trackballToScroll": "Trackball na posouvání",
+      "upScroll": "Posun nahoru",
+      "volumeDown": "Snížit hlasitost",
+      "volumeUp": "Zvýšit hlasitost",
+      "webLessen": "Oddálit",
+      "webMagnify": "Přiblížit"
+    },
+    "keyboard": "Klávesnice",
+    "key_fun": {
+      "basic": "Základní tlačítka",
+      "disable": "Deaktivovat tlačítko",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Herní klávesy",
+      "game_tip": "Podržením namapované klávesy opakovaně vysíláte vybrané stisky kláves s nastavitelným počtem a rychlostí.",
+      "keyboard": "Kombinace kláves",
+      "keyboard_tip": "Vyberte jednu nebo více modifikačních kláves a poté přidejte standardní klávesu. Klikněte do pole a stiskněte klávesu, nebo ji vyberte vpravo.",
+      "macro": "Makro",
+      "media": "Multimediální klávesy",
+      "pollingRate": "Frekvence",
+      "profile": "Profil",
+      "sensitive": "Citlivost",
+      "shortCut": "Klávesové zkratky"
+    },
+    "key_game": {
+      "count": "Počet",
+      "infinite": "Neomezeno",
+      "rate": "Rychlost"
+    },
+    "light": {
+      "colorFlowing": "Warwick Streamer",
+      "flashLight": "Blikající neonová světla",
+      "fullColorCycle": "Plný barevný cyklus",
+      "soleBreathe": "Dýchání",
+      "soleFlowing": "Dostihy",
+      "soleLight": "Jednobarevné"
+    },
+    "macro": {
+      "isEmpty": "Záznam nemůže být prázdný"
+    },
+    "menu": {
+      "angle": "Úprava úhlu",
+      "dpi": "Nastavení DPI",
+      "gestures": "Gesture",
+      "he": "Režim MagOptic",
+      "key": "Přizpůsobení",
+      "light": "Nastavení světelných efektů",
+      "macro": "Nastavení makra",
+      "poll_rate": "Polling rate",
+      "profile": "Profil",
+      "sys": "Pokročilé"
+    },
+    "mouse": "Myš",
+    "polling_rate": {
+      "daily": "Kancelář",
+      "fps20k": "Režim vzorkování senzoru",
+      "game": "Herní",
+      "office_mode": "Standardní režim",
+      "office_mode_desc": "Plynulý provoz se stabilním skenováním.",
+      "rage_content": "Po zapnutí soutěžního režimu se zvýší spotřeba energie.",
+      "rage_desc": "Skenovací frekvence senzoru ≥20K pro nižší latenci a vyšší přesnost. Spotřebuje více energie.",
+      "rage_mode": "Soutěžní režim",
+      "rage_title": "Potvrdit zapnutí soutěžního režimu?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Změnit ikonu",
+      "selectMode": "Vybrat režim"
+    },
+    "scroll": {
+      "acceleration": "Zrychlení rychlosti",
+      "consecutive_times": "Počet nepřetržitých rolování",
+      "demo": "Ukázka rolování",
+      "direction": "Směr rolování",
+      "duration": "Doba trvání rolování",
+      "interval": "Interval rolování (ms)",
+      "scroll": "Vodorovné rolování",
+      "speed": "Rychlost rolování",
+      "step": "Minimální krok rolování",
+      "tip_acceleration": "Nastavte zrychlení rolování jako násobek aktuální hodnoty.",
+      "tip_consecutive_times": "Po nepřetržitém rolování se automaticky přepne na plynulé rolování",
+      "tip_demo": "Zde si můžete vyzkoušet nastavení vylepšené vlny",
+      "tip_direction": "Změňte směr rolování myši",
+      "tip_disconnect": "Pro použití vylepšeného rolování je nutné stáhnout aplikaci Assist",
+      "tip_interval": "Interval mezi nepřetržitým rolováním",
+      "tip_speed": "Zvyšte rychlost rolování"
+    },
+    "shortcut_tooltip": {
+      "general": "Následující nastavení funkcí se projeví pouze na noteboocích Mac a Windows (ne na stolních počítačích).",
+      "mac": "Následující nastavení funkcí se projeví pouze v systému Mac",
+      "win": "Následující nastavení funkcí se projeví pouze v systému Windows"
+    },
+    "sys": {
+      "angle": "Úprava úhlu",
+      "angle_correction_after": "Po úpravě",
+      "angle_correction_no": "Před úpravou",
+      "angle_preview": "Před & po",
+      "angle_reset_btn": "Resetovat na 0°",
+      "backward": "Obrácený",
+      "battery_indicator": "Indikátor baterie",
+      "delay": "Doba odezvy",
+      "forward": "Standardní",
+      "funConfig": "Systémové funkce",
+      "keyResponseTime": "Doba odezvy klávesy",
+      "leftLock": "Uzamknout levé tlačítko myši",
+      "line": "Přichycení úhlu",
+      "lock": "Uzamknout",
+      "lod": "Vzdálenost zdvihu",
+      "motion": "Synchronizace pohybu",
+      "pairBond": "Zkratka pro párování",
+      "pairLimit": "Párovací klávesy podporují pouze 1–3 klávesy",
+      "power": "Správa napájení",
+      "respSeconds": "Doba odezvy (ms)",
+      "scroll": "Směr rolování",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Výkon snímače",
+      "sleep": "Spánek zařízení",
+      "unlock": "Odemknout",
+      "wave": "Řízení zvlnění"
+    },
+    "tip": {
+      "leftLock": "Konfigurace levého tlačítka myši je uzamčena a nelze ji konfigurovat."
+    },
+    "tips": {
+      "advanceDelayDesc": "V pokročilém režimu můžete pro každou klávesu jednotlivě nastavit nezávislou odezvu se zpožděním.",
+      "angleDesc": "Upravte úhel senzoru myši tak, aby myš držená v mírném náklonu stále přesně sledovala pohyb na vodorovné ose.",
+      "delayDesc": "Nastavte zpoždění, abyste zabránili falešnému spuštění při rychlém klikání/chvění myši.",
+      "factorySetDesc": "Kliknutím vymažete aktuální nastavení zařízení a obnovíte tovární nastavení",
+      "fps20kDesc": "Senzor myši snímá 20 000 snímků povrchu podložky za sekundu, což zajišťuje přesné a plynulé sledování pohybů myši.",
+      "indicatorDesc": "Tento přepínač řídí pouze zobrazení běžného stavu baterie a neovlivňuje upozornění na nízkou baterii.",
+      "leftLockDesc": "Když je zapnutý zámek levého kliknutí, levé tlačítko nelze přemapovat.",
+      "lineDesc": "Inteligentně filtruje drobné chvění ruky, aby snížilo odchylku trajektorie na vodorovné a svislé ose.",
+      "lodCurr": "Aktuální vzdálenost zdvihu myši",
+      "lodDesc": "Maximální výška, ve které je pohyb myši stále detekován a sledován.",
+      "motionDesc": "Synchronizuje vstup senzoru s odezvou systému, aby snížila trhání nebo zpoždění kurzoru.",
+      "pairBondDesc": "Přizpůsobte si kombinaci kláves a jejím současným stisknutím na 4 sekundy vstupte do režimu párování Bluetooth/2.4G.",
+      "scrollDirDesc": "Směr pohybu obsahu na obrazovce při rolování kolečkem myši nahoru nebo dolů",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Zvyšuje přesnost a stabilitu myši při kreslení lineárních, kruhových a dalších trajektorií.",
+      "sleepDesc": "Podporuje automatický spánek, když je zařízení v bezdrátovém režimu nečinné po stanovenou dobu.",
+      "waveDesc": "Omezuje zvlněné stopy kurzoru způsobené chvěním ruky pro plynulejší pohyb."
+    },
+    "wheel": {
+      "adjustTimeout": "Časový limit kalibrace",
+      "sensitivity": "Citlivost"
+    }
+  },
+  "notify": {
+    "emptyHid": "Není vybráno žádné zařízení HID",
+    "fail": "Neúspěch",
+    "fr_not_connect": "Po přechodu zařízení do režimu spánku nelze ovladač používat; zařízení můžete probudit dotykem kteréhokoli z jeho tlačítek",
+    "hidAlreadyConnected": "Připojeno zařízení HID",
+    "hidConfNotBrand": "Tato značka není aktuálně podporována",
+    "hidConfNotFound": "Nebyla nalezena platná konfigurace zařízení HID",
+    "hidDeviceNotFount": "HID zařízení není přítomno",
+    "hidUnconnected": "Zařízení HID není připojeno",
+    "import": {
+      "layout": "Rozložení klávesnice bylo úspěšně importováno.",
+      "title": "Import úspěšný"
+    },
+    "invalid_macro_json": "Neplatná konfigurace",
+    "invalid_rgb_json": "Nesprávná konfigurace",
+    "keyboard_not_support_wireless": "Firmware klávesnice v současné době nepodporuje bezdrátové připojení.",
+    "keycodeNotFound": "Chyba konfigurace klíčového kódu",
+    "limited": "Překročen maximální limit",
+    "macroSizeLimit": "Velikost makra přesahuje dostupnou velikost",
+    "notSupportHid": "Zařízení nepodporuje služby HID",
+    "select_key": "Please select a button first",
+    "sleep": "Není připojeno žádné zařízení nebo je zařízení v režimu spánku.",
+    "success": "Úspěch",
+    "success_competitive": "Přepnuto do soutěžního režimu",
+    "success_connect": "Připojení úspěšné",
+    "success_office": "Přepnuto do standardního režimu",
+    "unknownErr": "Neznámá chyba"
+  },
+  "onboarding": {
+    "completed": "Průvodce dokončen 🎉",
+    "connect": {
+      "description": "Připojte klávesnici k počítači USB kabelem.",
+      "title": "Připojte klávesnici"
+    },
+    "entry": "Začínáme",
+    "flow": {
+      "connect": "Připojit zařízení",
+      "keymap": "Přemapovat klávesy",
+      "light": "Efekty podsvícení"
+    },
+    "hint": "Klikněte na zvýrazněnou oblast pro dokončení akce, nebo průvodce přeskočte.",
+    "keymap": {
+      "select_a": {
+        "description": "Kliknutím na „A“ v panelu funkcí níže přemapujete mezerník.",
+        "title": "Krok 2 · Přemapovat na „A“"
+      },
+      "select_space": {
+        "description": "Kliknutím na mezerník ve spodní části klávesnice jej vyberte.",
+        "title": "Krok 1 · Vyberte mezerník"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Pomocí výběru barev vpravo nastavte barvu na zelenou.",
+        "title": "Krok 2 · Nastavte zelenou"
+      },
+      "select_static": {
+        "description": "Z efektů podsvícení níže vyberte „Plnou barvu“.",
+        "title": "Krok 1 · Vyberte „Plnou barvu“"
+      }
+    },
+    "skip": "Přeskočit průvodce",
+    "step": "KROK"
+  },
+  "os_key_switch": {
+    "cancel": "Zrušit",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Aktuální systém: {{os}}",
+    "desc": {
+      "mac": "Změnit klávesy Alt a Win na Opt a Cmd?",
+      "win": "Změnit klávesy Opt a Cmd na Alt a Win?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Přepnutí rozložení kláves",
+    "title": {
+      "mac": "Na tomto počítači byl zjištěn systém macOS",
+      "win": "Na tomto počítači byl zjištěn systém Windows"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "Formát obrázku může být pouze PNG, JPG nebo GIF"
+    },
+    "resolution": {
+      "limit": "Velikost obrázku nesmí překročit 240×240"
+    },
+    "size": {
+      "limit": "Velikost souboru obrázku nesmí překročit 300KB"
+    },
+    "upload": {
+      "format": "PNG nebo JPG (max. 500KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Tato funkce umožňuje vybrat maximálně {{count}} kláves"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Interval skenování"
+    },
+    "file_extra_properties_not_supported": "Soubor obsahuje nepodporované atributy.",
+    "file_import_failed": "Import souboru se nezdařil",
+    "file_upload_no_config_file": "Konfigurační soubor nebyl nalezen. Nahrajte jej prosím.",
+    "info": "Informace o zařízení",
+    "infos": {
+      "bluVersion": "Verze Bluetooth",
+      "deviceDesc": "Verze firmwaru",
+      "name": "Název"
+    },
+    "json_config": "Nastavení Json",
+    "lng": "Jazyk",
+    "log": "Poznámky ke spuštění",
+    "onlyview": "Konfiguraci této klávesnice nelze upravit.",
+    "other": "Jiné",
+    "others": {
+      "debounce": {
+        "name": "Odezva se zpožděním klávesy",
+        "tip": "Po zapnutí lze minimální odezvu se zpožděním nastavit na 0ms",
+        "title": "Upravit minimální hodnotu",
+        "warning": {
+          "title": "Opravdu to chcete zapnout?"
+        }
+      }
+    },
+    "theme": "Vzhled",
+    "updateLog": "Historie verzí"
+  },
+  "snap": {
+    "list": "Seznam přiřazení příkazů"
+  },
+  "test": {
+    "btn": {
+      "reset": "Otestovat znovu",
+      "reset_bindings": "Vymazat vazby"
+    },
+    "msg": {
+      "bind_success": "{{count}} kláves bylo přiřazeno k {{audioName}}",
+      "bind_success_single": "Klávesa {{keyName}} byla přiřazena k {{audioName}}",
+      "no_key_selected": "Nejprve prosím vyberte klávesu k přiřazení",
+      "reset_success": "Reset úspěšný",
+      "storage_full": "Nedostatek úložného prostoru",
+      "unsupported_format": "Nepodporovaný formát zvuku. Použijte prosím MP3, WAV, OGG nebo M4A.",
+      "upload_success": "Zvuk byl úspěšně nahrán"
+    },
+    "per_key_sound": {
+      "desc": "Přiřaďte každé klávese jedinečný zvuk. Když je tato funkce vypnutá, všechny klávesy použijí výchozí vybraný zvuk.",
+      "tip": "V režimu jiném než Test Matrix lze nastavit pouze jednotný zvuk odezvy kláves."
+    },
+    "sound": {
+      "tip": "Když je přepínač zapnutý, testování kláves bude doprovázeno zvukovou zpětnou vazbou a můžete si vybrat svůj oblíbený zvuk."
+    },
+    "sound_btn": {
+      "Balloon": "Balónek",
+      "CarHorn": "CarHorn",
+      "Cartoon": "Kreslený",
+      "CoinCollecting": "Sbírání mincí",
+      "custom": "Vlastní",
+      "default": "Výchozí",
+      "DogBarking": "Štěkání psa",
+      "Donkey": "Osel",
+      "Glass": "Sklo",
+      "PartyHorn": "Party trumpetka",
+      "PhoneDial": "Vytáčení telefonu",
+      "Punch": "Úder",
+      "RubberChicken": "Gumové kuře",
+      "RubberToy": "Gumová hračka",
+      "Sneeze": "Kýchnutí"
+    },
+    "title": {
+      "custom_sound": "Knihovna vlastních zvuků",
+      "per_key_sound": "Přiřazení zvuku ke klávese",
+      "reset_custom_bindings": "Opravdu chcete resetovat zvukové vazby?",
+      "sound": "Povolit zvukové efekty",
+      "sound_effect": "Výběr zvukových efektů",
+      "uploaded_sounds": "Nahrané zvuky"
+    },
+    "upload": {
+      "browse": "procházet a nahrát",
+      "info": "Podporováno: MP3, WAV, OGG, M4A ·  Celkový limit: 25 MB  ·  Doporučený zvuk: 1–2 sekundy",
+      "placeholder": "Přetáhněte sem zvukové soubory nebo"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Nejprve prosím vyberte klávesu."
+    },
+    "key": {
+      "direction": "8směrné zaskočení úhlu",
+      "gesture": "Režim gest",
+      "held": "Podržet",
+      "scroll": "Posouvání",
+      "scrollLock": "Uzamčení posouvání",
+      "tap": "Klepnutí"
+    },
+    "keycode": {
+      "key": "klávesa",
+      "modifiers": "Modifikátory"
+    },
+    "key_fun": {
+      "basic": "Základní",
+      "comb": "Kombinovaná klávesa",
+      "feature": "Přichycení úhlu",
+      "keyCombination": "Kombinace kláves",
+      "layer": "Vrstva",
+      "macro": "Makro",
+      "simulate": "Stisknout současně",
+      "single": "Klepnutí / Podržení",
+      "special": "Speciální klávesy",
+      "trackball": "Trackball"
+    },
+    "onlyOneNormalKey": "Můžete nastavit pouze jednu standardní klávesu.",
+    "placeholder": {
+      "selectionKeys": "Výběrové klávesy"
+    },
+    "selectInputFirst": "Nejprve vyberte vstupní pole.",
+    "slide": {
+      "leftSlide": "Přejetí doleva",
+      "rightSlide": "Přejetí doprava",
+      "underSlide": "Přejetí dolů",
+      "upSlide": "Přejetí nahoru"
+    },
+    "tips": {
+      "angleGearsDesc": "Pokud například přiřadíte „90°“ klávese 4, kliknutím na klávesu 4 nastavíte orientaci aktuální vrstvy na 90° (vodorovně).",
+      "directionDesc": "Například: Když je klávesa 4 svázána s funkcí „osmisměrná navigace“, pak se po kliknutí na klávesu 4 trackball otočí o 45 stupňů ve směru hodinových ručiček. Opakovaná kliknutí způsobí další otočení o 45 stupňů a tak dále.",
+      "disTapLayer": "Vrstvu lze nastavit pouze dlouhým stisknutím",
+      "disTwoMs": "Dvě tlačítka myši nelze nastavit současně",
+      "gestureDesc": "Například: Když je klávese 4 přiřazen „režim gest“ a požadovaná výstupní hodnota klávesy je svázána ve sloupci „trackball“, pak stisknutím klávesy 4 a posunutím trackballu nahoru, dolů, doleva nebo doprava lze vydat nastavenou hodnotu klávesy.",
+      "held": "Při podržení",
+      "heldTerm": "Podržte déle než {{ms}} ms",
+      "knobNotSupportSet": "Otočný ovladač nemůže nastavit tuto funkci",
+      "layerDesc1": "Podporuje 0–7 vrstev a klávesy každé vrstvy lze nastavit tak, aby svázaly různé úhly a funkce.",
+      "layerDesc2": "Například klávesu 4 na vrstvě 0 lze svázat s „posouváním nahoru a dolů“ a klávesu 4 na vrstvě 1 lze svázat s „osmisměrným přepínáním“.",
+      "layerHeaderDesc": "Výchozí vrstva je 0. Níže uvedené příkazy slouží k zapnutí a vypnutí vrstev. Pokud je aktivních více vrstev současně, má přednost mapování kláves vrstvy s nejvyšším číslem. Obecně se doporučuje používat `MO(n)` pro vrstvy určené k dočasnému použití a `TO(n)` pro vrstvy určené k přepínání. *Poznámka: Protože `TG(n)` vyžaduje ruční správu stavu zapnutí/vypnutí, existuje možnost, že nechtěná vrstva může zůstat aktivní.",
+      "layerMODesc": "Tato klávesa aktivuje n-tou vrstvu pouze při stisknutí. Uvolněte klávesu a systém se vrátí do svého počátečního stavu. Tato funkce je velmi užitečná, když chcete dočasně použít jinou vrstvu, podobně jako klávesa Fn.",
+      "layerTGDesc": "Přepne stav zapnutí/vypnutí vrstvy n. Pokud je vrstva n vypnutá, zapne ji; pokud je zapnutá, vypne ji. Stav zůstává nezměněn i po uvolnění tlačítka, dokud není znovu stisknuto. Protože je nutné nepřetržitě sledovat stav zapnutí/vypnutí vrstev, je obvykle pohodlnější použít MO(n) nebo TO(n).",
+      "layerTODesc": "Jedním stisknutím tohoto tlačítka přepnete na vrstvu n. V tomto okamžiku budou všechny vrstvy — kromě výchozí vrstvy — vypnuty. Tato funkce je ideální, když chcete určit konkrétní vrstvu jako svou hlavní pracovní vrstvu.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "Například: Když je klávesa 4 svázána s „posouváním nahoru a dolů“, pak po stisknutí klávesy 4 může trackball ovládat svislý pohyb okna. Například: Když je klávesa 4 svázána s „posouváním nahoru a dolů“, pak po stisknutí klávesy 4 může trackball ovládat svislý pohyb okna.",
+      "selectKey": "Výběrové klávesy",
+      "simulateAlreadyAddRow": "Před přidáním dalších nejprve odešlete aktuální obsah seznamu.",
+      "simulateAlreadyExists": "Tato kombinace číselných kláves již existuje.",
+      "simulateAntiGhosting": "Tato kombinace kláves je pro funkci resetu. Nastavte jinou kombinaci",
+      "simulateMaxLen": "Lze vybrat maximálně čtyři klávesy",
+      "simulateMaxList": "Překročeno maximální množství úložiště",
+      "simulateMinLen": "Vyberte alespoň dvě klávesy",
+      "tap": "Při klepnutí",
+      "tapTerm": "Uvolněte do {{ms}} ms",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Zadejte název"
+    },
+    "title": {
+      "advanceFeatures": "Pokročilé ovládání vrstev",
+      "basickey": "Základní klávesy",
+      "bindList": "Svázané příkazy",
+      "defaultFeatures": "Přichycení úhlu",
+      "dpiReturnRate": "DPI / Polling Rate",
+      "gesture": "Gesto trackballu",
+      "modifierKey": "Modifikátory"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Spouštěč vyžaduje soubor VIA json vybraného zařízení. Klikněte na tlačítko „Potvrdit“ níže a nahrajte soubor json vybraného zařízení, abyste mohli spouštěč používat. Soubor VIA json můžete získat od dodavatele produktu.",
+      "title": "Přes soubor Json"
+    }
+  }
+}

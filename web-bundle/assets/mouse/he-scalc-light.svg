@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="161" viewBox="0 0 77 161" fill="none">
+    <path d="M0.5 160.5H56.5" stroke="url(#paint0_linear_4246_122030)" stroke-linecap="square"
+        stroke-dasharray="6 6" />
+    <path d="M68.5 144.5H76.5" stroke="black" stroke-opacity="0.14" />
+    <path d="M68.5 112.5L76.5 112.5" stroke="black" stroke-opacity="0.14" />
+    <path d="M0.5 96.5L56.5 96.5" stroke="url(#paint1_linear_4246_122030)" stroke-linecap="square"
+        stroke-dasharray="6 6" />
+    <path d="M68.5 80.5H76.5" stroke="black" stroke-opacity="0.14" />
+    <path d="M0.5 64.5L56.5 64.5" stroke="url(#paint2_linear_4246_122030)" stroke-linecap="square"
+        stroke-dasharray="6 6" />
+    <path d="M68.5 48.5L76.5 48.5" stroke="black" stroke-opacity="0.14" />
+    <path d="M0.5 32.5L56.5 32.5" stroke="url(#paint3_linear_4246_122030)" stroke-linecap="square"
+        stroke-dasharray="6 6" />
+    <path d="M68.5 16.5H76.5" stroke="black" stroke-opacity="0.14" />
+    <path d="M0.5 0.5L56.5 0.5" stroke="url(#paint4_linear_4246_122030)" stroke-linecap="square"
+        stroke-dasharray="6 6" />
+    <path d="M0.5 128.5L56.5 128.5" stroke="url(#paint5_linear_4246_122030)" stroke-linecap="square"
+        stroke-dasharray="6 6" />
+    <path d="M60.5 160.5H76.5" stroke="black" stroke-opacity="0.14" />
+    <path d="M60.5 96.5L76.5 96.5" stroke="black" stroke-opacity="0.14" />
+    <path d="M60.5 64.5L76.5 64.5" stroke="black" stroke-opacity="0.14" />
+    <path d="M60.5 32.5L76.5 32.5" stroke="black" stroke-opacity="0.14" />
+    <path d="M60.5 0.5L76.5 0.5" stroke="black" stroke-opacity="0.14" />
+    <path d="M60.5 128.5L76.5 128.5" stroke="black" stroke-opacity="0.14" />
+    <defs>
+        <linearGradient id="paint0_linear_4246_122030" x1="0.5" y1="160" x2="56.5" y2="160"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-opacity="0" />
+            <stop offset="1" stop-opacity="0.2" />
+        </linearGradient>
+        <linearGradient id="paint1_linear_4246_122030" x1="0.5" y1="96" x2="56.5" y2="96"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-opacity="0" />
+            <stop offset="1" stop-opacity="0.2" />
+        </linearGradient>
+        <linearGradient id="paint2_linear_4246_122030" x1="0.5" y1="64" x2="56.5" y2="64"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-opacity="0" />
+            <stop offset="1" stop-opacity="0.2" />
+        </linearGradient>
+        <linearGradient id="paint3_linear_4246_122030" x1="0.5" y1="32" x2="56.5" y2="32"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-opacity="0" />
+            <stop offset="1" stop-opacity="0.2" />
+        </linearGradient>
+        <linearGradient id="paint4_linear_4246_122030" x1="0.5" y1="0" x2="56.5" y2="0"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-opacity="0" />
+            <stop offset="1" stop-opacity="0.2" />
+        </linearGradient>
+        <linearGradient id="paint5_linear_4246_122030" x1="0.5" y1="128" x2="56.5" y2="128"
+            gradientUnits="userSpaceOnUse">
+            <stop stop-opacity="0" />
+            <stop offset="1" stop-opacity="0.2" />
+        </linearGradient>
+    </defs>
+</svg>

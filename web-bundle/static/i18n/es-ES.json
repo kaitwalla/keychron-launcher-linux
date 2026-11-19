@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Nota :"
+    },
+    "debounce": {
+      "defer_global": "Rebote por teclado. En cualquier cambio de estado, se establece un temporizador global. Cuando se ha producido DEBOUNCE milisegundos sin cambios, se insertan todos los cambios de entrada. Este es el algoritmo de mayor rendimiento con el menor uso de memoria y es resistente al ruido.",
+      "defer_per_key": "Antirrebote por tecla. Ante cualquier cambio de estado, se establece un temporizador por tecla. Si no se producen cambios durante DEBOUNCE milisegundos en esa tecla, se envía el cambio de estado.",
+      "eager_defer_per_key": "Antirrebote por tecla. Al cambiar el estado de una tecla presionada, la respuesta es inmediata, seguida de un DEBOUNCE milisegundos si no se pulsa ninguna tecla. Al cambiar el estado de una tecla levantada, se activa un temporizador por tecla. Cuando no se producen cambios en esa tecla durante un DEBOUNCE milisegundo, se activa el cambio de estado de la tecla levantada.",
+      "eager_per_key": "Rebote por clave. En cualquier cambio de estado, la respuesta es inmediata, seguida de milisegundos DEBOUNCE sin más entrada para esa clave.",
+      "none": "No se realiza ningún procesamiento de rebote.",
+      "tip": {
+        "1": "ANSIOSO POR TECLA es el modo de rebote recomendado que cuando presiona una tecla, la tecla responde de inmediato, pero todas las entradas posteriores de esa tecla se ignorarán en los segundos de respuesta que elija.",
+        "2": "If you want to reduce the response time to less than 10 seconds, please go to Settings - Other to make the adjustment.",
+        "3": "Cuando los segundos de respuesta son cercanos a 0 ms, puede producirse el problema de doble clic."
+      }
+    },
+    "macro": {
+      "gesture": "Mantener siempre activado el modo de gestos",
+      "gesture_description": "Cuando está activado, no necesitas asignar un botón de gesto.",
+      "gesture_not_configured": "No se puede abrir. Ve al ajuste \"Función de botón - Trackball\" para configurar primero el valor de salida.",
+      "scroll": "Mantener siempre activado el modo de desplazamiento",
+      "scroll_description": "Tras la activación, no es necesario asociarlo con los botones de gesto.",
+      "title": "Comportamiento de gestos (selecciona uno)"
+    },
+    "nkro": {
+      "desc": "NKRO (N-Key Rollover) es una tecnología de entrada de teclado que permite presionar simultáneamente un número ilimitado de teclas sin conflictos de entrada ni señales caídas. Deshabilitar NKRO significa que el teclado registrará correctamente hasta 6 pulsaciones simultáneas de teclas.",
+      "title": "Configuración de NKRO"
+    },
+    "performance": {
+      "mode_battery": "Modo de batería",
+      "mode_high": "Modo de alto rendimiento",
+      "mode_normal": "Modo predeterminado",
+      "title": "Cambio de modo de rendimiento"
+    },
+    "poll_rate": "Configuración de la tasa de sondeo",
+    "poll_rate_tip": {
+      "bt": "Modo de conexión Bluetooth",
+      "bt_desc": "En el modo de conexión Bluetooth, la tasa de sondeo se fija en 125 Hz. Esta configuración no se puede cambiar debido a limitaciones de conexión.",
+      "fr": "Modo de conexión de 2,4 GHz",
+      "usb": "Modo de conexión de cable"
+    },
+    "sleep": {
+      "backlight": "Hora de inicio de apagado automático de la luz de fondo",
+      "magnet": "Tiempo de inactividad de escaneo de matriz de teclado",
+      "magnet_range": "El tiempo de inactividad de la exploración matricial debe ser mayor que el retardo de apagado de la luz de fondo y menor que el período de tiempo de espera de suspensión.",
+      "magnet_tip": "El tiempo de inactividad del escaneo de matriz del teclado de efecto Hall debe ser superior a 60 segundos",
+      "time": "Tiempo de inicio del modo de suspensión automática"
+    },
+    "tips": {
+      "keepLayer_close": "2. Si esta opción está desactivada, NapePro cambiará junto con la Capa 1 cuando accedas a la pantalla de edición de la Capa 1.",
+      "keepLayer_enable": "1. Si esta opción está activada, por ejemplo, si NapePro se ejecuta en la \"Capa 0\", NapePro conservará la asignación de teclas de la \"Capa 0\" aunque cambies a la pantalla de edición de la \"Capa 1\"."
+    },
+    "title": {
+      "keepLayer": "Modo de edición de capas"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. De forma predeterminada, el trackball controla el cursor\\n2. Con la función activada, al girar el trackball una distancia personalizada se cambia de capa; tras un periodo de inactividad, se vuelve automáticamente a la capa normal\\n    (Se configura en “Snap Action” → Trackball)",
+      "title": "Cambio de capa con el trackball"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Dispositivo conectado",
+        "idle": "Toca para conectar el dispositivo",
+        "pending": "Iniciando autorización..."
+      },
+      "download_assistant": {
+        "idle": "Haz clic para descargar el último Assistant"
+      },
+      "resume_assistant": {
+        "done": "Continuar procesando",
+        "idle": "Assistant activado",
+        "pending": "El procesamiento continúa…",
+        "prompt": "Lo he abierto"
+      },
+      "undo_remap": {
+        "done": "Reasignación de teclas deshecha",
+        "idle": "Deshacer esta reasignación de teclas",
+        "pending": "Deshaciendo..."
+      }
+    },
+    "clear_tooltip": "Borrar conversación",
+    "close_tooltip": "cerrado",
+    "deep_thinking": "Pensamiento profundo",
+    "generated_content_notice": "El contenido generado por IA puede contener errores. Verifícalo.",
+    "input_placeholder": "Preguntar a Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Enfocado en la respuesta rápida",
+        "label": "Más rápido"
+      },
+      "deepseek-v4-pro": {
+        "description": "Para tareas más complejas",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Equilibrado",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Normal",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Ejecución completada, pero no se recibió ninguna respuesta que mostrar.",
+    "pin": {
+      "tooltip_off": "Desanclar",
+      "tooltip_on": "Anclar la ventana de chat"
+    },
+    "pinned_success": "La ventana de diálogo se ha fijado y no se puede arrastrar.",
+    "quick": {
+      "connect_keyboard": "Reasignar la tecla Espacio a A",
+      "remap_space": "Cambiar el efecto de iluminación a Band Spiral Val",
+      "set_light": "Ayúdame a abrir Discord"
+    },
+    "result": {
+      "connect_failed": "Error al conectar: {{error}}",
+      "device_connected": "Dispositivo conectado",
+      "no_device_undo": "No hay ningún dispositivo conectado, así que no se puede deshacer la reasignación.",
+      "no_remap_to_undo": "No hay ninguna reasignación que deshacer.",
+      "undo_failed": "Error al deshacer la reasignación: {{error}}",
+      "undo_success": "Se deshizo la última reasignación y se restauraron {{count}} tecla(s)."
+    },
+    "select_model": "Seleccionar modelo",
+    "status": {
+      "answering": "Respondiendo",
+      "executing": "Ejecutando",
+      "loading": "Cargando",
+      "thinking": "Pensando",
+      "verifying": "Verificando"
+    },
+    "stopped": "Detenido",
+    "title": "Keychron AI",
+    "unpinned_success": "Desanclado",
+    "welcome": "¡Hola! El \"Keychron AI Assistant\" puede ayudarte a conectar dispositivos, reasignar teclas, personalizar efectos de iluminación, crear macros y mucho más. ¡No dudes en preguntarme lo que quieras!"
+  },
+  "application": {
+    "addr": "Página web de inicio rápido",
+    "add_addr": "Agregar dirección",
+    "apple_silicon_version": "Descargar para Apple Silicon (.pkg)",
+    "app_duplicate": "La aplicación ya existe, no es necesario volver a agregarla.",
+    "app_hint": "Puede configurar una tecla de acceso directo, seleccionar el software que desea abrir rápidamente y luego vincularlo a una tecla.",
+    "app_placeholder": "Seleccione una aplicación",
+    "clear_all": "Borrar todo",
+    "desktop_old_content": "Descarga e instala la última versión del servicio de escritorio para usar esta función.",
+    "desktop_old_title": "Se detectó un servicio de escritorio desactualizado.",
+    "download_keychron_assistant": "Si no está instalado, haga clic para descargarlo",
+    "download_new_assistant_tip": "Descarga el último Keychron Assistant para usar todas las funciones.",
+    "download_zip_tip": "Aviso: Antes de instalar Keychron Assist, debe descomprimir el archivo descargado.",
+    "file_not_found": "El archivo no existe",
+    "intel_version": "Descargar para Intel Macs (.dmg)",
+    "keySetting": "¡Esta tecla ya tiene un atajo!",
+    "key_no_conf": "No se han definido atajos",
+    "limited": "Límite máximo superado. Actualmente, el límite para los lanzamientos rápidos es 5. Planeamos aumentar este número en el futuro.",
+    "need_keychron_assistant": "Esta función requiere que Keychron Assistant se esté ejecutando",
+    "no_key_selected": "No hay ninguna clave seleccionada",
+    "open_assistant_no_response_tip": "Si no ocurre nada tras hacer clic en \"Abrir\", descarga el último Assistant e inténtalo de nuevo.",
+    "open_tip1": "1. La función de inicio rápido consiste en vincular la aplicación que quieres iniciar rápidamente a un botón determinado; haz clic en el botón para iniciarla rápidamente.",
+    "open_tip2": "2. Descarga primero Assist y luego añade la aplicación que quieres iniciar rápidamente. Por último, vuelve al Launcher para la asignación de teclas y el inicio.",
+    "select_key_to_bind": "Seleccione las teclas del teclado para vincular esta configuración",
+    "soft": "Aplicación de inicio rápido",
+    "submit_hint": "Seleccione el software que desea abrir rápidamente y luego haga clic en [Enviar]. Después del envío, la apertura rápida se puede activar y usar.",
+    "title_placeholder": "Título personalizado (opcional)",
+    "unsupported_feature": "Función no compatible",
+    "unsupported_feature_download_new_version": "Esta función no es compatible. Descarga la última versión para probarla.",
+    "url": "Abrir rápidamente una página web",
+    "url_hint": "Puede configurar una tecla de acceso directo, seleccionar la dirección web que desea abrir rápidamente y luego vincularla a una tecla.",
+    "url_placeholder": "Ingrese una URL válida"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Continuar",
+      "later": "Más tarde",
+      "openSystemPreferences": "Abrir Preferencias del sistema",
+      "restartMessage": "El permiso de accesibilidad se ha concedido correctamente. Es necesario reiniciar la aplicación para que surta efecto.",
+      "restartNow": "Reiniciar ahora",
+      "restartTitle": "Permiso concedido",
+      "step1": "Haz clic en el botón de abajo para acceder a la página de permisos de accesibilidad del sistema",
+      "step2": "Busca y activa la autorización del interruptor de Launcher Assistant",
+      "step3": "Introduce tu contraseña",
+      "step4": "Tras la autorización, cierra la aplicación y vuelve a abrirla para que surta efecto\"",
+      "welcomeTitle": "Bienvenido a Assistant"
+    },
+    "click_no_response_tip": "Abre los ajustes del ratón de tu ordenador para las opciones de puntero, desplazamiento y clic.",
+    "common": {
+      "add": "Agregar",
+      "back": "Atrás",
+      "delete": "Borrar",
+      "info": "Información",
+      "refresh": "Actualizar",
+      "settings": "Configuración"
+    },
+    "hint_reset": "e detectó un cambio de dispositivo. Debido a las diferencias de diseño, es posible que algunas teclas no funcionen como se muestra en la Guía rápida. ¿Quieres restablecer la configuración para que coincida con el nuevo diseño?",
+    "hint_reset_1": "Se detectó que cambiaste de dispositivo. ¿Quieres restablecer la configuración?",
+    "hint_reset_2": "(Nota: Debido a las diferencias en la distribución de teclas entre modelos, es posible que la pantalla de inicio rápido no coincida con las funciones reales, lo que hace que las teclas no funcionen).",
+    "home": {
+      "addAddress": "Agregar dirección",
+      "addSoftwareDescription": "Agregue el software que desea abrir rápidamente a continuación y luego haga clic en 「Inicio rápido」 para vincular el botón en el lanzador",
+      "delete": "borrar",
+      "onceAddedDescription": "Una vez que haya agregado su aplicación a continuación, haga clic en el botón para volver",
+      "quickStartApplication": "Aplicación de inicio rápido",
+      "search": "Buscar",
+      "setUpQuickStart": "Configurar Inicio rápido",
+      "tooltipText1": "1. La función de inicio rápido se refiere a vincular la aplicación que desea iniciar rápidamente en un botón determinado, haga clic en el botón para comenzar rápidamente.",
+      "tooltipText2": "2. Haga clic en el signo \\\"+\\\" a continuación para seleccionar el inicio rápido que desea iniciar y haga clic en \\\"Abrir inicio rápido\\\" para volver al lanzador para atajos de teclas e inicio."
+    },
+    "license": {
+      "agree": "Aceptar",
+      "disagreeAndWithdraw": "No estar de acuerdo y retirarse",
+      "userLicenseAgreement": "Acuerdo de licencia de usuario",
+      "welcomeDescription": "Por favor, acepte el",
+      "welcomeDescriptionEnd": "para poder atenderte mejor",
+      "welcomeTitle": "Bienvenido a Assistant"
+    },
+    "open_title": "1. Para usar el inicio rápido necesitas descargar Assist",
+    "open_title2": "2. Se recomienda descargar e instalar la última versión de Assist debido a la actualización del software.",
+    "settings": {
+      "aikeyUpdate": "Mejoras de AIKey: plantillas personalizables y activación rápida, mejor envío de comandos y gestión de respuestas, para una mayor estabilidad y usabilidad.",
+      "autostart": "Iniciar automáticamente al arrancar",
+      "currentLatestVersion": "Versión Actual Más Reciente",
+      "endUserLicenseAgreement": "Acuerdo de licencia de usuario final",
+      "fixedKnownIssues": "Problemas conocidos corregidos",
+      "interfaceOptimization": "Optimización de la interfaz",
+      "language": "Idioma",
+      "mosUpdate": "Optimización del desplazamiento/aceleración de MOS: se ha rediseñado la curva de aceleración y la estrategia de muestreo para un control más suave y consistente tanto a baja como a alta velocidad, con menos vibración y latencia.",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. La marca comercial Keychron Assistant es propiedad de Keychron o está registrada ante las autoridades correspondientes. Todas las demás marcas comerciales son propiedad de sus respectivos titulares.",
+      "nkroDescription2": "Desactivar NKRO significa que el teclado registrará correctamente hasta 6 pulsaciones simultáneas.",
+      "selectLanguage": "selectLanguage",
+      "title": "Configuración",
+      "updateLog": "Registro de actualizaciones"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Interruptor magnético de jade Gateron",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Sinfín magnético resistente a la cal",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Alguna tecla no se ha calibrado, por favor, compruebe el interruptor del teclado y el ajuste de la tecla.",
+    "set_successfully": "La configuración del switch se ha cambiado correctamente.",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Compruebe si el interruptor magnético reemplazado en el teclado es consistente con la opción de interruptor magnético seleccionada.",
+    "sure_content2": "Haga clic en el botón “Confirmar” a continuación, ingresará a la página de calibración para calibrar estas teclas.",
+    "sure_title": "¿Estás seguro de cambiar el tipo de interruptor?",
+    "switch_type_settings": "Configuración del tipo de interruptor",
+    "tip": {
+      "1": "Esta función le permite configurar el tipo de interruptor magnético de todo el teclado. Después de configurarlo, el color del borde de la tecla cambiará según el tipo de interruptor magnético que elija, el orden de configuración es el siguiente:",
+      "2": "Reemplaza primero todos los interruptores magnéticos del teclado (el teclado solo admite un tipo) y comprueba los interruptores sustituidos en la lista siguiente.",
+      "3": "Elija la opción de tipo de interruptor magnético a continuación y haga clic en el botón \"Establecer todas las teclas\" para completar la configuración.",
+      "4": "Vuelva a calibrar todas las teclas para evitar el impacto de las diferencias en los tipos de interruptores magnéticos."
+    },
+    "tip_reset": "Al hacer clic en este botón de reinicio, se borrarán todos los elementos de inicio rápido configurados previamente.",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "Interruptor magnético TTC KOM"
+  },
+  "common": {
+    "advance": "Avanzado",
+    "basic": "Básico",
+    "beta_test_version": "Prueba Beta",
+    "cancel": "Cerrar",
+    "cancel_btn": "Cancelar",
+    "clear": "Claro",
+    "close": "Apagado",
+    "connected": "Conexo",
+    "connect_btn": "Conectar",
+    "connect_tip": "quiere conectarse a un dispositivo HID",
+    "create": "Crear",
+    "delete": "Eliminar",
+    "deleteConfirm": "¿Confirmar para restablecer estos datos?",
+    "disconnected": "No conectado",
+    "download": "Descargar",
+    "empty": "Vacío",
+    "error": "Error",
+    "export": "Exportar",
+    "general": "General",
+    "hide": "Ocultar",
+    "iknow": "Entendido",
+    "import": "Importar",
+    "is": "Sí",
+    "keyboard": "Teclado",
+    "key_back": "Revertir",
+    "key_confirm": "Confirmar",
+    "loading": "Cargando…",
+    "matrix": "Matriz de prueba",
+    "max_string_length": "El texto supera el límite máximo de longitud",
+    "min": "Minutos",
+    "mouse": "Ratón",
+    "noResult": "Sin resultados",
+    "not": "No",
+    "notSubmit": "Datos no enviados. ¿Enviar ahora?",
+    "on": "En",
+    "open": "Activado",
+    "paired": "emparejado",
+    "plugged_in": "Conectado",
+    "plug_and_ret": "Conecta el dispositivo e inténtalo de nuevo.",
+    "plug_and_retry": "Conecta el dispositivo e inténtalo de nuevo",
+    "recover": "Recuperar",
+    "reset": "Restablecimiento",
+    "resetLayout": "Restablecer diseño",
+    "reset_single": "Restablecer individual",
+    "resolution_not_support": "El mapa del teclado no se puede mostrar porque la ventana del navegador es demasiado pequeña.",
+    "results": "Resultados",
+    "save": "Salvar",
+    "search": "Buscar",
+    "select": "Seleccionar",
+    "selectall": "Seleccionar todo",
+    "status": {
+      "update_success": "Actualizado correctamente"
+    },
+    "submit": "Confirmar",
+    "timeSync": "Calibrar la hora de la pantalla",
+    "turnoff": "APAGA",
+    "turnon": "Encender",
+    "type": "Tipo",
+    "upload": "Subir",
+    "view": "Ver",
+    "warring": "Advertencia",
+    "window_too_small": "La vista previa no se puede mostrar porque la ventana es demasiado pequeña"
+  },
+  "connecting": "Conectivo",
+  "cross": {
+    "btn": {
+      "active": "Teclado/Ratón entre pantallas",
+      "agree": "Aceptar",
+      "cancel": "Cancelar",
+      "close": "Cerrar",
+      "connect": "Conectar",
+      "disconnect": "Desconectar",
+      "minimize": "Minimizar",
+      "quick": {
+        "connect": "Conexión rápida"
+      },
+      "reject": "Rechazar",
+      "reject_cancel": "cancel",
+      "trust": "Dispositivo de confianza",
+      "waiting": "Esperando..."
+    },
+    "disconnect_confirm": {
+      "content": "Al desconectar se detendrán las transferencias de archivos. Las transferencias iniciadas se guardarán en el historial y los archivos en espera se descartarán.",
+      "title": "Transferencia de archivos en curso"
+    },
+    "file_transfer": {
+      "average_speed": "Vel. media",
+      "change": "Cambiar",
+      "clear": "Borrar",
+      "clear_failed_desc": "No se pudo borrar el historial de transferencias local",
+      "clear_failed_title": "Error al borrar",
+      "connected": "Conectado",
+      "delete": "Eliminar",
+      "desc": "Cualquier tipo de archivo · Transferencia estable a los ordenadores conectados",
+      "direction": {
+        "receive": "Recibir",
+        "send": "Enviar"
+      },
+      "dir_err_desc": "No se puede usar la carpeta de recepción seleccionada",
+      "dir_err_title": "Error al actualizar la carpeta",
+      "dir_ok_desc": "Los archivos nuevos se guardarán en la carpeta seleccionada",
+      "dir_ok_title": "Carpeta de guardado actualizada",
+      "drop_unavailable_desc": "Usa el botón \"Seleccionar\" para elegir este archivo",
+      "drop_unavailable_title": "No se puede leer la ruta del archivo",
+      "elapsed_label": "Tiempo transcurrido",
+      "enable": "Activar transferencia de archivos",
+      "file_missing_desc": "El archivo original se ha movido o eliminado y no se puede reenviar.",
+      "file_missing_title": "El archivo original no existe",
+      "history": "Historial de transferencias",
+      "no_active": "No hay transferencias activas",
+      "no_history": "No hay historial de transferencias",
+      "open": "Ajustes",
+      "open_err_desc": "No se puede abrir la carpeta de recepción",
+      "open_err_title": "No se puede abrir la carpeta",
+      "open_folder": "Abrir",
+      "peer_cancelled": "El otro dispositivo canceló la transferencia",
+      "quick_send": "Envío rápido",
+      "quick_send_desc": "Selecciona archivos y envíalos directamente al PC conectado",
+      "receive_failed_desc": "Archivo incompleto o no se pudo guardar localmente",
+      "receive_failed_title": "Error al recibir el archivo",
+      "receiving": "Recibiendo",
+      "receiving_path": "Ruta de guardado local",
+      "resend": "Reenviar",
+      "select_button": "Seleccionar archivos",
+      "select_desc": "Elige archivos específicos para transferir",
+      "select_title": "Haz clic para seleccionar archivos",
+      "sending": "Enviando",
+      "send_failed_desc": "No se pudo enviar el archivo seleccionado",
+      "send_failed_title": "Error en la transferencia de archivos",
+      "send_to": "Enviar a",
+      "status": {
+        "cancelled": "Cancelado",
+        "failed": "Fallido",
+        "received": "Recibido",
+        "receive_error": "Error de recepción",
+        "sent": "Enviado"
+      },
+      "title": "Transferencia de archivos",
+      "transfer_time": "Hora de transferencia",
+      "transmitting": "Transfiriendo",
+      "unsupported_file": "El formato de archivo no es compatible con la transferencia",
+      "waiting": "Esperando"
+    },
+    "notification": {
+      "conn_end_t": "Desconectado",
+      "conn_err_t": "Error de conexión",
+      "conn_lost_t": "Conexión perdida",
+      "conn_reject_t": "Solicitud de conexión rechazada",
+      "conn_req_err": "Error al enviar la solicitud de conexión",
+      "hist_clear_err": "Error al borrar el historial de conexiones",
+      "hist_clear_ok": "Historial de conexiones borrado",
+      "id_err_t": "Error de verificación",
+      "network_lost": "Conexión de red perdida. Sesión entre pantallas finalizada.",
+      "op_err_t": "Error en la operación",
+      "op_ok_t": "Correcto",
+      "pair_id_err": "Error de verificación del dispositivo emparejado",
+      "pair_ok": "Dispositivo emparejado correctamente",
+      "pair_ok_t": "Emparejado",
+      "peer_end": "El otro dispositivo finalizó la sesión entre pantallas",
+      "peer_reject": "El otro dispositivo rechazó la solicitud",
+      "reconfirm_t": "Se requiere reconfirmación",
+      "sync_err_t": "Error de sincronización",
+      "trust_id_changed": "La identidad del dispositivo de confianza ha cambiado. Vuelve a confirmar la solicitud de conexión.",
+      "trust_id_err": "Error de verificación del dispositivo de confianza",
+      "trust_rm_err": "Error al eliminar el dispositivo de confianza",
+      "trust_sync_err": "Las credenciales de confianza no se sincronizaron con el otro dispositivo"
+    },
+    "page": {
+      "sub_desc": "Conecta dos PC · Teclado/Ratón entre pantallas · Sincronización manual del portapapeles · Arrastre directo de archivos — tan natural como un solo PC",
+      "sub_title": "Vista previa de la función",
+      "title": "Entre pantallas"
+    },
+    "panel": {
+      "desc": "Hasta 2 PC conectados (incl. el local) · Funciones del dispositivo disponibles tras el emparejamiento",
+      "found": "dispositivos encontrados",
+      "history": {
+        "active": "Saliente",
+        "passive": "Entrante",
+        "subtitle": "Conectados recientemente",
+        "title": "Historial de conexiones"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Otro",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Escaneando todos los PC en el mismo router Wi-Fi",
+        "start": "Iniciar escaneo",
+        "stop": "Detener escaneo",
+        "title": "Escaneando la red local.."
+      },
+      "tag_1": "De confianza",
+      "title": "Conectar PC"
+    },
+    "scan": {
+      "incoming_notice": "Tras aceptar, el otro dispositivo podrá establecer una conexión entre pantallas con este equipo",
+      "incoming_subtitle": "Solicitudes para conectarse a este ordenador",
+      "incoming_title": "Solicitud de conexión entrante",
+      "network_changed_cancel": "Ahora no",
+      "network_changed_confirm": "Volver a escanear",
+      "network_changed_desc": "El entorno de red ha cambiado. ¿Volver a escanear?",
+      "network_changed_title": "La red ha cambiado",
+      "rejected": "El otro dispositivo rechazó la solicitud de conexión",
+      "request_confirm": "Esperando la confirmación del otro dispositivo... La solicitud caduca en",
+      "request_tip": "Solicitar conexión a",
+      "trust": "Confiar en este dispositivo para futuras conexiones.",
+      "unavailable": "El otro dispositivo no está disponible temporalmente"
+    },
+    "settings": {
+      "automatic_connection": "Conectar dispositivo automáticamente",
+      "automatic_connection_help": "Conexión automática: selecciona un dispositivo de este equipo para conectarte automáticamente en el próximo inicio.",
+      "automatic_connection_hint": "(Ambos dispositivos deben estar configurados)",
+      "clear_automatic_device": "Borrar dispositivo de conexión automática",
+      "close": "Cerrar",
+      "confirm": "Confirmar",
+      "disconnect_shortcut": "Desconectar entre pantallas",
+      "disconnect_shortcut_help": "Si la conexión entre pantallas deja de funcionar, usa este atajo de teclado para desconectar.",
+      "enter_shortcut_key": "Introducir tecla personalizada",
+      "no_trusted_devices": "No hay dispositivos de confianza",
+      "remove_confirmation": "¿Dejar de confiar en {device}?",
+      "remove_device": "Eliminar dispositivo de confianza",
+      "select_device": "Seleccionar dispositivo de confianza",
+      "shortcut_hint": "Supports letters, numbers, and F1–F12; press Backspace or Delete to clear",
+      "shortcut_keys": "Atajos",
+      "system_lock_shortcut": "Bloquear pantalla",
+      "title": "Confianza y conexión automática",
+      "trusted_count": "Dispositivos de confianza ({count})",
+      "trust_help": "Confianza: un dispositivo de confianza podrá conectarse la próxima vez sin confirmación."
+    },
+    "step": {
+      "collapse": "Contraer",
+      "connected": "Conectado",
+      "desc": "Escanea y empareja otro PC en Keychron Assistant · Una vez conectado, quedan disponibles el control de teclado y ratón entre pantallas y la transferencia de archivos",
+      "desc_1": "Descubre automáticamente los PC en la misma red de área local y envía la solicitud",
+      "desc_2": "El otro lado hace clic en \"Permitir\" para completar el emparejamiento",
+      "desc_3": "Todas las funciones entre pantallas disponibles",
+      "expand": "Expandir",
+      "local": "Local",
+      "network_changed_cancel": "Ahora no",
+      "network_changed_confirm": "Volver a escanear",
+      "network_changed_desc": "El entorno de red ha cambiado. ¿Volver a escanear?",
+      "network_changed_title": "Red modificada",
+      "title": "Flujo de conexión",
+      "title_1": "Escanear y solicitar",
+      "title_2": "El otro lado confirma",
+      "title_3": "Conectado",
+      "trust": "Conectado · De confianza",
+      "wait_1": "Esperando a",
+      "wait_2": "Que hagas clic en \"Permitir\"",
+      "wait_3": "Emparejando con otro PC"
+    },
+    "tabs": {
+      "file_transfer": "Transferencia de archivos",
+      "settings": "Ajustes"
+    },
+    "time": {
+      "ago": "atrás",
+      "days": "días",
+      "hours": "horas",
+      "just_now": "justo ahora",
+      "last": "Última",
+      "last_connection": "Última conexión",
+      "minutes": "minutos",
+      "months": "meses",
+      "seconds": "seconds"
+    },
+    "view": {
+      "bottom": "Abajo",
+      "desc": "Cuando el cursor del ratón cruza el borde de pantalla especificado, tu teclado y ratón controlarán el dispositivo conectado.",
+      "left": "Izquierda",
+      "off": "Desactivado",
+      "right": "Derecha",
+      "title": "Establecer el borde de cruce de pantalla",
+      "top": "Arriba"
+    },
+    "web": {
+      "auto_connect_target": "Destino de conexión automática",
+      "center_cursor": "Centrar cursor",
+      "clipboard": "Portapapeles",
+      "clipboard_desc": "Sincroniza manualmente el contenido copiado entre PC",
+      "connect_assistant": "Abrir Assistant",
+      "connect_hint": "La función de conexión debe realizarse dentro de Assistant.",
+      "custom_screenshot": "Captura de pantalla personalizada",
+      "direction": "Dirección",
+      "drop_box_key": "Atajo de la caja de arrastre",
+      "exit_application": "Desconectar",
+      "file_transfer": "Transferencia de archivos",
+      "file_transfer_desc": "Selecciona archivos o pulsa el atajo para abrir la caja de arrastre",
+      "hold_ctrl": "Mantén pulsado Ctrl para cruzar pantallas",
+      "in_progress": "tareas",
+      "items": "elementos",
+      "keyboard_mouse": "Compartir teclado / ratón",
+      "keyboard_mouse_desc": "Cambia el control cuando el cursor cruza el borde de la pantalla",
+      "loading": "Obteniendo el estado entre pantallas de Assistant…",
+      "lock_pc": "Bloquear PC",
+      "max": "Máx.",
+      "not_set": "No",
+      "off": "Desactivado",
+      "on": "Activado",
+      "ongoing": "En curso",
+      "read_only": "Solo lectura · Cambia los ajustes en Keychron Assistant",
+      "recent_items": "Elementos recientes",
+      "save_dir": "Carpeta de guardado",
+      "settings": "Ajustes",
+      "settings_desc": "Dispositivos de confianza · Conexión automática · Atajos",
+      "shortcut_mapping": "Asignación de atajos",
+      "switch_pc": "Cambiar de PC",
+      "sync_mode": "Sincronización",
+      "target_device": "Dispositivo de destino",
+      "title": "Estado entre pantallas",
+      "trusted_devices": "Dispositivos de confianza",
+      "trust_auto_connect": "Confianza y conexión automática"
+    }
+  },
+  "debounce": {
+    "backlight": "El tiempo de suspensión a contraluz no puede ser inferior a 5 segundos.",
+    "mode": "Modo de rebote",
+    "press": "Presione Abajo segundos",
+    "release": "Restablecer segundos",
+    "response": "Segundos de respuesta",
+    "scan": "Velocidad de escaneo",
+    "setting": "Configuración del tiempo de rebote del teclado",
+    "sleep_limit": "El tiempo de suspensión no puede ser inferior a 1 minuto.",
+    "tip": "La hora de inicio de la retroiluminación automática debe ser menor que la hora de inicio del modo de suspensión automática.",
+    "warning": {
+      "content": "(Nota: establecer un valor inferior a 10 ms puede provocar dobles pulsaciones. Configúralo con precaución.)",
+      "title": "¿Seguro que quieres configurarlo?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Demo de teclado",
+    "device_mouse": "Demo de ratón",
+    "exit": "Salir del modo demo",
+    "keyboard": "Prueba sin un teclado ",
+    "mode": "Modo demo",
+    "mouse": "Probar sin ratón",
+    "tip": "Ten en cuenta: actualmente está en modo demostración y solo sirve como muestra, sin funcionalidad real",
+    "title": "Demostración"
+  },
+  "device": {
+    "version": "Versión del dispositivo"
+  },
+  "device_add": "Conectar",
+  "device_select": {
+    "notify": "Elija un dispositivo de la lista para continuar.",
+    "select": "Seguir",
+    "un_select": "No se ha seleccionado ningún dispositivo"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Prueba de escritura"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Conectar",
+      "2": "Próximo",
+      "3": "Anterior",
+      "6": "Siguiente a actualizar",
+      "enterBootloaderMode": "Entrar en modo de actualización",
+      "flash": "Grabar firmware",
+      "matchDevice": "Emparejar dispositivo",
+      "retry": "Reintentar",
+      "startUpgrading": "Iniciar actualización"
+    },
+    "description": "Notas de la versión",
+    "downloadFailed": "Error al descargar el archivo de firmware",
+    "error": {
+      "diff_model": "Los modelos de firmware de los dispositivos son inconsistentes",
+      "get_dfu_version": "Error al obtener la versión de actualización del firmware"
+    },
+    "flashError": "Error en la descarga del firmware",
+    "flashSuccess": "Firmware actualizado con éxito",
+    "info": {
+      "currentVersion": "Versión actual",
+      "latestVersion": "Última versión",
+      "updateSize": "Tamaño del firmware",
+      "updateTime": "Última actualización"
+    },
+    "mouse": {
+      "step1_hid_device": "Presione las teclas K, E, Y en el teclado en orden y continúe con el siguiente paso una vez que aparezca el mensaje de conexión del dispositivo HID."
+    },
+    "notFound": "No se encontró el firmware más reciente del dispositivo",
+    "productNotExist": "Información del dispositivo no obtenida",
+    "requestFail": "No se pudo obtener el dispositivo; verifique si está siendo utilizado por otros programas.",
+    "syncQuickStart": "Sincronizar Quick Start",
+    "tip": {
+      "confirm": "Confirma",
+      "currentSelect": "Seleccionado actualmente"
+    },
+    "tips": {
+      "0": "No hay ninguna actualización de firmware para el dispositivo actual.",
+      "4": "Siga los pasos a continuación si usa un dispositivo Windows y no ha instalado QMK Toolbox Driver. Si ya ha instalado el controlador de la caja de herramientas, haga clic en Siguiente.",
+      "5": "Haga clic en el botón 'Descargar caja de herramientas' a continuación para descargar y descomprimir la caja de herramientas.",
+      "6": "Después de descomprimir los archivos, haz clic derecho en el icono de Toolbox o busca “driver” en la barra de búsqueda del sistema y, a continuación, selecciona “Ejecutar como administrador” para abrirlo.",
+      "7": "Ábrelo y haz clic en el menú 'Herramienta'.",
+      "8": "Haga clic en 'Instalar controladores', continúe haciendo clic en 'sí' para comenzar a instalar controladores de firmware y espere la instalación.",
+      "9": "Una vez completada la instalación, puede hacer clic en Siguiente para iniciar el proceso de actualización del firmware.",
+      "10": "Nota: Puedes hacer clic",
+      "11": "Sigue los pasos a continuación.",
+      "12": "En el estado actual, desconecte el cable USB del teclado y deje que el teclado se desconecte.",
+      "13": "Mientras el teclado está desconectado, mantenga presionado el ESC o \"○\" del teclado y conecte simultáneamente el teclado a la computadora con el cable USB. Deje que el teclado entre en el estado de preparación para actualizar el firmware.",
+      "15": "Después de una coincidencia exitosa, aparecerá el botón 'Flash Firmware', haga clic en él para comenzar a actualizar el firmware.",
+      "16": "No desconectes el dispositivo durante la actualización del firmware.",
+      "18": "Descargar Toolbox",
+      "19": "Vídeo instructivo de instalación del controlador de Toolbox",
+      "20": "para comprender el proceso detallado de instalación del controlador de la caja de herramientas.",
+      "22": "Haga clic en el botón \"Conectar\" para conectar el dispositivo actual y el sistema encontrará automáticamente la última versión de firmware del dispositivo",
+      "23": "Mantén pulsadas Fn y «-» al menos 5 s para preparar el teclado para la actualización hasta que se encienda el indicador azul.",
+      "24": "Una vez que la coincidencia sea exitosa, aparecerá el botón \"Flash Firmware\", haga clic para comenzar a actualizar el firmware.",
+      "25": "Haga clic en el botón Coincidir dispositivo a continuación, seleccione el dispositivo que comienza con ({{ mode }}) y combínelo.",
+      "26": "Actualiza el módulo Bluetooth en modo USB.",
+      "27": "Haz clic en el botón de abajo para obtener la última versión del firmware.",
+      "28": "Con el teclado desconectado, mantén pulsada la tecla de la esquina superior izquierda y, al mismo tiempo, conecta el teclado al ordenador con un cable USB para entrar en el modo de actualización de firmware.",
+      "29": "Con el teclado desconectado, retira la tecla y localiza el orificio del botón de reinicio junto al switch. Con una aguja, pulsa el botón del interior del orificio mientras conectas el teclado al ordenador por USB. El teclado entrará en modo de actualización de firmware.",
+      "bl-exceeded": "Se ha superado el número de reintentos, vuelve a conectar el cable de datos",
+      "clickMatchBtn": "Haz clic en el botón «Emparejar dispositivo» de abajo, selecciona el dispositivo que empieza por {{dfuName}} y emparéjalo",
+      "currentDongle": "(Usa una conexión por cable para actualizar tu teclado/ratón. Esta página muestra actualmente el receptor.)",
+      "link_wired_content": "El ratón entra en modo de suspensión durante la actualización de firmware inalámbrica, lo que lo deja inoperativo",
+      "link_wired_title": "Conéctalo mediante cable antes de actualizar",
+      "longPress": "Primero pulsa ESC y luego pulsa la tecla Tab simultáneamente durante 3 segundos.",
+      "matchErr": "Actualmente sin emparejar. Selecciona manualmente el dispositivo que quieres actualizar.",
+      "mouseTip2": "2. Si el enlace ya está vinculado y el partido ya está disponible. Haga clic en el firmware del pincel para iniciar el pincel.",
+      "mouseTip4": "Haga clic en el botón “Conectar” a continuación, seleccione el “Dispositivo de cargador de arranque” y conéctelo.",
+      "mouseTip6": "(No desconecte el receptor del equipo mientras actualiza el firmware).",
+      "mouseTip7": "Espere a que se complete la actualización: aparecerá un mensaje de éxito.",
+      "patch": {
+        "1": "Esta actualización es un parche de seguridad. Sigue primero los pasos a continuación para actualizar.",
+        "2": "En el estado actual, desconecta el cable USB del teclado para desconectarlo.",
+        "3": "Con el teclado desconectado, retira la tecla de la barra espaciadora y localiza el pequeño botón metálico junto al switch.",
+        "4": "Mantén pulsado el botón y vuelve a conectar el teclado al ordenador con el cable USB.",
+        "5": "Haz clic en el botón Emparejar dispositivo de abajo, luego selecciona el dispositivo etiquetado como (DFU) y emparéjalo.",
+        "6": "Tras un emparejamiento correcto, aparecerá un botón Grabar firmware. Haz clic en él para comenzar a actualizar el parche de seguridad."
+      },
+      "toFlash": "Tras un emparejamiento correcto, aparecerá un botón «Grabar firmware». Haz clic en él para empezar a actualizar el firmware"
+    },
+    "update": {
+      "dfu_check": "Comprueba si el dispositivo DFU seleccionado es correcto"
+    },
+    "update_available": "Hay una versión de firmware actualizable",
+    "update_latest": "Esta es la última versión de firmware",
+    "update_success": "Actualización exitosa, haga clic en el botón \"Conectar\" para conectar el dispositivo actual.",
+    "warning": "No retire el dispositivo ni actualice la página para evitar daños potenciales al dispositivo.",
+    "write": "Durante la escritura del firmware"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Manual del dispositivo",
+      "tutorial": "Tutorial",
+      "user_feedback": "Comentarios de usuarios"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "¿Cómo configurar el modo de suspensión automática y el tiempo de inicio de apagado de la retroiluminación en Launcher?",
+        "set_keyboard_bounce_time": "¿Cómo configurar el tiempo de rebote del teclado en Launcher?"
+      },
+      "backlight": {
+        "set_backlight_keys": "¿Cómo configurar las teclas de retroiluminación en Launcher?",
+        "set_mix_rgb": "¿Cómo configurar Mix RGB en Launcher?",
+        "set_per_key_rgb": "¿Cómo configurar RGB por tecla en Launcher?"
+      },
+      "bridge_firmware_update": "Cómo grabar el firmware del receptor de Keychron",
+      "create_mouse_macro": "Cómo crear una macro de ratón en Launcher",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "¿Cómo restaurar los ajustes de fábrica y actualizar el firmware en Launcher?"
+      },
+      "he_mode": {
+        "manage_he_profile": "¿Cómo gestionar su perfil HE en Launcher?",
+        "set_gamepad_analog_and_curves": "¿Cómo configurar el análogo y las curvas del gamepad en Launcher?",
+        "set_long_press_switch": "¿Cómo configurar el interruptor de pulsación larga en Launcher?",
+        "set_one_key_multiple_commands": "¿Cómo configurar varios comandos en una tecla en Launcher?",
+        "set_snap_click": "¿Cómo configurar Snap Click en Launcher?",
+        "use_he_mode": "¿Cómo usar el modo HE en Keychron Launcher?"
+      },
+      "keymap": {
+        "fn_keys_function": "¿Cómo funcionan las teclas Fn en los teclados Keychron?",
+        "remap_key": "¿Cómo reasignar una tecla en Launcher?",
+        "set_keymap_language": "¿Cómo configurar el idioma del mapa de teclas en Launcher?",
+        "use_different_function_layers": "¿Cómo usar las diferentes capas de funciones?"
+      },
+      "key_test": {
+        "custom_sounds": "¿Cómo personalizar el sonido de tu teclado?",
+        "perform_keyboard_key_testing": "¿Cómo realizar la prueba de teclas del teclado en Launcher?"
+      },
+      "macro": {
+        "create_macro": "¿Cómo crear una macro en Launcher?"
+      },
+      "make_mouse_factory_reset_setting": "Cómo restablecer el ratón a los valores de fábrica en Launcher",
+      "mouse_angle_adjustment": "Cómo usar el ajuste de ángulo en Launcher",
+      "mouse_firmware_update": "Tutorial de actualización del firmware del ratón",
+      "mouse_receiver_firmware_update": "Cómo grabar el firmware del receptor de Keychron",
+      "quick_start": {
+        "download_and_install_assistant": "¿Cómo descargar e instalar Keychron-Assistant?",
+        "set_quick_start": "¿Cómo configurar el inicio rápido en Launcher?"
+      },
+      "set_mouse_customize_buttons": "Cómo personalizar los botones del ratón en Launcher",
+      "set_mouse_debounce_time": "Cómo ajustar el tiempo de antirrebote del ratón en Launcher",
+      "set_mouse_dpi_and_polling_rate": "Cómo ajustar el DPI y la tasa de sondeo del ratón en Launcher",
+      "set_mouse_system_features_setting": "Cómo configurar las funciones del sistema del ratón en Launcher"
+    },
+    "user_manual": "Manual de usuario"
+  },
+  "issue": {
+    "content": "Contenido",
+    "device": "Dispositivo",
+    "email": "Correo electrónico",
+    "tips": {
+      "content": "El contenido es obligatorio",
+      "device": "Se requiere dispositivo",
+      "email": "Dirección de correo electrónico no válida",
+      "input": "Introduce un contenido",
+      "send": "Informe enviado",
+      "title": "Título Obligatorio"
+    },
+    "type": {
+      "1": "Botón no funciona / sin respuesta",
+      "2": "Problemas de conexión",
+      "3": "Fallo de hardware",
+      "4": "El diseño/tamaño no es adecuado",
+      "5": "Problema del controlador",
+      "6": "Otro",
+      "7": "Selecciona el tipo de problema"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Ajusta el ángulo del sensor del trackball del teclado para que el movimiento horizontal siga siendo preciso incluso con una ligera inclinación.",
+    "menu": "Ajuste de ángulo",
+    "preview": "Antes y después",
+    "reset": "Restablecer a 0°",
+    "title": "Ajuste de ángulo"
+  },
+  "keycap": {
+    "character": "Teclas de letras",
+    "fnc": "Teclas de función",
+    "general": "General",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Teclas numéricas",
+    "symbol": "Teclas de símbolos",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": "Mantener = tecla superior (modificador)  ·  Pulsar = tecla inferior"
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Combinación de teclas",
+      "combo_description": "Atajo de teclado personalizado",
+      "launch_app": "Abrir aplicación",
+      "launch_app_description": "Abrir una aplicación con un clic",
+      "launch_web": "Abrir web",
+      "launch_web_description": "Abrir una web con un clic",
+      "macro": "Macro",
+      "macro_description": "Una serie de acciones",
+      "remap": "Reasignar",
+      "remap_description": "Asignar otra tecla",
+      "title": "Reasignar {{key}}",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Introduce una pulsación",
+    "knob_not_support": "El firmware actual no admite la personalización de la perilla, actualice el firmware.",
+    "layer": {
+      "1": "1. Mantén pulsado para activar temporalmente la capa objetivo; el valor original se restaura al soltar la tecla.",
+      "2": "2. Solo surte efecto al aplicarse de una capa inferior a una superior; aplicarlo de una capa superior a una inferior no funcionará.",
+      "3": "1. Haz clic para desactivar/activar la capa objetivo; tras desactivar la capa objetivo, se seleccionará la capa activa más alta.",
+      "4": "2. La capa predeterminada no se puede desactivar; si se desactivan todas las capas, se usa la capa predeterminada.",
+      "5": "La función de pulsación larga es igual que MO; la función de 5 clics es igual que TG",
+      "6": "1. Haz clic o mantén pulsado para activar una capa; la activación solo es posible de un nivel inferior a uno superior.",
+      "7": "Snap Tap solo admite teclas de switch magnético",
+      "8": "Haz clic para activar la capa objetivo de forma unidireccional, sin distinguir entre capas superiores e inferiores.",
+      "9": "Al hacer clic en un solo elemento se activa temporalmente la capa predeterminada del objetivo, sin distinguir entre capas superiores e inferiores.",
+      "10": "1. Tras apagarse el teclado, vuelve a la capa predeterminada correspondiente al ajuste del interruptor de sistema (p. ej., Windows corresponde a la Capa 2 y macOS a la Capa 0).",
+      "11": "2. Algunos modelos de teclado carecen de interruptor de sistema físico; normalmente vuelven a una capa predeterminada fija, como la Capa 0.",
+      "error_info": "El ajuste de sistema de tu teclado no coincide con el de tu ordenador; las funciones de las teclas modificadoras pueden cambiar.",
+      "tip": "consejo："
+    },
+    "modal": {
+      "combo": {
+        "description": "Selecciona una o varias teclas modificadoras y una tecla principal.",
+        "modifier_keys": "Teclas modificadoras",
+        "press_primary_key": "Pulsa la tecla principal",
+        "primary_key": "Tecla principal",
+        "title": "Combinación de teclas"
+      },
+      "launch_app": {
+        "app": "Aplicación",
+        "description": "Pulsa esta tecla para abrir la aplicación asignada.",
+        "no_available_apps": "No hay aplicaciones disponibles",
+        "search_apps": "Buscar aplicaciones",
+        "title": "Abrir aplicación"
+      },
+      "launch_web": {
+        "description": "Pulsa esta tecla para abrir la página web asignada.",
+        "title": "Abrir web",
+        "web_page_url": "URL de la página web"
+      },
+      "macro": {
+        "description": "Graba una macro directamente en el cuadro de entrada: las teclas que pulses se registran en orden.",
+        "macro_keys": "Teclas de la macro",
+        "press_key": "Pulsa la tecla que quieres grabar",
+        "title": "Grabar macro"
+      },
+      "remap": {
+        "description": "¿En qué quieres convertir «{{key}}»?",
+        "press_key": "Pulsa la tecla que quieres asignar",
+        "primary_keys": "Teclas principales",
+        "title": "Reasignar teclas"
+      }
+    },
+    "modtap": {
+      "double": "Doble pulsación",
+      "held": "Mantener",
+      "heldTip": "Al mantener",
+      "heldUnsupported": "Con el firmware actual, Mantener solo admite teclas modificadoras (o una combinación de ellas) y capas MO(n)",
+      "noKey": "Selecciona primero una tecla en el teclado",
+      "selectKey": "Seleccionar tecla",
+      "tap": "Pulsar",
+      "tapTip": "Al pulsar"
+    },
+    "reset": {
+      "all": "Confirme para restablecer todas las configuraciones ?",
+      "single": "Confirme para restablecer la configuración de esta clave ?",
+      "title": "¿Estás seguro de reiniciar?"
+    },
+    "scrollWheel": {
+      "scroll": "Desplazar a izquierda y derecha",
+      "title": "Rueda de desplazamiento",
+      "volume": "Ajuste de volumen"
+    },
+    "sidePad": {
+      "scroll": "Desplazar arriba y abajo",
+      "selectFirst": "Selecciona primero un panel lateral en el teclado",
+      "title": "Panel lateral",
+      "volume": "Ajuste de volumen"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Envía el contenido actual de la lista antes de añadir más",
+      "alreadyExists": "Esta combinación de teclas ya existe",
+      "bindList": "Comandos asignados",
+      "disTapLayer": "La capa solo se puede asignar en Mantener",
+      "duplicateKey": "Esta tecla ya está registrada",
+      "emptyList": "Haz clic en el + de abajo para añadir una asignación de pulsación simultánea",
+      "emptyOutput": "Configura una tecla de salida para Pulsar o Mantener",
+      "held": "Mantener",
+      "maxLen": "Se pueden registrar como máximo cuatro teclas",
+      "maxList": "Se ha superado el límite máximo de almacenamiento",
+      "minLen": "Registra al menos dos teclas",
+      "noRow": "Añade o selecciona primero una asignación en la lista",
+      "selectKey": "Seleccionar tecla",
+      "tap": "Pulsar",
+      "titlePlaceholder": "Introduce un título"
+    },
+    "tabs": {
+      "assist": "Inicio rápido",
+      "basic": "Básico",
+      "custom": "Personalizado",
+      "layers": "Capa",
+      "macro": "Macro",
+      "media": "Medio",
+      "modtap": "Mantener / Pulsar",
+      "mouse": "Ratón",
+      "qmk_lighting": "Iluminación",
+      "scroll_wheel": "Rueda de desplazamiento",
+      "side_pad": "Panel lateral",
+      "simultaneous": "simultaneous",
+      "special": "Llave especial",
+      "touchpad": "Panel de desplazamiento",
+      "trackball": "trackball",
+      "wt_lighting": "Iluminación"
+    },
+    "touchpad": {
+      "minScrollStep": "Paso mínimo de desplazamiento",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Forzar gesto",
+      "forceGestureDesc": "Activa los gestos de arriba moviendo el trackball, sin mantener pulsada la tecla de gesto",
+      "forceScroll": "Forzar desplazamiento",
+      "forceScrollDesc": "Al mover el trackball, se desplaza el contenido; no se puede activar junto con Forzar gesto",
+      "gestureNotConfigured": "Configura y guarda primero los gestos",
+      "layer": {
+        "distance": "Distancia de desplazamiento",
+        "distanceDesc": "Distancia de desplazamiento para activar el cambio de capa (1-80px)",
+        "distancePlaceholder": "Introduce 1-80px",
+        "idleTime": "Tiempo de inactividad",
+        "idleTimeDesc": "Restauración automática tras inactividad (s)",
+        "idleTimePlaceholder": "Introduce 0.1-3s",
+        "layer": "Capa de destino",
+        "layerDesc": "Cambia a esta capa de teclas al girar el trackball",
+        "layerPlaceholder": "Introduce 0-{{max}}",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Restablecer valores predeterminados",
+        "tip": "Al girar el trackball más allá de la distancia establecida, se cambia a la capa de destino; al superar el tiempo de inactividad, se restaura automáticamente",
+        "title": "Cambio de capa con el trackball"
+      },
+      "maxMods": "Puedes seleccionar como máximo dos teclas modificadoras",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Aceptar / Aprobar",
+    "capture_hint": "Haz clic en el área de abajo y pulsa a la vez las teclas del atajo.",
+    "choose_tool": "Elige tu herramienta de programación con IA",
+    "choose_tool_desc": "Selecciona codex, claude o un perfil personalizado para explorar tu teclado de macros.",
+    "confirm": "Confirmar",
+    "custom": "Personalizado {{index}}",
+    "custom_shortcut": "Atajo personalizado",
+    "dictation": "Ajustes de dictado",
+    "dictation_desc": "Usa esta tecla para la entrada de voz. Elige un método:",
+    "dictation_key": "Dictado",
+    "dictation_title": "Tecla {{index}}: Dictado",
+    "finish": "Finalizar",
+    "got_it": "Entendido",
+    "guide": "Guía de uso",
+    "guide_preview_done": "Guía completada.",
+    "mac_dictation_image_alt": "Ajustes de Teclado en Mac: activa el Dictado, elige un atajo personalizado y pulsa Comando y H.",
+    "mac_dictation_step1": "Abre Ajustes del Sistema › Teclado y activa el Dictado.",
+    "mac_dictation_step2": "En Atajo, elige Personalizar…",
+    "mac_dictation_step3": "Pulsa",
+    "mac_dictation_title": "Configurar el dictado en Mac",
+    "mac_setup": "En Mac es necesaria una configuración inicial.",
+    "main_key": "Tecla principal",
+    "manual_hint": "Selecciona los modificadores y luego pulsa la tecla principal.",
+    "manual_select": "¿No se puede grabar? Selecciona manualmente",
+    "microphone_notice": "Antes de usar el dictado, conecta un micrófono y concede los permisos que requiera tu sistema operativo.",
+    "modifiers": "Modificadores",
+    "new_chat_key": "Nueva conversación",
+    "next": "Siguiente",
+    "open_system_settings": "Abrir Ajustes del Sistema",
+    "previous": "Anterior",
+    "profiles": "Perfiles",
+    "profile_keys": "Vista previa de las teclas de {{profile}}",
+    "profile_keys_desc": "Descubre la función de cada tecla y luego elige un método de dictado. Estos atajos son ejemplos recomendados.",
+    "reject_key": "Rechazar / Pausar",
+    "rerecord": "Volver a grabar",
+    "skip_dictation": "Omitir la tecla de dictado",
+    "skip_guide": "Omitir la guía",
+    "system_dictation": "Dictado del sistema",
+    "view_method": "Ver instrucciones",
+    "waiting_key": "Esperando las teclas…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Personalizado",
+      "default_layer": "Capa predeterminada",
+      "display": "Selecciona la capa a mostrar",
+      "functional": "Capa funcional real",
+      "funtional": "Actual",
+      "warn": "Si los botones no funcionan, cambia el interruptor de sistema y vuelve a encender."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": ". ¿Te gustaría cambiar a...",
+    "connect": {
+      "1": "Conecta tu dispositivo mediante cable o receptor 2.4G. \n(algunos modelos solo admiten el modo por cable)",
+      "2": "Haz clic en el botón «Conectar» de la esquina superior izquierda y selecciona el dispositivo que quieres configurar."
+    },
+    "detectedKeyboardLanguage": "Detectamos que el idioma de su teclado es...",
+    "guide_tip": "Sigue la guía siguiente para conectar tu dispositivo",
+    "keepCurrentSetting": "Mantener la configuración actual",
+    "lang": "Lenguaje de diseño",
+    "resetSuccessContent": "La distribución del teclado se ha restablecido correctamente",
+    "resetSuccessTitle": "Restablecer con éxito",
+    "select_device": "Selecciona el dispositivo que quieres conectar",
+    "switchImmediately": "Cambiar ahora"
+  },
+  "light": {
+    "ai": {
+      "generate": "Generar",
+      "generating": "generando",
+      "han_not_allowed": "Introduce caracteres válidos.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Introduce una letra / número / símbolo",
+      "tip": "Introduce un carácter y haz clic en Generar. El glifo se centrará en la zona principal de teclas según la distribución actual del teclado."
+    },
+    "brightness": "Brillo",
+    "color": "Color",
+    "common": {
+      "setting_color": "Ajuste del color"
+    },
+    "commonColor": "Colores comunes",
+    "customColor": "Definir colores",
+    "decorate_light": {
+      "0": "Ninguno",
+      "1": "Sólido",
+      "2": "Respiración",
+      "3": "Tono de ciclo",
+      "4": "Carrera de caballos"
+    },
+    "effect": "Efecto",
+    "effect speed": "Velocidad",
+    "hue": "Cromaticidad",
+    "layer2": "Zona RGB",
+    "led": {
+      "sub": {
+        "title": "Consejo: selecciona la tira LED de abajo al configurar su color."
+      },
+      "title": "Barra de luz"
+    },
+    "level": "Nivel",
+    "mix": {
+      "config": "Ajustes de efectos de iluminación",
+      "hxxg": {
+        "hue": "Tinte",
+        "saturability": "Saturación",
+        "speed": "Velocidad"
+      },
+      "rk": "Esta función le permite configurar 2 zonas de teclas diferentes en el mismo teclado para diferentes efectos de luz RGB. Para cada zona, puede establecer diferentes períodos de tiempo en un bucle, y cada período de tiempo se puede configurar con diferentes efectos de luz RGB.",
+      "timeLine": {
+        "second_tips": "La entrada para segundos es demasiado grande o demasiado pequeña.",
+        "title": "Cronología"
+      },
+      "verify_duration": {
+        "tip1": "El valor debe ser numérico y estar entre 1 y 99.",
+        "tip2": "Solo se pueden introducir dos decimales",
+        "tip3": "El valor introducido es demasiado grande",
+        "tip4": "El valor introducido es demasiado pequeño"
+      }
+    },
+    "notSupport": "El dispositivo no admite configuraciones de luz",
+    "perkey": {
+      "effect": "Selección de efectos",
+      "effects": {
+        "0": "General",
+        "1": "Respiración",
+        "2": "Respuesta por tecla",
+        "3": "Respuesta de clave vecina",
+        "4": "Teclado completo"
+      },
+      "redo": "rehacer",
+      "region": "Selección de área",
+      "region_select": "Seleccionar área",
+      "region_tip": "Seleccione el área en las teclas del teclado y establezca el color. Haga clic en Guardar para cambiar el color del área correspondiente.",
+      "rk": "El color de cada tecla se puede configurar individualmente. Puede cambiar el color de la clave seleccionándola, haciendo clic en el área donde se establece el color, cambiando el color y guardándola.",
+      "save_warn": "Demasiadas zonas RGB, elimine algunas zonas RGB y vuelva a intentarlo.",
+      "select_tip": "El botón seleccionado no crea una región",
+      "select_warn": "Seleccione el botón",
+      "undo": "deshacer"
+    },
+    "saturation": "Saturación",
+    "settingAllBrightnessArea": "Ajuste del brillo de todas las zonas",
+    "tabs": {
+      "ai_light": "Efectos de luz con IA",
+      "decorate_light": "Decoración de luz",
+      "indication": "Luz indicadora",
+      "led_light": "Control de la tira de luz",
+      "mix_rgb": "Mezcla RGB",
+      "perkey_rgb": "RGB por tecla",
+      "screen": "Ajuste de pantalla",
+      "selection": "Luz de fondo",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Brillo"
+  },
+  "lights": {
+    "0. None": "Ninguno",
+    "1. Solid Color": "Color sólido",
+    "10. Cycle Pinwheel": "Molinete de bicicleta",
+    "11. Cycle Spiral": "Espiral de ciclo",
+    "12. Dual Beacon": "Baliza doble",
+    "13. Rainbow Beacon": "Baliza arcoíris",
+    "14. Jellybean Raindrops": "Gotas de lluvia de gominolas",
+    "15. Pixel Rain": "Lluvia de píxeles",
+    "16. Typing Heatmap": "Mapa de calor de escritura",
+    "17. Digital Rain": "Lluvia digital",
+    "18. Reactive Simple": "Reactivo simple",
+    "19. Reactive Multiwide": "Multiancho reactivo",
+    "2. Breathing": "Respiración",
+    "20. Reactive Multinexus": "Reactivo Multinexus",
+    "21. Splash": "Salpicar",
+    "22. Solid Splash": "Salpicadura sólida",
+    "23. Per Key Rgb": "RGB por tecla",
+    "3. Band Spiral Val": "Banda Espiral Val",
+    "4. Cycle All": "Ciclo completo",
+    "5. Cycle Left Right": "Ciclo Izquierda Derecha",
+    "6. Cycle Up Down": "Ciclo Arriba Abajo",
+    "7. Rainbow Moving Chevron": "Chevron móvil arcoíris",
+    "8. Cycle Out In": "Ciclo hacia afuera y adentro",
+    "9. Cycle Out In Dual": "Ciclo de salida en dual"
+  },
+  "macro": {
+    "allchar": "Todos los personajes",
+    "anyKey": "Detener al pulsar cualquier tecla",
+    "closeDelay": "Desactivar retardo",
+    "code": "Entrada de código",
+    "common": {
+      "flash": "Grabar",
+      "title": "Para asignar una macro, selecciónala y luego haz clic en un botón del ratón de arriba."
+    },
+    "config": "Configuración",
+    "delay": "Retrasos",
+    "delaySet": "Retardo de tiempo",
+    "dynamicDelay": "Retardo dinámico",
+    "endREC": "Detener grabación",
+    "enterDown": "Insertar abajo",
+    "enterUp": "Insertar arriba",
+    "fixedDelay": "Retraso fijo",
+    "hold": "Detener al soltar",
+    "inputdelay": "Introduce el tiempo de retardo",
+    "inputtexct": "Introducir texto",
+    "insertDelay": "Retraso de inserción",
+    "keydown": "Pulsar",
+    "keyup": "Lanzamiento",
+    "loopCount": "Recuento de bucles",
+    "loopCurrentDown": "Pulsar Detener",
+    "loopDown": "Parada de clave arbitraria",
+    "loopOne": "Repetir una vez",
+    "loopSet": "Ajustes de bucle",
+    "loopUp": "Detener la liberación",
+    "macroReccord": "Grabar",
+    "macroSetup": "Macro",
+    "mouse": "Ratón",
+    "notEqual": "¿Detectar clave que fluye no es liberada, continúa?",
+    "record": "Grabar",
+    "rename": "Rebautizar",
+    "save": "Guardar",
+    "setRepeatCount": "Número de repeticiones",
+    "specialText": "Especificidad textual",
+    "startREC": "Iniciar grabación",
+    "stop": "Detener",
+    "text": "Texto",
+    "texttype": "Sólo se pueden ingresar inglés, números y símbolos básicos.",
+    "tip": {
+      "clickCopy": "Haga clic para copiar el texto",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Aquí, el retraso fijo indica que está incrustado en cada evento y que el evento contiene el evento retrasado.",
+      "keyDelay": "Demora {200} : Unidad:MS",
+      "keyDown": "Restablecer: {-KC_A}",
+      "keyText": "Texto: ABCDEF",
+      "keyUp": "Presione hacia abajo: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Introduce la macro que deseas ejecutar.",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Detener al volver a pulsar"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Magnético",
+      "mechanical": "Mecánico",
+      "tip": "consejo",
+      "title": "Estadísticas de switches"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Iniciar calibración",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Algunos controles, como el mando giratorio de cinco direcciones, no requieren calibración.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Perfil de curva Anolog",
+      "save": "Guardar curvatura",
+      "title": "Configuración de la curva basculante"
+    },
+    "directive": {
+      "bottomBack": "Rebote hacia atrás",
+      "bottomIn": "Entrada por abajo",
+      "bottomOut": "Llegar al fondo",
+      "trigger": "Disparador de inicio"
+    },
+    "distance": {
+      "advance_mode": "Avanzado",
+      "basic_mode": "Básico",
+      "current": "Teclas actuales",
+      "globalDis": "Seleccionar todo",
+      "globalRt": "Establecer todos los activadores clave",
+      "limitTip": "El valor ha superado el límite. Vuelve a introducirlo.",
+      "magnet_calibrate": "Demostración de activación",
+      "magnet_calibrate_point": "Punto gatillo",
+      "magnet_calibrate_tip": "La demo de activación solo admite una tecla",
+      "magnet_calibrate_tip_desc": "Seleccione una tecla y active el botón de interruptor en la parte superior derecha para mostrar el disparo de la tecla seleccionada.",
+      "magnet_calibrate_tip_empty": "Selecciona una tecla",
+      "profile_help": "Presione \"FN\" + \"P\" + \"Z / X / C\", puede cambiar rápidamente el perfil al perfil 1 / 2 / 3",
+      "result": "Valores clave de entrada",
+      "sensitive": "Sensibilidad",
+      "setting": "Establecer la distancia de actuación",
+      "show_mode_dis": "Distancia de actuación",
+      "show_mode_hide": "Sin datos",
+      "show_mode_rt": "Disparo rápido",
+      "speed_trigger": "Gatillo rápido",
+      "trigger_distance": "(Prensa) Distancia de disparo",
+      "trigger_distance_reset": "(Soltar) Distancia de reinicio",
+      "trigger_distance_twice": "(Prensa) Distancia de disparo"
+    },
+    "dkr": {
+      "desc": "Max trigger count",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Borrar asignación",
+      "left_emu": "Emular a la izquierda",
+      "reflect": {
+        "conflict": "Esta clave ha sido establecida"
+      },
+      "titles": {
+        "1": "Selección de botón del joystick",
+        "2": "Configuración del botón del joystick",
+        "4": "Activar o desactivar teclas del teclado",
+        "5": "Habilite si puede escribir mientras se simula el joystick, deshabilite si no puede escribir mientras se simula el joystick.",
+        "6": "Demostración de efectos del joystick",
+        "7": "Función de reconocimiento como mando",
+        "8": "1. Una vez desactivado, el teclado ya no se reconocerá como mando.",
+        "9": "2. Tras realizar cualquier operación relacionada con esta función, debes desconectar y volver a conectar el cable para que los cambios surtan efecto.",
+        "10": "Mando estándar",
+        "11": "Mando de Xbox",
+        "12": "Selección de modo de mando",
+        "13": "Tras cambiar al modo de mando, debes desconectar y volver a conectar el cable para que el cambio surta efecto.",
+        "xbox": "1. Los cambios solo surtirán efecto tras desconectar y volver a conectar el cable cuando la Xbox esté encendida o apagada.</br>2. La Xbox no es compatible con el sistema macOS."
+      }
+    },
+    "mode": {
+      "default": "Predeterminado",
+      "gamepad": "Mando",
+      "gaming": "Modo de juego"
+    },
+    "multi_cmd": {
+      "b": "De abajo hacia adentro",
+      "fulfilled": "Espacio lleno. Elimina un comando para crear uno nuevo.",
+      "list": "Lista de enlaces de comandos",
+      "setting": "Una tecla Múltiples comandos",
+      "test": "Probar teclas"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy solo admite teclas de switch magnético",
+      "only_support_magnetic": "Se han seleccionado teclas de switch mecánico. Este menú solo admite teclas de switch magnético."
+    },
+    "profile": "Perfil",
+    "rename": "Rebautizar",
+    "simulate": "Simular",
+    "snap_tap": {
+      "absolute_priority": "Prioridad absoluta",
+      "AP": "Asigna una prioridad de activación más alta a una de las dos teclas cuando se pulsan simultáneamente.</br>*Haz clic en el icono central de la tecla para cambiar la prioridad.",
+      "cancel_mode": "Neutral",
+      "CM": "Puedes configurar dos botones. Cuando se pulsan los dos botones simultáneamente, ninguno de ellos se activará.",
+      "create": "crear",
+      "key_exist": "La clave de configuración ya existe",
+      "last_key_priority": "Prioridad a la última tecla",
+      "LKP": "Se pueden configurar dos teclas para que cuando se presionen ambas teclas al mismo tiempo, la última tecla activada se active al mismo tiempo que la otra tecla se reinicia.",
+      "SC": "Puede configurar dos teclas para que cuando se presionen ambas teclas al mismo tiempo, pueda presionar el gatillo más profundo y reiniciar la otra.",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "¿Seguro que quieres cambiar?",
+    "sure_switch_gamepad_desc": "Tras cambiar al modo de mando, algunos botones dejarán de funcionar.",
+    "tab": {
+      "calibration": "Calibración",
+      "curve": "Curva",
+      "distance": "Distancia de actuación",
+      "exit_calibration": "Calibración de salida",
+      "joystick_reflect": "Analógico de gamepad",
+      "multi_cmd": "Una tecla Múltiples comandos",
+      "snap_tap": "Acción rápida",
+      "toggle": "Interruptor de pulsación larga",
+      "toggle_tip": "Esta función permite activar una tecla en rápida sucesión con una sola pulsación.",
+      "turbo": "Turbo",
+      "turbo_tip": "Produce un efecto de clic continuo al pulsar un botón"
+    },
+    "toggle": {
+      "drk_guide_tip": "Esta función te permite que, cuanto más profundo pulses una tecla, más veces se active.",
+      "keySpeed": {
+        "times": "Número máximo de activaciones",
+        "title": "Velocidad de pulsación",
+        "unit": "veces"
+      },
+      "selected": "Teclas seleccionadas",
+      "set": "Juego de llaves",
+      "title": "Abrir"
+    }
+  },
+  "menu": {
+    "addconnect": "Añadir dispositivo",
+    "assist": "Inicio rápido",
+    "bluetooth_firmware": "Firmware inalámbrico",
+    "disconnect": "Desconectar",
+    "expTools": "Herramientas de expansión",
+    "fr_firmware": "Actualización del receptor",
+    "help": "Centro de ayuda",
+    "issue": "Comentarios de los usuarios",
+    "keyboard_advance": "Modo avanzado",
+    "keyboard_firmware": "Actualización de firmware",
+    "keyboard_he": "Funciones magnéticas",
+    "keyboard_light": "Luz de fondo",
+    "keyboard_macro": "Macro",
+    "keyboard_map": "Mapa de teclas",
+    "keyboard_test": "Prueba de teclas",
+    "keyset": "Action",
+    "scroll": "Desplazamiento mejorado",
+    "setting": "Configuración",
+    "switchSetting": "Ajuste de interruptor"
+  },
+  "mouse": {
+    "batteryLife": "autonomía de la batería",
+    "common": {
+      "disableKey": "¿Seguro que quieres desactivar este botón?",
+      "resetAll": "Esta operación eliminará todos los datos guardados. ¿Continuar?",
+      "resetBtn": "¿Restaurar a la configuración predeterminada?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Por cable",
+      "customDPITips": "Puedes definir valores de DPI personalizados y asignarlos a botones específicos; al mantener pulsado el botón, se activará el ajuste correspondiente.",
+      "dpiTip": "El DPI (puntos por pulgada) ajusta la sensibilidad del cursor: un valor más alto mueve el cursor más lejos con el mismo movimiento de la mano.",
+      "gear": "Niveles",
+      "previousSetting": "Si no se realiza ninguna acción durante X segundos, se confirmará automáticamente. Haga clic en \"Revertir\" para volver a la configuración anterior.",
+      "properties": "Ajustes del ratón del sistema",
+      "properties_open": "Abrir los ajustes del ratón del sistema",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Frecuencia de sondeo",
+      "reportRateDesc": "Admite hasta 8000Hz",
+      "reportTip": "Ajuste la frecuencia con la que el dispositivo envía informes al equipo.",
+      "title": "Ajustes de DPI",
+      "wireless": "2.4GHz",
+      "xyTip": "El DPI del eje X controla la sensibilidad del cursor en horizontal; el DPI del eje Y controla la vertical.",
+      "xy_split_label": "División X/Y"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Típico",
+      "custom_mode": "Personalizado",
+      "desc": "Ajusta dinámicamente la sensibilidad del cursor según la velocidad de movimiento del ratón en tiempo real.",
+      "jump_mode": "Salto",
+      "mode": "Selección de modo",
+      "multiplier": "Multiplicador de salida",
+      "natural_mode": "Gradual",
+      "speed": "Velocidad de entrada",
+      "title": "DPI dinámico"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Profundo",
+      "distinguish_key": "Botones izquierdo/derecho independientes",
+      "gear": "nivel",
+      "left_btn": "Botón izquierdo",
+      "light_blocked": "Trayectoria óptica bloqueada",
+      "light_desc": "En reposo, el haz de luz está bloqueado, por lo que no se registra ningún clic. Pulsa el botón para despejar la trayectoria: la luz llega al sensor y dispara el clic, sin contactos metálicos que se desgasten o generen dobles clics con el tiempo.",
+      "light_led": "LED",
+      "light_mode": "Óptico",
+      "light_pd": "Sensor de luz",
+      "light_triggered": "Activado",
+      "magnet_desc": "Elige cuánto hay que pulsar antes de que se registre un clic.",
+      "magnet_mode": "Magnético",
+      "motor_desc": "Ajusta la intensidad de la vibración.",
+      "motor_tip": "Ajusta la intensidad de la vibración.",
+      "motor_trigger": "Respuesta háptica",
+      "off": "OFF",
+      "right_btn": "Botón derecho",
+      "rt_desc": "Define la distancia necesaria para liberar y volver a activar.",
+      "rt_tip1": "Rapid Trigger:</br>Tras registrarse el primer clic, deja que el botón suba la distancia establecida para liberarlo y, después, vuelve a pulsarlo la distancia establecida para activar otro clic. No es necesario soltar el botón por completo.</br>La distancia de actuación define cuánto hay que pulsar para el primer clic. Rapid Trigger define la distancia necesaria para liberar y volver a activar.",
+      "rt_tip2": "Límite de recorrido compartido: </br>La suma de los ajustes de recorrido de actuación y de recorrido de Rapid Trigger no puede superar el recorrido total (por ejemplo, si el recorrido total es de 12 niveles y el recorrido de actuación se establece en 5 niveles, el recorrido de Rapid Trigger puede ajustarse como máximo a 7 niveles).",
+      "shared_btn": "Botones del ratón",
+      "title": "Ajustes de activación de los botones del ratón",
+      "travel_easy": "Fácil de activar",
+      "travel_easy_tip": "Una pulsación ligera puede registrar un clic. Apoyar el dedo en el botón puede provocar clics accidentales (p. ej., disparar sin querer en un juego o hacer clic en un elemento por error). Si esto ocurre, aumenta la distancia de actuación.",
+      "travel_hard": "Difícil de activar",
+      "travel_hard_tip": "Se necesita una pulsación más profunda para registrar un clic. Las pulsaciones ligeras pueden no registrarse (p. ej., fallar un disparo en un juego o tener que pulsar de nuevo para seleccionar un elemento). Si esto ocurre, reduce la distancia de actuación.",
+      "travel_recommend": "Recomendado",
+      "travel_recommend_tip": "Recomendado",
+      "travel_tip": "Propenso a activaciones accidentales",
+      "trigger_point": "Ajustes de actuación",
+      "trigger_travel": "Distancia de actuación"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "Clics: {{count}}",
+      "current_level": "Nivel",
+      "hold": "Pulsación",
+      "idle": "Pulse un botón del ratón para probar",
+      "last_hold": "Última pulsación",
+      "optical_title": "Señal óptica",
+      "press_level": "Actuación: nivel {{level}}",
+      "reset": "Haga clic para poner a cero",
+      "travel_title": "Recorrido en tiempo real"
+    },
+    "key": {
+      "backward": "Atrás",
+      "brightnessDown": "Bajar brillo",
+      "brightnessUp": "Subir brillo",
+      "calculate": "Calculadora",
+      "colorSwitch": "Cambio de color de la luz",
+      "copy": "Copiar",
+      "customDpi": "DPI personalizado",
+      "cut": "Cortar",
+      "default": "Predeterminado",
+      "dock": "Acoplamiento encendido / apagado",
+      "downScroll": "Desplazarse hacia abajo",
+      "dpiLoop": "Ciclar DPI",
+      "email": "Correo",
+      "fn": "Fn",
+      "forward": "Adelante",
+      "he": "Microinterruptor óptico/magnético",
+      "home": "Mostrar escritorio",
+      "homePage": "Abrir página de inicio",
+      "launchPad": "Launchpad",
+      "left": "Clic izquierdo",
+      "leftClick": "Clic izquierdo",
+      "leftDouble": "Doble clic izquierdo",
+      "leftLock": "Bloqueo del clic izquierdo",
+      "leftScroll": "Desplazarse a la izquierda",
+      "leftScrollSustain": "Desplazamiento continuo a la izquierda",
+      "leftTilt": "Inclinación a la izquierda",
+      "left_lock": "Bloqueo del clic izquierdo",
+      "lickDoubleClick": "Doble clic izquierdo",
+      "light": "Efecto lámpara",
+      "lightModeSwitch": "Ciclo de respiración multicolor",
+      "loop": "Bucle",
+      "loopColorfulBreathing": "Ciclo de respiración multicolor",
+      "loopDpi": "Ciclar DPI",
+      "loopOpticalMagnetic": "Ciclo óptico/magnético",
+      "loopPollingRate": "Ciclar tasa de sondeo",
+      "middle": "Clic central",
+      "middleClick": "Clic central",
+      "modeToggleAll": "Alternar óptico/magnético",
+      "mute": "Mudo",
+      "myComputer": "Mi computadora",
+      "next": "Próximo",
+      "nextDpi": "Siguiente DPI",
+      "nextPollingRate": "Siguiente tasa de sondeo",
+      "pageDown": "Av Pág",
+      "pageUp": "Subir página",
+      "paste": "Pegar",
+      "pause": "Reproducir/Pausar",
+      "player": "jugador",
+      "prevDpi": "DPI anterior",
+      "previous": "Anterior",
+      "prevPollingRate": "Tasa de sondeo anterior",
+      "refresh": "Actualizar",
+      "restoreFactory": "Restablecer fábrica",
+      "right": "Clic derecho",
+      "rightClick": "Clic derecho",
+      "rightScroll": "Desplazarse hacia la derecha",
+      "rightScrollSustain": "Desplazamiento continuo a la derecha",
+      "rightTilt": "Inclinar a la derecha",
+      "screenshot": "Captura de pantalla",
+      "scrollLeftClick": "Inclinación derecha",
+      "scrollRightClick": "Inclinación a la izquierda",
+      "sideKey": "Tecla lateral",
+      "speedSwitch": "Cambio de velocidad de la luz",
+      "stop": "Parar",
+      "swichLight": "Cambio de efectos de luz",
+      "switchApp": "Aplicación de cambio",
+      "task": "Control de la misión",
+      "trackballToScroll": "Trackball a desplazamiento",
+      "upScroll": "Desplazarse hacia arriba",
+      "volumeDown": "Bajar volumen",
+      "volumeUp": "Subir volumen",
+      "webLessen": "Alejar",
+      "webMagnify": "Acercar"
+    },
+    "keyboard": "Teclado",
+    "key_fun": {
+      "basic": "Botones básicos",
+      "disable": "Desactivar botón",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Teclas de juego",
+      "game_tip": "Mantén pulsada la tecla asignada para emitir repetidamente las pulsaciones seleccionadas, con número y frecuencia ajustables.",
+      "keyboard": "Combinaciones de teclas",
+      "keyboard_tip": "Selecciona una o varias teclas modificadoras y luego añade una tecla estándar. Haz clic en el campo y pulsa una tecla, o elige una a la derecha.",
+      "macro": "Macro",
+      "media": "Teclas multimedia",
+      "pollingRate": "Tasa de sondeo",
+      "profile": "Perfile",
+      "sensitive": "Sensibilidad",
+      "shortCut": "Teclas de acceso directo"
+    },
+    "key_game": {
+      "count": "Contar",
+      "infinite": "Ilimitado",
+      "rate": "Tasa"
+    },
+    "light": {
+      "colorFlowing": "Serpentina de Warwick",
+      "flashLight": "De luces de neón intermitentes",
+      "fullColorCycle": "Ciclo completo a todo color",
+      "soleBreathe": "Respiración monocromática",
+      "soleFlowing": "Hipismo",
+      "soleLight": "Luz fija monocromática"
+    },
+    "macro": {
+      "isEmpty": "La grabación no puede estar vacía"
+    },
+    "menu": {
+      "angle": "Ajuste de ángulo",
+      "dpi": "Ajustes de DPI",
+      "gestures": "Gesture",
+      "he": "Modo MagOptic",
+      "key": "Personalizar",
+      "light": "Luz",
+      "macro": "Macro",
+      "poll_rate": "Tasa de sondeo",
+      "profile": "Perfil",
+      "sys": "Avanzado"
+    },
+    "mouse": "Ratón",
+    "polling_rate": {
+      "daily": "Oficina",
+      "fps20k": "Modo de muestreo del sensor",
+      "game": "Juego",
+      "office_mode": "Modo estándar",
+      "office_mode_desc": "Funcionamiento suave con escaneo estable.",
+      "rage_content": "El consumo de energía aumentará cuando el modo Competitivo esté activado.",
+      "rage_desc": "Tasa de escaneo del sensor ≥20K para menor latencia y mayor precisión. Consume más energía.",
+      "rage_mode": "Modo Competitivo",
+      "rage_title": "¿Confirmar la activación del modo Competitivo?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Cambiar icono",
+      "selectMode": "Seleccionar modo"
+    },
+    "scroll": {
+      "acceleration": "Aceleración de velocidad",
+      "consecutive_times": "Número de desplazamientos continuos",
+      "demo": "Demo despl.",
+      "direction": "Dirección de desplazamiento",
+      "duration": "Duración del desplazamiento",
+      "interval": "Intervalo de desplazamiento (ms)",
+      "scroll": "Desplazamiento horizontal",
+      "speed": "Vel. despl.",
+      "step": "Paso mínimo de desplazamiento",
+      "tip_acceleration": "Ajusta la aceleración del desplazamiento a un múltiplo del valor actual.",
+      "tip_consecutive_times": "Tras el desplazamiento continuo, cambiará automáticamente al desplazamiento suave",
+      "tip_demo": "Puedes probar aquí el ajuste de onda mejorada",
+      "tip_direction": "Cambia la dirección del desplazamiento del ratón",
+      "tip_disconnect": "El desplazamiento mejorado requiere que descargues Assist para usarlo",
+      "tip_interval": "Tiempo de intervalo del desplazamiento continuo",
+      "tip_speed": "Aumenta la velocidad de desplazamiento"
+    },
+    "shortcut_tooltip": {
+      "general": "Los siguientes ajustes de funciones solo surtirán efecto en portátiles Mac y Windows (no en ordenadores de sobremesa).",
+      "mac": "Los siguientes ajustes de función solo surtirán efecto en el sistema Mac",
+      "win": "Los siguientes ajustes de función solo surtirán efecto en el sistema Windows"
+    },
+    "sys": {
+      "angle": "Ajuste de ángulo",
+      "angle_correction_after": "Después del ajuste",
+      "angle_correction_no": "Antes del ajuste",
+      "angle_preview": "Antes y después",
+      "angle_reset_btn": "Restablecer a 0°",
+      "backward": "Invertido",
+      "battery_indicator": "Indicador de batería",
+      "delay": "Tiempo de rebote",
+      "forward": "Estándar",
+      "funConfig": "Funciones del sistema",
+      "keyResponseTime": "Tiempo de respuesta de la tecla",
+      "leftLock": "Bloqueo de clic izquierdo",
+      "line": "Corrección de ángulo",
+      "lock": "Cerradura",
+      "lod": "Distancia de elevación",
+      "motion": "Sincronización de movimiento",
+      "pairBond": "Atajo de emparejamiento",
+      "pairLimit": "Las teclas de emparejamiento solo admiten de 1 a 3 teclas",
+      "power": "Gestión de energía",
+      "respSeconds": "Tiempo de respuesta (ms)",
+      "scroll": "Dirección de desplazamiento",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Rendimiento del sensor",
+      "sleep": "Suspensión del dispositivo",
+      "unlock": "Abrir",
+      "wave": "Control de ondulación"
+    },
+    "tip": {
+      "leftLock": "La configuración del botón izquierdo está bloqueada y no se puede configurar."
+    },
+    "tips": {
+      "advanceDelayDesc": "En el modo Avanzado, puedes ajustar un retardo de respuesta independiente para cada tecla de forma individual.",
+      "angleDesc": "Ajusta el ángulo del sensor del ratón para que, aunque lo sostengas con una ligera inclinación, siga rastreando con precisión en el eje horizontal.",
+      "delayDesc": "Ajusta el retardo para evitar activaciones falsas por clics rápidos o vibraciones del ratón.",
+      "factorySetDesc": "Al hacer clic aquí se borrarán los ajustes actuales de tu dispositivo y se restaurarán los valores de fábrica",
+      "fps20kDesc": "El sensor del ratón captura 20.000 fotogramas de la imagen de la superficie de la alfombrilla por segundo, ofreciendo un rastreo preciso y sin retardo de los movimientos del ratón.",
+      "indicatorDesc": "Este interruptor solo controla la visualización del nivel de batería normal y no afecta a los avisos de batería baja.",
+      "leftLockDesc": "Mientras el Bloqueo del clic izquierdo esté activado, el botón izquierdo no se puede reasignar.",
+      "lineDesc": "Filtra de forma inteligente las pequeñas vibraciones de la mano para reducir la desviación de la trayectoria en los ejes horizontal y vertical.",
+      "lodCurr": "Distancia de elevación actual del ratón",
+      "lodDesc": "La altura máxima a la que el movimiento del ratón todavía se detecta y rastrea.",
+      "motionDesc": "Sincroniza la entrada del sensor con la respuesta del sistema para reducir los tirones o el retardo del cursor.",
+      "pairBondDesc": "Personaliza la combinación de teclas y púlsala simultáneamente durante 4 segundos para entrar en el modo de emparejamiento Bluetooth/2.4G.",
+      "scrollDirDesc": "La dirección del movimiento del contenido en pantalla cuando la rueda del ratón se desplaza hacia arriba o hacia abajo",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Mejora la precisión y la estabilidad del ratón al dibujar trayectorias lineales, circulares y de otro tipo.",
+      "sleepDesc": "Admite la suspensión automática cuando el dispositivo permanece inactivo durante un tiempo de espera en modo inalámbrico.",
+      "waveDesc": "Reduce los rastros ondulados del cursor causados por temblores de la mano para un movimiento más suave."
+    },
+    "wheel": {
+      "adjustTimeout": "Tiempo de espera de calibración",
+      "sensitivity": "Sensibilidad"
+    }
+  },
+  "notify": {
+    "emptyHid": "No se ha seleccionado ningún dispositivo HID",
+    "fail": "Fracasado",
+    "fr_not_connect": "El controlador no se puede usar después de que el dispositivo entre en modo de suspensión; puedes reactivar el dispositivo tocando cualquiera de sus botones",
+    "hidAlreadyConnected": "Dispositivo HID conectado",
+    "hidConfNotBrand": "Esta marca no es compatible por el momento",
+    "hidConfNotFound": "No se encontró una configuración válida del dispositivo HID",
+    "hidDeviceNotFount": "Dispositivo HID no presente",
+    "hidUnconnected": "Dispositivo HID no conectado",
+    "import": {
+      "layout": "La distribución de su teclado se ha importado correctamente",
+      "title": "Importación exitosa"
+    },
+    "invalid_macro_json": "Configuración de macro no válida",
+    "invalid_rgb_json": "Configuración no válida",
+    "keyboard_not_support_wireless": "El software del teclado no es compatible con la conexión inalámbrica",
+    "keycodeNotFound": "Error de configuración del código clave",
+    "limited": "Se superó el límite máximo",
+    "macroSizeLimit": "El tamaño de la macro supera el tamaño disponible",
+    "notSupportHid": "Este navegador no admite la conexión HID, utilice el navegador Chrome, Edge u Opera para conectarse",
+    "select_key": "Please select a button first",
+    "sleep": "No hay ningún dispositivo conectado o el dispositivo está en modo de suspensión",
+    "success": "Lograr",
+    "success_competitive": "Cambiar al modo Competitivo",
+    "success_connect": "Conexión correcta",
+    "success_office": "Cambiar al modo estándar",
+    "unknownErr": "Error desconocido"
+  },
+  "onboarding": {
+    "completed": "Guía completada 🎉",
+    "connect": {
+      "description": "Conecta el teclado al ordenador con un cable USB.",
+      "title": "Conecta tu teclado"
+    },
+    "entry": "Primeros pasos",
+    "flow": {
+      "connect": "Conectar dispositivo",
+      "keymap": "Reasignar teclas",
+      "light": "Efectos de retroiluminación"
+    },
+    "hint": "Haz clic en el área resaltada para completar la acción o salta la guía.",
+    "keymap": {
+      "select_a": {
+        "description": "Haz clic en «A» en el panel de funciones de abajo para reasignar la tecla Espacio.",
+        "title": "Paso 2 · Reasígnala a «A»"
+      },
+      "select_space": {
+        "description": "Haz clic en la tecla Espacio, en la parte inferior del teclado, para seleccionarla.",
+        "title": "Paso 1 · Selecciona la tecla Espacio"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Usa el selector de color de la derecha para poner el color en verde.",
+        "title": "Paso 2 · Ponla en verde"
+      },
+      "select_static": {
+        "description": "Selecciona «Color sólido» entre los efectos de iluminación de abajo.",
+        "title": "Paso 1 · Selecciona «Color sólido»"
+      }
+    },
+    "skip": "Saltar guía",
+    "step": "PASO"
+  },
+  "os_key_switch": {
+    "cancel": "Cancelar",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Sistema operativo actual: {{os}}",
+    "desc": {
+      "mac": "¿Cambiar las teclas Alt y Win por Opt y Cmd?",
+      "win": "¿Cambiar las teclas Opt y Cmd por Alt y Win?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Cambiar mapa de teclas",
+    "title": {
+      "mac": "macOS detectado en este ordenador",
+      "win": "Windows detectado en este ordenador"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "El formato de imagen solo puede ser PNG, JPG o GIF"
+    },
+    "resolution": {
+      "limit": "El tamaño de la imagen no puede superar los 240×240"
+    },
+    "size": {
+      "limit": "El tamaño del archivo de imagen no puede superar los 300KB"
+    },
+    "upload": {
+      "format": "PNG o JPG (máx. 500KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Esta función permite seleccionar como máximo {{count}} teclas"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Intervalo de escaneo"
+    },
+    "file_extra_properties_not_supported": "El archivo contiene atributos no compatibles",
+    "file_import_failed": "No se pudo importar el archivo",
+    "file_upload_no_config_file": "No se detectó el archivo de configuración. Sube uno.",
+    "info": "Información del dispositivo",
+    "infos": {
+      "bluVersion": "Versión de Bluetooth",
+      "deviceDesc": "Versión del firmware",
+      "name": "Nombre"
+    },
+    "json_config": "Configuración de Json",
+    "lng": "Idioma",
+    "log": "Notas de ejecución",
+    "onlyview": "No se puede modificar la configuración de este teclado.",
+    "other": "Otro",
+    "others": {
+      "debounce": {
+        "name": "Retardo de respuesta de la tecla",
+        "tip": "Tras activarlo, el retardo de respuesta mínimo se puede ajustar a 0ms",
+        "title": "Ajustar valor mínimo",
+        "warning": {
+          "title": "¿Seguro que quieres activarlo?"
+        }
+      }
+    },
+    "theme": "Apariencia",
+    "updateLog": "Historial de versiones"
+  },
+  "snap": {
+    "list": "Lista de enlaces de comandos"
+  },
+  "test": {
+    "btn": {
+      "reset": "Repetir prueba",
+      "reset_bindings": "Borrar asignaciones"
+    },
+    "msg": {
+      "bind_success": "{{count}} teclas se han asignado a {{audioName}}",
+      "bind_success_single": "La tecla {{keyName}} se ha asignado a {{audioName}}",
+      "no_key_selected": "Selecciona primero la tecla que quieres asignar",
+      "reset_success": "Restablecimiento correcto",
+      "storage_full": "Espacio de almacenamiento insuficiente",
+      "unsupported_format": "Formato de audio no compatible. Usa MP3, WAV, OGG o M4A.",
+      "upload_success": "Audio subido correctamente"
+    },
+    "per_key_sound": {
+      "desc": "Asigna un sonido único a cada tecla. Cuando esta función está desactivada, todas las teclas usarán el sonido seleccionado de forma predeterminada.",
+      "tip": "En un modo distinto al de Matriz de prueba, solo puedes ajustar un sonido de respuesta de tecla unificado."
+    },
+    "sound": {
+      "tip": "Cuando el interruptor está encendido, la prueba de teclas tendrá respuesta de sonido y usted podrá elegir su sonido preferido."
+    },
+    "sound_btn": {
+      "Balloon": "Globo",
+      "CarHorn": "Claxon",
+      "Cartoon": "Dibujo animado",
+      "CoinCollecting": "Moneda recolectada",
+      "custom": "Personalizado",
+      "default": "Predeterminado",
+      "DogBarking": "Ladrido de perro",
+      "Donkey": "Burro",
+      "Glass": "Vidrio",
+      "PartyHorn": "Corneta de fiesta",
+      "PhoneDial": "Marcación telefónica",
+      "Punch": "Puñetazo",
+      "RubberChicken": "Pollo de goma",
+      "RubberToy": "Juguete de goma",
+      "Sneeze": "Estornudo"
+    },
+    "title": {
+      "custom_sound": "Biblioteca de sonidos personalizados",
+      "per_key_sound": "Asignación de sonido por tecla",
+      "reset_custom_bindings": "¿Seguro que quieres restablecer las asignaciones de audio?",
+      "sound": "Habilitar efectos de sonido",
+      "sound_effect": "Selección de efectos de sonido",
+      "uploaded_sounds": "Sonidos subidos"
+    },
+    "upload": {
+      "browse": "explora para subir",
+      "info": "Compatibles: MP3, WAV, OGG, M4A ·  Límite total: 25 MB  ·  Audio recomendado: 1-2 segundos",
+      "placeholder": "Arrastra y suelta aquí los archivos de audio, o"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Selecciona primero una tecla."
+    },
+    "key": {
+      "direction": "Ajuste de ángulo de 8 direcciones",
+      "gesture": "Modo de gestos",
+      "held": "Mantener",
+      "scroll": "Desplazar",
+      "scrollLock": "Bloqueo de desplazamiento",
+      "tap": "Tocar"
+    },
+    "keycode": {
+      "key": "tecla",
+      "modifiers": "Modificadores"
+    },
+    "key_fun": {
+      "basic": "Básico",
+      "comb": "Combinación de teclas",
+      "feature": "Ajuste de ángulo",
+      "keyCombination": "Combinación de teclas",
+      "layer": "Capa",
+      "macro": "Macro",
+      "simulate": "Pulsar simultáneamente",
+      "single": "Tocar / Mantener",
+      "special": "Teclas especiales",
+      "trackball": "Trackball"
+    },
+    "onlyOneNormalKey": "Solo puedes configurar una tecla estándar.",
+    "placeholder": {
+      "selectionKeys": "Teclas de selección"
+    },
+    "selectInputFirst": "Selecciona primero un campo de entrada.",
+    "slide": {
+      "leftSlide": "Deslizar izq.",
+      "rightSlide": "Deslizar a la derecha",
+      "underSlide": "Deslizar hacia abajo",
+      "upSlide": "Deslizar arriba"
+    },
+    "tips": {
+      "angleGearsDesc": "Por ejemplo, si asignas \"90°\" a la tecla 4, al pulsar la tecla 4 se establecerá la orientación de la capa actual en 90° (horizontal).",
+      "directionDesc": "Por ejemplo: cuando la tecla 4 está vinculada a la función de \"navegación en ocho direcciones\", al pulsar la tecla 4 el trackball girará 45 grados en sentido horario. Las pulsaciones repetidas provocarán otro giro de 45 grados, y así sucesivamente.",
+      "disTapLayer": "La capa solo se puede establecer manteniendo pulsado",
+      "disTwoMs": "No se pueden asignar dos botones del ratón simultáneamente",
+      "gestureDesc": "Por ejemplo: cuando la tecla 4 se asigna al \"modo gesto\" y el valor de tecla deseado se vincula en la columna \"trackball\", al pulsar la tecla 4 y deslizar el trackball hacia arriba, abajo, izquierda o derecha se puede emitir el valor de tecla configurado.",
+      "held": "Al mantener",
+      "heldTerm": "Mantener pulsado más de {{ms}} ms",
+      "knobNotSupportSet": "La rueda no puede configurar esta función",
+      "layerDesc1": "Admite las capas 0-7, y las teclas de cada capa se pueden configurar para vincular diferentes ángulos y funciones.",
+      "layerDesc2": "Por ejemplo, la tecla 4 de la capa 0 se puede vincular a \"desplazar hacia arriba y abajo\", y la tecla 4 de la capa 1 se puede vincular a \"cambio en ocho direcciones\".",
+      "layerHeaderDesc": "La capa predeterminada es 0. Los siguientes comandos sirven para activar y desactivar capas. Si varias capas están activas simultáneamente, el mapa de teclas de la capa con el número más alto tiene prioridad. Como regla general, se recomienda usar `MO(n)` para las capas de uso temporal y `TO(n)` para las destinadas al cambio. *Nota: dado que `TG(n)` requiere que gestiones manualmente su estado de activación/desactivación, una capa no deseada podría permanecer activa.",
+      "layerMODesc": "Esta tecla activa la capa n solo mientras se mantiene pulsada. Al soltar la tecla, el sistema vuelve a su estado inicial. Esta función es muy útil cuando deseas usar temporalmente una capa diferente, similar a la tecla Fn.",
+      "layerTGDesc": "Alterna el estado de activación/desactivación de la capa n. Si la capa n está desactivada, se activa; si está activada, se desactiva. El estado permanece sin cambios después de soltar el botón hasta que se pulsa de nuevo. Dado que es necesario supervisar continuamente el estado de activación/desactivación de las capas, normalmente resulta más cómodo usar MO(n) o TO(n).",
+      "layerTODesc": "Pulsa este botón una vez para cambiar a la capa n. En este punto, todas las capas, excepto la capa predeterminada, se desactivarán. Esta función es ideal cuando deseas designar una capa específica como tu capa de trabajo principal.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "Por ejemplo: cuando la tecla 4 está vinculada a \"desplazar hacia arriba y abajo\", al pulsar la tecla 4 el trackball puede controlar el movimiento vertical de la ventana. Por ejemplo: cuando la tecla 4 está vinculada a \"desplazar hacia arriba y abajo\", al pulsar la tecla 4 el trackball puede controlar el movimiento vertical de la ventana.",
+      "selectKey": "Teclas de selección",
+      "simulateAlreadyAddRow": "Envía primero el contenido de la lista actual antes de agregar más.",
+      "simulateAlreadyExists": "Esta combinación de teclas numéricas ya existe.",
+      "simulateAntiGhosting": "Esta combinación de teclas es para la función de restablecimiento. Configura otras combinaciones",
+      "simulateMaxLen": "Se puede seleccionar un máximo de cuatro teclas",
+      "simulateMaxList": "Se superó la cantidad máxima de almacenamiento",
+      "simulateMinLen": "Selecciona al menos dos teclas",
+      "tap": "Al pulsar",
+      "tapTerm": "Soltar en menos de {{ms}} ms",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Introduce un título"
+    },
+    "title": {
+      "advanceFeatures": "Controles avanzados de capa",
+      "basickey": "Teclas básicas",
+      "bindList": "Comandos vinculados",
+      "defaultFeatures": "Ángulo de ajuste",
+      "dpiReturnRate": "DPI / Tasa de sondeo",
+      "gesture": "Gesto del trackball",
+      "modifierKey": "Modificadores"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Launcher requiere el archivo VIA JSON del dispositivo seleccionado. Haz clic en «Confirmar» y carga el JSON del dispositivo. Puedes obtenerlo del proveedor del producto.",
+      "title": "Carga de archivos JSON a través de"
+    }
+  }
+}

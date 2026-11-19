@@ -1,0 +1,2008 @@
+{
+  "advance": {
+    "ballScroll": {
+      "fast": "Fast",
+      "slow": "Slow",
+      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
+      "title": "Ball Scroll Speed"
+    },
+    "common": {
+      "notice": "Catatan"
+    },
+    "debounce": {
+      "defer_global": "Debouncing per Keyboard. Pada setiap perubahan status, timer global diatur. Saat tidak ada perubahan selama DEBOUNCE ms, semua input dikirim. Ini adalah algoritma dengan performa tertinggi, penggunaan memori paling rendah, dan tahan noise.",
+      "defer_per_key": "Debouncing per Key. Setiap perubahan status memulai timer per Key. Ketika tidak ada perubahan selama DEBOUNCE ms, status Key akan dikirim.",
+      "eager_defer_per_key": "Debouncing per Key. Pada Key-down respon langsung, lalu DEBOUNCE ms tanpa input lanjutan. Pada Key-up, timer diatur; jika tidak ada perubahan selama DEBOUNCE ms, status Key-up dikirim.",
+      "eager_per_key": "Debouncing per Key — respon langsung saat status berubah, diikuti jeda DEBOUNCE milidetik tanpa input tambahan",
+      "none": "Tidak ada proses Debounce yang dilakukan",
+      "tip": {
+        "1": "“EAGER PER KEY” adalah mode debounce yang direkomendasikan — Key merespons langsung saat ditekan, dan semua input berikutnya diabaikan sesuai waktu respon yang ditentukan",
+        "2": "Jika Anda ingin memilih mode Debounce lain, klik tombol “?” di bagian atas untuk penjelasan mode lain.",
+        "3": "Ketika waktu respon mendekati 0 ms, masalah double-click bisa terjadi"
+      }
+    },
+    "macro": {
+      "gesture": "Selalu aktifkan Mode Gerakan",
+      "gesture_description": "Saat diaktifkan, Anda tidak perlu menetapkan tombol gerakan.",
+      "gesture_not_configured": "Tidak dapat dibuka. Silakan buka pengaturan \"Fungsi Tombol - Trackball\" untuk mengatur nilai output terlebih dahulu.",
+      "scroll": "Selalu aktifkan Mode Gulir",
+      "scroll_description": "Setelah diaktifkan, tidak perlu mengaitkan dengan tombol gerakan.",
+      "title": "Perilaku Gerakan (pilih salah satu)"
+    },
+    "nkro": {
+      "desc": "NKRO (N-Key Rollover) adalah teknologi input Keyboard yang memungkinkan penekanan banyak Key secara bersamaan tanpa konflik input atau sinyal hilang. Menonaktifkan NKRO berarti Keyboard akan mendeteksi hingga 6 penekanan Key secara bersamaan dengan benar.",
+      "title": "Pengaturan NKRO"
+    },
+    "performance": {
+      "mode_battery": "Mode Baterai",
+      "mode_high": "Mode kinerja tinggi",
+      "mode_normal": "Mode Default",
+      "title": "Peralihan Mode Performa"
+    },
+    "poll_rate": "Pengaturan Polling Rate",
+    "poll_rate_tip": {
+      "bt": "Bluetooth Connection Mode",
+      "bt_desc": "Dalam mode koneksi Bluetooth, Polling Rate tetap di 125Hz dan tidak dapat diubah karena batas koneksi",
+      "fr": "Mode Koneksi 2.4GHz",
+      "usb": "Mode Koneksi Kabel"
+    },
+    "sleep": {
+      "backlight": "Auto Backlight Off Starting Time",
+      "magnet": "Waktu Idle Pemindaian Keyboard Matrix",
+      "magnet_range": "Waktu Idle pemindaian matrix harus lebih besar dari jeda mati lampu latar dan lebih kecil dari waktu tidur",
+      "magnet_tip": "Hall Effect Keyboard Matrix Scanning Idle Time harus lebih dari 60 detik.",
+      "time": "Auto Sleep Mode Starting Time"
+    },
+    "tips": {
+      "keepLayer_close": "2. Jika opsi ini dinonaktifkan, NapePro akan beralih bersama Layer 1 saat Anda membuka layar penyuntingan Layer 1.",
+      "keepLayer_enable": "1. Jika opsi ini diaktifkan, misalnya jika NapePro berjalan di \"Layer 0\", NapePro akan mempertahankan pemetaan tombol \"Layer 0\" meskipun Anda beralih ke layar penyuntingan \"Layer 1\"."
+    },
+    "title": {
+      "keepLayer": "Mode Penyuntingan Layer"
+    },
+    "trackball": {
+      "desc": "Turning this off disables all trackball functions.",
+      "title": "Trackball Function"
+    },
+    "trackballLayer": {
+      "switchTip": "1. Secara default, trackball mengontrol kursor\\n2. Saat diaktifkan, memutar trackball sejauh jarak kustom akan mengganti layer; setelah tidak ada aktivitas selama beberapa saat, trackball otomatis kembali ke layer normal\\n    (Sesuaikan di \"Snap Action\" → Trackball)",
+      "title": "Peralihan Layer Trackball"
+    }
+  },
+  "ai_chat": {
+    "action": {
+      "connect_device": {
+        "done": "Perangkat terhubung",
+        "idle": "Ketuk untuk menghubungkan perangkat",
+        "pending": "Meluncurkan otorisasi..."
+      },
+      "download_assistant": {
+        "idle": "Klik untuk mengunduh Assistant terbaru"
+      },
+      "resume_assistant": {
+        "done": "Lanjutkan pemrosesan",
+        "idle": "Assistant diaktifkan",
+        "pending": "Pemrosesan dilanjutkan…",
+        "prompt": "Saya sudah membukanya"
+      },
+      "undo_remap": {
+        "done": "Pemetaan ulang tombol dibatalkan",
+        "idle": "Batalkan pemetaan ulang tombol ini",
+        "pending": "Membatalkan..."
+      }
+    },
+    "clear_tooltip": "Hapus percakapan",
+    "close_tooltip": "ditutup",
+    "deep_thinking": "Pemikiran Mendalam",
+    "generated_content_notice": "Konten yang dihasilkan AI mungkin mengandung kesalahan. Harap verifikasi.",
+    "input_placeholder": "Tanya Keychron AI",
+    "model": {
+      "deepseek-v4-flash": {
+        "description": "Fokus pada respons cepat",
+        "label": "Lebih Cepat"
+      },
+      "deepseek-v4-pro": {
+        "description": "Untuk tugas yang lebih kompleks",
+        "label": "Pro"
+      },
+      "mimo-v2_5-pro": {
+        "description": "Seimbang",
+        "label": "MiMo V2.5 Pro"
+      },
+      "mimo-v2_5": {
+        "description": "Normal",
+        "label": "MiMo V2.5"
+      }
+    },
+    "no_reply": "Eksekusi selesai, tetapi tidak ada respons yang dapat ditampilkan.",
+    "pin": {
+      "tooltip_off": "Lepas sematan",
+      "tooltip_on": "Sematkan jendela obrolan"
+    },
+    "pinned_success": "Jendela dialog telah disematkan dan tidak dapat diseret.",
+    "quick": {
+      "connect_keyboard": "Petakan ulang tombol Space ke A",
+      "remap_space": "Ubah efek pencahayaan menjadi Band Spiral Val",
+      "set_light": "Bantu saya membuka Discord"
+    },
+    "result": {
+      "connect_failed": "Gagal terhubung: {{error}}",
+      "device_connected": "Perangkat terhubung",
+      "no_device_undo": "Tidak ada perangkat yang terhubung, sehingga pemetaan ulang tidak dapat dibatalkan.",
+      "no_remap_to_undo": "Tidak ada pemetaan ulang untuk dibatalkan.",
+      "undo_failed": "Gagal membatalkan pemetaan ulang: {{error}}",
+      "undo_success": "Membatalkan pemetaan ulang terakhir dan memulihkan {{count}} tombol."
+    },
+    "select_model": "Pilih Model",
+    "status": {
+      "answering": "Membalas",
+      "executing": "Menjalankan",
+      "loading": "Memuat",
+      "thinking": "Berpikir",
+      "verifying": "Memverifikasi"
+    },
+    "stopped": "Dihentikan",
+    "title": "Keychron AI",
+    "unpinned_success": "Sematan dilepas",
+    "welcome": "Hai! \"Keychron AI Assistant\" dapat membantu Anda menghubungkan perangkat, memetakan ulang tombol, menyesuaikan efek pencahayaan, membuat makro, dan banyak lagi. Silakan tanyakan apa saja kepada saya!"
+  },
+  "application": {
+    "addr": "Buka cepat halaman web",
+    "add_addr": "Tambah Alamat",
+    "apple_silicon_version": "Unduh untuk Apple Silicon (.pkg)",
+    "app_duplicate": "Aplikasi sudah ada, tidak perlu ditambahkan lagi",
+    "app_hint": "Anda dapat menetapkan Shortcut Key, pilih software yang ingin dibuka cepat, lalu hubungkan ke Key",
+    "app_placeholder": "Silakan pilih aplikasi",
+    "clear_all": "Hapus Semua",
+    "desktop_old_content": "Silakan unduh dan pasang versi terbaru layanan desktop untuk menggunakan fitur ini.",
+    "desktop_old_title": "Terdeteksi layanan desktop yang sudah usang.",
+    "download_keychron_assistant": "Jika belum terinstal, klik untuk mengunduh.",
+    "download_new_assistant_tip": "Unduh Keychron Assistant terbaru untuk menggunakan semua fitur.",
+    "download_zip_tip": "Catatan: Sebelum menginstal Keychron Assist, Anda perlu mengekstrak file yang diunduh",
+    "file_not_found": "Berkas tidak ada",
+    "intel_version": "Unduh untuk Intel Macs (.dmg)",
+    "keySetting": "Key ini sudah memiliki Shortcut.",
+    "key_no_conf": "Tidak ada Shortcut Key yang diatur.",
+    "limited": "Batas maksimum tercapai. Saat ini batas quick launch adalah 5 item, kami berencana menambah jumlah ini di masa depan",
+    "need_keychron_assistant": "Fitur ini membutuhkan Keychron Assistant untuk dijalankan",
+    "no_key_selected": "Tidak ada Key yang dipilih",
+    "open_assistant_no_response_tip": "Jika tidak terjadi apa-apa setelah mengklik \"Buka\", unduh Assistant terbaru dan coba lagi.",
+    "open_tip1": "1. Fungsi quick start mengacu pada mengikat aplikasi yang ingin Anda jalankan dengan cepat ke tombol tertentu, klik tombol tersebut untuk menjalankan dengan cepat.",
+    "open_tip2": "2. Silakan unduh Assist terlebih dahulu lalu tambahkan aplikasi yang ingin Anda jalankan dengan cepat. Terakhir, kembali ke launcher untuk pengikatan tombol dan menjalankan.",
+    "select_key_to_bind": "Pilih Key dari Keyboard untuk mengikat pengaturan ini",
+    "soft": "Aplikasi Quick Start",
+    "submit_hint": "Pilih software yang ingin dibuka cepat, lalu klik [Submit]. Setelah dikirim, fitur quick launch akan aktif dan dapat digunakan",
+    "title_placeholder": "Judul khusus (opsional)",
+    "unsupported_feature": "Fitur tidak didukung",
+    "unsupported_feature_download_new_version": "Fitur ini tidak didukung. Silakan unduh versi terbaru untuk mencobanya.",
+    "url": "Buka halaman web dengan cepat.",
+    "url_hint": "Anda dapat mengatur Shortcut Key, pilih alamat web yang ingin dibuka dengan cepat, lalu hubungkan ke Key.",
+    "url_placeholder": "Silakan masukkan URL yang valid"
+  },
+  "assist": {
+    "accessibility": {
+      "continueText": "Lanjutkan",
+      "later": "Nanti",
+      "openSystemPreferences": "Buka System Preferences",
+      "restartMessage": "Izin aksesibilitas telah berhasil diberikan. Aplikasi perlu dimulai ulang agar berlaku.",
+      "restartNow": "Mulai Ulang Sekarang",
+      "restartTitle": "Izin Diberikan",
+      "step1": "Klik tombol di bawah untuk masuk ke halaman izin aksesibilitas sistem",
+      "step2": "Temukan dan aktifkan otorisasi tombol Launcher Assistant",
+      "step3": "Silakan masukkan kata sandi Anda",
+      "step4": "Setelah otorisasi, silakan keluar dari aplikasi dan buka kembali agar berlaku\"",
+      "welcomeTitle": "Selamat Datang di Assistant"
+    },
+    "click_no_response_tip": "Buka pengaturan mouse komputer Anda untuk opsi penunjuk, gulir, dan klik.",
+    "common": {
+      "add": "Tambah",
+      "back": "Kembali",
+      "delete": "Hapus",
+      "info": "Info",
+      "refresh": "Segarkan",
+      "settings": "Pengaturan"
+    },
+    "hint_reset": "Perubahan Device terdeteksi. Karena perbedaan layout, beberapa Key mungkin tidak berfungsi seperti di Quick Start. Reset pengaturan untuk menyesuaikan layout baru?",
+    "hint_reset_1": "Terdeteksi bahwa Anda telah berpindah ke Device lain. Apakah Anda ingin mereset pengaturan Anda?",
+    "hint_reset_2": "(Catatan: Karena perbedaan layout antar model, tampilan Quick Start mungkin tidak sesuai fungsi sebenarnya sehingga beberapa Key tidak berfungsi)",
+    "home": {
+      "addAddress": "Tambah Alamat",
+      "addSoftwareDescription": "Tambahkan software yang ingin Anda buka cepat di bawah, lalu klik “Quick Start” untuk mengikat tombol di Launcher",
+      "delete": "Hapus",
+      "onceAddedDescription": "Setelah menambahkan aplikasi di bawah ini, klik tombol untuk kembali",
+      "quickStartApplication": "Aplikasi Quick Start",
+      "search": "Cari",
+      "setUpQuickStart": "Siapkan Quick Start",
+      "tooltipText1": "Fungsi Quick Start digunakan untuk mengikat aplikasi agar dapat dibuka cepat dengan satu tombol",
+      "tooltipText2": "Klik tanda “+” untuk memilih Quick Start yang ingin digunakan, lalu klik “Open Quick Start” untuk kembali ke Launcher dan mulai mengatur Keybind"
+    },
+    "license": {
+      "agree": "Setuju",
+      "disagreeAndWithdraw": "Tidak Setuju Dan Keluar",
+      "userLicenseAgreement": "Perjanjian Lisensi Pengguna",
+      "welcomeDescription": "Harap setujui terlebih dahulu",
+      "welcomeDescriptionEnd": "Agar kami dapat memberikan layanan yang lebih baik kepada Anda.",
+      "welcomeTitle": "Selamat Datang Menggunakan Assistant"
+    },
+    "open_title": "1. Untuk menjalankan quick start, Anda perlu mengunduh Assist untuk menggunakannya",
+    "open_title2": "2. Disarankan untuk mengunduh dan memasang versi terbaru Assist karena adanya pembaruan perangkat lunak.",
+    "settings": {
+      "aikeyUpdate": "Penyempurnaan AIKey: templat yang dapat disesuaikan dan pemicu cepat, penanganan pengiriman perintah dan respons yang lebih baik, memberikan stabilitas dan kegunaan yang lebih baik.",
+      "autostart": "Mulai Otomatis Saat Boot",
+      "currentLatestVersion": "currentLatestVersion",
+      "endUserLicenseAgreement": "Perjanjian Lisensi Pengguna Akhir",
+      "fixedKnownIssues": "Masalah yang diketahui telah diperbaiki",
+      "interfaceOptimization": "Optimasi Antarmuka",
+      "language": "Language",
+      "mosUpdate": "Optimalisasi gulir/akselerasi MOS: kurva akselerasi dan strategi sampling yang dirombak untuk kontrol yang lebih halus dan konsisten pada kecepatan rendah maupun tinggi, dengan jitter dan latensi yang berkurang.",
+      "nkroDescription1": "Copyright © 2025 Keychron Assistant. Merek dagang Keychron Assistant dimiliki oleh Keychron atau terdaftar pada otoritas terkait. Semua merek dagang lainnya adalah milik masing-masing pemiliknya.",
+      "nkroDescription2": "Menonaktifkan NKRO berarti Keyboard akan mendeteksi hingga 6 penekanan Key secara bersamaan dengan benar.",
+      "selectLanguage": "Pilih Bahasa",
+      "title": "Pengaturan",
+      "updateLog": "Log Pembaruan"
+    }
+  },
+  "axis": {
+    "Gateron_Jade_dragon_Switch": "Gateron Jade dragon",
+    "Gateron_Jade_Magnetic_Switch": "Gateron Jade Magnetic Switch",
+    "Kailh_Aurora_Switch": "Kailh Aurora Switch",
+    "Keychron_Lime-fast_Magnetic_Switch": "Keychron Lime-fast Magnetic Switch",
+    "Lime-fast_Magnetic_Switch": "Keychron Quick Lemon Switch",
+    "set_error": "Beberapa Key gagal dikalibrasi, periksa Switch pada Keyboard dan pengaturannya.",
+    "set_successfully": "Konfigurasi Switch berhasil diubah",
+    "Starry_Pupil_Magnetic_HE_Switch": "Starry Pupil Magnetic HE Switch",
+    "sure_content1": "Periksa apakah Magnetic Switch yang diganti di Keyboard sesuai dengan opsi Magnetic Switch yang dipilih.",
+    "sure_content2": "Klik tombol “Confirm” di bawah untuk masuk halaman calibration dan kalibrasi Keys ini.",
+    "sure_title": "Apakah Anda yakin ingin mengubah jenis Switch?",
+    "switch_type_settings": "Pengaturan Jenis Switch",
+    "tip": {
+      "1": "Fitur ini memungkinkan Anda mengatur seluruh jenis Magnetic Switch pada Keyboard. Setelah dikonfigurasi, warna border Key akan berubah sesuai dengan tipe Magnetic Switch yang dipilih.",
+      "2": "Ganti semua Magnetic Switch pada Keyboard terlebih dahulu (seluruh Keyboard hanya mendukung satu tipe Magnetic Switch) dan periksa Switch yang telah diganti di daftar berikut.",
+      "3": "Pilih opsi Magnetic Switch Type di bawah ini dan klik tombol \"Set All Keys\" untuk menyelesaikan konfigurasi.",
+      "4": "Kalibrasi ulang semua Key untuk menghindari perbedaan pada jenis Magnetic Switch"
+    },
+    "tip_reset": "Menekan tombol Reset ini akan menghapus semua item quick launch yang telah dikonfigurasi",
+    "TTC_Horse_Switch": "TTC Horse Switch",
+    "TTC_KOM_Magnetic_Switch": "TTC KOM Magnetic Switch"
+  },
+  "common": {
+    "advance": "Lanjutan",
+    "basic": "Dasar",
+    "beta_test_version": "Uji Beta",
+    "cancel": "Tutup",
+    "cancel_btn": "Batal",
+    "clear": "Hapus",
+    "close": "Mati",
+    "connected": "Terhubung",
+    "connect_btn": "Hubungkan",
+    "connect_tip": "Ingin terhubung ke HID Device",
+    "create": "Buat",
+    "delete": "Hapus",
+    "deleteConfirm": "Konfirmasi untuk mereset data ini?",
+    "disconnected": "Tidak Terhubung",
+    "download": "Unduh",
+    "empty": "Kosong",
+    "error": "Kesalahan",
+    "export": "Ekspor",
+    "general": "Umum",
+    "hide": "Sembunyikan",
+    "iknow": "Dimengerti",
+    "import": "Impor",
+    "is": "Ya",
+    "keyboard": "Keyboard",
+    "key_back": "Kembalikan",
+    "key_confirm": "Konfirmasi",
+    "loading": "Memuat...",
+    "matrix": "Uji Matrix",
+    "max_string_length": "Teks melebihi batas panjang maksimum",
+    "min": "Menit",
+    "mouse": "Mouse",
+    "noResult": "Tidak ada hasil",
+    "not": "Tidak",
+    "notSubmit": "Data belum dikirim. Kirim sekarang?",
+    "on": "Aktif",
+    "open": "On",
+    "paired": "Paired",
+    "plugged_in": "Terpasang",
+    "plug_and_ret": "Silakan pasang perangkat dan coba lagi.",
+    "plug_and_retry": "Silakan pasang perangkat dan coba lagi",
+    "recover": "Pulihkan",
+    "reset": "Atur Ulang",
+    "resetLayout": "Atur Ulang Tata Letak",
+    "reset_single": "Atur Ulang Tunggal",
+    "resolution_not_support": "Peta Keyboard tidak dapat ditampilkan karena jendela browser terlalu kecil.",
+    "results": "Hasil",
+    "save": "Simpan",
+    "search": "Cari",
+    "select": "Pilih",
+    "selectall": "Pilih Semua",
+    "status": {
+      "update_success": "Berhasil Diperbarui"
+    },
+    "submit": "Konfirmasi",
+    "timeSync": "Kalibrasi waktu layar",
+    "turnoff": "MATIKAN",
+    "turnon": "HIDUPKAN",
+    "type": "Jenis",
+    "upload": "Upload",
+    "view": "Lihat",
+    "warring": "Peringatan",
+    "window_too_small": "Pratinjau tidak dapat ditampilkan karena jendela terlalu kecil"
+  },
+  "connecting": "Menghubungkan",
+  "cross": {
+    "btn": {
+      "active": "Keyboard/Mouse lintas layar",
+      "agree": "Setuju",
+      "cancel": "Batal",
+      "close": "Tutup",
+      "connect": "Sambungkan",
+      "disconnect": "Putuskan Sambungan",
+      "minimize": "Perkecil",
+      "quick": {
+        "connect": "Koneksi Cepat"
+      },
+      "reject": "Tolak",
+      "reject_cancel": "cancel",
+      "trust": "Percayai Perangkat",
+      "waiting": "Menunggu..."
+    },
+    "disconnect_confirm": {
+      "content": "Memutuskan koneksi akan menghentikan transfer berkas. Transfer yang sudah dimulai akan disimpan ke riwayat, dan berkas yang menunggu akan dibuang.",
+      "title": "Transfer berkas sedang berlangsung"
+    },
+    "file_transfer": {
+      "average_speed": "Kecepatan Rata-rata",
+      "change": "Ubah",
+      "clear": "Hapus",
+      "clear_failed_desc": "Tidak dapat menghapus riwayat transfer lokal",
+      "clear_failed_title": "Gagal Menghapus",
+      "connected": "Terhubung",
+      "delete": "Hapus",
+      "desc": "Semua jenis berkas · Transfer stabil ke komputer yang terhubung",
+      "direction": {
+        "receive": "Terima",
+        "send": "Kirim"
+      },
+      "dir_err_desc": "Folder penerima yang dipilih tidak dapat digunakan",
+      "dir_err_title": "Gagal Memperbarui Folder",
+      "dir_ok_desc": "Berkas baru akan disimpan ke folder yang dipilih",
+      "dir_ok_title": "Folder Penyimpanan Diperbarui",
+      "drop_unavailable_desc": "Silakan gunakan tombol \"Pilih\" untuk memilih berkas ini",
+      "drop_unavailable_title": "Tidak Dapat Membaca Jalur Berkas",
+      "elapsed_label": "Waktu Berlalu",
+      "enable": "Aktifkan Transfer Berkas",
+      "file_missing_desc": "Berkas asli telah dipindahkan atau dihapus dan tidak dapat dikirim ulang.",
+      "file_missing_title": "Berkas asli tidak ada",
+      "history": "Riwayat Transfer",
+      "no_active": "Tidak ada transfer aktif",
+      "no_history": "Tidak ada riwayat transfer",
+      "open": "Pengaturan",
+      "open_err_desc": "Tidak dapat membuka folder penerima",
+      "open_err_title": "Tidak Dapat Membuka Folder",
+      "open_folder": "Buka",
+      "peer_cancelled": "Perangkat lain membatalkan transfer",
+      "quick_send": "Kirim Cepat",
+      "quick_send_desc": "Pilih berkas dan kirim langsung ke PC yang terhubung",
+      "receive_failed_desc": "Berkas tidak lengkap atau tidak dapat disimpan secara lokal",
+      "receive_failed_title": "Gagal Menerima Berkas",
+      "receiving": "Menerima",
+      "receiving_path": "Jalur Penyimpanan Lokal",
+      "resend": "Kirim Ulang",
+      "select_button": "Pilih Berkas",
+      "select_desc": "Pilih berkas tertentu untuk ditransfer",
+      "select_title": "Klik untuk Memilih Berkas",
+      "sending": "Mengirim",
+      "send_failed_desc": "Tidak dapat mengirim berkas yang dipilih",
+      "send_failed_title": "Gagal Transfer Berkas",
+      "send_to": "Kirim Ke",
+      "status": {
+        "cancelled": "Dibatalkan",
+        "failed": "Gagal",
+        "received": "Diterima",
+        "receive_error": "Kesalahan Penerimaan",
+        "sent": "Terkirim"
+      },
+      "title": "Transfer Berkas",
+      "transfer_time": "Waktu Transfer",
+      "transmitting": "Mentransfer",
+      "unsupported_file": "Format file tidak didukung untuk transfer",
+      "waiting": "Menunggu"
+    },
+    "notification": {
+      "conn_end_t": "Terputus",
+      "conn_err_t": "Koneksi Gagal",
+      "conn_lost_t": "Koneksi Terputus",
+      "conn_reject_t": "Permintaan Koneksi Ditolak",
+      "conn_req_err": "Gagal mengirim permintaan koneksi",
+      "hist_clear_err": "Gagal menghapus riwayat koneksi",
+      "hist_clear_ok": "Riwayat koneksi dihapus",
+      "id_err_t": "Verifikasi Gagal",
+      "network_lost": "Koneksi jaringan terputus. Sesi lintas layar berakhir.",
+      "op_err_t": "Operasi Gagal",
+      "op_ok_t": "Berhasil",
+      "pair_id_err": "Verifikasi perangkat yang dipasangkan gagal",
+      "pair_ok": "Perangkat berhasil dipasangkan",
+      "pair_ok_t": "Dipasangkan",
+      "peer_end": "Perangkat lain mengakhiri sesi lintas layar",
+      "peer_reject": "Perangkat lain menolak permintaan",
+      "reconfirm_t": "Konfirmasi Ulang Diperlukan",
+      "sync_err_t": "Sinkronisasi Gagal",
+      "trust_id_changed": "Identitas perangkat tepercaya berubah. Silakan konfirmasi ulang permintaan koneksi.",
+      "trust_id_err": "Verifikasi perangkat tepercaya gagal",
+      "trust_rm_err": "Gagal menghapus perangkat tepercaya",
+      "trust_sync_err": "Kredensial kepercayaan tidak disinkronkan ke perangkat lain"
+    },
+    "page": {
+      "sub_desc": "Sambungkan dua PC · Keyboard/Mouse lintas layar · Sinkronisasi manual clipboard · Seret berkas langsung — alami seperti satu PC",
+      "sub_title": "Pratinjau Fitur",
+      "title": "Lintas Layar"
+    },
+    "panel": {
+      "desc": "Hingga 2 PC terhubung (termasuk lokal) · Fitur perangkat tersedia setelah pemasangan",
+      "found": "perangkat ditemukan",
+      "history": {
+        "active": "Keluar",
+        "passive": "Masuk",
+        "subtitle": "Baru Terhubung",
+        "title": "Riwayat Koneksi"
+      },
+      "network": {
+        "ethernet": "Ethernet",
+        "other": "Lainnya",
+        "wifi": "Wi-Fi"
+      },
+      "scan": {
+        "desc": "Memindai semua PC pada router Wi-Fi yang sama",
+        "start": "Mulai memindai",
+        "stop": "Hentikan pemindaian",
+        "title": "Memindai jaringan lokal.."
+      },
+      "tag_1": "Tepercaya",
+      "title": "Sambungkan PC"
+    },
+    "scan": {
+      "incoming_notice": "Setelah menyetujui, perangkat lain dapat membuat koneksi lintas layar dengan komputer ini",
+      "incoming_subtitle": "Permintaan untuk terhubung ke komputer ini",
+      "incoming_title": "Permintaan Koneksi Masuk",
+      "network_changed_cancel": "Nanti Saja",
+      "network_changed_confirm": "Pindai Ulang",
+      "network_changed_desc": "Lingkungan jaringan telah berubah. Pindai ulang?",
+      "network_changed_title": "Jaringan Berubah",
+      "rejected": "Permintaan koneksi ditolak oleh perangkat lain",
+      "request_confirm": "Menunggu Konfirmasi Perangkat Lain... Permintaan Kedaluwarsa Dalam",
+      "request_tip": "Meminta Koneksi Ke",
+      "trust": "Percayai perangkat ini untuk koneksi mendatang.",
+      "unavailable": "Perangkat lain sementara tidak tersedia"
+    },
+    "settings": {
+      "automatic_connection": "Koneksi Otomatis Perangkat",
+      "automatic_connection_help": "Koneksi otomatis: Pilih perangkat dari komputer ini untuk tersambung otomatis saat peluncuran berikutnya.",
+      "automatic_connection_hint": "(Kedua perangkat harus disiapkan)",
+      "clear_automatic_device": "Hapus Perangkat Koneksi Otomatis",
+      "close": "Tutup",
+      "confirm": "Konfirmasi",
+      "disconnect_shortcut": "Putuskan Lintas Layar",
+      "disconnect_shortcut_help": "Jika lintas layar berhenti berfungsi, gunakan pintasan keyboard ini untuk memutus koneksi.",
+      "enter_shortcut_key": "Masukkan Tombol Khusus",
+      "no_trusted_devices": "Tidak Ada Perangkat Tepercaya",
+      "remove_confirmation": "Berhenti mempercayai {device}?",
+      "remove_device": "Hapus Perangkat Tepercaya",
+      "select_device": "Pilih Perangkat Tepercaya",
+      "shortcut_hint": "Supports letters, numbers, and F1–F12; press Backspace or Delete to clear",
+      "shortcut_keys": "Pintasan",
+      "system_lock_shortcut": "Kunci Layar",
+      "title": "Percayai & Sambung Otomatis",
+      "trusted_count": "Perangkat Tepercaya ({count})",
+      "trust_help": "Percaya: Perangkat tepercaya dapat tersambung lain kali tanpa konfirmasi."
+    },
+    "step": {
+      "collapse": "Ciutkan",
+      "connected": "Terhubung",
+      "desc": "Pindai dan pasangkan PC lain di Keychron Assistant · Setelah terhubung, kontrol keyboard dan mouse lintas layar serta transfer berkas menjadi tersedia",
+      "desc_1": "Temukan otomatis PC pada jaringan area lokal yang sama dan kirim permintaan",
+      "desc_2": "Perangkat lain mengklik \"Izinkan\" untuk menyelesaikan pemasangan",
+      "desc_3": "Semua fitur lintas layar tersedia",
+      "expand": "Perluas",
+      "local": "Lokal",
+      "network_changed_cancel": "Tidak Sekarang",
+      "network_changed_confirm": "Pindai Ulang",
+      "network_changed_desc": "Lingkungan jaringan telah berubah. Pindai ulang?",
+      "network_changed_title": "Jaringan Berubah",
+      "title": "Alur Koneksi",
+      "title_1": "Pindai & Minta",
+      "title_2": "Perangkat Lain Mengonfirmasi",
+      "title_3": "Connection Established",
+      "trust": "Terhubung · Tepercaya",
+      "wait_1": "Menunggu",
+      "wait_2": "Untuk Mengklik \"Izinkan\"",
+      "wait_3": "Memasangkan Dengan PC Lain"
+    },
+    "tabs": {
+      "file_transfer": "Transfer File",
+      "settings": "Pengaturan"
+    },
+    "time": {
+      "ago": "yang lalu",
+      "days": "hari",
+      "hours": "jam",
+      "just_now": "baru saja",
+      "last": "Terakhir",
+      "last_connection": "Koneksi terakhir",
+      "minutes": "menit",
+      "months": "bulan",
+      "seconds": "seconds"
+    },
+    "view": {
+      "bottom": "Bawah",
+      "desc": "Ketika kursor mouse melewati tepi layar yang ditentukan, Keyboard dan Mouse Anda akan mengoperasikan perangkat yang terhubung.",
+      "left": "Kiri",
+      "off": "Mati",
+      "right": "Kanan",
+      "title": "Atur Tepi Lintas Layar",
+      "top": "Atas"
+    },
+    "web": {
+      "auto_connect_target": "Target Koneksi Otomatis",
+      "center_cursor": "Pusatkan Kursor",
+      "clipboard": "Clipboard",
+      "clipboard_desc": "Sinkronkan konten yang disalin antar PC secara manual",
+      "connect_assistant": "Buka Assistant",
+      "connect_hint": "Fungsi koneksi perlu dilakukan di dalam Assistant.",
+      "custom_screenshot": "Tangkapan Layar Khusus",
+      "direction": "Arah",
+      "drop_box_key": "Pintasan Kotak Jatuh",
+      "exit_application": "Putuskan Sambungan",
+      "file_transfer": "Transfer Berkas",
+      "file_transfer_desc": "Pilih berkas atau tekan pintasan untuk membuka kotak jatuh",
+      "hold_ctrl": "Tahan Ctrl untuk melintasi layar",
+      "in_progress": "tugas",
+      "items": "item",
+      "keyboard_mouse": "Berbagi Keyboard / Mouse",
+      "keyboard_mouse_desc": "Alihkan kontrol saat kursor melewati tepi layar",
+      "loading": "Mendapatkan status lintas layar dari Assistant…",
+      "lock_pc": "Kunci PC",
+      "max": "Maks",
+      "not_set": "Tidak",
+      "off": "Mati",
+      "on": "Hidup",
+      "ongoing": "Sedang Berlangsung",
+      "read_only": "Hanya lihat · Ubah pengaturan di Keychron Assistant",
+      "recent_items": "Item Terbaru",
+      "save_dir": "Folder Penyimpanan",
+      "settings": "Pengaturan",
+      "settings_desc": "Perangkat tepercaya · Sambung otomatis · Pintasan",
+      "shortcut_mapping": "Pemetaan Pintasan",
+      "switch_pc": "Ganti PC",
+      "sync_mode": "Mode Sinkronisasi",
+      "target_device": "Perangkat Target",
+      "title": "Status Lintas Layar",
+      "trusted_devices": "Perangkat Tepercaya",
+      "trust_auto_connect": "Percayai & Sambung Otomatis"
+    }
+  },
+  "debounce": {
+    "backlight": "Waktu tidur lampu latar tidak boleh kurang dari 5 detik",
+    "mode": "Mode Debounce",
+    "press": "Tekan ke Bawah (detik)",
+    "release": "Waktu Reset (detik)",
+    "response": "Response Seconds",
+    "scan": "Kecepatan Pemindaian",
+    "setting": "Pengaturan Waktu Pantul Keyboard",
+    "sleep_limit": "Waktu Sleep tidak boleh kurang dari 1 menit.",
+    "tip": "Waktu mulai Auto Backlight Off harus lebih kecil dari waktu mulai Auto Sleep Mode",
+    "warning": {
+      "content": "(Catatan: Menyetel di bawah 10ms dapat menimbulkan risiko klik ganda. Harap setel dengan hati-hati.)",
+      "title": "Yakin ingin menyetelnya?"
+    }
+  },
+  "demo": {
+    "device_keyboard": "Demo keyboard",
+    "device_mouse": "Demo mouse",
+    "exit": "Keluar dari Mode Demo",
+    "keyboard": "Coba Tanpa Keyboard ",
+    "mode": "Mode Demo",
+    "mouse": "Coba Tanpa Mouse",
+    "tip": "Harap diperhatikan: Saat ini dalam mode demo dan hanya berfungsi sebagai peragaan tanpa fungsi yang sebenarnya",
+    "title": "Demo"
+  },
+  "device": {
+    "version": "Versi Device"
+  },
+  "device_add": "Sambungkan",
+  "device_select": {
+    "notify": "Silakan pilih Device dari daftar untuk melanjutkan.",
+    "select": "Lanjutkan",
+    "un_select": "Tidak ada Device yang dipilih"
+  },
+  "exp_tools": {
+    "title": {
+      "type_test": "Tes Ketik"
+    }
+  },
+  "firmware": {
+    "button": {
+      "1": "Hubungkan",
+      "2": "Berikutnya",
+      "3": "Sebelumnya",
+      "6": "Lanjut Perbarui",
+      "enterBootloaderMode": "Masuk mode pembaruan",
+      "flash": "Flash Firmware",
+      "matchDevice": "Cocokkan Perangkat",
+      "retry": "Coba Lagi",
+      "startUpgrading": "Mulai Peningkatan"
+    },
+    "description": "Catatan rilis",
+    "downloadFailed": "Unduhan berkas firmware gagal",
+    "error": {
+      "diff_model": "Model Firmware antar Device tidak konsisten",
+      "get_dfu_version": "Gagal mendapatkan versi pembaruan Firmware Device"
+    },
+    "flashError": "Downloading Firmware Failed",
+    "flashSuccess": "Firmware berhasil diperbarui",
+    "info": {
+      "currentVersion": "Versi saat ini",
+      "latestVersion": "Versi Terbaru",
+      "updateSize": "Ukuran firmware",
+      "updateTime": "Pembaruan Terakhir"
+    },
+    "mouse": {
+      "step1_hid_device": "Tekan Key K, E, Y pada Keyboard secara berurutan, lalu lanjutkan ke langkah berikutnya setelah prompt koneksi HID Device muncul."
+    },
+    "notFound": "Firmware terbaru untuk Device tidak ditemukan.",
+    "productNotExist": "Informasi Device tidak diperoleh",
+    "requestFail": "Gagal mendapatkan Device; periksa apakah sedang digunakan oleh program lain.",
+    "syncQuickStart": "Sinkronkan Quick Start",
+    "tip": {
+      "confirm": "Harap konfirmasi",
+      "currentSelect": "Saat ini dipilih"
+    },
+    "tips": {
+      "0": "Tidak ada pembaruan Firmware untuk Device ini.",
+      "4": "Ikuti langkah di bawah ini jika Anda menggunakan Windows dan belum menginstal QMK Toolbox Driver. Jika sudah, klik Next",
+      "5": "Klik tombol 'Download Toolbox' di bawah untuk mengunduh dan mengekstrak Toolbox",
+      "6": "Setelah mengekstrak file, klik kanan ikon Toolbox, atau cari “driver” di bilah pencarian sistem, lalu pilih “Jalankan sebagai administrator” untuk membukanya.",
+      "7": "Buka dan klik menu 'Tool'",
+      "8": "Klik 'Install Drivers', lalu klik 'Yes' untuk mulai menginstal driver Firmware, dan tunggu hingga selesai",
+      "9": "Setelah instalasi selesai, klik Next untuk memulai proses Flashing Firmware.",
+      "10": "Note: Anda dapat mengklik",
+      "11": "Ikuti langkah-langkah di bawah ini.",
+      "12": "Dalam kondisi saat ini, cabut kabel USB Keyboard dan biarkan Keyboard terputus.",
+      "13": "Saat Keyboard terputus, tekan dan tahan ESC atau \"○\" lalu sambungkan Keyboard ke komputer menggunakan kabel USB. Biarkan Keyboard masuk ke mode persiapan update Firmware",
+      "15": "Setelah pencocokan berhasil, tombol 'Flash Firmware' akan muncul, klik untuk memulai update Firmware",
+      "16": "Jangan putuskan sambungan perangkat selama pembaruan firmware.",
+      "18": "Unduh Toolbox",
+      "19": "Video Panduan Instalasi Toolbox Driver",
+      "20": "Untuk memahami proses detail instalasi Toolbox Driver",
+      "22": "Klik tombol “Connect” untuk menghubungkan Device saat ini, sistem akan otomatis menemukan versi Firmware terbaru",
+      "23": "Tekan dan tahan Keyboard Fn dan tombol “-” selama minimal 5 detik untuk menyiapkan Keyboard memperbarui Firmware hingga indikator biru menyala.",
+      "24": "Setelah pencocokan berhasil, tombol “Flash Firmware” akan muncul, klik untuk memulai update Firmware.",
+      "25": "Klik tombol Match Device di bawah, pilih Device yang dimulai dengan ({{ mode }}), lalu cocokkan",
+      "26": "Harap tingkatkan modul Bluetooth dalam mode USB.",
+      "27": "Klik tombol di bawah untuk mendapatkan versi firmware terbaru.",
+      "28": "Saat keyboard terputus, tekan dan tahan tombol di sudut kiri atas, lalu sambungkan keyboard ke komputer dengan kabel USB untuk masuk ke mode pembaruan firmware.",
+      "29": "Saat keyboard terputus, lepaskan keycap dan temukan lubang tombol reset di samping switch. Gunakan jarum untuk menekan tombol di dalam lubang sambil menyambungkan keyboard ke komputer melalui kabel USB. Keyboard akan masuk ke mode pembaruan firmware.",
+      "bl-exceeded": "Jumlah percobaan ulang terlampaui, silakan sambungkan kembali kabel data",
+      "clickMatchBtn": "Klik tombol 'Mencocokkan Perangkat' di bawah dan pilih perangkat yang dimulai dengan {{dfuName}} lalu cocokkan",
+      "currentDongle": "(Harap gunakan sambungan kabel untuk meningkatkan keyboard/mouse Anda. Halaman ini saat ini menampilkan receiver.)",
+      "link_wired_content": "Mouse masuk ke mode tidur selama pembaruan firmware nirkabel, sehingga tidak dapat dioperasikan",
+      "link_wired_title": "Harap sambungkan melalui kabel sebelum melakukan peningkatan",
+      "longPress": "Tekan ESC terlebih dahulu, lalu tekan tombol Tab secara bersamaan selama 3 detik.",
+      "matchErr": "Saat ini belum dipasangkan. Harap pilih perangkat yang akan ditingkatkan secara manual.",
+      "mouseTip2": "Jika koneksi sudah terhubung dan cocok, klik “Brush Firmware” untuk memulai proses flash",
+      "mouseTip4": "Klik tombol “Connect” di bawah, pilih “Bootloader Device”, dan Connect.",
+      "mouseTip6": "(Jangan cabut receiver dari komputer saat proses flashing firmware.)",
+      "mouseTip7": "Tunggu hingga update selesai — pesan sukses akan muncul",
+      "patch": {
+        "1": "Pembaruan ini adalah patch keamanan. Harap ikuti langkah-langkah di bawah ini untuk memperbarui terlebih dahulu.",
+        "2": "Dalam keadaan saat ini, cabut kabel USB keyboard untuk memutuskan sambungannya.",
+        "3": "Saat keyboard terputus, lepaskan keycap tombol Space dan temukan tombol logam kecil di samping switch.",
+        "4": "Tahan tombol tersebut dan sambungkan kembali keyboard ke komputer menggunakan kabel USB.",
+        "5": "Klik tombol Cocokkan Perangkat di bawah, lalu pilih perangkat berlabel (DFU) dan pasangkan.",
+        "6": "Setelah pemasangan berhasil, tombol Flash Firmware akan muncul. Klik tombol tersebut untuk mulai memperbarui patch keamanan."
+      },
+      "toFlash": "Setelah pencocokan berhasil, tombol \"Flash Firmware\" akan muncul. Klik untuk mulai memperbarui firmware"
+    },
+    "update": {
+      "dfu_check": "Silakan periksa apakah perangkat DFU yang dipilih sudah benar"
+    },
+    "update_available": "Tersedia versi Firmware yang dapat diperbarui",
+    "update_latest": "Ini adalah versi Firmware terbaru",
+    "update_success": "Update berhasil, klik tombol \"Connect\" untuk menghubungkan Device saat ini.",
+    "warning": "Jangan Lepas Device atau Refresh Halaman untuk mencegah potensi kerusakan pada Device",
+    "write": "Selama Penulisan Firmware"
+  },
+  "help": {
+    "tab": {
+      "device_manual": "Manual Perangkat",
+      "tutorial": "Tutorial",
+      "user_feedback": "Umpan Balik Pengguna"
+    },
+    "tutorial": {
+      "advance_mode": {
+        "set_auto_sleep_mode": "Cara Mengatur Mode Tidur Otomatis dan Waktu Mulai Lampu Latar Mati di Launcher?",
+        "set_keyboard_bounce_time": "Cara Mengatur Waktu Pantulan Keyboard di Launcher?"
+      },
+      "backlight": {
+        "set_backlight_keys": "Cara Mengatur Tombol Lampu Latar di Launcher?",
+        "set_mix_rgb": "Cara Mengatur Mix RGB di Launcher?",
+        "set_per_key_rgb": "Cara Mengatur RGB per Tombol di Launcher?"
+      },
+      "bridge_firmware_update": "Cara Flash Firmware untuk Keychron Receiver",
+      "create_mouse_macro": "Cara Membuat Makro Mouse di Launcher",
+      "firmware_update": {
+        "restore_factory_settings_and_update": "Cara Mengembalikan Pengaturan Pabrik dan Memperbarui Firmware di Launcher?"
+      },
+      "he_mode": {
+        "manage_he_profile": "Cara Mengelola Profil HE Anda di Launcher?",
+        "set_gamepad_analog_and_curves": "Cara Mengatur Analog Gamepad dan Kurva Gamepad di Launcher?",
+        "set_long_press_switch": "Cara Mengatur Saklar Tekan Lama di Launcher?",
+        "set_one_key_multiple_commands": "Cara Mengatur Satu Tombol Banyak Perintah di Launcher?",
+        "set_snap_click": "Cara Mengatur Snap Click di Launcher?",
+        "use_he_mode": "Cara menggunakan mode HE di Keychron Launcher?"
+      },
+      "keymap": {
+        "fn_keys_function": "Bagaimana fungsi tombol Fn pada keyboard Keychron?",
+        "remap_key": "Cara Memetakan Ulang Tombol di Launcher?",
+        "set_keymap_language": "Cara Mengatur Bahasa Keymap di Launcher?",
+        "use_different_function_layers": "Cara menggunakan lapisan fungsi yang berbeda?"
+      },
+      "key_test": {
+        "custom_sounds": "Bagaimana cara menyesuaikan suara keyboard Anda?",
+        "perform_keyboard_key_testing": "Cara melakukan pengujian tombol keyboard di Launcher?"
+      },
+      "macro": {
+        "create_macro": "Cara membuat makro di Launcher?"
+      },
+      "make_mouse_factory_reset_setting": "Cara Melakukan Pengaturan Reset Pabrik Mouse di Launcher",
+      "mouse_angle_adjustment": "Cara Menggunakan Penyesuaian Sudut di Launcher",
+      "mouse_firmware_update": "Tutorial Pembaruan Firmware Mouse",
+      "mouse_receiver_firmware_update": "Cara Flash Firmware untuk Keychron Receiver",
+      "quick_start": {
+        "download_and_install_assistant": "Cara Mengunduh dan Menginstal Keychron-Assistant?",
+        "set_quick_start": "Cara Mengatur Quick Start di Launcher?"
+      },
+      "set_mouse_customize_buttons": "Cara Mengatur Tombol Kustom Mouse di Launcher",
+      "set_mouse_debounce_time": "Cara Mengatur Waktu Debounce Mouse di Launcher",
+      "set_mouse_dpi_and_polling_rate": "Cara Mengatur DPI dan Polling Rate Mouse di Launcher",
+      "set_mouse_system_features_setting": "Cara Mengatur Pengaturan Fitur Sistem Mouse di Launcher"
+    },
+    "user_manual": "Manual Pengguna"
+  },
+  "issue": {
+    "content": "Konten",
+    "device": "Perangkat",
+    "email": "Email",
+    "tips": {
+      "content": "Konten Diperlukan",
+      "device": "Perangkat Wajib Diisi",
+      "email": "Alamat Email Tidak Valid",
+      "input": "Masukkan konten",
+      "send": "Laporan Dikirim",
+      "title": "Judul Diperlukan"
+    },
+    "type": {
+      "1": "Tombol tidak berfungsi/tidak merespons",
+      "2": "Masalah koneksi",
+      "3": "Kerusakan perangkat keras",
+      "4": "Tata letak/dimensi tidak sesuai",
+      "5": "Masalah Driver",
+      "6": "Lainnya",
+      "7": "Harap pilih jenis pertanyaan"
+    }
+  },
+  "keyboard": {
+    "screen": {
+      "effects": {
+        "breathing": "Breathing",
+        "cycle": "Cycle",
+        "marquee": "Marquee",
+        "none": "None",
+        "solid": "Solid"
+      },
+      "mode": {
+        "1": "Basic Light",
+        "clock": "Clock",
+        "custom": "Custom",
+        "typing": "Typing"
+      },
+      "tools": {
+        "brush": "Brush",
+        "clear": "Clear All",
+        "eraser": "Eraser",
+        "fill": "Fill"
+      }
+    }
+  },
+  "keyboardAngle": {
+    "desc": "Sesuaikan sudut sensor trackball keyboard agar tetap melacak secara presisi pada sumbu horizontal saat keyboard sedikit dimiringkan.",
+    "menu": "Penyesuaian Sudut",
+    "preview": "Sebelum & Sesudah",
+    "reset": "Atur Ulang ke 0°",
+    "title": "Penyesuaian Sudut"
+  },
+  "keycap": {
+    "character": "Tombol Huruf",
+    "fnc": "Tombol Fungsi",
+    "general": "Umum",
+    "linux": "Linux",
+    "mac": "Mac",
+    "number": "Tombol Angka",
+    "symbol": "Tombol Simbol",
+    "win": "Windows"
+  },
+  "keycode": {
+    "modtap": {
+      "1": "Tahan = tombol atas (modifier)  ·  Ketuk = tombol bawah"
+    }
+  },
+  "keymap": {
+    "action_menu": {
+      "combo": "Kombinasi Tombol",
+      "combo_description": "Pintasan Tombol Kustom",
+      "launch_app": "Buka Aplikasi",
+      "launch_app_description": "Buka Aplikasi Satu Klik",
+      "launch_web": "Buka Web",
+      "launch_web_description": "Buka Web Satu Klik",
+      "macro": "Makro",
+      "macro_description": "Serangkaian tindakan",
+      "remap": "Petakan Ulang",
+      "remap_description": "Tetapkan Tombol Lain",
+      "title": "Petakan Ulang {{key}}",
+      "trackball_dpi": "Adjust sensitivity",
+      "trackball_gesture": "Gesture Mode"
+    },
+    "codeInput": "Masukkan Ketukan Tombol",
+    "knob_not_support": "Firmware saat ini tidak mendukung knob customization, harap update Firmware.",
+    "layer": {
+      "1": "1. Tekan dan tahan untuk mengaktifkan layer target sementara; nilai asli dipulihkan setelah tombol dilepas.",
+      "2": "2. Ini hanya berlaku saat diterapkan dari layer yang lebih rendah ke layer yang lebih tinggi; menerapkannya dari layer yang lebih tinggi ke layer yang lebih rendah tidak akan berfungsi.",
+      "3": "1. Klik untuk mematikan/mengaktifkan layer target; setelah mematikan layer target, layer aktif tertinggi akan dipilih.",
+      "4": "2. Layer default tidak dapat dimatikan; jika semua layer dimatikan, layer default akan digunakan.",
+      "5": "Fungsi tekan lama sama dengan MO; fungsi klik 5 kali sama dengan TG",
+      "6": "1. Klik/tekan lama untuk mengaktifkan layer; aktivasi hanya dapat dilakukan dari level yang lebih rendah ke level yang lebih tinggi.",
+      "7": "Snap Tap hanya mendukung tombol magnetic switch",
+      "8": "Klik untuk mengaktifkan layer target secara satu arah, tanpa membedakan layer atas dan bawah.",
+      "9": "Mengklik satu item akan mengaktifkan layer default target sementara, tanpa membedakan layer atas dan bawah.",
+      "10": "1. Setelah keyboard kehilangan daya, keyboard akan kembali ke layer default yang sesuai dengan pengaturan saklar sistem (misalnya, Windows sesuai dengan Layer 2, dan macOS sesuai dengan Layer 0).",
+      "11": "2. Beberapa model keyboard tidak memiliki saklar sistem fisik; biasanya akan kembali ke layer default tetap, seperti Layer 0.",
+      "error_info": "Pengaturan sistem keyboard Anda tidak cocok dengan sistem komputer Anda; fungsi tombol modifier mungkin berubah.",
+      "tip": "tip："
+    },
+    "modal": {
+      "combo": {
+        "description": "Pilih satu atau beberapa tombol modifier dan satu tombol utama.",
+        "modifier_keys": "Tombol modifier",
+        "press_primary_key": "Tekan tombol utama",
+        "primary_key": "Tombol utama",
+        "title": "Kombinasi Tombol"
+      },
+      "launch_app": {
+        "app": "Aplikasi",
+        "description": "Tekan tombol ini untuk membuka aplikasi yang ditetapkan.",
+        "no_available_apps": "Tidak ada aplikasi yang tersedia",
+        "search_apps": "Cari Aplikasi",
+        "title": "Buka Aplikasi"
+      },
+      "launch_web": {
+        "description": "Tekan tombol ini untuk membuka halaman web yang ditetapkan.",
+        "title": "Buka Web",
+        "web_page_url": "URL halaman web"
+      },
+      "macro": {
+        "description": "Rekam makro langsung di kotak input: tombol yang Anda tekan direkam secara berurutan.",
+        "macro_keys": "Tombol makro",
+        "press_key": "Tekan tombol untuk merekam",
+        "title": "Rekam Makro"
+      },
+      "remap": {
+        "description": "Ubah “{{key}}” menjadi apa?",
+        "press_key": "Tekan tombol untuk ditetapkan",
+        "primary_keys": "Tombol utama",
+        "title": "Petakan Ulang Tombol"
+      }
+    },
+    "modtap": {
+      "double": "Ketuk Ganda",
+      "held": "Tahan",
+      "heldTip": "Saat ditahan",
+      "heldUnsupported": "Dengan firmware saat ini, Tahan hanya mendukung tombol modifier (atau kombinasi modifier) dan layer MO(n)",
+      "noKey": "Silakan pilih tombol pada keyboard terlebih dahulu",
+      "selectKey": "Pilih tombol",
+      "tap": "Ketuk",
+      "tapTip": "Saat diketuk"
+    },
+    "reset": {
+      "all": "Konfirmasi untuk mereset semua pengaturan?",
+      "single": "Konfirmasi untuk mereset pengaturan Key ini?",
+      "title": "Apakah Anda yakin ingin mereset?"
+    },
+    "scrollWheel": {
+      "scroll": "Gulir kiri dan kanan",
+      "title": "Roda Gulir",
+      "volume": "Penyesuaian volume"
+    },
+    "sidePad": {
+      "scroll": "Gulir atas dan bawah",
+      "selectFirst": "Silakan pilih panel samping pada keyboard terlebih dahulu",
+      "title": "Panel Samping",
+      "volume": "Penyesuaian volume"
+    },
+    "simultaneous": {
+      "alreadyAddRow": "Silakan konfirmasi isi daftar saat ini terlebih dahulu sebelum menambahkan lagi",
+      "alreadyExists": "Kombinasi tombol ini sudah ada",
+      "bindList": "Daftar Pengikatan",
+      "disTapLayer": "Layer hanya dapat diatur pada mode Tahan",
+      "duplicateKey": "Tombol ini sudah direkam",
+      "emptyList": "Klik + di bawah untuk menambahkan pengikatan tekan bersamaan",
+      "emptyOutput": "Silakan atur tombol output untuk Ketuk atau Tahan",
+      "held": "Tahan",
+      "maxLen": "Maksimal 4 tombol dapat direkam",
+      "maxList": "Melebihi jumlah penyimpanan maksimum",
+      "minLen": "Silakan rekam minimal 2 tombol",
+      "noRow": "Silakan tambahkan atau pilih pengikatan di daftar terlebih dahulu",
+      "selectKey": "Pilih tombol",
+      "tap": "Ketuk",
+      "titlePlaceholder": "Silakan masukkan judul"
+    },
+    "tabs": {
+      "assist": "Mulai Cepat",
+      "basic": "Dasar",
+      "custom": "Kustom",
+      "layers": "Layer",
+      "macro": "Makro",
+      "media": "Media",
+      "modtap": "Tahan / Ketuk",
+      "mouse": "Mouse",
+      "qmk_lighting": "Pencahayaan",
+      "scroll_wheel": "Roda Gulir",
+      "side_pad": "Panel Samping",
+      "simultaneous": "simultaneous",
+      "special": "Tombol Khusus",
+      "touchpad": "Panel Gulir",
+      "trackball": "trackball",
+      "wt_lighting": "Pencahayaan"
+    },
+    "touchpad": {
+      "minScrollStep": "Langkah Gulir Minimum",
+      "tap": {
+        "desc": "Tap the left or right touch area to click. When off, both touch areas are disabled.",
+        "title": "Touchpad Tap"
+      }
+    },
+    "trackball": {
+      "forceGesture": "Paksa gestur",
+      "forceGestureDesc": "Picu gestur di atas dengan menggerakkan trackball, tanpa menahan tombol gestur",
+      "forceScroll": "Paksa gulir",
+      "forceScrollDesc": "Menggerakkan trackball akan menggulir; tidak dapat diaktifkan bersamaan dengan Paksa gestur",
+      "gestureNotConfigured": "Silakan atur dan simpan gestur terlebih dahulu",
+      "layer": {
+        "distance": "Jarak Gulir",
+        "distanceDesc": "Jarak gulir untuk memicu peralihan (1-80px)",
+        "distancePlaceholder": "Masukkan 1-80px",
+        "idleTime": "Waktu Tidak Aktif",
+        "idleTimeDesc": "Kembali otomatis setelah tidak ada aktivitas (s)",
+        "idleTimePlaceholder": "Masukkan 0.1-3s",
+        "layer": "Layer Tujuan",
+        "layerDesc": "Beralih ke layer tombol ini saat memutar trackball",
+        "layerPlaceholder": "Masukkan 0-{{max}}",
+        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "reset": "Atur Ulang ke Bawaan",
+        "tip": "Saat trackball diputar melewati jarak yang ditentukan, layer beralih ke layer tujuan; layer otomatis kembali setelah waktu tidak aktif berlalu",
+        "title": "Peralihan Layer Trackball"
+      },
+      "maxMods": "Anda dapat memilih maksimal dua tombol modifier",
+      "mode": {
+        "cursor": "Cursor",
+        "cursorDesc": "Trackball moves the cursor (default)",
+        "gesture": "Gesture",
+        "gestureDesc": "Four-way trackball gestures",
+        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "scroll": "Scroll",
+        "scrollDesc": "Scroll pages and lists",
+        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "title": "Trackball Mode"
+      }
+    }
+  },
+  "keymap_template": {
+    "accept_key": "Terima / Setujui",
+    "capture_hint": "Klik area di bawah dan tekan tombol pintasan Anda secara bersamaan.",
+    "choose_tool": "Pilih alat coding AI Anda",
+    "choose_tool_desc": "Pilih codex, claude, atau profil khusus untuk menjelajahi macro pad Anda.",
+    "confirm": "Konfirmasi",
+    "custom": "Khusus {{index}}",
+    "custom_shortcut": "Pintasan khusus",
+    "dictation": "Pengaturan Dikte",
+    "dictation_desc": "Gunakan tombol ini untuk input suara. Pilih metode:",
+    "dictation_key": "Dikte",
+    "dictation_title": "Tombol {{index}}: Dikte",
+    "finish": "Selesai",
+    "got_it": "Mengerti",
+    "guide": "Panduan pengguna",
+    "guide_preview_done": "Panduan selesai.",
+    "mac_dictation_image_alt": "Pengaturan Papan Ketik Mac: aktifkan Dikte, pilih pintasan khusus, lalu tekan Command dan H.",
+    "mac_dictation_step1": "Buka Pengaturan Sistem › Papan Ketik lalu aktifkan Dikte.",
+    "mac_dictation_step2": "Di bagian Pintasan, pilih Sesuaikan…",
+    "mac_dictation_step3": "Tekan",
+    "mac_dictation_title": "Siapkan Dikte di Mac",
+    "mac_setup": "Penyiapan pertama kali diperlukan di Mac.",
+    "main_key": "Tombol utama",
+    "manual_hint": "Pilih tombol pengubah, lalu tekan tombol utama.",
+    "manual_select": "Tidak bisa merekam? Pilih secara manual",
+    "microphone_notice": "Sebelum menggunakan Dikte, sambungkan mikrofon dan berikan izin yang diperlukan oleh sistem operasi Anda.",
+    "modifiers": "Tombol pengubah",
+    "new_chat_key": "Percakapan baru",
+    "next": "Berikutnya",
+    "open_system_settings": "Buka Pengaturan Sistem",
+    "previous": "Sebelumnya",
+    "profiles": "Profil",
+    "profile_keys": "Pratinjau tombol {{profile}}",
+    "profile_keys_desc": "Lihat fungsi setiap tombol, lalu pilih metode Dikte. Ini adalah contoh pintasan yang direkomendasikan.",
+    "reject_key": "Tolak / Jeda",
+    "rerecord": "Rekam ulang",
+    "skip_dictation": "Lewati tombol Dikte",
+    "skip_guide": "Lewati panduan",
+    "system_dictation": "Dikte sistem",
+    "view_method": "Lihat petunjuk",
+    "waiting_key": "Menunggu tombol…"
+  },
+  "layer": {
+    "tip": {
+      "custom_layer": "Kustom",
+      "default_layer": "Layer default",
+      "display": "Pilih layer tampilan",
+      "functional": "Layer fungsional aktual",
+      "funtional": "Saat Ini",
+      "warn": "Jika tombol gagal berfungsi, harap ganti saklar sistem dan nyalakan kembali."
+    }
+  },
+  "layout": {
+    "confirmSwitchTo": "Apakah Anda ingin beralih ke...",
+    "connect": {
+      "1": "Sambungkan perangkat Anda menggunakan kabel atau receiver 2.4G. \n(beberapa model hanya mendukung mode kabel)",
+      "2": "Klik tombol \"Sambungkan\" di sudut kiri atas dan pilih perangkat yang ingin Anda atur."
+    },
+    "detectedKeyboardLanguage": "Kami mendeteksi bahasa Keyboard Anda...",
+    "guide_tip": "Ikuti panduan di bawah untuk menghubungkan Device.",
+    "keepCurrentSetting": "Keep Current Settings",
+    "lang": "Bahasa Layout",
+    "resetSuccessContent": "Layout Keyboard Anda berhasil direset.",
+    "resetSuccessTitle": "Reset berhasil",
+    "select_device": "Harap pilih perangkat yang ingin Anda sambungkan",
+    "switchImmediately": "Ganti Sekarang"
+  },
+  "light": {
+    "ai": {
+      "generate": "Buat",
+      "generating": "Sedang membuat",
+      "han_not_allowed": "Silakan masukkan karakter yang valid.",
+      "no_layout": "Setting not supported",
+      "placeholder": "Masukkan huruf / angka / simbol",
+      "tip": "Masukkan karakter lalu klik Buat. Bentuk karakter akan ditampilkan di tengah area tombol utama sesuai tata letak keyboard saat ini."
+    },
+    "brightness": "Kecerahan",
+    "color": "Warna",
+    "common": {
+      "setting_color": "Atur Warna"
+    },
+    "commonColor": "Warna Umum",
+    "customColor": "Tentukan Warna",
+    "decorate_light": {
+      "0": "Tidak Ada",
+      "1": "Solid",
+      "2": "Efek Pernapasan",
+      "3": "Siklus Hue",
+      "4": "Efek Balapan"
+    },
+    "effect": "Efek",
+    "effect speed": "Kecepatan",
+    "hue": "Kromatisitas",
+    "layer2": "Zona RGB",
+    "led": {
+      "sub": {
+        "title": "Tip: Harap pilih strip LED di bawah saat mengatur warnanya."
+      },
+      "title": "Bilah lampu"
+    },
+    "level": "Level",
+    "mix": {
+      "config": "Pengaturan Efek Pencahayaan",
+      "hxxg": {
+        "hue": "Rona",
+        "saturability": "Saturasi",
+        "speed": "Kecepatan"
+      },
+      "rk": "Fitur ini memungkinkan Anda mengatur dua zona Key berbeda pada Keyboard yang sama untuk efek RGB berbeda, dengan periode waktu dan efek yang bisa diatur per zona",
+      "timeLine": {
+        "second_tips": "Input detik terlalu besar atau terlalu kecil",
+        "title": "Linimasa"
+      },
+      "verify_duration": {
+        "tip1": "Nilai input harus berupa angka antara 1 dan 99.",
+        "tip2": "Hanya dua digit desimal yang dapat dimasukkan.",
+        "tip3": "Nilai yang dimasukkan terlalu besar",
+        "tip4": "Nilai yang dimasukkan terlalu kecil."
+      }
+    },
+    "notSupport": "Device tidak mendukung pengaturan pencahayaan",
+    "perkey": {
+      "effect": "Pemilihan Efek",
+      "effects": {
+        "0": "Umum",
+        "1": "Efek Pernapasan",
+        "2": "Respons Tombol Tunggal",
+        "3": "Respons Key Tetangga",
+        "4": "Seluruh Keyboard"
+      },
+      "redo": "Ulangi",
+      "region": "Pemilihan Area",
+      "region_select": "Pilih Area",
+      "region_tip": "Pilih area pada Key Keyboard dan atur warnanya. Klik Simpan untuk mengubah warna area tersebut",
+      "rk": "Warna setiap Key dapat diatur secara individual. Pilih Key, klik area warna, ubah warna, lalu simpan",
+      "save_warn": "Terlalu banyak zona RGB, hapus beberapa zona RGB dan coba lagi.",
+      "select_tip": "Button yang dipilih tidak membuat region.",
+      "select_warn": "Silakan pilih Button.",
+      "undo": "Batalkan"
+    },
+    "saturation": "Saturasi",
+    "settingAllBrightnessArea": "Atur Kecerahan Semua Zona",
+    "tabs": {
+      "ai_light": "Efek Lampu AI",
+      "decorate_light": "Lampu Dekoratif",
+      "indication": "Lampu Indikator",
+      "led_light": "Kontrol strip lampu",
+      "mix_rgb": "Campur RGB",
+      "perkey_rgb": "RGB per Key",
+      "screen": "Penyesuaian layar",
+      "selection": "Lampu Latar",
+      "xg": {
+        "mix_rgb": "Mix RGB"
+      }
+    },
+    "underglow brightness": "Kecerahan"
+  },
+  "lights": {
+    "0. None": "Tidak Ada",
+    "1. Solid Color": "Warna Solid",
+    "10. Cycle Pinwheel": "Siklus Pinwheel",
+    "11. Cycle Spiral": "Siklus Spiral",
+    "12. Dual Beacon": "Beacon Ganda",
+    "13. Rainbow Beacon": "Rainbow Beacon",
+    "14. Jellybean Raindrops": "Tetesan Jellybean",
+    "15. Pixel Rain": "Pixel Rain",
+    "16. Typing Heatmap": "Typing Heatmap",
+    "17. Digital Rain": "Hujan Digital",
+    "18. Reactive Simple": "Reactive Simple",
+    "19. Reactive Multiwide": "Reactive Multiwide",
+    "2. Breathing": "Efek Pernapasan",
+    "20. Reactive Multinexus": "Reactive Multinexus",
+    "21. Splash": "Splash",
+    "22. Solid Splash": "Cipratan Solid",
+    "23. Per Key Rgb": "RGB per Key",
+    "3. Band Spiral Val": "Nilai Spiral Band",
+    "4. Cycle All": "Siklus penuh",
+    "5. Cycle Left Right": "Siklus Kiri Kanan",
+    "6. Cycle Up Down": "Siklus Naik Turun",
+    "7. Rainbow Moving Chevron": "Chevron Pelangi Bergerak",
+    "8. Cycle Out In": "Siklus keluar dan masuk",
+    "9. Cycle Out In Dual": "Siklus Keluar Masuk Ganda"
+  },
+  "macro": {
+    "allchar": "Semua Karakter",
+    "anyKey": "Berhenti saat Tombol Apa Pun Ditekan",
+    "closeDelay": "Nonaktifkan Jeda",
+    "code": "Input Kode",
+    "common": {
+      "flash": "Flash",
+      "title": "Untuk menetapkan makro, pilih makro tersebut, lalu klik tombol pada mouse di atas."
+    },
+    "config": "Konfigurasi",
+    "delay": "Penundaan",
+    "delaySet": "Penundaan Waktu",
+    "dynamicDelay": "Penundaan Dinamis",
+    "endREC": "Hentikan Perekaman",
+    "enterDown": "Insert Down",
+    "enterUp": "Masukkan Ke Atas",
+    "fixedDelay": "Penundaan Tetap",
+    "hold": "Berhenti saat Dilepas",
+    "inputdelay": "Masukkan Waktu Jeda",
+    "inputtexct": "Masukkan Teks",
+    "insertDelay": "Masukkan Penundaan",
+    "keydown": "Tekan Ke Bawah",
+    "keyup": "Lepaskan",
+    "loopCount": "Jumlah Loop",
+    "loopCurrentDown": "Berhenti saat Ditekan",
+    "loopDown": "Hentikan Key Arbitrary",
+    "loopOne": "Ulang Sekali",
+    "loopSet": "Pengaturan Perulangan",
+    "loopUp": "Hentikan Lepas",
+    "macroReccord": "Rekam",
+    "macroSetup": "Makro",
+    "mouse": "Mouse",
+    "notEqual": "Terdeteksi Key terus terpicu, lanjutkan?",
+    "record": "Rekam",
+    "rename": "Ganti Nama",
+    "save": "Simpan",
+    "setRepeatCount": "Jumlah Pengulangan",
+    "specialText": "Kekhususan Teks",
+    "startREC": "Mulai Perekaman",
+    "stop": "Berhenti",
+    "text": "Teks",
+    "texttype": "Hanya English, angka, dan simbol dasar yang dapat dimasukkan.",
+    "tip": {
+      "clickCopy": "Klik untuk menyalin teks",
+      "empty": "The macro list cannot be empty.",
+      "fixDelay": "Di sini, Fixed Delay berarti tertanam dalam setiap event, dan event tersebut berisi event Delay.",
+      "keyDelay": "Delay: {200}, Unit: MS",
+      "keyDown": "Atur ulang: {-KC_A}",
+      "keyText": "Teks: ABCDEF",
+      "keyUp": "Tekan ke Bawah: {+KC_A}",
+      "macro_invalid": "Invalid Macro block size.",
+      "macro_quantity": "The number of macros cannot exceed 200.",
+      "macro_text": "Masukkan Macro yang ingin dijalankan",
+      "progress": "Macro operation is in progress."
+    },
+    "toggle": "Berhenti saat Ditekan Lagi"
+  },
+  "magnet": {
+    "axis_type": {
+      "magnetic": "Magnetic",
+      "mechanical": "Mekanis",
+      "tip": "tip",
+      "title": "Statistik Switch"
+    },
+    "calibration": {
+      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "2": "Mulai Kalibrasi",
+      "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
+      "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
+      "5": "Some controls, such as the five-way knob, do not require calibration.",
+      "6": "Beberapa kontrol, seperti kenop lima arah, tidak memerlukan kalibrasi.",
+      "7": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration."
+    },
+    "curve": {
+      "mock": "Profil Kurva Analog",
+      "save": "Simpan Lengkungan",
+      "title": "Pengaturan Kurva Rocker"
+    },
+    "directive": {
+      "bottomBack": "Memantul Kembali",
+      "bottomIn": "Masuk Dari Bawah",
+      "bottomOut": "Menyentuh Dasar",
+      "trigger": "Pemicu Mulai"
+    },
+    "distance": {
+      "advance_mode": "Lanjutan",
+      "basic_mode": "Dasar",
+      "current": "Tombol Saat Ini",
+      "globalDis": "Pilih Semua",
+      "globalRt": "Atur Semua Trigger Key",
+      "limitTip": "Nilai telah melebihi batas. Harap isi kembali.",
+      "magnet_calibrate": "Demo Trigger",
+      "magnet_calibrate_point": "Titik Trigger",
+      "magnet_calibrate_tip": "Trigger Demo hanya mendukung satu Key.",
+      "magnet_calibrate_tip_desc": "Pilih Key lalu aktifkan tombol switch di kanan atas untuk menampilkan trigger dari Key yang dipilih",
+      "magnet_calibrate_tip_empty": "Silakan pilih Key.",
+      "profile_help": "Tekan \"fn\" + \"p\" + \"z / x / c\" untuk beralih cepat ke Profile 1 / 2 / 3",
+      "result": "Masukkan Nilai Tombol",
+      "sensitive": "Sensitivitas",
+      "setting": "Atur Jarak Aktuasi",
+      "show_mode_dis": "Jarak Aktuasi",
+      "show_mode_hide": "Tidak Ada Data",
+      "show_mode_rt": "Trigger Cepat",
+      "speed_trigger": "Trigger Cepat",
+      "trigger_distance": "(Press) Jarak Trigger",
+      "trigger_distance_reset": "(Lepas) Jarak Reset",
+      "trigger_distance_twice": "(Tekan) Jarak Pemicu"
+    },
+    "dkr": {
+      "desc": "Max trigger count",
+      "title": "PDO"
+    },
+    "joystick": {
+      "clear": "Hapus Pemetaan",
+      "left_emu": "Emulasi Kiri",
+      "reflect": {
+        "conflict": "Key ini sudah diatur"
+      },
+      "titles": {
+        "1": "Pemilihan Tombol Joystick",
+        "2": "Pengaturan Tombol Joystick",
+        "4": "Enable atau Disable Keyboard Keys",
+        "5": "Aktifkan jika Anda bisa mengetik saat Joystick disimulasikan, nonaktifkan jika tidak bisa.",
+        "6": "Demo Efek Joystick",
+        "7": "Fitur Pengenalan Controller",
+        "8": "1.Setelah dinonaktifkan, keyboard tidak akan lagi dikenali sebagai controller.",
+        "9": "2.Setelah melakukan operasi apa pun yang terkait dengan fitur ini, Anda harus mencabut dan memasang kembali kabel agar perubahan berlaku.",
+        "10": "Standard Controller",
+        "11": "Xbox Controller",
+        "12": "Pemilihan mode controller",
+        "13": "Setelah beralih ke mode controller, Anda harus mencabut dan memasang kembali kabel agar perubahan berlaku.",
+        "xbox": "1.Perubahan akan berlaku hanya setelah kabel dicabut dan dipasang kembali saat Xbox dinyalakan atau dimatikan.</br>2.Xbox tidak kompatibel dengan sistem macOS."
+      }
+    },
+    "mode": {
+      "default": "Default",
+      "gamepad": "Gamepad",
+      "gaming": "Gaming"
+    },
+    "multi_cmd": {
+      "b": "Masuk Bawah",
+      "fulfilled": "Space penuh. Hapus command yang ada untuk membuat baru.",
+      "list": "Daftar Perintah Bindings",
+      "setting": "Satu Key Banyak Perintah",
+      "test": "Tes Tombol"
+    },
+    "notify": {
+      "only_magnetic_support_snap_tap": "Rappy Snappy hanya mendukung tombol magnetic switch",
+      "only_support_magnetic": "Tombol mechanical switch dipilih. Menu ini hanya mendukung tombol magnetic switch."
+    },
+    "profile": "Profil",
+    "rename": "Ganti Nama",
+    "simulate": "Simulasi",
+    "snap_tap": {
+      "absolute_priority": "Prioritas Absolut",
+      "AP": "Tetapkan prioritas pemicu yang lebih tinggi ke salah satu dari dua tombol saat ditekan bersamaan.</br>*Klik ikon tengah tombol untuk mengganti prioritas.",
+      "cancel_mode": "Netral",
+      "CM": "Anda dapat mengatur dua tombol. Saat kedua tombol ditekan bersamaan, tidak ada satu pun dari kedua tombol yang akan terpicu.",
+      "create": "Create",
+      "key_exist": "Config Key sudah ada.",
+      "last_key_priority": "Prioritas Tombol Terakhir",
+      "LKP": "Dua Key dapat diatur agar ketika keduanya ditekan bersamaan, Key terakhir yang terpicu akan aktif bersamaan dengan Key lainnya yang di-reset.",
+      "SC": "Anda dapat mengatur dua Key agar ketika ditekan bersamaan, salah satu yang ditekan lebih dalam akan memicu, dan yang lain akan reset",
+      "snap_click": "Rappy Snappy"
+    },
+    "sure_switch_gamepad": "Yakin ingin beralih?",
+    "sure_switch_gamepad_desc": "Setelah beralih ke mode game controller, beberapa tombol tidak akan berfungsi lagi.",
+    "tab": {
+      "calibration": "Kalibrasi",
+      "curve": "Kurva",
+      "distance": "Jarak Aktuasi",
+      "exit_calibration": "Keluar dari Kalibrasi",
+      "joystick_reflect": "Gamepad Analog",
+      "multi_cmd": "Satu Key Banyak Perintah",
+      "snap_tap": "Aksi Cepat",
+      "toggle": "Switch Tahan Lama",
+      "toggle_tip": "Fitur ini memungkinkan Anda men-trigger Key dengan cepat hanya dengan satu kali tekan",
+      "turbo": "Turbocharged",
+      "turbo_tip": "Menghasilkan efek klik berkelanjutan saat menekan tombol"
+    },
+    "toggle": {
+      "drk_guide_tip": "Fitur ini memungkinkan Anda menekan tombol lebih dalam, semakin sering terpicu.",
+      "keySpeed": {
+        "times": "Jumlah Pemicu Maksimal",
+        "title": "Kecepatan Tekan Tombol",
+        "unit": "kali"
+      },
+      "selected": "Tombol Terpilih",
+      "set": "Key Disetel",
+      "title": "Buka"
+    }
+  },
+  "menu": {
+    "addconnect": "Tambah perangkat",
+    "assist": "Quick Start",
+    "bluetooth_firmware": "Firmware Nirkabel",
+    "disconnect": "Putuskan Sambungan",
+    "expTools": "Alat Ekspansi",
+    "fr_firmware": "Pembaruan Receiver",
+    "help": "Pusat Bantuan",
+    "issue": "Umpan Balik Pengguna",
+    "keyboard_advance": "Mode Lanjutan",
+    "keyboard_firmware": "Pembaruan Firmware",
+    "keyboard_he": "Fungsi magnetik",
+    "keyboard_light": "Lampu Latar",
+    "keyboard_macro": "Makro",
+    "keyboard_map": "Keymap",
+    "keyboard_test": "Tes Tombol",
+    "keyset": "Action",
+    "scroll": "Pengguliran yang Ditingkatkan",
+    "setting": "Pengaturan",
+    "switchSetting": "Switch Setting"
+  },
+  "mouse": {
+    "batteryLife": "Daya tahan baterai",
+    "common": {
+      "disableKey": "Yakin ingin menonaktifkan tombol ini?",
+      "resetAll": "Operasi ini akan menghapus semua data yang disimpan. Lanjutkan?",
+      "resetBtn": "Pulihkan ke Pengaturan Default?"
+    },
+    "debounce": {
+      "cancel": "Go back",
+      "confirm": "Apply {{ms}} ms",
+      "title": "Low debounce time",
+      "warningContent": "A debounce time below 4 ms may increase the chance of unintended double-clicks. If this happens, try a higher setting."
+    },
+    "dpi": {
+      "cable": "Kabel",
+      "customDPITips": "Nilai DPI kustom dapat diatur dan ditetapkan ke tombol tertentu; menahan tombol tersebut akan memicu pengaturan yang sesuai.",
+      "dpiTip": "DPI (dots per inch) menyetel sensitivitas kursor — nilai yang lebih tinggi menggerakkan kursor lebih jauh untuk gerakan tangan yang sama.",
+      "gear": "Level",
+      "previousSetting": "Jika tidak ada aksi selama {{time}} detik, akan auto-confirm. Klik \"Revert\" untuk kembali ke pengaturan sebelumnya.",
+      "properties": "Pengaturan Mouse Sistem",
+      "properties_open": "Buka Pengaturan Mouse Sistem",
+      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "reportRate": "Polling Rate",
+      "reportRateDesc": "Mendukung hingga 8000Hz",
+      "reportTip": "Atur seberapa sering Device mengirim laporan ke komputer",
+      "title": "Pengaturan DPI",
+      "wireless": "2.4GHz",
+      "xyTip": "DPI sumbu X mengatur sensitivitas kursor pada arah horizontal; DPI sumbu Y mengatur arah vertikal.",
+      "xy_split_label": "Pisah X/Y"
+    },
+    "dynamic_dpi": {
+      "classic_mode": "Tipikal",
+      "custom_mode": "Kustom",
+      "desc": "Menyesuaikan sensitivitas kursor secara dinamis berdasarkan kecepatan gerakan mouse secara real-time.",
+      "jump_mode": "Lompat",
+      "mode": "Pilihan Mode",
+      "multiplier": "Pengali output",
+      "natural_mode": "Bertahap",
+      "speed": "Kecepatan input",
+      "title": "DPI Dinamis"
+    },
+    "geature": {
+      "tab_basicKey": "Basic keys",
+      "tab_system": "System"
+    },
+    "gestures": {
+      "custom_tip": "Hold the gesture button and move the mouse",
+      "select_gesture_tip": "You need to select a gesture first",
+      "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
+      "title": "Gesture"
+    },
+    "he": {
+      "auto": "Quickly Trigger Down",
+      "deep": "Dalam",
+      "distinguish_key": "Tombol kiri/kanan independen",
+      "gear": "tingkat",
+      "left_btn": "Tombol kiri",
+      "light_blocked": "Jalur optik terhalang",
+      "light_desc": "Saat diam, berkas cahaya terhalang, sehingga tidak ada klik yang terdaftar. Tekan tombol untuk membuka jalur — cahaya mencapai sensor dan memicu klik, tanpa kontak logam yang aus atau klik ganda seiring waktu.",
+      "light_led": "LED",
+      "light_mode": "Optik",
+      "light_pd": "Sensor Cahaya",
+      "light_triggered": "Terpicu",
+      "magnet_desc": "Pilih seberapa dalam tombol ditekan sebelum klik terdaftar.",
+      "magnet_mode": "Magnetik",
+      "motor_desc": "Atur kekuatan getaran.",
+      "motor_tip": "Atur kekuatan getaran.",
+      "motor_trigger": "Umpan Balik Haptik",
+      "off": "OFF",
+      "right_btn": "Tombol kanan",
+      "rt_desc": "Atur jarak gerakan untuk melepas dan memicu ulang.",
+      "rt_tip1": "Rapid Trigger:</br>Setelah klik pertama terdaftar, angkat jari sejauh jarak yang ditentukan untuk melepas tombol, lalu tekan ke bawah sejauh jarak yang ditentukan untuk memicu klik berikutnya. Anda tidak perlu melepas tombol sepenuhnya.</br>Aktuasi menentukan seberapa dalam Anda menekan untuk klik pertama. Rapid Trigger menentukan jarak gerakan untuk melepas dan memicu ulang.",
+      "rt_tip2": "Batas Jarak Tempuh Bersama:</br>Jumlah pengaturan jarak aktuasi dan jarak Rapid Trigger tidak boleh melebihi total jarak tempuh (misalnya, jika total jarak tempuh adalah 12 tingkat dan jarak aktuasi diatur ke 5 tingkat, pengaturan maksimum untuk jarak Rapid Trigger adalah 7 tingkat).",
+      "shared_btn": "Tombol Mouse",
+      "title": "Pengaturan Pemicu Tombol Mouse",
+      "travel_easy": "Mudah terpicu",
+      "travel_easy_tip": "Tekanan ringan sudah dapat mendaftarkan klik. Meletakkan jari di atas tombol dapat menyebabkan klik tidak disengaja (misalnya menembak tanpa sengaja dalam game atau salah mengklik item). Jika ini terjadi, perbesar jarak aktuasi.",
+      "travel_hard": "Sulit terpicu",
+      "travel_hard_tip": "Diperlukan tekanan lebih dalam untuk mendaftarkan klik. Tekanan ringan mungkin tidak terdaftar (misalnya tembakan tidak keluar dalam game atau harus menekan lagi untuk memilih item). Jika ini terjadi, perkecil jarak aktuasi.",
+      "travel_recommend": "Disarankan",
+      "travel_recommend_tip": "Disarankan",
+      "travel_tip": "Rentan terpicu tidak sengaja",
+      "trigger_point": "Pengaturan Aktuasi",
+      "trigger_travel": "Aktuasi"
+    },
+    "he_scope": {
+      "beam_off": "OFF",
+      "beam_on": "ON",
+      "clicks": "{{count}} klik",
+      "current_level": "Level",
+      "hold": "Ditahan",
+      "idle": "Tekan tombol mouse untuk mencoba",
+      "last_hold": "Terakhir ditahan",
+      "optical_title": "Sinyal Optik",
+      "press_level": "Aktuasi: level {{level}}",
+      "reset": "Klik untuk mengatur ulang",
+      "travel_title": "Jarak Tekan Real-time"
+    },
+    "key": {
+      "backward": "Kembali",
+      "brightnessDown": "Kurangi Kecerahan",
+      "brightnessUp": "Tambah Kecerahan",
+      "calculate": "Kalkulator",
+      "colorSwitch": "Pengalihan Warna Lampu",
+      "copy": "Salin",
+      "customDpi": "DPI Kustom",
+      "cut": "Potong",
+      "default": "Bawaan",
+      "dock": "Dock Hidup/Mati",
+      "downScroll": "Gulir ke Bawah",
+      "dpiLoop": "Putar DPI",
+      "email": "Email",
+      "fn": "Fn",
+      "forward": "Maju",
+      "he": "Gerakan mikro optik / magnetik",
+      "home": "Tampilkan Desktop",
+      "homePage": "Buka Beranda",
+      "launchPad": "Launchpad",
+      "left": "Klik Kiri",
+      "leftClick": "Klik Kiri",
+      "leftDouble": "Klik Ganda Kiri",
+      "leftLock": "Kunci Klik Kiri",
+      "leftScroll": "Gulir Kiri",
+      "leftScrollSustain": "Gulir Kiri Berkelanjutan",
+      "leftTilt": "Miring ke Kiri",
+      "left_lock": "Kunci Klik Kiri",
+      "lickDoubleClick": "Klik Ganda Kiri",
+      "light": "Efek Lampu",
+      "lightModeSwitch": "Siklus Napas Warna-warni",
+      "loop": "Perulangan",
+      "loopColorfulBreathing": "Siklus Napas Warna-warni",
+      "loopDpi": "Putar DPI",
+      "loopOpticalMagnetic": "Siklus Optik Magnetik",
+      "loopPollingRate": "Putar Polling Rate",
+      "middle": "Klik Tengah",
+      "middleClick": "Klik Tengah",
+      "modeToggleAll": "Putar Optik/Magnetik",
+      "mute": "Bisu",
+      "myComputer": "Komputer Saya",
+      "next": "Berikutnya",
+      "nextDpi": "DPI Berikutnya",
+      "nextPollingRate": "Polling Rate Berikutnya",
+      "pageDown": "Halaman Turun",
+      "pageUp": "Halaman Naik",
+      "paste": "Tempel",
+      "pause": "Putar/Jeda",
+      "player": "Pemutar",
+      "prevDpi": "DPI Sebelumnya",
+      "previous": "Sebelumnya",
+      "prevPollingRate": "Polling Rate Sebelumnya",
+      "refresh": "Segarkan",
+      "restoreFactory": "Reset Pabrik",
+      "right": "Klik Kanan",
+      "rightClick": "Klik Kanan",
+      "rightScroll": "Gulir ke Kanan",
+      "rightScrollSustain": "Gulir Kanan Berkelanjutan",
+      "rightTilt": "Miring Kanan",
+      "screenshot": "Tangkapan Layar",
+      "scrollLeftClick": "Miring ke Kanan",
+      "scrollRightClick": "Miring ke Kiri",
+      "sideKey": "Tombol Samping",
+      "speedSwitch": "Pengalihan Kecepatan Lampu",
+      "stop": "Berhenti",
+      "swichLight": "Pengalihan Efek Lampu",
+      "switchApp": "Ganti Aplikasi",
+      "task": "Mission Control",
+      "trackballToScroll": "Trackball untuk menggulir",
+      "upScroll": "Gulir ke Atas",
+      "volumeDown": "Turunkan Volume",
+      "volumeUp": "Naikkan Volume",
+      "webLessen": "Perkecil",
+      "webMagnify": "Perbesar"
+    },
+    "keyboard": "Keyboard",
+    "key_fun": {
+      "basic": "Tombol Dasar",
+      "disable": "Nonaktifkan Tombol",
+      "dpi": "DPI",
+      "function": "Function Keys",
+      "game": "Tombol Gaming",
+      "game_tip": "Tahan tombol yang dipetakan untuk mengeluarkan ketukan tombol terpilih secara berulang, dengan jumlah dan laju yang dapat disesuaikan.",
+      "keyboard": "Kombinasi Tombol",
+      "keyboard_tip": "Pilih satu atau lebih tombol modifier, lalu tambahkan tombol standar. Klik bidang dan tekan tombol, atau pilih salah satu dari kanan.",
+      "macro": "Makro",
+      "media": "Tombol Multimedia",
+      "pollingRate": "Polling Rate",
+      "profile": "Profil",
+      "sensitive": "Sensitivitas",
+      "shortCut": "Shortcut Key"
+    },
+    "key_game": {
+      "count": "Jumlah",
+      "infinite": "Tidak Terbatas",
+      "rate": "Laju"
+    },
+    "light": {
+      "colorFlowing": "Warwick Streamer",
+      "flashLight": "Of Flashing Neon Lights",
+      "fullColorCycle": "Siklus Warna Penuh",
+      "soleBreathe": "Respirasi Monokromatik",
+      "soleFlowing": "Efek Balapan Kuda",
+      "soleLight": "Cahaya Tetap Monokrom"
+    },
+    "macro": {
+      "isEmpty": "Rekaman tidak boleh kosong"
+    },
+    "menu": {
+      "angle": "Penyesuaian Sudut",
+      "dpi": "Pengaturan DPI",
+      "gestures": "Gesture",
+      "he": "Mode MagOptic",
+      "key": "Kustomisasi",
+      "light": "Cahaya",
+      "macro": "Makro",
+      "poll_rate": "Polling Rate",
+      "profile": "Profil",
+      "sys": "Lanjutan"
+    },
+    "mouse": "Mouse",
+    "polling_rate": {
+      "daily": "Kantor",
+      "fps20k": "Mode Sampling Sensor",
+      "game": "Gaming",
+      "office_mode": "Mode Standar",
+      "office_mode_desc": "Operasi mulus dengan pemindaian yang stabil.",
+      "rage_content": "Konsumsi daya akan meningkat saat Mode Kompetitif diaktifkan.",
+      "rage_desc": "Laju pemindaian sensor ≥20K untuk latensi lebih rendah dan presisi lebih tinggi. Menggunakan lebih banyak daya.",
+      "rage_mode": "Mode Kompetitif",
+      "rage_title": "Konfirmasi mengaktifkan Mode Kompetitif?"
+    },
+    "profile": {
+      "m001": "CS 2",
+      "m002": "Apex",
+      "m003": "Fortnite",
+      "m004": "Valorant",
+      "m005": "Marvel Rivals",
+      "m006": "Overwatch",
+      "m007": "PUBG",
+      "m008": "Call of Duty",
+      "m009": "Battlefield",
+      "m010": "DOTA2",
+      "m011": "LOL",
+      "m012": "Delta Force"
+    },
+    "profile_tab": {
+      "changeIcon": "Ubah Ikon",
+      "selectMode": "Pilih Mode"
+    },
+    "scroll": {
+      "acceleration": "Akselerasi Kecepatan",
+      "consecutive_times": "Jumlah gulir berkelanjutan",
+      "demo": "Demo Gulir",
+      "direction": "Arah Gulir",
+      "duration": "Durasi Gulir",
+      "interval": "Interval gulir (ms)",
+      "scroll": "Gulir Horizontal",
+      "speed": "Kecepatan Gulir",
+      "step": "Langkah Gulir Minimum",
+      "tip_acceleration": "Atur akselerasi gulir ke kelipatan dari nilai saat ini.",
+      "tip_consecutive_times": "Setelah gulir berkelanjutan, akan otomatis beralih ke gulir mulus",
+      "tip_demo": "Anda dapat mencoba pengaturan gelombang yang ditingkatkan di sini",
+      "tip_direction": "Ubah arah gulir mouse",
+      "tip_disconnect": "Untuk menggunakan Gulir yang Ditingkatkan, Anda perlu mengunduh Assist",
+      "tip_interval": "Waktu interval gulir berkelanjutan",
+      "tip_speed": "Tingkatkan kecepatan gulir"
+    },
+    "shortcut_tooltip": {
+      "general": "Pengaturan fitur berikut hanya berlaku pada laptop Mac dan Windows (tidak pada desktop).",
+      "mac": "Pengaturan fungsi berikut hanya berlaku pada sistem Mac",
+      "win": "Pengaturan fungsi berikut hanya berlaku pada sistem Windows"
+    },
+    "sys": {
+      "angle": "Penyesuaian Sudut",
+      "angle_correction_after": "Setelah Penyesuaian",
+      "angle_correction_no": "Sebelum Penyesuaian",
+      "angle_preview": "Sebelum & Sesudah",
+      "angle_reset_btn": "Atur Ulang ke 0°",
+      "backward": "Terbalik",
+      "battery_indicator": "Indikator Baterai",
+      "delay": "Waktu Debounce",
+      "forward": "Standar",
+      "funConfig": "Fitur Sistem",
+      "keyResponseTime": "Waktu Respons Tombol",
+      "leftLock": "Kunci Klik Kiri",
+      "line": "Snap Sudut",
+      "lock": "Kunci",
+      "lod": "Jarak Lift-off",
+      "motion": "Motion Sync",
+      "pairBond": "Pintasan Pemasangan",
+      "pairLimit": "Key Pairing hanya mendukung 1–3 Key",
+      "power": "Manajemen Daya",
+      "respSeconds": "Waktu Respons (ms)",
+      "scroll": "Arah Gulir",
+      "scrollGuard": "Scroll Guard",
+      "scrollGuardTime": "Rolling Time",
+      "scrollWheel": "Scroll wheel",
+      "sensor": "Performa Sensor",
+      "sleep": "Tidur Perangkat",
+      "unlock": "Buka Kunci",
+      "wave": "Kontrol Riak"
+    },
+    "tip": {
+      "leftLock": "Konfigurasi Klik Kiri terkunci dan tidak dapat diubah"
+    },
+    "tips": {
+      "advanceDelayDesc": "Dalam Mode Lanjutan, Anda dapat mengatur penundaan respons independen untuk setiap tombol secara terpisah.",
+      "angleDesc": "Sesuaikan sudut sensor mouse sehingga mouse yang dipegang sedikit miring tetap melacak dengan presisi pada sumbu horizontal.",
+      "delayDesc": "Atur penundaan untuk menghindari pemicuan palsu dari klik/getaran mouse yang cepat.",
+      "factorySetDesc": "Mengeklik ini akan menghapus pengaturan perangkat Anda saat ini dan mengembalikannya ke setelan pabrik",
+      "fps20kDesc": "Sensor mouse menangkap 20.000 frame gambar permukaan mouse pad per detik, memberikan pelacakan gerakan mouse yang akurat dan bebas lag.",
+      "indicatorDesc": "Sakelar ini hanya mengatur tampilan level baterai normal dan tidak memengaruhi pengingat baterai lemah.",
+      "leftLockDesc": "Saat Kunci Klik Kiri aktif, tombol kiri tidak dapat dipetakan ulang.",
+      "lineDesc": "Menyaring getaran tangan kecil secara cerdas untuk mengurangi deviasi lintasan pada sumbu horizontal dan vertikal.",
+      "lodCurr": "Jarak lift-off mouse saat ini",
+      "lodDesc": "Ketinggian maksimum di mana gerakan mouse masih terdeteksi dan dilacak.",
+      "motionDesc": "Menyinkronkan input sensor dengan respons sistem untuk mengurangi kursor tersendat atau lag.",
+      "pairBondDesc": "Kustomisasi kombinasi tombol, dan tekan secara bersamaan selama 4 detik untuk masuk ke mode pemasangan Bluetooth/2.4G.",
+      "scrollDirDesc": "Arah pergerakan konten di layar saat roda mouse digulir ke atas atau ke bawah",
+      "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
+      "sensorDesc": "Meningkatkan presisi dan stabilitas mouse saat menggambar lintasan linier, melingkar, dan lainnya.",
+      "sleepDesc": "Mendukung tidur otomatis saat perangkat dalam keadaan idle setelah timeout dalam mode nirkabel.",
+      "waveDesc": "Mengurangi jejak kursor bergelombang yang disebabkan oleh getaran tangan untuk gerakan yang lebih mulus."
+    },
+    "wheel": {
+      "adjustTimeout": "Calibration Timeout",
+      "sensitivity": "Sensitivitas"
+    }
+  },
+  "notify": {
+    "emptyHid": "Tidak Ada HID Device yang Dipilih",
+    "fail": "Gagal",
+    "fr_not_connect": "Driver tidak dapat digunakan setelah perangkat masuk ke mode tidur; Anda dapat membangunkan perangkat dengan menyentuh salah satu tombolnya",
+    "hidAlreadyConnected": "Perangkat HID Terhubung",
+    "hidConfNotBrand": "Merek Ini Saat Ini Tidak Didukung",
+    "hidConfNotFound": "Konfigurasi HID Device yang valid tidak ditemukan",
+    "hidDeviceNotFount": "HID Device Tidak Ditemukan",
+    "hidUnconnected": "HID Device Tidak Terhubung",
+    "import": {
+      "layout": "Layout Keyboard Anda berhasil diimpor.",
+      "title": "Impor Berhasil"
+    },
+    "invalid_macro_json": "Konfigurasi Makro Tidak Valid",
+    "invalid_rgb_json": "Konfigurasi Tidak Valid",
+    "keyboard_not_support_wireless": "Firmware Keyboard tidak mendukung koneksi nirkabel",
+    "keycodeNotFound": "Kesalahan Konfigurasi Keycode",
+    "limited": "Melebihi Batas Maksimum",
+    "macroSizeLimit": "Ukuran Makro Melebihi Ukuran yang Tersedia",
+    "notSupportHid": "Browser ini tidak mendukung koneksi HID, gunakan Chrome, Edge, atau Opera untuk Connect.",
+    "select_key": "Please select a button first",
+    "sleep": "Tidak ada Device yang terhubung atau Device dalam mode tidur",
+    "success": "Berhasil",
+    "success_competitive": "Beralih ke Mode Kompetitif",
+    "success_connect": "Koneksi berhasil",
+    "success_office": "Beralih ke Mode Standar",
+    "unknownErr": "Error Tidak Dikenal"
+  },
+  "onboarding": {
+    "completed": "Panduan selesai 🎉",
+    "connect": {
+      "description": "Sambungkan keyboard Anda ke komputer dengan kabel USB.",
+      "title": "Sambungkan keyboard Anda"
+    },
+    "entry": "Memulai",
+    "flow": {
+      "connect": "Sambungkan perangkat",
+      "keymap": "Petakan ulang tombol",
+      "light": "Efek lampu latar"
+    },
+    "hint": "Klik area yang disorot untuk menyelesaikan tindakan, atau lewati tur.",
+    "keymap": {
+      "select_a": {
+        "description": "Klik “A” di panel fungsi di bawah untuk memetakan ulang tombol Spasi.",
+        "title": "Langkah 2 · Petakan ulang ke “A”"
+      },
+      "select_space": {
+        "description": "Klik tombol Spasi di bagian bawah keyboard untuk memilihnya.",
+        "title": "Langkah 1 · Pilih tombol Spasi"
+      }
+    },
+    "light": {
+      "select_green": {
+        "description": "Gunakan pemilih warna di sebelah kanan untuk mengatur warna menjadi hijau.",
+        "title": "Langkah 2 · Atur menjadi hijau"
+      },
+      "select_static": {
+        "description": "Pilih “Warna Solid” dari efek pencahayaan di bawah.",
+        "title": "Langkah 1 · Pilih “Warna Solid”"
+      }
+    },
+    "skip": "Lewati tur",
+    "step": "LANGKAH"
+  },
+  "os_key_switch": {
+    "cancel": "Batal",
+    "changed_keys": "Changed keys",
+    "confirm": {
+      "mac": "Switch to Mac keys",
+      "win": "Switch to Windows keys"
+    },
+    "current": "Sistem operasi saat ini {{os}}",
+    "desc": {
+      "mac": "Ubah tombol Alt dan Win menjadi Opt dan Cmd?",
+      "win": "Ubah tombol Opt dan Cmd menjadi Alt dan Win?"
+    },
+    "note": "After switching, please replace the changed keycaps yourself to match the layout above.",
+    "preview_title": "Preview after switching",
+    "switch": "Peralihan Keymap",
+    "title": {
+      "mac": "macOS terdeteksi di komputer ini",
+      "win": "Windows terdeteksi di komputer ini"
+    }
+  },
+  "screen": {
+    "fontcolor": "Font Color",
+    "fontview": "Font Preview",
+    "format": {
+      "limit": "Format gambar hanya boleh PNG, JPG, atau GIF"
+    },
+    "resolution": {
+      "limit": "Ukuran gambar tidak boleh melebihi 240×240"
+    },
+    "size": {
+      "limit": "Ukuran file gambar tidak boleh melebihi 300KB"
+    },
+    "upload": {
+      "format": "PNG atau JPG (maks. 500KB)"
+    },
+    "wallpaper": "Wallpaper",
+    "word": "12:30"
+  },
+  "selection": {
+    "limitation": "Fitur ini memungkinkan pemilihan maksimal {{count}} tombol"
+  },
+  "setting": {
+    "debounce": {
+      "scan": "Interval Pemindaian"
+    },
+    "file_extra_properties_not_supported": "File mengandung atribut yang tidak didukung.",
+    "file_import_failed": "Gagal mengimpor file",
+    "file_upload_no_config_file": "Configuration File tidak terdeteksi. Silakan Upload.",
+    "info": "Info Perangkat",
+    "infos": {
+      "bluVersion": "Versi Bluetooth",
+      "deviceDesc": "Versi Firmware",
+      "name": "Nama"
+    },
+    "json_config": "Pengaturan JSON",
+    "lng": "Bahasa",
+    "log": "Catatan Rilis",
+    "onlyview": "Konfigurasi keyboard ini tidak dapat dimodifikasi.",
+    "other": "Lainnya",
+    "others": {
+      "debounce": {
+        "name": "Respons Penundaan Tombol",
+        "tip": "Setelah diaktifkan, respons penundaan minimum dapat diatur ke 0ms",
+        "title": "Sesuaikan Nilai Minimum",
+        "warning": {
+          "title": "Anda yakin ingin mengaktifkannya?"
+        }
+      }
+    },
+    "theme": "Tampilan",
+    "updateLog": "Riwayat Versi"
+  },
+  "snap": {
+    "list": "Daftar Perintah Bindings"
+  },
+  "test": {
+    "btn": {
+      "reset": "Uji Ulang",
+      "reset_bindings": "Hapus Pengikatan"
+    },
+    "msg": {
+      "bind_success": "{{count}} tombol telah diikat ke {{audioName}}",
+      "bind_success_single": "Tombol {{keyName}} telah diikat ke {{audioName}}",
+      "no_key_selected": "Silakan pilih tombol yang akan diikat terlebih dahulu",
+      "reset_success": "Atur ulang berhasil",
+      "storage_full": "Ruang penyimpanan tidak cukup",
+      "unsupported_format": "Format audio tidak didukung. Silakan gunakan MP3, WAV, OGG atau M4A.",
+      "upload_success": "Audio berhasil diunggah"
+    },
+    "per_key_sound": {
+      "desc": "Tetapkan suara unik untuk setiap tombol. Saat fitur ini dinonaktifkan, semua tombol akan menggunakan suara yang dipilih secara default.",
+      "tip": "Dalam mode selain Uji Matriks, Anda hanya dapat mengatur satu suara respons tombol yang seragam."
+    },
+    "sound": {
+      "tip": "Saat Switch aktif, pengujian Key akan memiliki umpan balik suara, dan Anda dapat memilih suara yang diinginkan."
+    },
+    "sound_btn": {
+      "Balloon": "Balon",
+      "CarHorn": "Klakson Mobil",
+      "Cartoon": "Kartun",
+      "CoinCollecting": "Koin Terkumpul",
+      "custom": "Kustom",
+      "default": "Default",
+      "DogBarking": "Anjing Menggonggong",
+      "Donkey": "Keledai",
+      "Glass": "Kaca Pecah",
+      "PartyHorn": "Klakson Pesta",
+      "PhoneDial": "Nada Telepon",
+      "Punch": "Pukulan",
+      "RubberChicken": "Ayam Karet",
+      "RubberToy": "Mainan Karet",
+      "Sneeze": "Bersin"
+    },
+    "title": {
+      "custom_sound": "Pustaka Suara Kustom",
+      "per_key_sound": "Penetapan Suara Per Tombol",
+      "reset_custom_bindings": "Anda yakin ingin mengatur ulang pengikatan audio?",
+      "sound": "Aktifkan Efek Suara",
+      "sound_effect": "Pemilihan Efek Suara",
+      "uploaded_sounds": "Suara yang Diunggah"
+    },
+    "upload": {
+      "browse": "telusuri untuk mengunggah",
+      "info": "Didukung: MP3, WAV, OGG, M4A · Total batas: 25 MB · Audio yang direkomendasikan: 1-2 Detik",
+      "placeholder": "Seret & lepas file audio di sini, atau"
+    }
+  },
+  "trackball": {
+    "distance": {
+      "magnet_calibrate_tip_empty": "Silakan pilih tombol terlebih dahulu."
+    },
+    "key": {
+      "direction": "Snap Sudut 8 Arah",
+      "gesture": "Mode Gestur",
+      "held": "Tahan",
+      "scroll": "Gulir",
+      "scrollLock": "Kunci Gulir",
+      "tap": "Ketuk"
+    },
+    "keycode": {
+      "key": "tombol",
+      "modifiers": "Modifier"
+    },
+    "key_fun": {
+      "basic": "Dasar",
+      "comb": "Tombol Kombinasi",
+      "feature": "Snap Sudut",
+      "keyCombination": "Kombinasi Tombol",
+      "layer": "Layer",
+      "macro": "Makro",
+      "simulate": "Tekan Bersamaan",
+      "single": "Ketuk / Tahan",
+      "special": "Tombol Khusus",
+      "trackball": "Trackball"
+    },
+    "onlyOneNormalKey": "Anda hanya dapat mengatur satu tombol standar.",
+    "placeholder": {
+      "selectionKeys": "Tombol Pilihan"
+    },
+    "selectInputFirst": "Silakan pilih bidang input terlebih dahulu.",
+    "slide": {
+      "leftSlide": "Geser Kiri",
+      "rightSlide": "Geser Kanan",
+      "underSlide": "Geser Bawah",
+      "upSlide": "Geser Atas"
+    },
+    "tips": {
+      "angleGearsDesc": "Misalnya, jika Anda menetapkan \"90°\" ke tombol 4, mengeklik tombol 4 akan mengatur orientasi layer saat ini ke 90° (horizontal).",
+      "directionDesc": "Misalnya: Saat tombol 4 diikat ke fungsi \"navigasi delapan arah\", maka saat tombol 4 diklik, trackball akan berputar searah jarum jam sebesar 45 derajat. Klik berulang akan menyebabkan rotasi 45 derajat lagi, dan seterusnya.",
+      "disTapLayer": "Layer hanya dapat diatur dengan menekan lama",
+      "disTwoMs": "Dua tombol mouse tidak dapat diatur secara bersamaan",
+      "gestureDesc": "Misalnya: Saat tombol 4 ditetapkan ke \"mode gestur\", dan nilai tombol yang diinginkan untuk dikeluarkan diikat pada kolom \"trackball\", maka dengan menekan tombol 4 dan menggeser trackball ke atas, bawah, kiri, atau kanan, nilai tombol yang diatur dapat dikeluarkan.",
+      "held": "Saat ditahan",
+      "heldTerm": "Tahan lebih dari {{ms}} ms",
+      "knobNotSupportSet": "Kenop tidak dapat mengatur fungsi ini",
+      "layerDesc1": "Mendukung 0-7 layer, dan tombol setiap layer dapat diatur untuk mengikat sudut dan fungsi yang berbeda.",
+      "layerDesc2": "Misalnya, tombol 4 pada layer 0 dapat diikat ke \"gulir atas dan bawah\", dan tombol 4 pada layer 1 dapat diikat ke \"peralihan delapan arah\".",
+      "layerHeaderDesc": "Layer default adalah 0. Perintah yang tercantum di bawah digunakan untuk mengaktifkan dan menonaktifkan layer. Jika beberapa layer aktif secara bersamaan, keymap layer dengan nomor tertinggi diutamakan. Secara umum, disarankan menggunakan `MO(n)` untuk layer yang dipakai sementara dan `TO(n)` untuk layer yang dipakai untuk peralihan. *Catatan: Karena `TG(n)` mengharuskan Anda mengelola status aktif/nonaktifnya secara manual, layer yang tidak diinginkan mungkin tetap aktif.",
+      "layerMODesc": "Tombol ini mengaktifkan layer ke-n hanya saat ditekan. Lepaskan tombol, dan sistem akan kembali ke status awalnya. Fungsi ini sangat berguna saat Anda ingin menggunakan layer berbeda untuk sementara, mirip dengan tombol Fn.",
+      "layerTGDesc": "Alihkan status aktif/nonaktif layer n. Jika layer n nonaktif, aktifkan; jika aktif, nonaktifkan. Status tetap tidak berubah setelah tombol dilepaskan hingga ditekan lagi. Karena perlu terus memantau status aktif/nonaktif layer, menggunakan MO(n) atau TO(n) biasanya lebih praktis.",
+      "layerTODesc": "Tekan tombol ini sekali untuk beralih ke Layer n. Pada titik ini, semua layer—kecuali layer default—akan dinonaktifkan. Fitur ini ideal saat Anda ingin menetapkan layer tertentu sebagai layer kerja utama Anda.",
+      "resetAllLayersAngleConfirm": "Reset angle for all layers?",
+      "resetAllLayersDpiConfirm": "Reset DPI settings for all layers?",
+      "scrollDesc": "Misalnya: Saat tombol 4 diikat ke \"gulir atas dan bawah\", maka saat tombol 4 ditekan, trackball dapat mengontrol pergerakan vertikal jendela.Misalnya: Saat tombol 4 diikat ke \"gulir atas dan bawah\", maka saat tombol 4 ditekan, trackball dapat mengontrol pergerakan vertikal jendela.",
+      "selectKey": "Tombol Pilihan",
+      "simulateAlreadyAddRow": "Silakan kirim konten daftar saat ini terlebih dahulu sebelum menambah lagi.",
+      "simulateAlreadyExists": "Kombinasi tombol angka ini sudah ada.",
+      "simulateAntiGhosting": "Kombinasi tombol ini untuk fungsi atur ulang. Silakan atur kombinasi lain",
+      "simulateMaxLen": "Maksimum empat tombol dapat dipilih",
+      "simulateMaxList": "Melebihi jumlah penyimpanan maksimum",
+      "simulateMinLen": "Silakan pilih setidaknya dua tombol",
+      "tap": "Saat diketuk",
+      "tapTerm": "Lepaskan dalam {{ms}} ms",
+      "title_placehokder": "Custom Title (Optional)",
+      "title_placeholder": "Silakan Masukkan judul"
+    },
+    "title": {
+      "advanceFeatures": "Kontrol Layer Lanjutan",
+      "basickey": "Tombol Dasar",
+      "bindList": "Perintah Terikat",
+      "defaultFeatures": "Snap Sudut",
+      "dpiReturnRate": "DPI / Polling Rate",
+      "gesture": "Gestur Trackball",
+      "modifierKey": "Modifier"
+    }
+  },
+  "via": {
+    "upload": {
+      "tip": "Launcher memerlukan VIA JSON dari Device yang dipilih. Klik tombol “Confirm” dan upload file JSON dari Device yang dipilih untuk menggunakan Launcher. Anda dapat mendapatkan file VIA JSON dari penyedia produk.",
+      "title": "Unggah File JSON VIA"
+    }
+  }
+}
