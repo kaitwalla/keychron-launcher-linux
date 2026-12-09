@@ -1,6 +1,6 @@
 # Maintainer: Raul <raulkong878>
 pkgname=keychron-launcher-linux
-pkgver=1.0.0
+pkgver=1.0.1
 pkgrel=1
 pkgdesc="Native 1:1 Offline-First Linux Desktop Application for Keychron Launcher (WebHID/WebUSB, Auto-Sync, RGB-Safe)"
 arch=('any')
