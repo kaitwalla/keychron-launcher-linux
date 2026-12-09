@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hyper / Meh keyboard diagnostic</title>
+<style>
+body{font:16px system-ui,sans-serif;background:#17181b;color:#f4f4f4;max-width:1040px;margin:32px auto;padding:0 20px}h1{font-size:28px}button,select{font:inherit;padding:10px;margin:5px;background:#30333a;color:white;border:1px solid #777;border-radius:6px}a{color:#ffac77}#modifiers{font-size:22px;padding:16px;background:#282b30}#status{font-size:20px;padding:16px;border-left:5px solid #e77c38}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#101114;padding:14px;max-height:420px;overflow:auto;font-size:13px}.note{color:#bbb}li{margin:8px 0}
+</style>
+<h1>Hyper / Meh keyboard diagnostic</h1>
+<p>This page reads normal browser key events. It never connects to WebHID or changes your keyboard.</p>
+<ol>
+<li>Choose Hyper or Meh, then click <b>Start</b>.</li>
+<li>Hold the assigned modifier key for five seconds.</li>
+<li>Without releasing it, press and release <b>J</b>, <b>Space</b>, then at least three other letters.</li>
+<li>Release the assigned modifier key, then click <b>Finish</b> with the mouse.</li>
+</ol>
+<p class="note">Keep this page focused. macOS or Chrome may consume shortcuts before the page receives them. A focus loss makes the run inconclusive. Repeat on each keyboard model.</p>
+<label>Binding <select id="mode"><option value="hyper">Hyper (Control + Shift + Option + Command)</option><option value="meh">Meh (Control + Shift + Option)</option></select></label>
+<button id="start">Start</button><button id="finish">Finish</button><button id="download">Download log</button>
+<div id="modifiers">Active: none</div><p id="status" role="status">Ready. Start a run using the mouse.</p>
+<pre id="log" tabindex="0" aria-label="Keyboard event log"></pre>
+<p><a href="/">Return to Launcher</a></p>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  let rows = [], run = null;
+  const names = ['Control', 'Shift', 'Alt', 'Meta'];
+  const modifiers = event => ({ Control: event.ctrlKey, Shift: event.shiftKey, Alt: event.altKey, Meta: event.metaKey });
+  const isModifier = code => /^(Control|Shift|Alt|Meta)(Left|Right)$/.test(code);
+  function append(row) {
+    rows.push(row); if (rows.length > 3000) rows.shift();
+    $('log').textContent = rows.map(r => JSON.stringify(r)).join('\n');
+    $('log').scrollTop = $('log').scrollHeight;
+  }
+  function status(text) { $('status').textContent = text; }
+  $('start').onclick = () => {
+    rows = []; run = { mode: $('mode').value, start: performance.now(), armed: null, samples: [], releases: [], failures: [], blurred: false };
+    append({ type: 'START', mode: run.mode, time: new Date().toISOString() });
+    status('Waiting for all required modifiers. Hold the assigned key for five seconds.');
+  };
+  for (const type of ['keydown', 'keyup']) window.addEventListener(type, event => {
+    const flags = modifiers(event);
+    $('modifiers').textContent = 'Active: ' + (names.filter(n => flags[n]).join(' + ') || 'none');
+    if (!run) return;
+    event.preventDefault();
+    const ms = Math.round(performance.now() - run.start);
+    const expected = flags.Control && flags.Shift && flags.Alt && (run.mode === 'hyper' ? flags.Meta : !flags.Meta);
+    if (run.armed === null && expected) {
+      run.armed = performance.now();
+      status('Modifiers active. Keep holding for five seconds, then press J, Space, and three more letters.');
+    }
+    const row = { ms, type, code: event.code, key: event.key, repeat: event.repeat, modifiers: flags };
+    if (run.armed !== null && !isModifier(event.code) && type === 'keydown' && !event.repeat) {
+      const heldMs = Math.round(performance.now() - run.armed);
+      row.heldMs = heldMs; row.matches = expected;
+      run.samples.push({ code: event.code, expected, heldMs });
+      if (!expected) {
+        run.failures.push(event.code);
+        status(`FAIL: ${event.code} arrived without the expected modifiers. Keep the physical key held to collect further events.`);
+      } else if (run.failures.length === 0) status(`Modifiers remained active for ${event.code}. Continue, release the modifier key, then click Finish.`);
+    }
+    if (run.armed !== null && isModifier(event.code) && type === 'keyup') run.releases.push(ms);
+    append(row);
+  }, { capture: true });
+  window.addEventListener('blur', () => {
+    if (run) { run.blurred = true; append({ type: 'FOCUS_LOST' }); status('INCONCLUSIVE: page lost focus. Start again.'); }
+  });
+  $('finish').onclick = () => {
+    if (!run) return;
+    const letters = new Set(run.samples.filter(s => /^Key[A-Z]$/.test(s.code) && s.code !== 'KeyJ').map(s => s.code));
+    const complete = run.samples.some(s => s.code === 'KeyJ') && run.samples.some(s => s.code === 'Space') && letters.size >= 3;
+    const held = run.samples.length > 0 && run.samples[0].heldMs >= 5000;
+    let result;
+    if (run.blurred) result = 'INCONCLUSIVE: focus was lost.';
+    else if (run.failures.length) result = 'FAIL: missing modifiers on ' + run.failures.join(', ') + '.';
+    else if (run.armed === null || !complete || !held || !run.releases.length) result = 'INCOMPLETE: need a five-second hold, J, Space, three other letters, and modifier release.';
+    else result = 'PASS for observed key-down events. Confirm from the log that modifier releases occurred only after you physically released the assigned key.';
+    append({ type: 'RESULT', result }); status(result); run = null;
+  };
+  $('download').onclick = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([rows.map(r => JSON.stringify(r)).join('\n') + '\n'], { type: 'application/x-ndjson' }));
+    a.download = 'keychron-keyboard-events.ndjson'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+})();
+</script></html>

@@ -1,0 +1,21 @@
+{
+  "retrieved": "2026-12-09",
+  "purpose": "Offline B11 Pro ANSI metadata only; no firmware payload",
+  "files": [
+    {
+      "path": "web-bundle/vapi/v2/product/875825072",
+      "source": "https://launcher.keychron.com/vapi/v2/product/875825072",
+      "sha256": "d3587abca4c8af8955e0deea8b0257b62680e311b37e0ca11076a126758b8c5f"
+    },
+    {
+      "path": "web-bundle/static/device/875825072/json/v3.json",
+      "source": "https://launcher.keychron.com/static/device/875825072/json/v3.json",
+      "sha256": "73e8efba4782baf9b81d6414dcd60f614c98338494a0b11db05b617c2975b1ee"
+    },
+    {
+      "path": "web-bundle/vapi/v2/firmware/875825072",
+      "source": "https://launcher.keychron.com/vapi/v2/firmware/875825072",
+      "sha256": "42d6f5f72e1ccfe1f0e405e9b88cc67816a721ebc50852ff70a9cfa78adef971"
+    }
+  ]
+}

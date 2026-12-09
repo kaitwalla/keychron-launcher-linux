@@ -8,6 +8,10 @@ A native 1:1 Linux desktop application for **[Keychron Launcher](https://launche
 
 ---
 
+## macOS: pinned Hyper / Meh repair
+
+Run `./start-macos.command` to serve the patched existing Launcher locally and open Chrome. See [the repair guide](docs/hyper-meh-fix.md) for root cause, offline device-cache limits, diagnostics, rollback and hardware validation. Physical behavior still requires keyboard testing.
+
 ## Features
 
 - **1:1 Official Keychron Launcher Experience (No `#/unsupported`)**: Runs natively via Chromium/Electron in the `https://launcher.keychron.com/` secure origin with full Wayland, WebHID, WebUSB, and WebSerial support — works even if your default browser is Firefox or Zen.

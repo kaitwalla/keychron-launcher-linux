@@ -6,7 +6,10 @@
   "scripts": {
     "start": "electron44 .",
     "sync": "node scripts/sync-website.mjs web-bundle",
-    "test": "node tests/verify.mjs"
+    "test": "node tests/verify.mjs && node tests/hyper-meh.mjs",
+    "start:mac": "node scripts/serve-local.mjs",
+    "test:local": "node tests/local-server.mjs",
+    "test:browser": "node tests/browser-smoke.mjs"
   },
   "license": "MIT"
 }
