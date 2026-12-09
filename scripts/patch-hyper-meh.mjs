@@ -69,6 +69,6 @@ export function verifyPatch(root=ROOT) {
  if (!fs.readFileSync(live).equals(patched(readOriginalBundle(root)))) throw new Error('Patch is missing or modified.');
  return 'patch verified';
 }
-if (process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
+if (process.argv[1] && fs.realpathSync(process.argv[1])===fs.realpathSync(fileURLToPath(import.meta.url))) {
  try {const action=process.argv[2]||'apply';const fn={apply:applyPatch,rollback:rollbackPatch,verify:verifyPatch}[action];if(!fn)throw new Error('Usage: node scripts/patch-hyper-meh.mjs [apply|rollback|verify]');console.log(fn())}catch(error){console.error(error.message);process.exitCode=1}
 }
