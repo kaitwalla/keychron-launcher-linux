@@ -1,6 +1,6 @@
 {
   "name": "keychron-launcher-linux",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Native 1:1 Offline-First Linux Desktop Application for Keychron Launcher (with Live Auto-Sync and Zero-Interference RGB/HID Support)",
   "main": "src/main.js",
   "scripts": {
