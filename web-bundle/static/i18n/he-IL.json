@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "מהיר",
+      "slow": "איטי",
+      "tip": "קובע את מהירות גלילת התוכן בעת גלילה באמצעות כדור העקיבה.",
+      "title": "מהירות גלילה בכדור העקיבה"
     },
     "common": {
       "notice": "הודעה:"
@@ -61,8 +61,8 @@
       "keepLayer": "מצב עריכת שכבות"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "כיבוי אפשרות זו משבית את כל הפונקציות של כדור העקיבה.",
+      "title": "פונקציות כדור העקיבה"
     },
     "trackballLayer": {
       "switchTip": "1. כברירת מחדל, כדור העקיבה שולט בסמן\\n2. כאשר התכונה פועלת, גלגול כדור העקיבה למרחק מותאם אישית מחליף שכבות; לאחר פרק זמן ללא פעילות מתבצעת חזרה אוטומטית לשכבה הרגילה\\n    (ניתן להתאים זאת תחת \"Snap Action\" ← כדור עקיבה)",
@@ -640,11 +640,20 @@
     },
     "flashError": "הורדת הקושחה נכשלה",
     "flashSuccess": "הקושחה עודכנה בהצלחה",
+    "history": "היסטוריית קושחה",
     "info": {
       "currentVersion": "גרסה נוכחית",
       "latestVersion": "גרסה אחרונה",
       "updateSize": "גודל הקושחה",
       "updateTime": "עדכון אחרון"
+    },
+    "list": {
+      "action": "פעולה",
+      "back": "חזרה לגרסה זו",
+      "current": "הגרסה הנוכחית",
+      "desc": "פרטי העדכון",
+      "updatetime": "תאריך העדכון",
+      "version": "מספר גרסה"
     },
     "mouse": {
       "step1_hid_device": "לחץ על המקשים K,‏ E ו־Y במקלדת לפי הסדר, והמשך לשלב הבא לאחר שמופיע חלון בקשת החיבור להתקן HID."
@@ -709,6 +718,7 @@
     "update_available": "זמינה גרסת קושחה חדשה",
     "update_latest": "זוהי גרסת הקושחה העדכנית ביותר",
     "update_success": "העדכון הושלם בהצלחה, לחץ על כפתור \"התחבר\"",
+    "updating": "עדכון כעת",
     "warning": "אנא אל תסיר את המכשיר או תרענן את הדף כדי למנוע נזק אפשרי למכשיר",
     "write": "במהלך כתיבת קושחה"
   },
@@ -791,7 +801,27 @@
       "7": "אנא בחר את סוג הבעיה"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "מיפויי המקשים, המקשים המתקדמים והגדרות המתגים המגנטיים יאופסו לברירות המחדל, וגם הפרופילים המקומיים יימחקו.",
+      "issure": "האם לשחזר את הגדרות היצרן?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "מקשי שינוי",
         "press_primary_key": "לחץ על המקש הראשי",
         "primary_key": "מקש ראשי",
+        "select_key": "Select a key on the keyboard above first",
         "title": "צירוף מקשים"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "מקש מיוחד",
       "touchpad": "משטח גלילה",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "תאורה"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "שכבת יעד",
         "layerDesc": "מעבר לשכבת מקשים זו בעת גלגול כדור העקיבה",
         "layerPlaceholder": "הזן 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "יש לעבור תחילה אל \"מצב מתקדם\" ולהפעיל את \"פונקציות כדור העקיבה\".",
         "reset": "איפוס לברירת המחדל",
         "tip": "גלגול כדור העקיבה מעבר למרחק שהוגדר מעביר לשכבת היעד; החזרה מתבצעת אוטומטית בתום זמן חוסר הפעילות",
         "title": "החלפת שכבות בכדור העקיבה"
       },
       "maxMods": "ניתן לבחור עד שני מקשי שינוי",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "סמן",
+        "cursorDesc": "הזזת הסמן באמצעות כדור העקיבה (ברירת מחדל).",
+        "gesture": "מחוות",
+        "gestureDesc": "שימוש במחוות של כדור העקיבה בארבעה כיוונים.",
+        "layerConflict": "\"שכבת יעד\" ב\"החלפת שכבות בכדור העקיבה\" זהה לשכבת הגלילה או לשכבת המחוות. יש לשנות תחילה אחת מהן.",
+        "scroll": "גלילה",
+        "scrollDesc": "גלילה בדפים וברשימות.",
+        "tip": "1. יש להקצות שכבה לכל אחד מהמצבים: סמן, גלילה ומחוות. השכבה הפעילה קובעת את מצב כדור העקיבה.\\n2. שכבת הגלילה ושכבת המחוות אינן יכולות להיות זהות ל\"שכבת יעד\" ב\"החלפת שכבות בכדור העקיבה\".",
+        "title": "מצב כדור עקיבה"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "אישור",
     "custom": "מותאם אישית {{index}}",
     "custom_shortcut": "קיצור דרך מותאם אישית",
+    "delete": "מחיקה",
     "dictation": "הגדרות הכתבה",
     "dictation_desc": "השתמש במקש זה לקלט קולי. בחר שיטה:",
     "dictation_key": "הכתבה",
@@ -1093,7 +1126,10 @@
       "1": "צבע אחיד",
       "2": "נשימה",
       "3": "לולאת גוון",
-      "4": "מירוץ סוסים"
+      "4": "מירוץ סוסים",
+      "5": "מחזור ספקטרום",
+      "6": "גל",
+      "7": "מצב סנכרון"
     },
     "effect": "אפקט",
     "effect speed": "מהירות",
@@ -1253,7 +1289,7 @@
       "title": "סטטיסטיקת מתגים"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "התחל כיול",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "ברירת מחדל",
       "gamepad": "בקר משחק",
       "gaming": "מצב משחק"
@@ -1384,6 +1422,16 @@
     "addconnect": "הוסף מכשיר",
     "assist": "התחלה מהירה",
     "bluetooth_firmware": "קושחה אלחוטית",
+    "charging": "בטעינה",
+    "configuration": {
+      "add": "הוספת פרופיל",
+      "apply": "קישור אפליקציה",
+      "copy": "העתקת פרופיל",
+      "export": "ייצוא פרופיל",
+      "import": "ייבוא פרופיל",
+      "local": "פרופילים מקומיים",
+      "share": "שיתוף פרופיל"
+    },
     "disconnect": "נתק",
     "expTools": "כלי הרחבה",
     "fr_firmware": "עדכון מקלט",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "מפת מקשים",
     "keyboard_test": "בדיקת מקשים",
     "keyset": "Action",
+    "lang": "בחירת שפה",
+    "manual": "מדריך למשתמש",
+    "oldversion": "גרסה קודמת",
     "scroll": "גלילה משופרת",
     "setting": "הגדרות",
+    "superkey": "מקשים מתקדמים",
     "switchSetting": "הגדרות מתג"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "משפר את יציבות החיבור בסביבות אלחוטיות מורכבות. מומלץ להפעיל כאשר יש הפרעות רבות לאות 2.4G.",
+      "title": "מצב נגד הפרעות"
+    },
     "batteryLife": "חיי סוללה",
     "common": {
       "disableKey": "האם אתה בטוח שברצונך להשבית כפתור זה?",
@@ -1443,17 +1499,81 @@
       "title": "DPI דינמי"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "מקשים בסיסיים",
+      "tab_system": "מערכת"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "מרכז הפעולות",
+      "key_app_expose": "חלונות היישום",
+      "key_backward": "אחורה",
+      "key_brightness_down": "הנמכת בהירות",
+      "key_brightness_up": "הגברת בהירות",
+      "key_calculator": "מחשבון",
+      "key_clipboard": "לוח העריכה",
+      "key_control_center": "Mission Control",
+      "key_copy": "העתקה",
+      "key_cut": "גזירה",
+      "key_dictation": "הכתבה",
+      "key_emoji": "אמוג׳י",
+      "key_forward": "קדימה",
+      "key_input_language": "החלפת שיטת קלט",
+      "key_keyboard_shortcut": "קיצור דרך מותאם אישית",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "נעילת מסך",
+      "key_media_control": "הפעלה/השהיה",
+      "key_media_next": "רצועה הבאה",
+      "key_media_previous": "רצועה קודמת",
+      "key_middle_click": "לחיצה אמצעית",
+      "key_mute": "השתקה",
+      "key_my_computer": "מחשב זה",
+      "key_new_browser_tab": "כרטיסיית דפדפן חדשה",
+      "key_no_action": "ללא פעולה",
+      "key_open_app": "Spotlight",
+      "key_paste": "הדבקה",
+      "key_rotate_left": "סיבוב שמאלה",
+      "key_rotate_right": "סיבוב ימינה",
+      "key_scale_down": "הקטנה",
+      "key_scale_resize": "איפוס זום",
+      "key_scale_up": "הגדלה",
+      "key_screenshot": "צילום מסך",
+      "key_shift_down": "הזזה למטה",
+      "key_shift_left": "הזזה שמאלה",
+      "key_shift_right": "הזזה ימינה",
+      "key_shift_up": "הזזה למעלה",
+      "key_show_desktop": "הצג/הסתר שולחן עבודה",
+      "key_start_menu": "תפריט התחל",
+      "key_switch_app": "החלפת אפליקציות",
+      "key_switch_app_left": "מעבר לאפליקציה השמאלית",
+      "key_switch_app_right": "מעבר לאפליקציה הימנית",
+      "key_task_view": "תצוגת משימות",
+      "key_undo": "ביטול",
+      "key_virtual_desktop_left": "מעבר לשולחן העבודה השמאלי",
+      "key_virtual_desktop_right": "מעבר לשולחן העבודה הימני",
+      "key_volume_down": "הנמכת עוצמת הקול",
+      "key_volume_up": "הגברת עוצמת הקול",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "סגירת חלון",
+      "key_window_left": "שולחן עבודה שמאלי",
+      "key_window_maximize": "הגדלת חלון",
+      "key_window_minimize": "מזעור חלון",
+      "key_window_right": "שולחן עבודה ימני",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "בקרת אפליקציות",
+      "tab_custom": "מותאם אישית",
+      "tab_media_control": "בקרת מדיה",
+      "tab_other_actions": "פעולות נוספות",
+      "tab_recommended": "מומלצים",
+      "tab_scale_rotate": "זום/סיבוב",
+      "tab_translation": "הזזה",
+      "tab_virtual_desktop": "שולחנות עבודה וירטואליים",
+      "tab_window_arrange": "בקרת חלונות",
+      "tab_window_control": "בקרת חלונות",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "עמוק",
       "distinguish_key": "כפתורים שמאלי/ימני עצמאיים",
       "gear": "דרגה",
@@ -1470,10 +1590,13 @@
       "motor_tip": "הגדר את עוצמת הרטט.",
       "motor_trigger": "משוב הפטי",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "כפתור ימני",
       "rt_desc": "הגדר את המרחק הנדרש לשחרור ולהפעלה מחדש.",
       "rt_tip1": "הפעלה מהירה (Rapid Trigger):</br>לאחר שהלחיצה הראשונה נרשמת, הרם את האצבע במרחק שהוגדר כדי לשחרר את הכפתור, ולאחר מכן לחץ כלפי מטה במרחק שהוגדר כדי להפעיל לחיצה נוספת. אין צורך לשחרר את הכפתור עד הסוף.</br>מרחק ההפעלה קובע עד כמה עמוק יש ללחוץ ללחיצה הראשונה, ואילו ההפעלה המהירה קובעת את המרחק הנדרש לשחרור ולהפעלה מחדש.",
       "rt_tip2": "מגבלת מהלך משותף:</br>סכום מרחק ההפעלה ומרחק ההפעלה המהירה אינו יכול לחרוג מהמהלך הכולל (לדוגמה, אם המהלך הכולל הוא 12 דרגות ומרחק ההפעלה מוגדר ל-5 דרגות, הערך המרבי למרחק ההפעלה המהירה הוא 7 דרגות).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "כפתורי עכבר",
       "title": "הגדרות הפעלת כפתורי העכבר",
       "travel_easy": "קל להפעלה",
@@ -1515,9 +1638,14 @@
       "email": "דואר",
       "fn": "Fn",
       "forward": "קדימה",
+      "gesture": "לחצן מחוות",
       "he": "מיקרו-מתג אופטי / מגנטי",
       "home": "הצג שולחן עבודה",
       "homePage": "פתח דף הבית",
+      "km1": "גלול למעלה",
+      "km2": "גלול למטה",
+      "km3": "גלול שמאלה",
+      "km4": "גלול ימינה",
       "launchPad": "Launchpad",
       "left": "לחיצה שמאלית",
       "leftClick": "לחיצה שמאלית",
@@ -1535,6 +1663,7 @@
       "loopDpi": "מחזור DPI",
       "loopOpticalMagnetic": "מחזור אופטי-מגנטי",
       "loopPollingRate": "מחזור קצב דגימה",
+      "loopProfile": "Cycle Profile",
       "middle": "לחיצה אמצעית",
       "middleClick": "לחיצה אמצעית",
       "modeToggleAll": "מחזור אופטי/מגנטי",
@@ -1597,6 +1726,7 @@
       "rate": "קצב"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "של אורות הניאון המהבהבים",
       "fullColorCycle": "לולאת צבע מלאה",
@@ -1612,6 +1742,8 @@
       "dpi": "הגדרות DPI",
       "gestures": "Gesture",
       "he": "מצב אופטי/מגנטי",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "התאם אישית",
       "light": "אור",
       "macro": "הגדרת מאקרו",
@@ -1620,6 +1752,15 @@
       "sys": "מתקדם"
     },
     "mouse": "עכבר",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "משרד",
       "fps20k": "מצב דגימת חיישן",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "במצב מתקדם, ניתן להגדיר השהיית תגובה עצמאית לכל מקש בנפרד.",
       "angleDesc": "כוונן את זווית חיישן העכבר כך שעכבר המוחזק בהטיה קלה עדיין יעקוב במדויק על הציר האופקי.",
       "delayDesc": "הגדר השהיה כדי למנוע הפעלות שגויות מלחיצות/רעידות מהירות של העכבר.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "לחיצה על זה תמחק את ההגדרות הנוכחיות של המכשיר ותשחזר אותו להגדרות היצרן",
       "fps20kDesc": "חיישן העכבר לוכד 20,000 פריימים של תמונת משטח משטח העכבר בשנייה, ומספק מעקב מדויק ונטול השהיה עבור תנועות העכבר.",
       "indicatorDesc": "מתג זה שולט רק בתצוגת מפלס הסוללה הרגיל ואינו משפיע על התראות סוללה חלשה.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "לדוגמה: כאשר מקש 4 מוקצה ל\"מצב מחוות\", וערך המקש הרצוי לפלט מקושר בעמודת \"כדור העקיבה\", אז בלחיצה על מקש 4 והחלקת כדור העקיבה למעלה, למטה, שמאלה או ימינה, ניתן להוציא את ערך המקש שהוגדר.",
       "held": "בזמן החזקה",
       "heldTerm": "החזק למשך יותר מ-{{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "הגלגלת אינה יכולה להגדיר פונקציה זו",
       "layerDesc1": "תומך ב-0-7 שכבות, וניתן להגדיר את מקשי כל שכבה לקישור זוויות ופונקציות שונות.",
       "layerDesc2": "לדוגמה, ניתן לשייך את מקש 4 בשכבה 0 ל\"גלילה מעלה ומטה\", ואת מקש 4 בשכבה 1 ל\"מעבר בשמונה כיוונים\".",

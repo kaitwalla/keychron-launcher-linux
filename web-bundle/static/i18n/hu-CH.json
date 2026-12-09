@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Gyors",
+      "slow": "Lassú",
+      "tip": "Beállítja, milyen gyorsan gördüljön a tartalom, amikor a trackballal görget.",
+      "title": "Trackball görgetési sebessége"
     },
     "common": {
       "notice": "Megjegyzés:"
@@ -61,8 +61,8 @@
       "keepLayer": "Rétegszerkesztési mód"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Kikapcsolásával a trackball összes funkcióját letiltja.",
+      "title": "Trackball-funkciók"
     },
     "trackballLayer": {
       "switchTip": "1. Alapértelmezés szerint a trackball a kurzort vezérli\\n2. Bekapcsolt állapotban a trackball beállított távolságnyi elforgatásával válthat réteget; bizonyos ideig tartó tétlenség után a rendszer automatikusan visszavált a normál rétegre\\n    (A „Snap Action” → Trackball menüpontban szabhatja testre)",
@@ -640,11 +640,20 @@
     },
     "flashError": "A firmware letöltése sikertelen",
     "flashSuccess": "A firmware sikeresen frissült",
+    "history": "Firmware-előzmények",
     "info": {
       "currentVersion": "Jelenlegi verzió",
       "latestVersion": "Legújabb verzió",
       "updateSize": "Firmware mérete",
       "updateTime": "Utolsó frissítés"
+    },
+    "list": {
+      "action": "Művelet",
+      "back": "Visszatérés ehhez a verzióhoz",
+      "current": "Jelenlegi verzió",
+      "desc": "Frissítés részletei",
+      "updatetime": "Frissítés dátuma",
+      "version": "Verziószám"
     },
     "mouse": {
       "step1_hid_device": "Nyomja meg a K, E, Y billentyűket a billentyűzeten sorrendben, és folytassa a következő lépéssel, amint megjelenik a HID-eszköz csatlakoztatására vonatkozó üzenet."
@@ -709,6 +718,7 @@
     "update_available": "Van egy frissíthető firmware-verzió",
     "update_latest": "Ez a legújabb firmware-verzió",
     "update_success": "Frissítés sikeresen, kattintson a \"Csatlakozás\" gombra az aktuális eszköz csatlakoztatásához.",
+    "updating": "Frissítés most",
     "warning": "Kérjük, ne távolítsa el a készüléket, és ne frissítse az oldalt, hogy elkerülje a készülék esetleges károsodását.",
     "write": "Firmware írása folyamatban"
   },
@@ -791,7 +801,27 @@
       "7": "Válassza ki a visszajelzés típusát"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "A billentyűkiosztások, a speciális billentyűk és a mágneses kapcsolók beállításai visszaállnak az alapértékekre, és a helyi profilok is törlődnek.",
+      "issure": "Biztosan visszaállítja a gyári beállításokat?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Módosítóbillentyűk",
         "press_primary_key": "Nyomja le a fő billentyűt",
         "primary_key": "Fő billentyű",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Billentyűkombináció"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Speciális billentyű",
       "touchpad": "Görgetőpad",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Világítás"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Célréteg",
         "layerDesc": "A trackball forgatásakor erre a billentyűrétegre vált",
         "layerPlaceholder": "Adjon meg 0-{{max}} közötti értéket",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Először nyissa meg a „Haladó mód” menüt, és kapcsolja be a „Trackball-funkciók” beállítást.",
         "reset": "Alapértelmezés visszaállítása",
         "tip": "Ha a trackballt a beállított távolságnál tovább forgatja, a célréteg aktiválódik; a tétlenségi idő elteltével automatikusan visszaáll az eredeti réteg",
         "title": "Rétegváltás trackballal"
       },
       "maxMods": "Legfeljebb két módosítóbillentyűt választhat",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Kurzor",
+        "cursorDesc": "A kurzor mozgatása a trackballal (alapértelmezett).",
+        "gesture": "Gesztus",
+        "gestureDesc": "Négyirányú gesztusok a trackballal.",
+        "layerConflict": "A „Rétegváltás trackballal” funkció „Célréteg” beállítása megegyezik a görgetési réteggel vagy a gesztusréteggel. Először módosítsa valamelyiket.",
+        "scroll": "Görgetés",
+        "scrollDesc": "Oldalak és listák görgetése.",
+        "tip": "1. Rendeljen egy-egy réteget a Kurzor, a Görgetés és a Gesztus módhoz. Az aktív réteg határozza meg a trackball módját.\\n2. A görgetési réteg és a gesztusréteg nem egyezhet meg a „Rétegváltás trackballal” funkció „Célréteg” beállításával.",
+        "title": "Trackball-mód"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Megerősítés",
     "custom": "Egyéni {{index}}",
     "custom_shortcut": "Egyéni billentyűparancs",
+    "delete": "Törlés",
     "dictation": "Diktálási beállítások",
     "dictation_desc": "Használja ezt a billentyűt hangbevitelhez. Válasszon egy módot:",
     "dictation_key": "Diktálás",
@@ -1093,7 +1126,10 @@
       "1": "Szilárd",
       "2": "Légzés",
       "3": "Színciklus (Hue)",
-      "4": "Lóverseny"
+      "4": "Lóverseny",
+      "5": "Spektrumciklus",
+      "6": "Hullám",
+      "7": "Szinkronizálási mód"
     },
     "effect": "Effekt",
     "effect speed": "Sebesség",
@@ -1253,7 +1289,7 @@
       "title": "Kapcsoló statisztika"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Kalibráció Indítása",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Alapértelmezett",
       "gamepad": "Játékvezérlő",
       "gaming": "Játékmód"
@@ -1384,6 +1422,16 @@
     "addconnect": "Eszköz hozzáadása",
     "assist": "Gyorsindító",
     "bluetooth_firmware": "Vezeték nélküli firmware",
+    "charging": "Töltés",
+    "configuration": {
+      "add": "Profil hozzáadása",
+      "apply": "Alkalmazás társítása",
+      "copy": "Profil másolása",
+      "export": "Profil exportálása",
+      "import": "Profil importálása",
+      "local": "Helyi profilok",
+      "share": "Profil megosztása"
+    },
     "disconnect": "Kapcsolat bontása",
     "expTools": "Bővítő eszközök",
     "fr_firmware": "Vevőegység frissítése",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Billentyűkiosztás",
     "keyboard_test": "Billentyűteszt",
     "keyset": "Action",
+    "lang": "Nyelv kiválasztása",
+    "manual": "Használati útmutató",
+    "oldversion": "Régi verzió",
     "scroll": "Továbbfejlesztett görgetés",
     "setting": "Beállítások",
+    "superkey": "Speciális billentyűk",
     "switchSetting": "Kapcsoló beállítása"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Javítja a kapcsolat stabilitását összetett vezeték nélküli környezetben. Erős 2.4G-jelzavarás esetén ajánlott bekapcsolni.",
+      "title": "Interferenciagátló mód"
+    },
     "batteryLife": "akkumulátor-üzemidő",
     "common": {
       "disableKey": "Biztosan le szeretné tiltani ezt a gombot?",
@@ -1443,17 +1499,81 @@
       "title": "Dinamikus DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "Alapgombok",
+      "tab_system": "Rendszer"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Műveletközpont",
+      "key_app_expose": "Alkalmazásablakok",
+      "key_backward": "Vissza",
+      "key_brightness_down": "Fényerő csökkentése",
+      "key_brightness_up": "Fényerő növelése",
+      "key_calculator": "Számológép",
+      "key_clipboard": "Vágólap",
+      "key_control_center": "Mission Control",
+      "key_copy": "Másolás",
+      "key_cut": "Kivágás",
+      "key_dictation": "Diktálás",
+      "key_emoji": "Emodzsi",
+      "key_forward": "Előre",
+      "key_input_language": "Beviteli mód váltása",
+      "key_keyboard_shortcut": "Egyéni billentyűparancs",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Képernyő zárolása",
+      "key_media_control": "Lejátszás/Szünet",
+      "key_media_next": "Következő szám",
+      "key_media_previous": "Előző szám",
+      "key_middle_click": "Középső kattintás",
+      "key_mute": "Némítás",
+      "key_my_computer": "Ez a gép",
+      "key_new_browser_tab": "Új böngészőlap",
+      "key_no_action": "Nincs művelet",
+      "key_open_app": "Spotlight",
+      "key_paste": "Beillesztés",
+      "key_rotate_left": "Forgatás balra",
+      "key_rotate_right": "Forgatás jobbra",
+      "key_scale_down": "Kicsinyítés",
+      "key_scale_resize": "Nagyítás visszaállítása",
+      "key_scale_up": "Nagyítás",
+      "key_screenshot": "Képernyőkép",
+      "key_shift_down": "Pásztázás lefelé",
+      "key_shift_left": "Pásztázás balra",
+      "key_shift_right": "Pásztázás jobbra",
+      "key_shift_up": "Pásztázás felfelé",
+      "key_show_desktop": "Asztal megjelenítése/elrejtése",
+      "key_start_menu": "Start menü",
+      "key_switch_app": "Alkalmazásváltás",
+      "key_switch_app_left": "Váltás a bal oldali alkalmazásra",
+      "key_switch_app_right": "Váltás a jobb oldali alkalmazásra",
+      "key_task_view": "Feladatnézet",
+      "key_undo": "Visszavonás",
+      "key_virtual_desktop_left": "Váltás a bal oldali asztalra",
+      "key_virtual_desktop_right": "Váltás a jobb oldali asztalra",
+      "key_volume_down": "Hangerő le",
+      "key_volume_up": "Hangerő fel",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Ablak bezárása",
+      "key_window_left": "Bal oldali asztal",
+      "key_window_maximize": "Ablak teljes méretre",
+      "key_window_minimize": "Ablak kis méretre",
+      "key_window_right": "Jobb oldali asztal",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "Alkalmazásvezérlés",
+      "tab_custom": "Egyéni",
+      "tab_media_control": "Médiavezérlés",
+      "tab_other_actions": "Egyéb műveletek",
+      "tab_recommended": "Ajánlott",
+      "tab_scale_rotate": "Nagyítás/Forgatás",
+      "tab_translation": "Pásztázás",
+      "tab_virtual_desktop": "Virtuális asztalok",
+      "tab_window_arrange": "Ablakvezérlés",
+      "tab_window_control": "Ablakvezérlés",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Mély",
       "distinguish_key": "Független bal/jobb gombok",
       "gear": "fokozat",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Állítsa be a rezgés erősségét.",
       "motor_trigger": "Haptikus visszajelzés",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Jobb gomb",
       "rt_desc": "Állítsa be, mekkora elmozdulás szükséges a felengedéshez és az újbóli aktiváláshoz.",
       "rt_tip1": "Rapid Trigger:</br>Az első kattintás regisztrálása után a gomb felengedettnek számít, ha a beállított távolsággal felemelkedik, és ha ezután a beállított távolsággal ismét lenyomja, újabb kattintás történik. A gombot nem kell teljesen felengednie.</br>Az aktiválási távolság azt határozza meg, milyen mélyre kell lenyomni a gombot az első kattintáshoz, a Rapid Trigger pedig azt, mekkora elmozdulás kell a felengedéshez és az újbóli aktiváláshoz.",
       "rt_tip2": "Közös úthossz-korlát:</br>A beállított aktiválási távolság és Rapid Trigger-távolság összege nem haladhatja meg a teljes úthosszt (például ha a teljes úthossz 12 fokozat, és az aktiválási távolság 5 fokozatra van állítva, a Rapid Trigger legfeljebb 7 fokozatra állítható).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Egérgombok",
       "title": "Egérgomb trigger beállításai",
       "travel_easy": "Könnyen aktiválható",
@@ -1515,9 +1638,14 @@
       "email": "Levelezés",
       "fn": "Fn",
       "forward": "Előre",
+      "gesture": "Kézmozdulat gomb",
       "he": "Optikai / mágneses mikrokapcsoló",
       "home": "Asztal megjelenítése",
       "homePage": "Kezdőlap megnyitása",
+      "km1": "Görgetés felfelé",
+      "km2": "Görgetés lefelé",
+      "km3": "Görgetés balra",
+      "km4": "Görgetés jobbra",
       "launchPad": "Launchpad",
       "left": "Bal kattintás",
       "leftClick": "Bal kattintás",
@@ -1535,6 +1663,7 @@
       "loopDpi": "DPI váltogatása",
       "loopOpticalMagnetic": "Optikai/mágneses üzemmód váltása",
       "loopPollingRate": "Lekérdezési gyakoriság váltogatása",
+      "loopProfile": "Cycle Profile",
       "middle": "Középső kattintás",
       "middleClick": "Középső kattintás",
       "modeToggleAll": "Optikai/mágneses mód váltogatása",
@@ -1597,6 +1726,7 @@
       "rate": "Ráta"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "Villogó neonfényekről",
       "fullColorCycle": "Teljes színciklus",
@@ -1612,6 +1742,8 @@
       "dpi": "DPI beállítások",
       "gestures": "Gesture",
       "he": "MagOptic mód",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Testreszabás",
       "light": "Fény",
       "macro": "Makróbeállítás",
@@ -1620,6 +1752,15 @@
       "sys": "Haladó"
     },
     "mouse": "Egér",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Iroda",
       "fps20k": "Érzékelő mintavételi mód",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "Speciális módban minden billentyűhöz külön válaszkésleltetést állíthat be egyenként.",
       "angleDesc": "Állítsa be az egérérzékelő szögét, hogy a kissé megdöntve tartott egér is pontosan kövesse a vízszintes tengelyt.",
       "delayDesc": "Állítson be késleltetést a gyors egérkattintásokból/rezgésből eredő téves aktiválások elkerülése érdekében.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Erre kattintva törli az eszköz jelenlegi beállításait, és visszaállítja a gyári alapértékekre",
       "fps20kDesc": "Az egérérzékelő másodpercenként 20 000 képkockát rögzít az egérpad felületéről, pontos és késleltetésmentes követést biztosítva az egérmozgásoknak.",
       "indicatorDesc": "Ez a kapcsoló csak a normál töltöttségi szint megjelenítését vezérli, és nem befolyásolja az alacsony töltöttségre figyelmeztetést.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Például: Amikor a 4-es billentyűt a „gesztus módhoz” rendeli, és a kívánt kimeneti billentyűértéket a „trackball” oszlopban köti hozzá, akkor a 4-es billentyű lenyomásával és a trackball felfelé, lefelé, balra vagy jobbra csúsztatásával a beállított billentyűérték adható ki.",
       "held": "Tartás közben",
       "heldTerm": "Tartsa lenyomva {{ms}} ms-nál tovább",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "A forgatógomb nem tudja beállítani ezt a funkciót",
       "layerDesc1": "0-7 réteget támogat, és minden réteg billentyűi különböző szögekhez és funkciókhoz rendelhetők.",
       "layerDesc2": "Például a 0. réteg 4-es billentyűje a „fel-le görgetéshez”, az 1. réteg 4-es billentyűje pedig a „nyolcirányú váltáshoz” köthető.",

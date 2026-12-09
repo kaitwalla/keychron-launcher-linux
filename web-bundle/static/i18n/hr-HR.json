@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Brzo",
+      "slow": "Sporo",
+      "tip": "Određuje koliko se brzo sadržaj pomiče kada ga pomičete trackballom.",
+      "title": "Brzina pomicanja trackballom"
     },
     "common": {
       "notice": "Napomena:"
@@ -61,8 +61,8 @@
       "keepLayer": "Način uređivanja slojeva"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Isključivanjem ove opcije onemogućuju se sve funkcije trackballa.",
+      "title": "Funkcije trackballa"
     },
     "trackballLayer": {
       "switchTip": "1. Trackball prema zadanim postavkama upravlja pokazivačem\\n2. Kada je značajka uključena, slojeve možete prebacivati okretanjem trackballa za postavljenu udaljenost; nakon određenog razdoblja neaktivnosti automatski se vraća uobičajeni sloj\\n    (Prilagodite u izborniku „Snap Action” → Trackball)",
@@ -791,6 +791,22 @@
       "7": "Odaberite vrstu problema"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
     "screen": {
       "effects": {
@@ -802,6 +818,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +892,7 @@
         "modifier_keys": "Modifikatori",
         "press_primary_key": "Pritisnite glavnu tipku",
         "primary_key": "Glavna tipka",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Kombinacija tipki"
       },
       "launch_app": {
@@ -986,22 +1004,22 @@
         "layer": "Ciljni sloj",
         "layerDesc": "Pri okretanju trackballa prebacuje se na ovaj sloj tipki",
         "layerPlaceholder": "Unesite 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Najprije otvorite „Napredni način rada” i uključite „Funkcije trackballa”.",
         "reset": "Vrati na zadano",
         "tip": "Kada okrenete trackball za postavljenu udaljenost, prebacuje se na ciljni sloj; nakon isteka vremena neaktivnosti automatski se vraća prethodni sloj",
         "title": "Prebacivanje slojeva trackballom"
       },
       "maxMods": "Možete odabrati najviše dvije modifikatorske tipke",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Pokazivač",
+        "cursorDesc": "Upravljanje pokazivačem pomoću trackballa (zadano).",
+        "gesture": "Geste",
+        "gestureDesc": "Geste trackballa u četiri smjera.",
+        "layerConflict": "„Ciljni sloj” u odjeljku „Prebacivanje slojeva trackballom” isti je kao sloj za pomicanje ili sloj za geste. Najprije promijenite jedan od njih.",
+        "scroll": "Pomicanje",
+        "scrollDesc": "Pomicanje stranica i popisa.",
+        "tip": "1. Svakom načinu (Pokazivač, Pomicanje i Geste) dodijelite sloj. Aktivni sloj određuje način rada trackballa.\\n2. Sloj za pomicanje i sloj za geste ne smiju biti isti kao „Ciljni sloj” u odjeljku „Prebacivanje slojeva trackballom”.",
+        "title": "Način rada trackballa"
       }
     }
   },
@@ -1013,6 +1031,7 @@
     "confirm": "Potvrdi",
     "custom": "Prilagođeno {{index}}",
     "custom_shortcut": "Prilagođeni prečac",
+    "delete": "Izbriši",
     "dictation": "Postavke diktiranja",
     "dictation_desc": "Ovu tipku upotrijebite za glasovni unos. Odaberite način:",
     "dictation_key": "Diktiranje",
@@ -1253,7 +1272,7 @@
       "title": "Statistika prekidača"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Započni kalibraciju",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1342,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Zadano",
       "gamepad": "Gamepad",
       "gaming": "Gaming"
@@ -1384,6 +1405,16 @@
     "addconnect": "Dodaj uređaj",
     "assist": "Brzo pokretanje",
     "bluetooth_firmware": "Bežični firmver",
+    "charging": "Punjenje",
+    "configuration": {
+      "add": "Dodaj profil",
+      "apply": "Poveži aplikaciju",
+      "copy": "Kopiraj profil",
+      "export": "Izvezi profil",
+      "import": "Uvezi profil",
+      "local": "Lokalni profili",
+      "share": "Podijeli profil"
+    },
     "disconnect": "Prekini vezu",
     "expTools": "Alati za proširenje",
     "fr_firmware": "Ažuriranje prijamnika",
@@ -1397,11 +1428,18 @@
     "keyboard_map": "Raspored tipki",
     "keyboard_test": "Test tipki",
     "keyset": "Action",
+    "lang": "Odaberite jezik",
+    "manual": "Korisnički priručnik",
+    "oldversion": "Starija verzija",
     "scroll": "Poboljšano pomicanje",
     "setting": "Postavke",
     "switchSetting": "Postavke prekidača"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Poboljšava stabilnost veze u složenim bežičnim okruženjima. Preporučuje se uključiti kada postoji mnogo smetnji na signalu 2.4G.",
+      "title": "Način zaštite od smetnji"
+    },
     "batteryLife": "trajanje baterije",
     "common": {
       "disableKey": "Jeste li sigurni da želite onemogućiti ovu tipku?",
@@ -1448,12 +1486,15 @@
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_start_menu": "Izbornik Start",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_other_actions": "Ostale radnje",
+      "tab_recommended": "Preporučeno",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Duboko",
       "distinguish_key": "Neovisne lijeve/desne tipke",
       "gear": "stupanj",
@@ -1470,10 +1511,13 @@
       "motor_tip": "Postavite jačinu vibracije.",
       "motor_trigger": "Haptička povratna informacija",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Desna tipka",
       "rt_desc": "Postavite koliki je pomak potreban za otpuštanje i ponovno okidanje.",
       "rt_tip1": "Rapid Trigger:</br>Nakon što se prvi klik registrira, tipka se otpušta čim se podigne za postavljenu udaljenost, a ponovnim pritiskom za postavljenu udaljenost okida se novi klik. Tipku ne morate potpuno otpustiti.</br>Hod okidanja određuje koliko duboko morate pritisnuti za prvi klik. Rapid Trigger određuje koliki je pomak potreban za otpuštanje i ponovno okidanje.",
       "rt_tip2": "Zajedničko ograničenje hoda:</br>Zbroj postavki hoda okidanja i hoda za Rapid Trigger ne smije premašiti ukupni hod (na primjer, ako ukupni hod iznosi 12 stupnjeva, a hod okidanja postavljen je na 5 stupnjeva, Rapid Trigger može se postaviti najviše na 7 stupnjeva).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Tipke miša",
       "title": "Postavke okidanja tipki miša",
       "travel_easy": "Lako okidanje",
@@ -1515,6 +1559,7 @@
       "email": "Pošta",
       "fn": "Fn",
       "forward": "Naprijed",
+      "gesture": "Tipka za geste",
       "he": "Optički / magnetski mikroprekidač",
       "home": "Prikaži radnu površinu",
       "homePage": "Otvori početnu stranicu",
@@ -1535,6 +1580,7 @@
       "loopDpi": "Kruži kroz DPI",
       "loopOpticalMagnetic": "Kruženje optičkog/magnetskog",
       "loopPollingRate": "Kruži kroz brzinu očitavanja",
+      "loopProfile": "Cycle Profile",
       "middle": "Srednji klik",
       "middleClick": "Srednji klik",
       "modeToggleAll": "Prebaci optički/magnetski",
@@ -1597,6 +1643,7 @@
       "rate": "Brzina"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Prelijevanje boja",
       "flashLight": "Neonsko treperenje",
       "fullColorCycle": "Puni ciklus boja",
@@ -1612,6 +1659,8 @@
       "dpi": "Postavke DPI-ja",
       "gestures": "Gesture",
       "he": "Način MagOptic",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Prilagodba",
       "light": "Osvjetljenje",
       "macro": "Makro",
@@ -1620,6 +1669,15 @@
       "sys": "Napredno"
     },
     "mouse": "Miš",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Ured",
       "fps20k": "Način uzorkovanja senzora",
@@ -1709,6 +1767,7 @@
       "advanceDelayDesc": "U naprednom načinu možete postaviti neovisno kašnjenje odziva za svaku tipku zasebno.",
       "angleDesc": "Prilagodite kut senzora miša tako da miš držan pod blagim nagibom i dalje precizno prati vodoravnu os.",
       "delayDesc": "Postavite kašnjenje kako biste izbjegli lažna okidanja zbog brzih klikova/podrhtavanja miša.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Klik na ovo izbrisat će trenutačne postavke vašeg uređaja i vratiti ga na tvorničke postavke",
       "fps20kDesc": "Senzor miša snima 20.000 sličica površine podloge za miša u sekundi, pružajući precizno praćenje pokreta miša bez kašnjenja.",
       "indicatorDesc": "Ovaj prekidač upravlja samo prikazom normalnog stanja baterije u načinu rada 2.4G",
@@ -1967,6 +2026,7 @@
       "gestureDesc": "Na primjer: kada je tipki 4 dodijeljen „način gesta”, a željena vrijednost tipke za ispis povezana je u stupcu „trackball”, tada pritiskom na tipku 4 i povlačenjem trackballa gore, dolje, lijevo ili desno možete ispisati postavljenu vrijednost tipke.",
       "held": "Dok je pritisnuto",
       "heldTerm": "Držite dulje od {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Kotačić ne podržava ovu funkciju",
       "layerDesc1": "Podržava slojeve 0–7, a tipke svakog sloja mogu se postaviti tako da povežu različite kutove i funkcije.",
       "layerDesc2": "Na primjer, tipka 4 na sloju 0 može se povezati s „pomicanjem gore i dolje”, a tipka 4 na sloju 1 s „prebacivanjem u osam smjerova”.",

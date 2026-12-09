@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Швидко",
+      "slow": "Повільно",
+      "tip": "Регулює швидкість прокручування вмісту за допомогою трекбола.",
+      "title": "Швидкість прокручування трекболом"
     },
     "common": {
       "notice": "Примітка:"
@@ -61,8 +61,8 @@
       "keepLayer": "Режим редагування шарів"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Якщо вимкнути цей параметр, усі функції трекбола стануть недоступними.",
+      "title": "Функції трекбола"
     },
     "trackballLayer": {
       "switchTip": "1. За замовчуванням трекбол керує курсором\\n2. Якщо функцію ввімкнено, прокручування трекбола на задану відстань перемикає шар; після певного часу бездіяльності відбувається автоматичне повернення до звичайного шару\\n    (Налаштуйте в розділі «Snap Action» → Трекбол)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Завантаження прошивки не вдалося",
     "flashSuccess": "Прошивка успішно оновлена",
+    "history": "Історія прошивок",
     "info": {
       "currentVersion": "Поточна версія",
       "latestVersion": "Остання версія",
       "updateSize": "Розмір прошивки",
       "updateTime": "Останнє оновлення"
+    },
+    "list": {
+      "action": "Дія",
+      "back": "Повернутися до цієї версії",
+      "current": "Поточна версія",
+      "desc": "Зміни в оновленні",
+      "updatetime": "Дата оновлення",
+      "version": "Номер версії"
     },
     "mouse": {
       "step1_hid_device": "Натисніть клавіші K, E, Y на клавіатурі по черзі і продовжте до наступного кроку, коли з’явиться підказка підключення HID-пристрою."
@@ -709,6 +718,7 @@
     "update_available": "Доступна версія прошивки для оновлення",
     "update_latest": "Це найновіша версія прошивки",
     "update_success": "Оновлення успішне, натисніть «Підключити», щоб з’єднати поточний пристрій.",
+    "updating": "Оновити зараз",
     "warning": "Не від’єднуйте пристрій і не оновлюйте сторінку, щоб уникнути можливого пошкодження пристрою.",
     "write": "Під час запису прошивки"
   },
@@ -791,7 +801,27 @@
       "7": "Виберіть тип відгуку"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Призначення клавіш, розширені функції клавіш і налаштування магнітних перемикачів буде скинуто до типових значень. Локальні профілі також буде видалено.",
+      "issure": "Відновити заводські налаштування?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Клавіші-модифікатори",
         "press_primary_key": "Натисніть основну клавішу",
         "primary_key": "Основна клавіша",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Комбінація клавіш"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Повноекранний режим",
       "touchpad": "Панель прокручування",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Підсвічування"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Цільовий шар",
         "layerDesc": "Перемикання на цей шар клавіш під час прокручування трекбола",
         "layerPlaceholder": "Введіть 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Спочатку перейдіть до розділу «Розширений режим» і ввімкніть «Функції трекбола».",
         "reset": "Відновити за замовчуванням",
         "tip": "Коли трекбол прокручено далі за задану відстань, відбувається перемикання на цільовий шар; після часу бездіяльності — автоматичне повернення",
         "title": "Перемикання шарів трекболом"
       },
       "maxMods": "Можна вибрати не більше двох клавіш-модифікаторів",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Курсор",
+        "cursorDesc": "Переміщення курсора трекболом (за замовчуванням).",
+        "gesture": "Жести",
+        "gestureDesc": "Використання жестів трекбола в чотирьох напрямках.",
+        "layerConflict": "Параметр «Цільовий шар» у розділі «Перемикання шарів трекболом» збігається із шаром прокручування або жестів. Спочатку змініть один із них.",
+        "scroll": "Прокручування",
+        "scrollDesc": "Прокручування сторінок і списків.",
+        "tip": "1. Призначте шар кожному з режимів: «Курсор», «Прокручування» та «Жести». Активний шар визначає режим трекбола.\\n2. Шари прокручування та жестів не можуть збігатися з параметром «Цільовий шар» у розділі «Перемикання шарів трекболом».",
+        "title": "Режим трекбола"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Підтвердити",
     "custom": "Власний {{index}}",
     "custom_shortcut": "Власне сполучення клавіш",
+    "delete": "Видалити",
     "dictation": "Налаштування диктування",
     "dictation_desc": "Використовуйте цю клавішу для голосового введення. Виберіть спосіб:",
     "dictation_key": "Диктування",
@@ -1093,7 +1126,10 @@
       "1": "Суцільний",
       "2": "Дихання",
       "3": "Цикл відтінку",
-      "4": "Кінні перегони"
+      "4": "Кінні перегони",
+      "5": "Цикл спектра",
+      "6": "Хвиля",
+      "7": "Режим синхронізації"
     },
     "effect": "Не вибрано жодного HID-пристрою",
     "effect speed": "Пристрій HID не під'єднано",
@@ -1253,7 +1289,7 @@
       "title": "Статистика свічів"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Почати калібрування",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "За замовчуванням",
       "gamepad": "Ігровий контролер",
       "gaming": "Ігровий режим"
@@ -1384,6 +1422,16 @@
     "addconnect": "Додати пристрій",
     "assist": "Швидкий старт",
     "bluetooth_firmware": "Бездротова прошивка",
+    "charging": "Заряджається",
+    "configuration": {
+      "add": "Додати профіль",
+      "apply": "Прив’язати застосунок",
+      "copy": "Копіювати профіль",
+      "export": "Експортувати профіль",
+      "import": "Імпортувати профіль",
+      "local": "Локальні профілі",
+      "share": "Поділитися профілем"
+    },
     "disconnect": "Роз’єднати",
     "expTools": "Інструменти розширення",
     "fr_firmware": "Оновлення приймача",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Розкладка клавіатури",
     "keyboard_test": "Тест клавіш",
     "keyset": "Action",
+    "lang": "Вибрати мову",
+    "manual": "Посібник користувача",
+    "oldversion": "Стара версія",
     "scroll": "Покращене прокручування",
     "setting": "Налаштування",
+    "superkey": "Розширені клавіші",
     "switchSetting": "Налаштування перемикача"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Підвищує стабільність з'єднання у складному бездротовому середовищі. Рекомендується вмикати за сильних завад сигналу 2.4G.",
+      "title": "Режим захисту від завад"
+    },
     "batteryLife": "час роботи від батареї",
     "common": {
       "disableKey": "Ви впевнені, що хочете вимкнути цю кнопку?",
@@ -1443,17 +1499,81 @@
       "title": "Динамічний DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "Основні клавіші",
+      "tab_system": "Система"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Центр сповіщень",
+      "key_app_expose": "Вікна програми",
+      "key_backward": "Назад",
+      "key_brightness_down": "Зменшити яскравість",
+      "key_brightness_up": "Збільшити яскравість",
+      "key_calculator": "Калькулятор",
+      "key_clipboard": "Буфер обміну",
+      "key_control_center": "Mission Control",
+      "key_copy": "Копіювати",
+      "key_cut": "Вирізати",
+      "key_dictation": "Диктування",
+      "key_emoji": "Емодзі",
+      "key_forward": "Вперед",
+      "key_input_language": "Змінити спосіб введення",
+      "key_keyboard_shortcut": "Власне сполучення клавіш",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Заблокувати екран",
+      "key_media_control": "Відтворення/пауза",
+      "key_media_next": "Наступний трек",
+      "key_media_previous": "Попередній трек",
+      "key_middle_click": "Середня кнопка миші",
+      "key_mute": "Вимкнути звук",
+      "key_my_computer": "Цей ПК",
+      "key_new_browser_tab": "Нова вкладка браузера",
+      "key_no_action": "Без дії",
+      "key_open_app": "Spotlight",
+      "key_paste": "Вставити",
+      "key_rotate_left": "Повернути ліворуч",
+      "key_rotate_right": "Повернути праворуч",
+      "key_scale_down": "Зменшити",
+      "key_scale_resize": "Скинути масштаб",
+      "key_scale_up": "Збільшити",
+      "key_screenshot": "Знімок екрана",
+      "key_shift_down": "Зсунути вниз",
+      "key_shift_left": "Зсунути ліворуч",
+      "key_shift_right": "Зсунути праворуч",
+      "key_shift_up": "Зсунути вгору",
+      "key_show_desktop": "Показати/сховати робочий стіл",
+      "key_start_menu": "Меню «Пуск»",
+      "key_switch_app": "Перемикання програм",
+      "key_switch_app_left": "Перейти до програми ліворуч",
+      "key_switch_app_right": "Перейти до програми праворуч",
+      "key_task_view": "Подання завдань",
+      "key_undo": "Скасувати",
+      "key_virtual_desktop_left": "Перейти на робочий стіл ліворуч",
+      "key_virtual_desktop_right": "Перейти на робочий стіл праворуч",
+      "key_volume_down": "Зменшити гучність",
+      "key_volume_up": "Збільшити гучність",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Закрити вікно",
+      "key_window_left": "Робочий стіл ліворуч",
+      "key_window_maximize": "Розгорнути вікно",
+      "key_window_minimize": "Згорнути вікно",
+      "key_window_right": "Робочий стіл праворуч",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "Керування програмами",
+      "tab_custom": "Користувацькі",
+      "tab_media_control": "Керування мультимедіа",
+      "tab_other_actions": "Інші дії",
+      "tab_recommended": "Рекомендовані",
+      "tab_scale_rotate": "Масштаб/поворот",
+      "tab_translation": "Панорамування",
+      "tab_virtual_desktop": "Віртуальні робочі столи",
+      "tab_window_arrange": "Керування вікнами",
+      "tab_window_control": "Керування вікнами",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Глибоко",
       "distinguish_key": "Незалежні ліва/права кнопки",
       "gear": "ступінь",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Задайте силу вібрації.",
       "motor_trigger": "Тактильний відгук",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Права кнопка",
       "rt_desc": "Задайте відстань переміщення для відпускання та повторного спрацювання.",
       "rt_tip1": "Rapid Trigger:</br>Після реєстрації першого кліку підніміть кнопку на задану відстань, щоб її відпустити, а потім натисніть на задану відстань, щоб виконати ще один клік. Повністю відпускати кнопку не потрібно.</br>Спрацювання визначає, наскільки глибоко потрібно натиснути для першого кліку. Rapid Trigger визначає відстань переміщення для відпускання та повторного спрацювання.",
       "rt_tip2": "Обмеження спільного ходу:</br>Сума налаштувань ходу спрацювання та ходу Rapid Trigger не може перевищувати повний хід (наприклад, якщо повний хід становить 12 ступенів, а хід спрацювання встановлено на 5 ступенів, максимальне значення ходу Rapid Trigger — 7 ступенів).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Кнопки миші",
       "title": "Налаштування спрацювання кнопок миші",
       "travel_easy": "Легко спрацьовує",
@@ -1515,9 +1638,14 @@
       "email": "Пошта",
       "fn": "Fn",
       "forward": "Вперед",
+      "gesture": "Кнопка жестів",
       "he": "Оптичний / магнітний мікроперемикач",
       "home": "Показати стільницю",
       "homePage": "Відкрити домашню сторінку",
+      "km1": "Прокрутити вгору",
+      "km2": "Прокрутити вниз",
+      "km3": "Прокрутити вліво",
+      "km4": "Прокрутити вправо",
       "launchPad": "Launchpad",
       "left": "Натискання лівої кнопки",
       "leftClick": "Натискання лівої кнопки",
@@ -1535,6 +1663,7 @@
       "loopDpi": "Циклічний DPI",
       "loopOpticalMagnetic": "Циклічне оптично-магнітне перемикання",
       "loopPollingRate": "Циклічна частота опитування",
+      "loopProfile": "Cycle Profile",
       "middle": "Натискання середньої кнопки",
       "middleClick": "Натискання середньої кнопки",
       "modeToggleAll": "Перемкнути оптичний / магнітний",
@@ -1597,6 +1726,7 @@
       "rate": "Частота"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "Миготливі неонові вогні",
       "fullColorCycle": "Full color cycle",
@@ -1612,6 +1742,8 @@
       "dpi": "Налаштування DPI",
       "gestures": "Gesture",
       "he": "Оптично-магнітний режим",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Налаштувати",
       "light": "Підсвічування",
       "macro": "Налаштування макросу",
@@ -1620,6 +1752,15 @@
       "sys": "Просунутий"
     },
     "mouse": "Миша",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Офіс",
       "fps20k": "Режим дискретизації сенсора",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "У розширеному режимі ви можете встановити незалежну затримку відгуку для кожної клавіші окремо.",
       "angleDesc": "Відрегулюйте кут сенсора миші так, щоб миша, утримувана під невеликим нахилом, все одно точно відстежувала рух по горизонтальній осі.",
       "delayDesc": "Встановіть затримку, щоб уникнути хибних спрацювань від швидких кліків/дребезгу миші.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Натискання цього видалить поточні налаштування вашого пристрою та відновить заводські значення за замовчуванням",
       "fps20kDesc": "Сенсор миші захоплює 20 000 кадрів зображення поверхні килимка за секунду, забезпечуючи точне відстеження руху миші без затримок.",
       "indicatorDesc": "Цей перемикач керує лише відображенням звичайного рівня заряду й не впливає на сповіщення про низький заряд.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Наприклад: коли клавіші 4 призначено «режим жестів», а бажане значення клавіші для виведення прив’язано в стовпці «трекбол», то, натиснувши клавішу 4 та провівши трекболом вгору, вниз, вліво чи вправо, можна вивести встановлене значення клавіші.",
       "held": "Під час утримання",
       "heldTerm": "Утримуйте довше за {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Ручка не може встановити цю функцію",
       "layerDesc1": "Підтримує 0-7 шарів, і клавіші кожного шару можна налаштувати на прив’язку різних кутів та функцій.",
       "layerDesc2": "Наприклад, клавішу 4 на шарі 0 можна прив’язати до «прокручування вгору і вниз», а клавішу 4 на шарі 1 — до «восьминапрямкового перемикання».",

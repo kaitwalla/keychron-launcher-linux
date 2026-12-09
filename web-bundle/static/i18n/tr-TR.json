@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Hızlı",
+      "slow": "Yavaş",
+      "tip": "Trackball ile kaydırırken içeriğin ne kadar hızlı kayacağını ayarlar.",
+      "title": "Trackball Kaydırma Hızı"
     },
     "common": {
       "notice": "Uyarı:"
@@ -61,8 +61,8 @@
       "keepLayer": "Katman Düzenleme Modu"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Bu ayar kapatıldığında tüm trackball işlevleri devre dışı kalır.",
+      "title": "Trackball İşlevleri"
     },
     "trackballLayer": {
       "switchTip": "1. Trackball varsayılan olarak imleci kontrol eder\\n2. Etkinleştirildiğinde, trackball'u belirlediğiniz mesafe kadar çevirmek katmanı değiştirir; bir süre işlem yapılmazsa otomatik olarak normal katmana geri dönülür\\n    (“Snap Action” → Trackball bölümünden özelleştirin)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Yazılım indirme işlemi başarısız oldu",
     "flashSuccess": "Yazılım güncellemesi başarıyla tamamlandı",
+    "history": "Ürün yazılımı geçmişi",
     "info": {
       "currentVersion": "Mevcut sürüm",
       "latestVersion": "En Son Sürüm",
       "updateSize": "Bellenim boyutu",
       "updateTime": "Son Güncelleme"
+    },
+    "list": {
+      "action": "İşlem",
+      "back": "Bu sürüme geri dön",
+      "current": "Geçerli sürüm",
+      "desc": "Güncelleme ayrıntıları",
+      "updatetime": "Güncelleme tarihi",
+      "version": "Sürüm numarası"
     },
     "mouse": {
       "step1_hid_device": "Klavyedeki K, E, Y tuşlarına sırayla basın ve HID cihaz bağlantısı istemini gördüğünüzde bir sonraki adıma geçin."
@@ -709,6 +718,7 @@
     "update_available": "Yükseltilebilir bir ürün yazılımı sürümü var",
     "update_latest": "Bu, en son donanım yazılımı sürümüdür.",
     "update_success": "Güncelleme başarıyla tamamlandı, mevcut cihazı bağlamak için “Bağlan” düğmesine tıklayın.",
+    "updating": "Şimdi güncelle",
     "warning": "Cihaza Olası Zarar Vermemek İçin Lütfen Cihazı Çıkarmayın Veya Sayfayı Yenilemeyin.",
     "write": "Yazılım Yazma Sırasında"
   },
@@ -791,7 +801,27 @@
       "7": "Lütfen sorun türünü seçin"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Tuş atamaları, gelişmiş tuşlar ve manyetik anahtar ayarları varsayılan değerlerine döndürülecek ve yerel profiller de silinecektir.",
+      "issure": "Fabrika ayarlarını geri yüklemek istediğinizden emin misiniz?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Değiştirici tuşlar",
         "press_primary_key": "Ana tuşa basın",
         "primary_key": "Ana tuş",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Tuş Kombinasyonu"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Özel anahtar",
       "touchpad": "Kaydırma Paneli",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Aydınlatma"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Hedef Katman",
         "layerDesc": "Trackball çevrildiğinde bu tuş katmanına geçilir",
         "layerPlaceholder": "0-{{max}} girin",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Önce “Gelişmiş Mod” bölümüne gidip “Trackball İşlevleri” ayarını açın.",
         "reset": "Varsayılana Sıfırla",
         "tip": "Trackball ayarlanan mesafeden fazla çevrildiğinde hedef katmana geçilir; boşta kalma süresi dolunca otomatik olarak geri dönülür",
         "title": "Trackball ile Katman Değiştirme"
       },
       "maxMods": "En fazla iki değiştirici tuş seçebilirsiniz",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "İmleç",
+        "cursorDesc": "İmleci trackball ile hareket ettirin (varsayılan).",
+        "gesture": "Hareket",
+        "gestureDesc": "Dört yönlü trackball hareketlerini kullanın.",
+        "layerConflict": "“Trackball ile Katman Değiştirme” bölümündeki “Hedef Katman”, kaydırma veya hareket katmanıyla çakışıyor. Önce bunlardan birini değiştirin.",
+        "scroll": "Kaydırma",
+        "scrollDesc": "Sayfaları ve listeleri kaydırın.",
+        "tip": "1. İmleç, Kaydırma ve Hareket modlarının her birine bir katman atayın. Etkin katman, trackball modunu belirler.\\n2. Kaydırma ve hareket katmanları, “Trackball ile Katman Değiştirme” bölümündeki “Hedef Katman” ile aynı olamaz.",
+        "title": "Trackball Modu"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Onayla",
     "custom": "Özel {{index}}",
     "custom_shortcut": "Özel kısayol",
+    "delete": "Sil",
     "dictation": "Dikte ayarları",
     "dictation_desc": "Bu tuşu sesli giriş için kullanın. Bir yöntem seçin:",
     "dictation_key": "Dikte",
@@ -1093,7 +1126,10 @@
       "1": "Katı",
       "2": "Nefes alma",
       "3": "Döngü Tonu",
-      "4": "At Yarışı"
+      "4": "At Yarışı",
+      "5": "Spektrum Döngüsü",
+      "6": "Dalga",
+      "7": "Senkronizasyon Modu"
     },
     "effect": "Efekt",
     "effect speed": "Hız",
@@ -1253,7 +1289,7 @@
       "title": "Switch İstatistikleri"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Ayarlamayı Başlat",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Varsayılan",
       "gamepad": "Oyun Kumandası",
       "gaming": "Oyun modu"
@@ -1384,6 +1422,16 @@
     "addconnect": "Cihaz ekle",
     "assist": "Hızlı Başlangıç",
     "bluetooth_firmware": "Kablosuz Ürün Yazılımı",
+    "charging": "Şarj oluyor",
+    "configuration": {
+      "add": "Profil ekle",
+      "apply": "Uygulamayı ilişkilendir",
+      "copy": "Profili kopyala",
+      "export": "Profili dışa aktar",
+      "import": "Profili içe aktar",
+      "local": "Yerel profiller",
+      "share": "Profili paylaş"
+    },
     "disconnect": "Bağlantıyı Kes",
     "expTools": "Genişletme Araçları",
     "fr_firmware": "Alıcı Güncellemesi",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Tuş Düzeni",
     "keyboard_test": "Anahtar Testi",
     "keyset": "Action",
+    "lang": "Dil seçin",
+    "manual": "Kullanım kılavuzu",
+    "oldversion": "Eski sürüm",
     "scroll": "Gelişmiş Kaydırma",
     "setting": "Ayarlar",
+    "superkey": "Gelişmiş tuşlar",
     "switchSetting": "Anahtar Ayarı"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Karmaşık kablosuz ortamlarda bağlantı kararlılığını artırır. 2.4G sinyalinde yoğun parazit olduğunda açılması önerilir.",
+      "title": "Parazit Önleme Modu"
+    },
     "batteryLife": "pil ömrü",
     "common": {
       "disableKey": "Bu düğmeyi devre dışı bırakmak istediğinizden emin misiniz?",
@@ -1443,17 +1499,81 @@
       "title": "Dinamik DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "Temel tuşlar",
+      "tab_system": "Sistem"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "İşlem Merkezi",
+      "key_app_expose": "App Exposé",
+      "key_backward": "Geri",
+      "key_brightness_down": "Parlaklığı Azalt",
+      "key_brightness_up": "Parlaklığı Artır",
+      "key_calculator": "Hesap Makinesi",
+      "key_clipboard": "Pano",
+      "key_control_center": "Mission Control",
+      "key_copy": "Kopyala",
+      "key_cut": "Kes",
+      "key_dictation": "Dikte",
+      "key_emoji": "Emoji",
+      "key_forward": "İleri",
+      "key_input_language": "Giriş Yöntemini Değiştir",
+      "key_keyboard_shortcut": "Özel Kısayol",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Ekranı Kilitle",
+      "key_media_control": "Oynat/Duraklat",
+      "key_media_next": "Sonraki Parça",
+      "key_media_previous": "Önceki Parça",
+      "key_middle_click": "Orta Tık",
+      "key_mute": "Sessiz",
+      "key_my_computer": "Bu bilgisayar",
+      "key_new_browser_tab": "Yeni Tarayıcı Sekmesi",
+      "key_no_action": "İşlem Yok",
+      "key_open_app": "Spotlight",
+      "key_paste": "Yapıştır",
+      "key_rotate_left": "Sola Döndür",
+      "key_rotate_right": "Sağa Döndür",
+      "key_scale_down": "Uzaklaştır",
+      "key_scale_resize": "Yakınlaştırmayı Sıfırla",
+      "key_scale_up": "Yakınlaştır",
+      "key_screenshot": "Ekran Görüntüsü",
+      "key_shift_down": "Aşağı Kaydır",
+      "key_shift_left": "Sola Kaydır",
+      "key_shift_right": "Sağa Kaydır",
+      "key_shift_up": "Yukarı Kaydır",
+      "key_show_desktop": "Masaüstünü Göster/Gizle",
+      "key_start_menu": "Başlat Menüsü",
+      "key_switch_app": "Uygulama Değiştir",
+      "key_switch_app_left": "Soldaki Uygulamaya Geç",
+      "key_switch_app_right": "Sağdaki Uygulamaya Geç",
+      "key_task_view": "Görev Görünümü",
+      "key_undo": "Geri Al",
+      "key_virtual_desktop_left": "Soldaki Masaüstüne Geç",
+      "key_virtual_desktop_right": "Sağdaki Masaüstüne Geç",
+      "key_volume_down": "Sesi Azalt",
+      "key_volume_up": "Sesi Artır",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Pencereyi Kapat",
+      "key_window_left": "Sol Masaüstü",
+      "key_window_maximize": "Pencereyi Ekranı Kapla",
+      "key_window_minimize": "Pencereyi Simge Durumuna Küçült",
+      "key_window_right": "Sağ Masaüstü",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "Uygulama Kontrolü",
+      "tab_custom": "Özel",
+      "tab_media_control": "Medya Kontrolü",
+      "tab_other_actions": "Diğer İşlemler",
+      "tab_recommended": "Önerilen",
+      "tab_scale_rotate": "Yakınlaştır/Döndür",
+      "tab_translation": "Kaydır",
+      "tab_virtual_desktop": "Sanal Masaüstleri",
+      "tab_window_arrange": "Pencere Kontrolü",
+      "tab_window_control": "Pencere Kontrolü",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Derin",
       "distinguish_key": "Bağımsız sol/sağ düğmeler",
       "gear": "kademe",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Titreşim gücünü ayarlayın.",
       "motor_trigger": "Dokunsal Geri Bildirim",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Sağ düğme",
       "rt_desc": "Bırakma ve yeniden tetikleme için gereken hareket mesafesini ayarlayın.",
       "rt_tip1": "Rapid Trigger:</br>İlk tıklama algılandıktan sonra düğmeyi ayarlanan mesafe kadar kaldırdığınızda bırakılmış sayılır, ardından ayarlanan mesafe kadar bastığınızda yeni bir tıklama tetiklenir. Düğmeyi tamamen bırakmanız gerekmez.</br>Aktivasyon, ilk tıklama için ne kadar derine basacağınızı belirler. Rapid Trigger ise bırakma ve yeniden tetikleme için gereken hareket mesafesini belirler.",
       "rt_tip2": "Ortak Mesafe Sınırı:</br>Aktivasyon mesafesi ile Rapid Trigger mesafesi ayarlarının toplamı toplam mesafeyi aşamaz (örneğin, toplam mesafe 12 kademe ve aktivasyon mesafesi 5 kademe olarak ayarlanmışsa, Rapid Trigger mesafesi en fazla 7 kademe olarak ayarlanabilir).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Fare Düğmeleri",
       "title": "Fare Düğmesi Tetikleme Ayarları",
       "travel_easy": "Kolay tetiklenir",
@@ -1515,9 +1638,14 @@
       "email": "Posta",
       "fn": "Fn",
       "forward": "İleri",
+      "gesture": "Hareket Düğmesi",
       "he": "Optik / Manyetik mikro anahtar",
       "home": "Masaüstünü Göster",
       "homePage": "Ana Sayfayı Aç",
+      "km1": "Yukarı Kaydır",
+      "km2": "Aşağı Kaydır",
+      "km3": "Sola Kaydır",
+      "km4": "Sağa Kaydır",
       "launchPad": "Launchpad",
       "left": "Sol Tıkla",
       "leftClick": "Sol Tıklama",
@@ -1535,6 +1663,7 @@
       "loopDpi": "DPI Döngüsü",
       "loopOpticalMagnetic": "Optik Manyetik Döngü",
       "loopPollingRate": "Sorgulama Hızı Döngüsü",
+      "loopProfile": "Cycle Profile",
       "middle": "Orta Tıklama",
       "middleClick": "Orta Tıklama",
       "modeToggleAll": "Optik / Manyetik Döngüsü",
@@ -1597,6 +1726,7 @@
       "rate": "Oran"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "Yanıp sönen neon ışıklar",
       "fullColorCycle": "Tam Renk Döngüsü",
@@ -1612,6 +1742,8 @@
       "dpi": "DPI Ayarları",
       "gestures": "Gesture",
       "he": "MagOptic Modu",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Özelleştir",
       "light": "Işık",
       "macro": "Makro ayarı",
@@ -1620,6 +1752,15 @@
       "sys": "Gelişmiş"
     },
     "mouse": "Fare",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Ofis",
       "fps20k": "Sensör Örnekleme Modu",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "Gelişmiş Modda, her tuş için ayrı ayrı bağımsız bir yanıt gecikmesi ayarlayabilirsiniz.",
       "angleDesc": "Hafif eğik tutulan bir farenin yatay eksende hala hassas bir şekilde izlemesi için fare sensör açısını ayarlayın.",
       "delayDesc": "Hızlı fare tıklamalarından/titremelerinden kaynaklanan yanlış tetiklemeleri önlemek için gecikme ayarlayın.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Buna tıklamak, cihazınızın mevcut ayarlarını siler ve fabrika ayarlarına geri yükler",
       "fps20kDesc": "Fare sensörü, mouse pad yüzeyinin saniyede 20.000 kare görüntüsünü yakalayarak fare hareketleri için doğru ve gecikmesiz izleme sağlar.",
       "indicatorDesc": "Bu anahtar yalnızca normal pil seviyesinin gösterimini kontrol eder ve düşük pil uyarılarını etkilemez.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Örneğin: 4 numaralı tuş \"hareket moduna\" atandığında ve çıktı alınacak istenen tuş değeri \"trackball\" sütununa bağlandığında, 4 numaralı tuşa basıp trackball'ı yukarı, aşağı, sola veya sağa kaydırarak ayarlanan tuş değeri çıktı alınabilir.",
       "held": "Basılı tutulurken",
       "heldTerm": "{{ms}} ms'den uzun basılı tutun",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Düğme bu işlevi ayarlayamaz",
       "layerDesc1": "0-7 katmanı destekler ve her katmanın tuşları farklı açılar ve işlevler bağlanacak şekilde ayarlanabilir.",
       "layerDesc2": "Örneğin, katman 0'daki 4 numaralı tuş \"yukarı ve aşağı kaydırma\"ya, katman 1'deki 4 numaralı tuş ise \"sekiz yönlü geçiş\"e bağlanabilir.",

@@ -1,4 +1,4 @@
-# Hyper and Meh repair — Launcher V1.5.5
+# Hyper and Meh repair — Launcher V1.5.6
 
 ## Run on macOS
 
@@ -16,7 +16,7 @@ Connect your keyboard yourself. In the key selector's **Special** category choos
 
 ## Finding and evidence
 
-The original shared converter (webpack module **44148**, main bundle `main.9ac9d4627bb69ceb.js`) ORs modifier masks with the basic key. `HYPR(KC_NO)` becomes `0x0F00`; `MEH(KC_NO)` becomes `0x0700`. Nested `C(S(A(G(KC_NO))))` has the same result. That behavior is executable and reproduced by regression tests.
+The original shared converter (webpack module **44148**, main bundle `main.feac53d244a9d2a4.js`) ORs modifier masks with the basic key. `HYPR(KC_NO)` becomes `0x0F00`; `MEH(KC_NO)` becomes `0x0700`. Nested `C(S(A(G(KC_NO))))` has the same result. That behavior is executable and reproduced by regression tests.
 
 Keychron ZMK firmware accepts QMK-format 16-bit codes through its Launcher bridge. For QK_MODS, it translates the upper modifier mask into ZMK's encoded modifier field and retains the low-byte basic key. ZMK classifies the modifiers as **explicit** when that basic key is a modifier (`0xE0`–`0xE7`); otherwise they are **implicit**. Its HID handler replaces implicit modifiers on the next key press. KC_NO therefore explains the reported sequence: all modifiers appear, remain while idle, then disappear before J or Space.
 
@@ -29,7 +29,7 @@ Source evidence:
 - [QMK action handling](https://github.com/qmk/qmk_firmware/blob/master/quantum/action.c), ACT_LMODS/ACT_RMODS handling around lines 383–405; [QMK modifier bitmask operations](https://github.com/qmk/qmk_firmware/blob/master/quantum/action_util.c).
 - [ZMK modifier documentation](https://zmk.dev/docs/keymaps/modifiers); [B11 Pro specifications](https://www.keychron.com/products/keychron-b11-pro-ultra-slim-wireless-foldable-keyboard) identify ZMK firmware. The exact installed B11 firmware has not been inspected.
 
-This establishes a credible source-level cause for Keychron ZMK. QMK already treats KC_NO modifier-only bindings as held modifiers, so the same symptom on an actual QMK device would need further diagnosis. There is no evidence here that every affected model runs ZMK or that firmware was recently changed. No older Launcher was acquired, so the historical commit that introduced the regression remains unknown. The user confirmed on December 9, 2026 that the patched application works on their hardware. The exact model/firmware and separate Hyper/Meh event logs were not recorded, so broader model compatibility is not claimed.
+This establishes a credible source-level cause for Keychron ZMK. QMK already treats KC_NO modifier-only bindings as held modifiers, so the same symptom on an actual QMK device would need further diagnosis. There is no evidence here that every affected model runs ZMK or that firmware was recently changed. No older Launcher was acquired, so the historical commit that introduced the regression remains unknown. The user confirmed on December 9, 2026 that the V1.5.5 patch works on their hardware. This branch ports that change to V1.5.6; V1.5.6 itself has not been physically validated. The exact model/firmware and separate Hyper/Meh event logs were not recorded, so broader model compatibility is not claimed.
 
 ## Small patch and firmware considerations
 
@@ -45,9 +45,9 @@ Only those two modifier-only values are normalized. Modified regular keys such a
 ## Trace through the supplied application
 
 1. Layout JSON loads into `44148.setJson`; the patch adds two Special presets.
-2. Keyboard UI (chunk `554.15af81c42dc78195.js`) calls `exchangeKeys` with the selected symbolic code. The shared `code2Byte`/`advancedStringToKeycode` path normalizes the two numeric results.
+2. Keyboard UI (chunk `147.c608463df8e2f72b.js`) calls `exchangeKeys` with the selected symbolic code. The shared `code2Byte`/`advancedStringToKeycode` path normalizes the two numeric results.
 3. Protocol table selector **13814** chooses legacy/default, 10, 11, or 12/13 QMK enums. It does not select native ZMK encodings. The detection path reads VIA protocol and JSON version, product VID/PID, and device features. Base, HE, SCREEN and receiver/transceiver implementations are distinct; firmware-family identification is not supplied by the VIA version.
-4. The base keyboard implementations (`ve` and `Ge` in the main bundle) build a 32-byte report: `[0x05, layer, row, col, code>>8, code&255, ...zeros]`. Hyper on layer 0 row 1 col 2 is `[05 00 01 02 0f e0 ...]`. Their `setKeyMap` numeric path also normalizes legacy import values.
+4. The base keyboard implementations (`K` and `Fe` in the main bundle) build a 32-byte report: `[0x05, layer, row, col, code>>8, code&255, ...zeros]`. Hyper on layer 0 row 1 col 2 is `[05 00 01 02 0f e0 ...]`. Their `setKeyMap` numeric path also normalizes legacy import values.
 5. Keyboard writes go through the existing transceiver queue to `HIDDevice.sendReport`, report ID 0. The patch does not change packet layout, checksums, queueing or transport.
 6. Readback reconstructs big-endian keycodes, then calls `code2Key`, which labels both versions correctly while retaining the raw numeric value for inspection. It does not silently rewrite devices on reads.
 7. The real UI exports `{id,keymap,version,MD5}` with numeric `{row,col,val}` entries and restores them using `setKeyMap`. Corrected codes survive byte-exactly; legacy Hyper/Meh numeric imports are upgraded at the write boundary. The actual export/import handlers and MD5 rejection are exercised in tests.
@@ -55,9 +55,9 @@ Only those two modifier-only values are normalized. Modified regular keys such a
 
 ## Preservation, patching and rollback
 
-Before any bundle edits, a complete untouched copy of the supplied web application was saved in `.launcher-original/web-bundle/` (22 MB, ignored by Git). Original main bundle SHA-256:
+The original V1.5.5 checkout retains its untouched snapshot. This separate branch contains the official V1.5.6 web application retrieved on December 9, 2026. Its patch script saves a separate local snapshot in `.launcher-original/web-bundle/` before changing the main bundle. Original main bundle SHA-256:
 
-`05ce845d107c26905523db50467abc6a7efeb4a206732d5da3402596e6e47971`
+`b3c701c200f531249045fb75e0587490aee555a8c80f6066854ff4549ec10bc8`
 
 ```sh
 node scripts/patch-hyper-meh.mjs verify
@@ -65,7 +65,7 @@ node scripts/patch-hyper-meh.mjs rollback
 node scripts/patch-hyper-meh.mjs apply
 ```
 
-Reload Chrome after switching. Rollback restores the original main bundle byte for byte; the local server and optional diagnostics stay available for comparison. On a fresh clone, the ignored backup is absent. The script can reconstruct the original main bundle by reversing each exact replacement and verifying the original SHA-256. `apply` creates a snapshot with that recovered original main; `verify` and `rollback` also work without the backup. The original local 22 MB snapshot remains untouched. Each replacement must occur exactly once. Already-patched application is idempotent; edited, unknown or upgraded bundles are rejected. Rollback also rejects unrelated edits instead of overwriting them. Keep the original snapshot for future comparisons.
+Reload Chrome after switching. Rollback restores the original main bundle byte for byte; the local server and optional diagnostics stay available for comparison. On a fresh clone, the ignored backup is absent. The script can reconstruct the original main bundle by reversing each exact replacement and verifying the original SHA-256. `apply` creates a snapshot with that recovered original main; `verify` and `rollback` also work without the backup. The local pre-patch snapshot remains untouched. Each replacement must occur exactly once. Already-patched application is idempotent; edited, unknown or upgraded bundles are rejected. Rollback also rejects unrelated edits instead of overwriting them. Keep the original snapshot for future comparisons.
 
 The new Chrome path serves only this checkout's bundle and a temporary empty API cache with `forceOffline=true`. It does not start Electron, run the sync script, consult an auto-updated user vault, or fetch fallback data. Launcher resource URLs are localized in responses; telemetry endpoints are local no-ops. CSP permits only same-origin resource/network connections, blocks workers/service workers and external scripts. No service worker was present in the supplied bundle. Missing definitions remain missing; the B11 metadata addition is explicitly recorded in `docs/b11-cache-provenance.json`. The original Linux Electron entrypoint still has its original update behavior: use **start-macos.command** for the pinned repair. Running `npm run sync` explicitly can replace bundled files and is outside this pinned path.
 

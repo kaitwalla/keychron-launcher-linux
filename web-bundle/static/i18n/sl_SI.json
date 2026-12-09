@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Hitro",
+      "slow": "Počasi",
+      "tip": "Prilagodi hitrost drsenja vsebine, ko drsite s sledilno kroglico.",
+      "title": "Hitrost drsenja s sledilno kroglico"
     },
     "common": {
       "notice": "Obvestilo:"
@@ -61,8 +61,8 @@
       "keepLayer": "Način urejanja plasti"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Če to možnost izklopite, bodo onemogočene vse funkcije sledilne kroglice.",
+      "title": "Funkcije sledilne kroglice"
     },
     "trackballLayer": {
       "switchTip": "1. Sledilna kroglica privzeto upravlja kazalec\\n2. Ko je funkcija vklopljena, lahko plasti preklapljate tako, da sledilno kroglico zavrtite za nastavljeno razdaljo; po določenem času nedejavnosti se samodejno vrne običajna plast\\n    (Prilagodite jo v razdelku »Snap Action« → Sledilna kroglica)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Prenos vdelane programske opreme (firmware) ni uspel",
     "flashSuccess": "Strojna programska oprema je bila uspešno posodobljena",
+    "history": "Zgodovina firmwara",
     "info": {
       "currentVersion": "Trenutna različica",
       "latestVersion": "Zadnja različica",
       "updateSize": "Velikost firmware",
       "updateTime": "Zadnja posodobitev"
+    },
+    "list": {
+      "action": "Dejanje",
+      "back": "Vrni se na to različico",
+      "current": "Trenutna različica",
+      "desc": "Podrobnosti posodobitve",
+      "updatetime": "Datum posodobitve",
+      "version": "Številka različice"
     },
     "mouse": {
       "step1_hid_device": "Pritisnite črkovne tipke K, E in Y na tipkovnici v zaporedju. Ko se prikaže obvestilo o povezavi HID naprave, nadaljujte z naslednjim korakom."
@@ -709,6 +718,7 @@
     "update_available": "Na voljo je nova različica strojne programske opreme",
     "update_latest": "To je najnovejša različica strojne programske opreme",
     "update_success": "Posodobitev je bila uspešna, kliknite gumb »Poveži«, da povežete trenutno napravo.",
+    "updating": "Posodobi zdaj",
     "warning": "Prosimo, ne odstranjujte naprave in ne osvežujte strani, da preprečite morebitno poškodbo naprave.",
     "write": "Med zapisovanjem strojne programske opreme"
   },
@@ -791,7 +801,27 @@
       "7": "Prosimo, izberite vrsto vprašanja"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Dodelitve tipk, napredne tipke in nastavitve magnetnih stikal bodo ponastavljene na privzete vrednosti, lokalni profili pa bodo prav tako izbrisani.",
+      "issure": "Ali res želite obnoviti tovarniške nastavitve?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Modifikacijske tipke",
         "press_primary_key": "Pritisnite glavno tipko",
         "primary_key": "Glavna tipka",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Kombinacija tipk"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Posebna tipka",
       "touchpad": "Ploščica za drsenje",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Osvetlitev"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Ciljna plast",
         "layerDesc": "Ob vrtenju sledilne kroglice se preklopi na to plast tipk",
         "layerPlaceholder": "Vnesite 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Najprej odprite „Napredni način“ in vklopite „Funkcije sledilne kroglice“.",
         "reset": "Ponastavi na privzeto",
         "tip": "Ko sledilno kroglico zavrtite za nastavljeno razdaljo, se preklopi na ciljno plast; po izteku časa nedejavnosti se samodejno obnovi prvotna plast",
         "title": "Preklapljanje plasti s sledilno kroglico"
       },
       "maxMods": "Izberete lahko največ dve modifikatorski tipki",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Kazalec",
+        "cursorDesc": "Premikanje kazalca s sledilno kroglico (privzeto).",
+        "gesture": "Geste",
+        "gestureDesc": "Geste sledilne kroglice v štirih smereh.",
+        "layerConflict": "Možnost „Ciljna plast“ v razdelku „Preklapljanje plasti s sledilno kroglico“ je enaka plasti za drsenje ali plasti za geste. Najprej spremenite eno od njiju.",
+        "scroll": "Drsenje",
+        "scrollDesc": "Drsenje po straneh in seznamih.",
+        "tip": "1. Načinom Kazalec, Drsenje in Geste dodelite po eno plast. Aktivna plast določa način delovanja sledilne kroglice.\\n2. Plast za drsenje in plast za geste ne smeta biti enaki možnosti „Ciljna plast“ v razdelku „Preklapljanje plasti s sledilno kroglico“.",
+        "title": "Način sledilne kroglice"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Potrdi",
     "custom": "Po meri {{index}}",
     "custom_shortcut": "Bližnjica po meri",
+    "delete": "Izbriši",
     "dictation": "Nastavitve narekovanja",
     "dictation_desc": "To tipko uporabite za glasovni vnos. Izberite način:",
     "dictation_key": "Narekovanje",
@@ -1093,7 +1126,10 @@
       "1": "Enotno",
       "2": "Dihanje",
       "3": "Odtenk cikla",
-      "4": "Konjske dirke"
+      "4": "Konjske dirke",
+      "5": "Spektralni cikel",
+      "6": "Val",
+      "7": "Način sinhronizacije"
     },
     "effect": "Učinek",
     "effect speed": "Hitrost",
@@ -1253,7 +1289,7 @@
       "title": "Statistika stikal"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Začnite kalibriranje",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Privzeto",
       "gamepad": "Igralni plošček (Gamepad)",
       "gaming": "Igralni način"
@@ -1384,6 +1422,16 @@
     "addconnect": "Dodaj napravo",
     "assist": "Hitri zagon",
     "bluetooth_firmware": "Brezžična strojna programska oprema",
+    "charging": "Polnjenje",
+    "configuration": {
+      "add": "Dodaj profil",
+      "apply": "Poveži aplikacijo",
+      "copy": "Kopiraj profil",
+      "export": "Izvozi profil",
+      "import": "Uvozi profil",
+      "local": "Lokalni profili",
+      "share": "Deli profil"
+    },
     "disconnect": "Prekini povezavo",
     "expTools": "Razširitvena orodja",
     "fr_firmware": "Posodobitev sprejemnika",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Preslikava tipk",
     "keyboard_test": "Preizkus tipke",
     "keyset": "Action",
+    "lang": "Izberi jezik",
+    "manual": "Uporabniški priročnik",
+    "oldversion": "Starejša različica",
     "scroll": "Izboljšano drsenje",
     "setting": "Nastavitve",
+    "superkey": "Napredne tipke",
     "switchSetting": "Nastavitev stikala"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Izboljša stabilnost povezave v zahtevnih brezžičnih okoljih. Priporočamo vklop, kadar je na signalu 2.4G veliko motenj.",
+      "title": "Način zaščite pred motnjami"
+    },
     "batteryLife": "čas delovanja baterije",
     "common": {
       "disableKey": "Ste prepričani, da želite onemogočiti to tipko?",
@@ -1443,17 +1499,81 @@
       "title": "Dinamični DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "Osnovne tipke",
+      "tab_system": "Sistem"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Središče za opravila",
+      "key_app_expose": "Okna aplikacije",
+      "key_backward": "Nazaj",
+      "key_brightness_down": "Zmanjšaj svetlost",
+      "key_brightness_up": "Povečaj svetlost",
+      "key_calculator": "Kalkulator",
+      "key_clipboard": "Odložišče",
+      "key_control_center": "Mission Control",
+      "key_copy": "Kopiraj",
+      "key_cut": "Izreži",
+      "key_dictation": "Narekovanje",
+      "key_emoji": "Čustveni simboli",
+      "key_forward": "Naprej",
+      "key_input_language": "Preklopi način vnosa",
+      "key_keyboard_shortcut": "Bližnjica po meri",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Zakleni zaslon",
+      "key_media_control": "Predvajaj/Premor",
+      "key_media_next": "Naslednja skladba",
+      "key_media_previous": "Prejšnja skladba",
+      "key_middle_click": "Srednji klik",
+      "key_mute": "Utišaj",
+      "key_my_computer": "Ta računalnik",
+      "key_new_browser_tab": "Nov zavihek brskalnika",
+      "key_no_action": "Brez dejanja",
+      "key_open_app": "Spotlight",
+      "key_paste": "Prilepi",
+      "key_rotate_left": "Zavrti levo",
+      "key_rotate_right": "Zavrti desno",
+      "key_scale_down": "Pomanjšaj",
+      "key_scale_resize": "Ponastavi povečavo",
+      "key_scale_up": "Povečaj",
+      "key_screenshot": "Posnetek zaslona",
+      "key_shift_down": "Premakni dol",
+      "key_shift_left": "Premakni levo",
+      "key_shift_right": "Premakni desno",
+      "key_shift_up": "Premakni gor",
+      "key_show_desktop": "Pokaži/skrij namizje",
+      "key_start_menu": "Meni »Start«",
+      "key_switch_app": "Preklop aplikacij",
+      "key_switch_app_left": "Preklopi na levo aplikacijo",
+      "key_switch_app_right": "Preklopi na desno aplikacijo",
+      "key_task_view": "Pogled opravil",
+      "key_undo": "Razveljavi",
+      "key_virtual_desktop_left": "Preklopi na levo namizje",
+      "key_virtual_desktop_right": "Preklopi na desno namizje",
+      "key_volume_down": "Zmanjšaj glasnost",
+      "key_volume_up": "Povečaj glasnost",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Zapri okno",
+      "key_window_left": "Namizje levo",
+      "key_window_maximize": "Povečaj okno",
+      "key_window_minimize": "Pomanjšaj okno",
+      "key_window_right": "Namizje desno",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "Upravljanje aplikacij",
+      "tab_custom": "Po meri",
+      "tab_media_control": "Upravljanje predstavnosti",
+      "tab_other_actions": "Druga dejanja",
+      "tab_recommended": "Priporočeno",
+      "tab_scale_rotate": "Povečava/Vrtenje",
+      "tab_translation": "Premikanje",
+      "tab_virtual_desktop": "Navidezna namizja",
+      "tab_window_arrange": "Upravljanje oken",
+      "tab_window_control": "Upravljanje oken",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Globoko",
       "distinguish_key": "Neodvisni levi/desni gumb",
       "gear": "stopnja",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Nastavite jakost vibracije.",
       "motor_trigger": "Haptični odziv",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Desni gumb",
       "rt_desc": "Nastavite, kolikšen premik je potreben za sprostitev in ponovno sprožitev.",
       "rt_tip1": "Rapid Trigger:</br>Po zaznanem prvem kliku se gumb sprosti, ko se dvigne za nastavljeno razdaljo, s ponovnim pritiskom za nastavljeno razdaljo pa sprožite nov klik. Gumba vam ni treba povsem spustiti.</br>Razdalja sprožitve določa, kako globoko morate pritisniti za prvi klik. Rapid Trigger določa, kolikšen premik je potreben za sprostitev in ponovno sprožitev.",
       "rt_tip2": "Skupna omejitev hoda:</br>Vsota nastavljene razdalje sprožitve in razdalje Rapid Trigger ne sme presegati celotnega hoda (če na primer celotni hod znaša 12 stopenj in je razdalja sprožitve nastavljena na 5 stopenj, lahko Rapid Trigger nastavite največ na 7 stopenj).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Gumbi miške",
       "title": "Nastavitve sprožitve gumbov miške",
       "travel_easy": "Lahka sprožitev",
@@ -1515,9 +1638,14 @@
       "email": "Pošta",
       "fn": "Fn",
       "forward": "Naprej",
+      "gesture": "Gumb za kretnje",
       "he": "Optični/magnetni mikropremik",
       "home": "Prikaži namizje",
       "homePage": "Odpri domačo stran",
+      "km1": "Pomakni navzgor",
+      "km2": "Pomakni navzdol",
+      "km3": "Pomakni levo",
+      "km4": "Pomakni desno",
       "launchPad": "Launchpad",
       "left": "Levi klik",
       "leftClick": "Levi klik",
@@ -1535,6 +1663,7 @@
       "loopDpi": "Kroženje DPI",
       "loopOpticalMagnetic": "Kroženje optično-magnetnega",
       "loopPollingRate": "Kroženje frekvence poizvedovanja",
+      "loopProfile": "Cycle Profile",
       "middle": "Srednji klik",
       "middleClick": "Srednji klik",
       "modeToggleAll": "Preklop optično/magnetno",
@@ -1597,6 +1726,7 @@
       "rate": "Hitrost"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "Utripljajoče neonske luči",
       "fullColorCycle": "Cikel vseh barv",
@@ -1612,6 +1742,8 @@
       "dpi": "Nastavitve DPI",
       "gestures": "Gesture",
       "he": "Način MagOptic",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Prilagodi",
       "light": "Svetloba",
       "macro": "Nastavitev makra",
@@ -1620,6 +1752,15 @@
       "sys": "Napredno"
     },
     "mouse": "Miška",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Pisarna",
       "fps20k": "Način vzorčenja senzorja",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "V naprednem načinu lahko za vsako tipko posebej nastavite neodvisno zakasnitev odziva.",
       "angleDesc": "Prilagodite kot senzorja miške, tako da miška, ki jo držite rahlo nagnjeno, še vedno natančno sledi po vodoravni osi.",
       "delayDesc": "Nastavite zakasnitev, da preprečite napačne sprožitve zaradi hitrih klikov/tresenja miške.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "S klikom na to boste izbrisali trenutne nastavitve naprave in jo obnovili na tovarniške privzete vrednosti",
       "fps20kDesc": "Senzor miške zajame 20.000 sličic površine podloge na sekundo, kar zagotavlja natančno sledenje gibov miške brez zaostanka.",
       "indicatorDesc": "To stikalo nadzoruje le prikaz običajne napolnjenosti baterije in ne vpliva na opozorila o nizki napolnjenosti.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Na primer: Ko je tipki 4 dodeljen »način gest« in je želena izhodna vrednost tipke povezana v stolpcu »sledilna kroglica«, lahko s pritiskom tipke 4 in drsenjem sledilne kroglice navzgor, navzdol, levo ali desno izpišete nastavljeno vrednost tipke.",
       "held": "Med pridržanjem",
       "heldTerm": "Pridržite dlje kot {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Vrtljivi gumb ne more nastaviti te funkcije",
       "layerDesc1": "Podpira 0–7 plasti, tipke vsake plasti pa je mogoče nastaviti za povezavo z različnimi koti in funkcijami.",
       "layerDesc2": "Na primer, tipko 4 na plasti 0 lahko povežete z »drsenjem navzgor in navzdol«, tipko 4 na plasti 1 pa z »osemsmernim preklapljanjem«.",

@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Rýchlo",
+      "slow": "Pomaly",
+      "tip": "Nastavuje rýchlosť posúvania obsahu trackballom.",
+      "title": "Rýchlosť posúvania trackballom"
     },
     "common": {
       "notice": "Upozornenie:"
@@ -61,8 +61,8 @@
       "keepLayer": "Režim úpravy vrstiev"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Vypnutím tejto možnosti deaktivujete všetky funkcie trackballu.",
+      "title": "Funkcie trackballu"
     },
     "trackballLayer": {
       "switchTip": "1. Trackball predvolene ovláda kurzor\\n2. Po zapnutí môžete prepínať vrstvy otočením trackballu o nastavenú vzdialenosť; po určitom čase nečinnosti sa automaticky obnoví bežná vrstva\\n    (Nastavenie upravíte v časti „Snap Action“ → Trackball)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Zariadenie",
     "flashSuccess": "Firmvér bol úspešne aktualizovaný",
+    "history": "História firmvéru",
     "info": {
       "currentVersion": "Aktuálna verzia",
       "latestVersion": "Najnovšia verzia",
       "updateSize": "Veľkosť firmvéru",
       "updateTime": "Posledná aktualizácia"
+    },
+    "list": {
+      "action": "Akcia",
+      "back": "Vrátiť sa k tejto verzii",
+      "current": "Aktuálna verzia",
+      "desc": "Podrobnosti aktualizácie",
+      "updatetime": "Dátum aktualizácie",
+      "version": "Číslo verzie"
     },
     "mouse": {
       "step1_hid_device": "Postupne stlačte klávesy K, E, Y na klávesnici a pokračujte ďalším krokom, keď sa zobrazí výzva na pripojenie zariadenia HID."
@@ -709,6 +718,7 @@
     "update_available": "Je k dispozícii aktualizovateľná verzia firmvéru",
     "update_latest": "Toto je najnovšia verzia firmvéru",
     "update_success": "Aktualizácia úspešná, kliknite na tlačidlo „Pripojiť“ na pripojenie aktuálneho zariadenia.",
+    "updating": "Aktualizovať teraz",
     "warning": "Neodstraňujte zariadenie ani neobnovujte stránku, aby nedošlo k potenciálnemu poškodeniu zariadenia.",
     "write": "Prebieha zápis firmvéru"
   },
@@ -791,7 +801,27 @@
       "7": "Vyberte typ otázky"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Priradenia klávesov, pokročilé klávesy a nastavenia magnetických spínačov sa obnovia na predvolené hodnoty a miestne profily sa tiež vymažú.",
+      "issure": "Naozaj chcete obnoviť výrobné nastavenia?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Modifikačné klávesy",
         "press_primary_key": "Stlačte hlavný kláves",
         "primary_key": "Hlavný kláves",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Klávesová kombinácia"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Špeciálne klávesy",
       "touchpad": "Rolovací panel",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Svetlo"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Cieľová vrstva",
         "layerDesc": "Pri otáčaní trackballom sa prepne na túto vrstvu klávesov",
         "layerPlaceholder": "Zadajte 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Najprv prejdite do ponuky „Pokročilý režim“ a zapnite „Funkcie trackballu“.",
         "reset": "Obnoviť predvolené",
         "tip": "Po otočení trackballu o nastavenú vzdialenosť sa prepne na cieľovú vrstvu; po uplynutí času nečinnosti sa automaticky obnoví pôvodná vrstva",
         "title": "Prepínanie vrstiev trackballom"
       },
       "maxMods": "Môžete vybrať najviac dva modifikátorové klávesy",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Kurzor",
+        "cursorDesc": "Pohyb kurzora trackballom (predvolené).",
+        "gesture": "Gestá",
+        "gestureDesc": "Gestá trackballu v štyroch smeroch.",
+        "layerConflict": "„Cieľová vrstva“ v časti „Prepínanie vrstiev trackballom“ je rovnaká ako vrstva posúvania alebo gest. Najprv jednu z nich zmeňte.",
+        "scroll": "Posúvanie",
+        "scrollDesc": "Posúvanie stránok a zoznamov.",
+        "tip": "1. Každému z režimov Kurzor, Posúvanie a Gestá priraďte vrstvu. Aktívna vrstva určuje režim trackballu.\\n2. Vrstvy posúvania a gest nesmú byť rovnaké ako „Cieľová vrstva“ v časti „Prepínanie vrstiev trackballom“.",
+        "title": "Režim trackballu"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Potvrdiť",
     "custom": "Vlastný {{index}}",
     "custom_shortcut": "Vlastná skratka",
+    "delete": "Odstrániť",
     "dictation": "Nastavenia diktovania",
     "dictation_desc": "Tento kláves použite na hlasový vstup. Vyberte spôsob:",
     "dictation_key": "Diktovanie",
@@ -1093,7 +1126,10 @@
       "1": "Plná",
       "2": "Dýchanie",
       "3": "Cyklus odtieňov",
-      "4": "Preteky koní"
+      "4": "Preteky koní",
+      "5": "Cyklus spektra",
+      "6": "Vlna",
+      "7": "Režim synchronizácie"
     },
     "effect": "Efekt",
     "effect speed": "Rýchlosť",
@@ -1253,7 +1289,7 @@
       "title": "Štatistika spínačov"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Spustiť kalibráciu",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Predvolené",
       "gamepad": "Gamepad",
       "gaming": "Herný"
@@ -1384,6 +1422,16 @@
     "addconnect": "Pridať zariadenie",
     "assist": "Rýchly štart",
     "bluetooth_firmware": "Bezdrôtový firmvér",
+    "charging": "Nabíjanie",
+    "configuration": {
+      "add": "Pridať profil",
+      "apply": "Prepojiť aplikáciu",
+      "copy": "Kopírovať profil",
+      "export": "Exportovať profil",
+      "import": "Importovať profil",
+      "local": "Lokálne profily",
+      "share": "Zdieľať profil"
+    },
     "disconnect": "Odpojiť",
     "expTools": "Rozširujúce nástroje",
     "fr_firmware": "Aktualizácia prijímača",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Mapa klávesov",
     "keyboard_test": "Test klávesov",
     "keyset": "Action",
+    "lang": "Vyberte jazyk",
+    "manual": "Používateľská príručka",
+    "oldversion": "Staršia verzia",
     "scroll": "Rozšírené rolovanie",
     "setting": "Nastavenia",
+    "superkey": "Pokročilé klávesy",
     "switchSetting": "Možnosti"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Zlepšuje stabilitu pripojenia v zložitom bezdrôtovom prostredí. Odporúčame zapnúť pri silnom rušení signálu 2.4G.",
+      "title": "Režim ochrany proti rušeniu"
+    },
     "batteryLife": "výdrž batérie",
     "common": {
       "disableKey": "Naozaj chcete vypnúť toto tlačidlo?",
@@ -1443,17 +1499,81 @@
       "title": "Dynamické DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "Základné klávesy",
+      "tab_system": "Systém"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Centrum akcií",
+      "key_app_expose": "Okná aplikácie",
+      "key_backward": "Späť",
+      "key_brightness_down": "Znížiť jas",
+      "key_brightness_up": "Zvýšiť jas",
+      "key_calculator": "Kalkulačka",
+      "key_clipboard": "Schránka",
+      "key_control_center": "Mission Control",
+      "key_copy": "Kopírovať",
+      "key_cut": "Vystrihnúť",
+      "key_dictation": "Diktovanie",
+      "key_emoji": "Emoji",
+      "key_forward": "Dopredu",
+      "key_input_language": "Prepnúť metódu vstupu",
+      "key_keyboard_shortcut": "Vlastná skratka",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Zamknúť obrazovku",
+      "key_media_control": "Prehrať/Pozastaviť",
+      "key_media_next": "Nasledujúca skladba",
+      "key_media_previous": "Predchádzajúca skladba",
+      "key_middle_click": "Stredné tlačidlo",
+      "key_mute": "Stlmiť",
+      "key_my_computer": "Tento počítač",
+      "key_new_browser_tab": "Nová karta prehliadača",
+      "key_no_action": "Žiadna akcia",
+      "key_open_app": "Spotlight",
+      "key_paste": "Vložiť",
+      "key_rotate_left": "Otočiť doľava",
+      "key_rotate_right": "Otočiť doprava",
+      "key_scale_down": "Oddialiť",
+      "key_scale_resize": "Obnoviť priblíženie",
+      "key_scale_up": "Priblížiť",
+      "key_screenshot": "Snímka obrazovky",
+      "key_shift_down": "Posunúť nadol",
+      "key_shift_left": "Posunúť doľava",
+      "key_shift_right": "Posunúť doprava",
+      "key_shift_up": "Posunúť nahor",
+      "key_show_desktop": "Zobraziť/skryť plochu",
+      "key_start_menu": "Ponuka Štart",
+      "key_switch_app": "Prepnúť aplikácie",
+      "key_switch_app_left": "Prepnúť na aplikáciu vľavo",
+      "key_switch_app_right": "Prepnúť na aplikáciu vpravo",
+      "key_task_view": "Zobrazenie úloh",
+      "key_undo": "Vrátiť späť",
+      "key_virtual_desktop_left": "Prepnúť na plochu vľavo",
+      "key_virtual_desktop_right": "Prepnúť na plochu vpravo",
+      "key_volume_down": "Znížiť hlasitosť",
+      "key_volume_up": "Zvýšiť hlasitosť",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Zavrieť okno",
+      "key_window_left": "Plocha vľavo",
+      "key_window_maximize": "Maximalizovať okno",
+      "key_window_minimize": "Minimalizovať okno",
+      "key_window_right": "Plocha vpravo",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "Ovládanie aplikácií",
+      "tab_custom": "Vlastné",
+      "tab_media_control": "Ovládanie médií",
+      "tab_other_actions": "Ďalšie akcie",
+      "tab_recommended": "Odporúčané",
+      "tab_scale_rotate": "Priblíženie/Otočenie",
+      "tab_translation": "Posun",
+      "tab_virtual_desktop": "Virtuálne plochy",
+      "tab_window_arrange": "Ovládanie okien",
+      "tab_window_control": "Ovládanie okien",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Hlboké",
       "distinguish_key": "Nezávislé ľavé/pravé tlačidlá",
       "gear": "úroveň",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Nastavte silu vibrácií.",
       "motor_trigger": "Haptická odozva",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Pravé tlačidlo",
       "rt_desc": "Nastavte vzdialenosť pohybu potrebnú na uvoľnenie a opätovné spustenie.",
       "rt_tip1": "Rapid Trigger:</br>Po zaznamenaní prvého kliknutia sa tlačidlo uvoľní, keď sa zdvihne o nastavenú vzdialenosť, a ďalšie kliknutie vyvoláte jeho opätovným stlačením o nastavenú vzdialenosť. Tlačidlo nemusíte úplne uvoľniť.</br>Aktivačná vzdialenosť určuje, ako hlboko treba stlačiť pri prvom kliknutí. Rapid Trigger určuje, o koľko treba tlačidlom pohnúť na uvoľnenie a opätovné spustenie.",
       "rt_tip2": "Spoločný limit zdvihu:</br>Súčet nastavenej aktivačnej vzdialenosti a vzdialenosti Rapid Trigger nesmie prekročiť celkový zdvih (ak je napríklad celkový zdvih 12 úrovní a aktivačná vzdialenosť je nastavená na 5 úrovní, Rapid Trigger možno nastaviť najviac na 7 úrovní).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Tlačidlá myši",
       "title": "Nastavenia spúšťania tlačidiel myši",
       "travel_easy": "Ľahké spustenie",
@@ -1515,9 +1638,14 @@
       "email": "Pošta",
       "fn": "Fn",
       "forward": "Dopredu",
+      "gesture": "Tlačidlo gest",
       "he": "Optický / magnetický mikrospínač",
       "home": "Zobraziť pracovnú plochu",
       "homePage": "Otvoriť domovskú stránku",
+      "km1": "Scroll Up",
+      "km2": "Posúvanie nadol",
+      "km3": "Scroll Left",
+      "km4": "Posúvanie doprava",
       "launchPad": "Launchpad",
       "left": "Ľavé kliknutie",
       "leftClick": "Ľavé kliknutie",
@@ -1535,6 +1663,7 @@
       "loopDpi": "Cyklovať DPI",
       "loopOpticalMagnetic": "Cyklus optický/magnetický",
       "loopPollingRate": "Cyklovať frekvenciu snímania",
+      "loopProfile": "Cycle Profile",
       "middle": "Stredné kliknutie",
       "middleClick": "Stredné kliknutie",
       "modeToggleAll": "Prepínať optický/magnetický režim",
@@ -1597,6 +1726,7 @@
       "rate": "Rýchlosť"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "Blikajúce neónové svetlá",
       "fullColorCycle": "Plný farebný cyklus",
@@ -1612,6 +1742,8 @@
       "dpi": "Nastavenia DPI",
       "gestures": "Gesture",
       "he": "Režim MagOptic",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Prispôsobiť",
       "light": "Svetlo",
       "macro": "Nastavenie makra",
@@ -1620,6 +1752,15 @@
       "sys": "Pokročilé"
     },
     "mouse": "Myš",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Kancelária",
       "fps20k": "Režim snímania senzora",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "V pokročilom režime môžete pre každú klávesu jednotlivo nastaviť nezávislé oneskorenie odozvy.",
       "angleDesc": "Upravte uhol senzora myši, aby myš držaná mierne naklonene stále presne sledovala pohyb na horizontálnej osi.",
       "delayDesc": "Nastavte oneskorenie, aby ste predišli chybným spusteniam pri rýchlych kliknutiach/chvení myši.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Kliknutím vymažete aktuálne nastavenia zariadenia a obnovíte ho na továrenské nastavenia",
       "fps20kDesc": "Senzor myši zachytáva 20 000 snímok povrchu podložky za sekundu, čím zabezpečuje presné sledovanie pohybov myši bez oneskorenia.",
       "indicatorDesc": "Tento prepínač ovláda iba zobrazenie bežného stavu batérie a neovplyvňuje upozornenia na nízku batériu.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Napríklad: Keď je klávesa 4 priradená k „režimu gest“ a požadovaná hodnota klávesy na výstup je priradená v stĺpci „trackball“, potom stlačením klávesy 4 a posunutím trackballu nahor, nadol, doľava alebo doprava je možné vyslať nastavenú hodnotu klávesy.",
       "held": "Počas podržania",
       "heldTerm": "Podržte dlhšie ako {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Otočný ovládač nemôže nastaviť túto funkciu",
       "layerDesc1": "Podporuje 0 – 7 vrstiev a klávesy každej vrstvy je možné nastaviť tak, aby priradili rôzne uhly a funkcie.",
       "layerDesc2": "Napríklad klávesu 4 na vrstve 0 je možné priradiť k „rolovaniu nahor a nadol“ a klávesu 4 na vrstve 1 k „osemsmerovému prepínaniu“.",

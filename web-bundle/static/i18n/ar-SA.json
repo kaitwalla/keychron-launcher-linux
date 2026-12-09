@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "سريع",
+      "slow": "بطيء",
+      "tip": "يضبط سرعة تمرير المحتوى باستخدام كرة التتبع.",
+      "title": "سرعة التمرير بكرة التتبع"
     },
     "common": {
       "notice": "ملاحظة:"
@@ -61,8 +61,8 @@
       "keepLayer": "وضع تحرير الطبقات"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "يؤدي إيقاف هذا الخيار إلى تعطيل جميع وظائف كرة التتبع.",
+      "title": "وظائف كرة التتبع"
     },
     "trackballLayer": {
       "switchTip": "1. تتحكم كرة التتبع في المؤشر افتراضيًا\\n2. عند تشغيل هذه الميزة، يؤدي تدوير كرة التتبع لمسافة مخصّصة إلى تبديل الطبقات، ثم تعود تلقائيًا إلى الطبقة العادية بعد فترة من عدم النشاط\\n    (يمكنك تخصيص ذلك من \"Snap Action\" ← كرة التتبع)",
@@ -640,11 +640,20 @@
     },
     "flashError": "فشل تحميل البرنامج الثابت",
     "flashSuccess": "تم تحديث البرنامج الثابت بنجاح",
+    "history": "سجل البرامج الثابتة",
     "info": {
       "currentVersion": "الإصدار الحالي",
       "latestVersion": "أحدث إصدار",
       "updateSize": "حجم البرنامج الثابت",
       "updateTime": "آخر تحديث"
+    },
+    "list": {
+      "action": "الإجراء",
+      "back": "العودة إلى هذا الإصدار",
+      "current": "الإصدار الحالي",
+      "desc": "تفاصيل التحديث",
+      "updatetime": "تاريخ التحديث",
+      "version": "رقم الإصدار"
     },
     "mouse": {
       "step1_hid_device": "اضغط على مفاتيح K و E و Y على لوحة المفاتيح بالترتيب، واستمر إلى الخطوة التالية عند ظهور رسالة اتصال جهاز HID."
@@ -709,6 +718,7 @@
     "update_available": "هناك إصدار برنامج ثابت قابل للتحديث",
     "update_latest": "هذه هي أحدث نسخة من البرنامج الثابت",
     "update_success": "تم التحديث بنجاح، اضغط على زر \"اتصال\" لربط الجهاز الحالي",
+    "updating": "التحديث الآن",
     "warning": "يرجى الامتناع عن إزالة الجهاز أو تحديث الصفحة أثناء عملية كتابة البرنامج الثابت لتجنب أي ضرر محتمل للجهاز",
     "write": "كتابة"
   },
@@ -791,7 +801,27 @@
       "7": "يُرجى تحديد نوع المشكلة"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "ستتم إعادة تعيينات المفاتيح والمفاتيح المتقدمة وإعدادات المفاتيح المغناطيسية إلى القيم الافتراضية، كما سيتم مسح ملفات التعريف المحلية.",
+      "issure": "هل تريد بالتأكيد استعادة إعدادات المصنع؟"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "المفاتيح المُعدِّلة",
         "press_primary_key": "اضغط المفتاح الرئيسي",
         "primary_key": "المفتاح الرئيسي",
+        "select_key": "Select a key on the keyboard above first",
         "title": "تركيبة مفاتيح"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "خاص",
       "touchpad": "لوحة التمرير",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "إضاءة"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "الطبقة المستهدفة",
         "layerDesc": "التبديل إلى طبقة المفاتيح هذه عند تدوير كرة التتبع",
         "layerPlaceholder": "أدخل 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "يُرجى الانتقال إلى «الوضع المتقدم» وتشغيل «وظائف كرة التتبع» أولًا.",
         "reset": "إعادة التعيين إلى الافتراضي",
         "tip": "يؤدي تدوير كرة التتبع لمسافة تتجاوز المسافة المحددة إلى التبديل إلى الطبقة المستهدفة، ثم تتم العودة تلقائيًا بعد انقضاء مدة الخمول",
         "title": "تبديل الطبقات بكرة التتبع"
       },
       "maxMods": "يمكنك اختيار مفتاحي تعديل كحد أقصى",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "المؤشر",
+        "cursorDesc": "تحريك المؤشر باستخدام كرة التتبع (افتراضي).",
+        "gesture": "الإيماءات",
+        "gestureDesc": "استخدام إيماءات كرة التتبع في أربعة اتجاهات.",
+        "layerConflict": "تتطابق «الطبقة المستهدفة» في «تبديل الطبقات بكرة التتبع» مع طبقة التمرير أو طبقة الإيماءات. يُرجى تغيير إحداهما أولًا.",
+        "scroll": "التمرير",
+        "scrollDesc": "تمرير الصفحات والقوائم.",
+        "tip": "1. عيّن طبقة لكل من أوضاع المؤشر والتمرير والإيماءات. تحدد الطبقة النشطة وضع كرة التتبع.\\n2. لا يمكن أن تكون طبقة التمرير أو طبقة الإيماءات هي نفسها «الطبقة المستهدفة» في «تبديل الطبقات بكرة التتبع».",
+        "title": "وضع كرة التتبع"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "تأكيد",
     "custom": "مخصص {{index}}",
     "custom_shortcut": "اختصار مخصص",
+    "delete": "حذف",
     "dictation": "إعدادات الإملاء",
     "dictation_desc": "استخدم هذا المفتاح للإدخال الصوتي. اختر طريقة:",
     "dictation_key": "إملاء",
@@ -1093,7 +1126,10 @@
       "1": "صلب",
       "2": "تأثير التنفس",
       "3": "تغيير اللون الدوري",
-      "4": "سباق الخيل"
+      "4": "سباق الخيل",
+      "5": "دورة الطيف",
+      "6": "موجة",
+      "7": "وضع المزامنة"
     },
     "effect": "التأثير",
     "effect speed": "السرعة",
@@ -1253,7 +1289,7 @@
       "title": "إحصائيات المفاتيح"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "بدء المعايرة",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "الوضع الافتراضي",
       "gamepad": "يد التحكم",
       "gaming": "وضع الألعاب"
@@ -1384,6 +1422,16 @@
     "addconnect": "إضافة جهاز",
     "assist": "البدء السريع",
     "bluetooth_firmware": "البرمجيات اللاسلكية",
+    "charging": "جارٍ الشحن",
+    "configuration": {
+      "add": "إضافة ملف تعريف",
+      "apply": "ربط تطبيق",
+      "copy": "نسخ ملف التعريف",
+      "export": "تصدير ملف التعريف",
+      "import": "استيراد ملف تعريف",
+      "local": "ملفات التعريف المحلية",
+      "share": "مشاركة ملف التعريف"
+    },
     "disconnect": "قطع الاتصال",
     "expTools": "أدوات التوسعة",
     "fr_firmware": "تحديث جهاز الاستقبال",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "مفتاح الخريطة",
     "keyboard_test": "اختبار المفتاح",
     "keyset": "Action",
+    "lang": "اختيار اللغة",
+    "manual": "دليل المستخدم",
+    "oldversion": "الإصدار القديم",
     "scroll": "تمرير مُحسَّن",
     "setting": "الإعدادات",
+    "superkey": "المفاتيح المتقدمة",
     "switchSetting": "إعداد المفتاح"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "يحسّن استقرار الاتصال في البيئات اللاسلكية المعقدة. يُنصح بتفعيله عند وجود تداخل كبير في إشارة 2.4G.",
+      "title": "وضع مقاومة التداخل"
+    },
     "batteryLife": "عمر البطارية",
     "common": {
       "disableKey": "هل أنت متأكد أنك تريد تعطيل هذا الزر؟",
@@ -1443,17 +1499,81 @@
       "title": "DPI ديناميكي"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "المفاتيح الأساسية",
+      "tab_system": "النظام"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "مركز الإجراءات",
+      "key_app_expose": "نوافذ التطبيق",
+      "key_backward": "للخلف",
+      "key_brightness_down": "تقليل السطوع",
+      "key_brightness_up": "زيادة السطوع",
+      "key_calculator": "الآلة الحاسبة",
+      "key_clipboard": "الحافظة",
+      "key_control_center": "Mission Control",
+      "key_copy": "نسخ",
+      "key_cut": "قص",
+      "key_dictation": "الإملاء",
+      "key_emoji": "الرموز التعبيرية",
+      "key_forward": "للأمام",
+      "key_input_language": "تبديل طريقة الإدخال",
+      "key_keyboard_shortcut": "اختصار مخصص",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "قفل الشاشة",
+      "key_media_control": "تشغيل/إيقاف مؤقت",
+      "key_media_next": "المقطع التالي",
+      "key_media_previous": "المقطع السابق",
+      "key_middle_click": "النقر الأوسط",
+      "key_mute": "كتم الصوت",
+      "key_my_computer": "هذا الكمبيوتر",
+      "key_new_browser_tab": "علامة تبويب جديدة في المتصفح",
+      "key_no_action": "لا إجراء",
+      "key_open_app": "Spotlight",
+      "key_paste": "لصق",
+      "key_rotate_left": "تدوير لليسار",
+      "key_rotate_right": "تدوير لليمين",
+      "key_scale_down": "تصغير",
+      "key_scale_resize": "إعادة تعيين التكبير",
+      "key_scale_up": "تكبير",
+      "key_screenshot": "لقطة شاشة",
+      "key_shift_down": "تحريك للأسفل",
+      "key_shift_left": "تحريك لليسار",
+      "key_shift_right": "تحريك لليمين",
+      "key_shift_up": "تحريك للأعلى",
+      "key_show_desktop": "إظهار/إخفاء سطح المكتب",
+      "key_start_menu": "قائمة ابدأ",
+      "key_switch_app": "تبديل التطبيقات",
+      "key_switch_app_left": "التبديل إلى التطبيق الأيسر",
+      "key_switch_app_right": "التبديل إلى التطبيق الأيمن",
+      "key_task_view": "عرض المهام",
+      "key_undo": "تراجع",
+      "key_virtual_desktop_left": "التبديل إلى سطح المكتب الأيسر",
+      "key_virtual_desktop_right": "التبديل إلى سطح المكتب الأيمن",
+      "key_volume_down": "خفض مستوى الصوت",
+      "key_volume_up": "رفع مستوى الصوت",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "إغلاق النافذة",
+      "key_window_left": "سطح المكتب لليسار",
+      "key_window_maximize": "تكبير النافذة",
+      "key_window_minimize": "تصغير النافذة",
+      "key_window_right": "سطح المكتب لليمين",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "التحكم في التطبيقات",
+      "tab_custom": "مخصص",
+      "tab_media_control": "التحكم في الوسائط",
+      "tab_other_actions": "إجراءات أخرى",
+      "tab_recommended": "الموصى بها",
+      "tab_scale_rotate": "تكبير/تدوير",
+      "tab_translation": "تحريك",
+      "tab_virtual_desktop": "أسطح المكتب الافتراضية",
+      "tab_window_arrange": "التحكم في النوافذ",
+      "tab_window_control": "التحكم في النوافذ",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "عميق",
       "distinguish_key": "زران أيسر/أيمن مستقلان",
       "gear": "مستوى",
@@ -1470,10 +1590,13 @@
       "motor_tip": "اضبط قوة الاهتزاز.",
       "motor_trigger": "الاستجابة اللمسية",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "الزر الأيمن",
       "rt_desc": "اضبط المسافة اللازمة للإفلات وإعادة التفعيل.",
       "rt_tip1": "التفعيل السريع (Rapid Trigger):</br>بعد تسجيل النقرة الأولى، ارفع إصبعك بمقدار المسافة المحددة لتحرير الزر، ثم اضغط لأسفل بمقدار المسافة المحددة لتسجيل نقرة أخرى، دون الحاجة إلى تحرير الزر بالكامل.</br>يحدد التفعيل عمق الضغط اللازم للنقرة الأولى، بينما يحدد التفعيل السريع المسافة اللازمة للإفلات وإعادة التفعيل.",
       "rt_tip2": "حدّ المسافة المشتركة:</br>لا يمكن أن يتجاوز مجموع مسافة التفعيل ومسافة التفعيل السريع المسافة الكلية (على سبيل المثال، إذا كانت المسافة الكلية 12 مستوى وضُبطت مسافة التفعيل على 5 مستويات، فإن الحد الأقصى لمسافة التفعيل السريع هو 7 مستويات).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "أزرار الماوس",
       "title": "إعدادات تشغيل أزرار الماوس",
       "travel_easy": "سهل التفعيل",
@@ -1515,9 +1638,14 @@
       "email": "البريد",
       "fn": "Fn",
       "forward": "إلى الأمام",
+      "gesture": "زر الإيماءات",
       "he": "الحركة الدقيقة الضوئية / المغناطيسية",
       "home": "عرض سطح المكتب",
       "homePage": "فتح الصفحة الرئيسية",
+      "km1": "التمرير للأعلى",
+      "km2": "التمرير للأسفل",
+      "km3": "التمرير لليسار",
+      "km4": "التمرير لليمين",
       "launchPad": "Launchpad",
       "left": "ضغطة يسار",
       "leftClick": "النقر الأيسر",
@@ -1535,6 +1663,7 @@
       "loopDpi": "تدوير DPI",
       "loopOpticalMagnetic": "دورة الضوئي المغناطيسي",
       "loopPollingRate": "تدوير معدل الاستقصاء",
+      "loopProfile": "Cycle Profile",
       "middle": "ضغطة وسطى",
       "middleClick": "النقر الأوسط",
       "modeToggleAll": "تدوير ضوئي/مغناطيسي",
@@ -1597,6 +1726,7 @@
       "rate": "المعدل"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "عارض وارويك",
       "flashLight": "أضواء النيون اللامعة",
       "fullColorCycle": "دورة الألوان الكاملة",
@@ -1612,6 +1742,8 @@
       "dpi": "إعدادات DPI",
       "gestures": "Gesture",
       "he": "الوضع الضوئي/المغناطيسي",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "تخصيص",
       "light": "الإضاءة",
       "macro": "إعداد الماكرو",
@@ -1620,6 +1752,15 @@
       "sys": "الإضاءة"
     },
     "mouse": "الفأرة",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "المكتب",
       "fps20k": "وضع أخذ عينات المستشعر",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "في الوضع المتقدم، يمكنك ضبط تأخير استجابة مستقل لكل مفتاح على حدة.",
       "angleDesc": "اضبط زاوية مستشعر الماوس بحيث يظل الماوس الذي يُمسك بميل طفيف يتتبع بدقة على المحور الأفقي.",
       "delayDesc": "اضبط التأخير لتجنب التشغيل الخاطئ الناتج عن نقرات/اهتزاز الماوس السريع.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "النقر على هذا سيمحو الإعدادات الحالية لجهازك ويعيده إلى إعدادات المصنع الافتراضية",
       "fps20kDesc": "يلتقط مستشعر الماوس 20,000 إطار من صورة سطح لوحة الماوس في الثانية، مما يوفر تتبعًا دقيقًا وخاليًا من التأخير لحركات الماوس.",
       "indicatorDesc": "يتحكّم هذا المفتاح في عرض مستوى البطارية العادي فقط ولا يؤثّر في تنبيهات انخفاض البطارية.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "على سبيل المثال: عند تعيين المفتاح 4 لـ \"وضع الإيماءات\"، وربط قيمة المفتاح المراد إخراجها في عمود \"كرة التتبع\"، فعندئذٍ بالضغط على المفتاح 4 وتحريك كرة التتبع لأعلى أو لأسفل أو لليسار أو لليمين، يمكن إخراج قيمة المفتاح المضبوطة.",
       "held": "أثناء الضغط المطوّل",
       "heldTerm": "اضغط مطوّلًا لأكثر من {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "لا يمكن للمقبض ضبط هذه الوظيفة",
       "layerDesc1": "يدعم الطبقات من 0 إلى 7، ويمكن ضبط مفاتيح كل طبقة لربط زوايا ووظائف مختلفة.",
       "layerDesc2": "على سبيل المثال، يمكن ربط المفتاح 4 في الطبقة 0 بـ \"التمرير لأعلى ولأسفل\"، ويمكن ربط المفتاح 4 في الطبقة 1 بـ \"التبديل بثمانية اتجاهات\".",

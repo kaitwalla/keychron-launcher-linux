@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Nhanh",
+      "slow": "Chậm",
+      "tip": "Điều chỉnh tốc độ cuộn nội dung khi bạn cuộn bằng trackball.",
+      "title": "Tốc độ cuộn trackball"
     },
     "common": {
       "notice": "Lưu ý: Bạn có thể nhấn video hướng dẫn “Cài driver Toolbox” để hiểu chi tiết quá trình cài driver Toolbox."
@@ -61,8 +61,8 @@
       "keepLayer": "Chế độ chỉnh sửa lớp"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Khi tắt, mọi chức năng của trackball sẽ bị vô hiệu hóa.",
+      "title": "Chức năng trackball"
     },
     "trackballLayer": {
       "switchTip": "1. Theo mặc định, trackball dùng để điều khiển con trỏ\\n2. Khi bật, lăn trackball theo khoảng cách tùy chỉnh sẽ chuyển lớp; sau một thời gian không thao tác sẽ tự động trở về lớp thông thường\\n    (Tùy chỉnh tại “Snap Action” → Trackball)",
@@ -196,7 +196,7 @@
     "click_no_response_tip": "Mở cài đặt chuột của máy tính để có các tùy chọn con trỏ, cuộn và nhấp.",
     "common": {
       "add": "Thêm",
-      "back": "2. Nhấn dấu “+” bên dưới để chọn khởi động nhanh muốn bắt đầu và nhấn “Open Quick Start” để quay lại launcher để gán phím và bắt đầu.",
+      "back": "trở lại",
       "delete": "Xóa",
       "info": "Thông tin",
       "refresh": "Làm mới",
@@ -640,11 +640,20 @@
     },
     "flashError": "Tải firmware thất bại",
     "flashSuccess": "Cập nhật firmware thành công",
+    "history": "Lịch sử firmware",
     "info": {
       "currentVersion": "Phiên bản hiện tại",
       "latestVersion": "Phiên bản Mới nhất",
       "updateSize": "Kích thước firmware",
       "updateTime": "Chế độ kết nối Bluetooth"
+    },
+    "list": {
+      "action": "Thao tác",
+      "back": "Quay về phiên bản này",
+      "current": "Phiên bản hiện tại",
+      "desc": "Nội dung cập nhật",
+      "updatetime": "Ngày cập nhật",
+      "version": "Số phiên bản"
     },
     "mouse": {
       "step1_hid_device": "Nhấn lần lượt các phím K, E, Y trên bàn phím, tiếp tục bước tiếp theo khi xuất hiện thông báo kết nối thiết bị HID."
@@ -709,6 +718,7 @@
     "update_available": "Có phiên bản firmware có thể nâng cấp",
     "update_latest": "Đây là phiên bản firmware mới nhất",
     "update_success": "Cập nhật thành công, nhấn nút \"Kết nối\" để kết nối thiết bị hiện tại.",
+    "updating": "Cập nhật ngay",
     "warning": "Vui lòng không tháo thiết bị hoặc làm mới trang để tránh hư hỏng thiết bị",
     "write": "Trong quá trình ghi firmware"
   },
@@ -791,7 +801,27 @@
       "7": "Chọn loại phản hồi"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Ánh xạ phím, phím nâng cao và cài đặt công tắc từ sẽ được khôi phục về mặc định, đồng thời các hồ sơ cục bộ cũng sẽ bị xóa.",
+      "issure": "Bạn có chắc muốn khôi phục cài đặt gốc không?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Phím bổ trợ",
         "press_primary_key": "Nhấn phím chính",
         "primary_key": "Phím chính",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Tổ hợp phím"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Phím đặc biệt",
       "touchpad": "Bàn cuộn",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Ánh sáng"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Lớp đích",
         "layerDesc": "Chuyển sang lớp phím này khi lăn trackball",
         "layerPlaceholder": "Nhập 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Vui lòng vào “Chế độ nâng cao” và bật “Chức năng trackball” trước.",
         "reset": "Đặt lại về mặc định",
         "tip": "Lăn trackball vượt quá khoảng cách đã đặt sẽ chuyển sang lớp đích; sau thời gian không hoạt động sẽ tự động khôi phục",
         "title": "Chuyển lớp bằng trackball"
       },
       "maxMods": "Bạn chỉ có thể chọn tối đa hai phím bổ trợ",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Con trỏ",
+        "cursorDesc": "Di chuyển con trỏ bằng trackball (mặc định).",
+        "gesture": "Cử chỉ",
+        "gestureDesc": "Sử dụng cử chỉ trackball theo bốn hướng.",
+        "layerConflict": "“Lớp đích” trong “Chuyển lớp bằng trackball” trùng với lớp cuộn hoặc lớp cử chỉ. Vui lòng thay đổi một trong hai lớp trước.",
+        "scroll": "Cuộn",
+        "scrollDesc": "Cuộn trang và danh sách.",
+        "tip": "1. Gán một lớp cho từng chế độ Con trỏ, Cuộn và Cử chỉ. Lớp đang hoạt động sẽ quyết định chế độ của trackball.\\n2. Lớp cuộn và lớp cử chỉ không được trùng với “Lớp đích” trong “Chuyển lớp bằng trackball”.",
+        "title": "Chế độ trackball"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Xác nhận",
     "custom": "Tùy chỉnh {{index}}",
     "custom_shortcut": "Phím tắt tùy chỉnh",
+    "delete": "Xóa",
     "dictation": "Cài đặt Đọc chính tả",
     "dictation_desc": "Dùng phím này để nhập bằng giọng nói. Chọn một phương thức:",
     "dictation_key": "Đọc chính tả",
@@ -1093,7 +1126,10 @@
       "1": "Cố định",
       "2": "Hiệu ứng đèn thở",
       "3": "Vòng lặp màu sắc",
-      "4": "Đua ngựa"
+      "4": "Đua ngựa",
+      "5": "Chu kỳ quang phổ",
+      "6": "Sóng",
+      "7": "Chế độ đồng bộ"
     },
     "effect": "Hiệu ứng",
     "effect speed": "Tốc độ hiệu ứng",
@@ -1253,7 +1289,7 @@
       "title": "Thống kê công tắc"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Bắt đầu hiệu chuẩn",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Mặc định",
       "gamepad": "Tay cầm chơi game",
       "gaming": "Chế độ chơi game"
@@ -1384,6 +1422,16 @@
     "addconnect": "Thêm thiết bị",
     "assist": "Bắt đầu nhanh",
     "bluetooth_firmware": "Firmware không dây",
+    "charging": "Đang sạc",
+    "configuration": {
+      "add": "Thêm cấu hình",
+      "apply": "Liên kết ứng dụng",
+      "copy": "Sao chép cấu hình",
+      "export": "Xuất cấu hình",
+      "import": "Nhập cấu hình",
+      "local": "Cấu hình cục bộ",
+      "share": "Chia sẻ cấu hình"
+    },
     "disconnect": "Ngắt kết nối",
     "expTools": "Công cụ mở rộng",
     "fr_firmware": "Cập nhật receiver",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Bản đồ phím",
     "keyboard_test": "Kiểm tra phím",
     "keyset": "Action",
+    "lang": "Chọn ngôn ngữ",
+    "manual": "Hướng dẫn sử dụng",
+    "oldversion": "Phiên bản cũ",
     "scroll": "Cuộn nâng cao",
     "setting": "Cài đặt",
+    "superkey": "Phím nâng cao",
     "switchSetting": "Cài đặt công tắc"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Cải thiện độ ổn định kết nối trong môi trường không dây phức tạp. Nên bật khi tín hiệu 2.4G bị nhiễu nhiều.",
+      "title": "Chế độ chống nhiễu"
+    },
     "batteryLife": "Thời lượng pin",
     "common": {
       "disableKey": "Bạn có chắc chắn muốn tắt nút này không?",
@@ -1443,17 +1499,81 @@
       "title": "DPI động"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "Phím cơ bản",
+      "tab_system": "Hệ thống"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Trung tâm hành động",
+      "key_app_expose": "App Exposé",
+      "key_backward": "Quay lại",
+      "key_brightness_down": "Giảm độ sáng",
+      "key_brightness_up": "Tăng độ sáng",
+      "key_calculator": "Máy tính bỏ túi",
+      "key_clipboard": "Bảng tạm",
+      "key_control_center": "Mission Control",
+      "key_copy": "Sao chép",
+      "key_cut": "Cắt",
+      "key_dictation": "Đọc chính tả",
+      "key_emoji": "Biểu tượng cảm xúc",
+      "key_forward": "Tiến",
+      "key_input_language": "Chuyển phương thức nhập",
+      "key_keyboard_shortcut": "Phím tắt tùy chỉnh",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Khóa màn hình",
+      "key_media_control": "Phát/Tạm dừng",
+      "key_media_next": "Bài tiếp theo",
+      "key_media_previous": "Bài trước",
+      "key_middle_click": "Nhấp chuột giữa",
+      "key_mute": "Tắt tiếng",
+      "key_my_computer": "PC này",
+      "key_new_browser_tab": "Tab trình duyệt mới",
+      "key_no_action": "Không có thao tác",
+      "key_open_app": "Spotlight",
+      "key_paste": "Dán",
+      "key_rotate_left": "Xoay trái",
+      "key_rotate_right": "Xoay phải",
+      "key_scale_down": "Thu nhỏ",
+      "key_scale_resize": "Đặt lại thu phóng",
+      "key_scale_up": "Phóng to",
+      "key_screenshot": "Chụp màn hình",
+      "key_shift_down": "Di chuyển xuống dưới",
+      "key_shift_left": "Di chuyển sang trái",
+      "key_shift_right": "Di chuyển sang phải",
+      "key_shift_up": "Di chuyển lên trên",
+      "key_show_desktop": "Hiện/Ẩn màn hình nền",
+      "key_start_menu": "Menu Bắt đầu",
+      "key_switch_app": "Chuyển ứng dụng",
+      "key_switch_app_left": "Chuyển sang ứng dụng bên trái",
+      "key_switch_app_right": "Chuyển sang ứng dụng bên phải",
+      "key_task_view": "Chế độ xem Tác vụ",
+      "key_undo": "Hoàn tác",
+      "key_virtual_desktop_left": "Chuyển sang màn hình bên trái",
+      "key_virtual_desktop_right": "Chuyển sang màn hình bên phải",
+      "key_volume_down": "Giảm âm lượng",
+      "key_volume_up": "Tăng âm lượng",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Đóng cửa sổ",
+      "key_window_left": "Màn hình bên trái",
+      "key_window_maximize": "Phóng to cửa sổ",
+      "key_window_minimize": "Thu nhỏ cửa sổ",
+      "key_window_right": "Màn hình bên phải",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "Điều khiển ứng dụng",
+      "tab_custom": "Tùy chỉnh",
+      "tab_media_control": "Điều khiển đa phương tiện",
+      "tab_other_actions": "Thao tác khác",
+      "tab_recommended": "Đề xuất",
+      "tab_scale_rotate": "Thu phóng/Xoay",
+      "tab_translation": "Di chuyển",
+      "tab_virtual_desktop": "Màn hình ảo",
+      "tab_window_arrange": "Điều khiển cửa sổ",
+      "tab_window_control": "Điều khiển cửa sổ",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Sâu",
       "distinguish_key": "Nút trái/phải độc lập",
       "gear": "cấp",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Thiết lập cường độ rung.",
       "motor_trigger": "Phản hồi xúc giác",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Nút phải",
       "rt_desc": "Thiết lập khoảng di chuyển cần thiết để nhả và kích hoạt lại.",
       "rt_tip1": "Rapid Trigger:</br>Sau khi lần nhấp đầu tiên được ghi nhận, nhấc nút lên theo khoảng cách đã đặt để nhả, sau đó nhấn xuống theo khoảng cách đã đặt để kích hoạt lần nhấp tiếp theo. Bạn không cần nhả nút hoàn toàn.</br>Điểm kích hoạt quyết định độ sâu cần nhấn cho lần nhấp đầu tiên. Rapid Trigger quyết định khoảng di chuyển cần thiết để nhả và kích hoạt lại.",
       "rt_tip2": "Giới hạn hành trình dùng chung:</br>Tổng giá trị hành trình kích hoạt và hành trình Rapid Trigger không được vượt quá tổng hành trình (ví dụ: nếu tổng hành trình là 12 cấp và hành trình kích hoạt được đặt là 5 cấp, thì hành trình Rapid Trigger tối đa có thể đặt là 7 cấp).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Nút chuột",
       "title": "Cài đặt kích hoạt nút chuột",
       "travel_easy": "Dễ kích hoạt",
@@ -1515,9 +1638,14 @@
       "email": "Thư",
       "fn": "Fn",
       "forward": "Tiến",
+      "gesture": "Nút cử chỉ",
       "he": "Micro quang / từ",
       "home": "Hiển thị màn hình chính",
       "homePage": "Mở trang chủ",
+      "km1": "Cuộn lên",
+      "km2": "Cuộn Xuống",
+      "km3": "Cuộn sang trái",
+      "km4": "Cuộn sang phải",
       "launchPad": "Launchpad",
       "left": "Nhấp chuột trái",
       "leftClick": "Nhấp trái",
@@ -1535,6 +1663,7 @@
       "loopDpi": "Chuyển vòng DPI",
       "loopOpticalMagnetic": "Luân chuyển micro quang từ",
       "loopPollingRate": "Chuyển vòng tần số quét",
+      "loopProfile": "Cycle Profile",
       "middle": "Nhấp chuột giữa",
       "middleClick": "Nhấn giữa",
       "modeToggleAll": "Chuyển vòng quang học/từ tính",
@@ -1597,6 +1726,7 @@
       "rate": "Tốc độ"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "Hiệu ứng đèn neon nhấp nháy",
       "fullColorCycle": "Vòng lặp đầy đủ màu sắc",
@@ -1612,6 +1742,8 @@
       "dpi": "Cài đặt DPI",
       "gestures": "Gesture",
       "he": "Chế độ MagOptic",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Tùy chỉnh",
       "light": "Ánh sáng",
       "macro": "Macro",
@@ -1620,6 +1752,15 @@
       "sys": "Nâng cao"
     },
     "mouse": "Chuột",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Văn phòng",
       "fps20k": "Chế độ lấy mẫu cảm biến",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "Ở Chế độ nâng cao, bạn có thể thiết lập độ trễ phản hồi độc lập cho từng phím riêng lẻ.",
       "angleDesc": "Điều chỉnh góc cảm biến chuột để chuột cầm hơi nghiêng vẫn theo dõi chính xác trên trục ngang.",
       "delayDesc": "Thiết lập độ trễ để tránh kích hoạt sai do nhấp/rung chuột nhanh.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Nhấp vào đây sẽ xóa các cài đặt hiện tại của thiết bị và khôi phục về cài đặt gốc",
       "fps20kDesc": "Cảm biến chuột chụp 20.000 khung hình bề mặt pad chuột mỗi giây, mang lại khả năng theo dõi chính xác và không trễ cho chuyển động chuột.",
       "indicatorDesc": "Công tắc này chỉ điều khiển hiển thị mức pin bình thường và không ảnh hưởng đến cảnh báo pin yếu.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Ví dụ: Khi phím 4 được gán \"chế độ cử chỉ\", và giá trị phím mong muốn xuất ra được liên kết trong cột \"trackball\", thì khi nhấn phím 4 và vuốt trackball lên, xuống, trái hoặc phải, giá trị phím đã thiết lập có thể được xuất ra.",
       "held": "Trong khi giữ",
       "heldTerm": "Giữ lâu hơn {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Núm xoay không thể thiết lập chức năng này",
       "layerDesc1": "Hỗ trợ 0-7 lớp, và các phím của mỗi lớp có thể được thiết lập để liên kết các góc và chức năng khác nhau.",
       "layerDesc2": "Ví dụ, phím 4 ở lớp 0 có thể được liên kết với \"cuộn lên xuống\", và phím 4 ở lớp 1 có thể được liên kết với \"chuyển đổi tám hướng\".",

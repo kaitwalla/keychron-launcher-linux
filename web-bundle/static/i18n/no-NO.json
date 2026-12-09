@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Rask",
+      "slow": "Langsom",
+      "tip": "Justerer hvor raskt innholdet ruller når du ruller med trackballen.",
+      "title": "Rullehastighet for trackball"
     },
     "common": {
       "notice": "Merk:"
@@ -61,8 +61,8 @@
       "keepLayer": "Lagredigeringsmodus"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Når dette er slått av, deaktiveres alle trackball-funksjoner.",
+      "title": "Trackball-funksjoner"
     },
     "trackballLayer": {
       "switchTip": "1. Som standard styrer trackballen markøren\\n2. Når funksjonen er aktivert, bytter du lag ved å rulle trackballen en tilpasset avstand; etter en periode uten aktivitet byttes det automatisk tilbake til det normale laget\\n    (Tilpass dette under «Snap Action» → Trackball)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Fastvareoppgraderingen mislyktes",
     "flashSuccess": "Fastvaren ble oppdatert",
+    "history": "Fastvarehistorikk",
     "info": {
       "currentVersion": "Gjeldende versjon",
       "latestVersion": "Nyeste versjon",
       "updateSize": "Fastvarestørrelse",
       "updateTime": "Sist oppdatert"
+    },
+    "list": {
+      "action": "Handling",
+      "back": "Gå tilbake til denne versjonen",
+      "current": "Gjeldende versjon",
+      "desc": "Oppdateringsdetaljer",
+      "updatetime": "Oppdateringsdato",
+      "version": "Versjonsnummer"
     },
     "mouse": {
       "step1_hid_device": "Trykk på tastene K, E, Y på tastaturet i rekkefølge, og fortsett til neste trinn når meldingen om HID-enhetstilkobling vises."
@@ -709,6 +718,7 @@
     "update_available": "Det finnes en oppgraderbar fastvareversjon",
     "update_latest": "Dette er den nyeste fastvareversjonen",
     "update_success": "Oppdatering fullført. Klikk på «Koble til»-knappen for å koble til gjeldende enhet.",
+    "updating": "Oppdater nå",
     "warning": "Ikke fjern enheten eller oppdater siden for å unngå potensiell skade på enheten.",
     "write": "Under skriving av fastvare"
   },
@@ -791,7 +801,27 @@
       "7": "Velg spørsmålstype"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Tastetilordninger, avanserte taster og innstillinger for magnetiske brytere tilbakestilles til standardverdiene. Lokale profiler slettes også.",
+      "issure": "Vil du gjenopprette fabrikkinnstillingene?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Modifikatortaster",
         "press_primary_key": "Trykk på hovedtasten",
         "primary_key": "Hovedtast",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Tastekombinasjon"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Spesialtaster",
       "touchpad": "Rulleplate",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Belysning"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Mållag",
         "layerDesc": "Bytter til dette tastelaget når trackballen rulles",
         "layerPlaceholder": "Angi 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Gå først til «Avansert modus» og slå på «Trackball-funksjoner».",
         "reset": "Tilbakestill til standard",
         "tip": "Når trackballen rulles forbi den angitte avstanden, byttes det til mållaget; etter inaktivitetstiden byttes det automatisk tilbake",
         "title": "Lagbytte med trackball"
       },
       "maxMods": "Du kan velge maksimalt to modifikatortaster",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Peker",
+        "cursorDesc": "Flytt pekeren med trackballen (standard).",
+        "gesture": "Bevegelser",
+        "gestureDesc": "Bruk trackball-bevegelser i fire retninger.",
+        "layerConflict": "«Mållag» under «Lagbytte med trackball» er det samme som rullelaget eller bevegelseslaget. Endre ett av dem først.",
+        "scroll": "Rulling",
+        "scrollDesc": "Rull gjennom sider og lister.",
+        "tip": "1. Tildel et lag til hver av modusene Peker, Rulling og Bevegelser. Det aktive laget avgjør hvilken modus trackballen bruker.\\n2. Verken rullelaget eller bevegelseslaget kan være det samme som «Mållag» under «Lagbytte med trackball».",
+        "title": "Trackball-modus"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Bekreft",
     "custom": "Tilpasset {{index}}",
     "custom_shortcut": "Tilpasset snarvei",
+    "delete": "Slett",
     "dictation": "Dikteringsinnstillinger",
     "dictation_desc": "Bruk denne tasten til taleinndata. Velg en metode:",
     "dictation_key": "Diktering",
@@ -1093,7 +1126,10 @@
       "1": "Fast",
       "2": "Pusting",
       "3": "Fargesyklus",
-      "4": "Løpende lys"
+      "4": "Løpende lys",
+      "5": "Spektrumsyklus",
+      "6": "Bølge",
+      "7": "Synkroniseringsmodus"
     },
     "effect": "Effekt",
     "effect speed": "Hastighet",
@@ -1253,7 +1289,7 @@
       "title": "Bryterstatistikk"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Start kalibrering",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Standard",
       "gamepad": "Gamepad",
       "gaming": "Gaming"
@@ -1384,6 +1422,16 @@
     "addconnect": "Legg til enhet",
     "assist": "Hurtigstart",
     "bluetooth_firmware": "Trådløs fastvare",
+    "charging": "Lader",
+    "configuration": {
+      "add": "Legg til profil",
+      "apply": "Knytt til en app",
+      "copy": "Kopier profil",
+      "export": "Eksporter profil",
+      "import": "Importer profil",
+      "local": "Lokale profiler",
+      "share": "Del profil"
+    },
     "disconnect": "Koble fra",
     "expTools": "Utvidelsesverktøy",
     "fr_firmware": "Mottakeroppdatering",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Tastekart",
     "keyboard_test": "Tastetest",
     "keyset": "Action",
+    "lang": "Velg språk",
+    "manual": "Brukerhåndbok",
+    "oldversion": "Eldre versjon",
     "scroll": "Forbedret rulling",
     "setting": "Innstillinger",
+    "superkey": "Avanserte taster",
     "switchSetting": "Bytt innstillinger"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Forbedrer tilkoblingsstabiliteten i komplekse trådløse miljøer. Anbefales slått på ved mye forstyrrelser på 2.4G-signalet.",
+      "title": "Antiinterferensmodus"
+    },
     "batteryLife": "Batteritid",
     "common": {
       "disableKey": "Er du sikker på at du vil deaktivere denne knappen?",
@@ -1448,12 +1504,15 @@
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_start_menu": "Start-menyen",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_other_actions": "Andre handlinger",
+      "tab_recommended": "Anbefalt",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Dyp",
       "distinguish_key": "Uavhengige venstre/høyre-knapper",
       "gear": "trinn",
@@ -1470,10 +1529,13 @@
       "motor_tip": "Angi vibrasjonsstyrken.",
       "motor_trigger": "Haptisk tilbakemelding",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Høyre knapp",
       "rt_desc": "Angi hvor langt knappen må bevege seg for å slippes og utløses på nytt.",
       "rt_tip1": "Rapid Trigger:</br>Når det første klikket er registrert, slippes knappen så snart den har beveget seg opp den angitte avstanden, og når du deretter trykker knappen ned den angitte avstanden, utløses et nytt klikk. Du trenger ikke å slippe knappen helt.</br>Aktiveringsavstanden bestemmer hvor dypt du trykker for det første klikket. Rapid Trigger bestemmer hvor langt knappen må bevege seg for å slippes og utløses på nytt.",
       "rt_tip2": "Felles vandringsgrense: </br>Summen av aktiveringsavstanden og Rapid Trigger-avstanden kan ikke overstige den totale vandringen (hvis den totale vandringen for eksempel er 12 trinn og aktiveringsavstanden er satt til 5 trinn, kan Rapid Trigger-avstanden settes til maksimalt 7 trinn).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Museknapper",
       "title": "Innstillinger for museknapputløsning",
       "travel_easy": "Lett å utløse",
@@ -1515,6 +1577,7 @@
       "email": "E-post",
       "fn": "Fn",
       "forward": "Fremover",
+      "gesture": "Bevegelsesknapp",
       "he": "Optisk/magnetisk mikrobryter",
       "home": "Vis skrivebord",
       "homePage": "Åpne startside",
@@ -1535,6 +1598,7 @@
       "loopDpi": "Bla gjennom DPI",
       "loopOpticalMagnetic": "Bla gjennom optisk/magnetisk",
       "loopPollingRate": "Bla gjennom pollingfrekvens",
+      "loopProfile": "Cycle Profile",
       "middle": "Midtklikk",
       "middleClick": "Midtklikk",
       "modeToggleAll": "Veksle optisk/magnetisk",
@@ -1597,6 +1661,7 @@
       "rate": "Frekvens"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick-strøm",
       "flashLight": "Blinkende neonlys",
       "fullColorCycle": "Fullfargesyklus",
@@ -1612,6 +1677,8 @@
       "dpi": "DPI-innstillinger",
       "gestures": "Gesture",
       "he": "MagOptic-modus",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Tilpass",
       "light": "Lys",
       "macro": "Makro",
@@ -1620,6 +1687,15 @@
       "sys": "Avansert"
     },
     "mouse": "Mus",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Kontor",
       "fps20k": "Sensorprøvetakingsmodus",
@@ -1709,6 +1785,7 @@
       "advanceDelayDesc": "I avansert modus kan du sette en uavhengig responsforsinkelse for hver enkelt tast.",
       "angleDesc": "Juster musesensorvinkelen slik at en mus som holdes litt skrått fortsatt sporer presist på den horisontale aksen.",
       "delayDesc": "Sett forsinkelse for å unngå falske utløsninger fra raske museklikk / vibrasjoner.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Ved å klikke på dette slettes de gjeldende innstillingene på enheten og den tilbakestilles til fabrikkinnstillinger",
       "fps20kDesc": "Musesensoren fanger 20 000 bilder av musematteoverflaten per sekund, og gir nøyaktig og forsinkelsesfri sporing av musebevegelser.",
       "indicatorDesc": "Denne bryteren styrer bare visningen av normalt batterinivå og påvirker ikke varsler om lavt batteri.",
@@ -1967,6 +2044,7 @@
       "gestureDesc": "For eksempel: Når tast 4 er tilordnet «bevegelsesmodus», og ønsket tasteverdi som skal sendes ut er bundet i «trackball»-kolonnen, kan den angitte tasteverdien sendes ut ved å trykke tast 4 og skyve trackballen opp, ned, til venstre eller høyre.",
       "held": "Mens den holdes",
       "heldTerm": "Hold inne i mer enn {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Knotten kan ikke stille inn denne funksjonen",
       "layerDesc1": "Støtter 0–7 lag, og hvert lags taster kan stilles inn til å binde ulike vinkler og funksjoner.",
       "layerDesc2": "For eksempel kan tast 4 på lag 0 bindes til «rull opp og ned», og tast 4 på lag 1 kan bindes til «åtteretnings-bytte».",

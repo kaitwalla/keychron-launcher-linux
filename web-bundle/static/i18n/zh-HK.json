@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "快",
+      "slow": "慢",
+      "tip": "調整使用軌跡球滾動內容時的速度。",
+      "title": "軌跡球滾動速度"
     },
     "common": {
       "notice": "注意："
@@ -61,8 +61,8 @@
       "keepLayer": "圖層編輯模式"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "關閉後將停用軌跡球的所有功能。",
+      "title": "軌跡球功能"
     },
     "trackballLayer": {
       "switchTip": "1. 軌跡球預設用於控制游標\\n2. 開啟後，滾動軌跡球達到自訂距離即可切換圖層，一段時間無操作後會自動恢復至普通圖層\\n    （可於「Snap Action」→ 軌跡球中自訂）",
@@ -640,11 +640,20 @@
     },
     "flashError": "韌體更新失敗",
     "flashSuccess": "韌體更新成功",
+    "history": "歷史韌體",
     "info": {
       "currentVersion": "目前版本",
       "latestVersion": "最新版本",
       "updateSize": "韌體大小",
       "updateTime": "更新時間"
+    },
+    "list": {
+      "action": "操作",
+      "back": "回到此版本",
+      "current": "目前版本",
+      "desc": "更新內容",
+      "updatetime": "更新日期",
+      "version": "版本號"
     },
     "mouse": {
       "step1_hid_device": "按順序依次按下鍵盤上的 K、E、Y 三個字母鍵，待出現 HID 設備連接提示後，繼續進行下一步操作。"
@@ -709,6 +718,7 @@
     "update_available": "有可升級的韌體版本",
     "update_latest": "已是最新版本韌體",
     "update_success": "更新成功，點擊“連接”按鈕連接當前設備。",
+    "updating": "立即更新",
     "warning": "請不要移除設備或刷新頁面，以免對設備造成任何潛在的損壞。",
     "write": "寫入中"
   },
@@ -791,7 +801,27 @@
       "7": "請選擇回饋類型"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "鍵位、進階鍵及磁軸設定將恢復為預設值，本機設定檔也會清空。",
+      "issure": "確定恢復原廠設定？"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "修飾鍵",
         "press_primary_key": "按下主鍵",
         "primary_key": "主鍵",
+        "select_key": "Select a key on the keyboard above first",
         "title": "組合鍵"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "特殊鍵",
       "touchpad": "滾動板",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "燈光"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "目標圖層",
         "layerDesc": "滾動軌跡球時切換至此按鍵圖層",
         "layerPlaceholder": "請輸入 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "請先前往「高級模式」開啟「軌跡球功能」。",
         "reset": "恢復預設",
         "tip": "軌跡球累計滾動達到設定距離後切換至目標圖層，停止操作超過閒置時間後自動恢復",
         "title": "軌跡球切換圖層"
       },
       "maxMods": "最多只能選擇兩個修飾鍵",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "游標",
+        "cursorDesc": "以軌跡球控制游標移動（預設）",
+        "gesture": "手勢",
+        "gestureDesc": "使用軌跡球四向手勢",
+        "layerConflict": "「軌跡球切換圖層」中的「目標圖層」與滾動圖層或手勢圖層相同，請先修改其中一項。",
+        "scroll": "滾動",
+        "scrollDesc": "滾動頁面及列表",
+        "tip": "1、為游標、滾動、手勢各指定一個按鍵圖層，切換至哪個圖層，軌跡球便使用對應的模式。\\n2、滾動圖層及手勢圖層不可與「軌跡球切換圖層」中的「目標圖層」相同。",
+        "title": "軌跡球模式"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "確認",
     "custom": "自訂 {{index}}",
     "custom_shortcut": "自訂快速鍵",
+    "delete": "刪除",
     "dictation": "聽寫設定",
     "dictation_desc": "用這個鍵進行語音輸入，請選擇一種方式：",
     "dictation_key": "聽寫",
@@ -1093,7 +1126,10 @@
       "1": "單色燈效",
       "2": "呼吸燈效",
       "3": "循環燈效",
-      "4": "跑馬燈效"
+      "4": "跑馬燈效",
+      "5": "光譜循環",
+      "6": "隨波逐流",
+      "7": "聯動模式"
     },
     "effect": "燈效",
     "effect speed": "速度",
@@ -1253,7 +1289,7 @@
       "title": "軸體統計"
     },
     "calibration": {
-      "1": "開始校準後，所有按鍵將統一顯示為紅色。依序將每個按鍵按壓至底部，即可完成對應按鍵的磁軸校準。",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "開始校準",
       "3": "校準成功後，按鍵及驅動程式介面中的對應按鍵將變為綠色。",
       "4": "待所有按鍵皆完成校準後，系統將自動退出校準模式。",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "預設模式",
       "gamepad": "遊戲手柄",
       "gaming": "電競模式"
@@ -1384,6 +1422,16 @@
     "addconnect": "新增裝置",
     "assist": "快捷開啟",
     "bluetooth_firmware": "無線更新",
+    "charging": "充電中",
+    "configuration": {
+      "add": "新增設定檔",
+      "apply": "關聯應用程式",
+      "copy": "複製設定檔",
+      "export": "匯出設定檔",
+      "import": "匯入設定檔",
+      "local": "本機設定檔",
+      "share": "分享設定檔"
+    },
     "disconnect": "斷開連接",
     "expTools": "拓展工具",
     "fr_firmware": "接收器更新",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "鍵盤鍵位",
     "keyboard_test": "鍵盤測試",
     "keyset": "Action",
+    "lang": "選擇語言",
+    "manual": "說明書",
+    "oldversion": "舊版",
     "scroll": "增強滾動",
     "setting": "設定",
+    "superkey": "進階鍵",
     "switchSetting": "軸體設定"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "提升複雜無線環境下的連線穩定性，建議在 2.4G 訊號干擾較多時開啟。",
+      "title": "抗干擾模式"
+    },
     "batteryLife": "續航時間",
     "common": {
       "disableKey": "確定要停用此按鍵嗎？",
@@ -1422,7 +1478,7 @@
       "previousSetting": "如果{{time}}秒內沒有操作，它將自動確認。點擊“恢復”可恢復到之前的設定。",
       "properties": "系統滑鼠設定",
       "properties_open": "開啟系統滑鼠設定",
-      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "properties_tip": "單擊即可開啟電腦系統中的滑鼠功能設定。",
       "reportRate": "回報率",
       "reportRateDesc": "最高支援 8000Hz",
       "reportTip": "調整設備向電腦回送報告的頻率。",
@@ -1443,17 +1499,81 @@
       "title": "動態 DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "基礎按鍵",
+      "tab_system": "系統功能"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "控制中心",
+      "key_app_expose": "App Exposé",
+      "key_backward": "後退",
+      "key_brightness_down": "降低亮度",
+      "key_brightness_up": "增加亮度",
+      "key_calculator": "小算盤",
+      "key_clipboard": "剪貼簿",
+      "key_control_center": "指揮中心",
+      "key_copy": "複製",
+      "key_cut": "剪下",
+      "key_dictation": "聽寫",
+      "key_emoji": "表情符號",
+      "key_forward": "前進",
+      "key_input_language": "切換輸入法",
+      "key_keyboard_shortcut": "自訂快捷鍵",
+      "key_launch_pad": "啟動台",
+      "key_lock": "鎖定螢幕",
+      "key_media_control": "播放/暫停",
+      "key_media_next": "下一首",
+      "key_media_previous": "上一首",
+      "key_middle_click": "滑鼠中鍵",
+      "key_mute": "靜音",
+      "key_my_computer": "本機",
+      "key_new_browser_tab": "新增瀏覽器分頁",
+      "key_no_action": "無操作",
+      "key_open_app": "Spotlight",
+      "key_paste": "貼上",
+      "key_rotate_left": "向左旋轉",
+      "key_rotate_right": "向右旋轉",
+      "key_scale_down": "縮小",
+      "key_scale_resize": "縮放重設",
+      "key_scale_up": "放大",
+      "key_screenshot": "螢幕截圖",
+      "key_shift_down": "向下平移",
+      "key_shift_left": "向左平移",
+      "key_shift_right": "向右平移",
+      "key_shift_up": "向上平移",
+      "key_show_desktop": "顯示/隱藏桌面",
+      "key_start_menu": "開始功能表",
+      "key_switch_app": "切換應用程式",
+      "key_switch_app_left": "向左切換應用程式",
+      "key_switch_app_right": "向右切換應用程式",
+      "key_task_view": "工作檢視",
+      "key_undo": "復原",
+      "key_virtual_desktop_left": "向左切換桌面",
+      "key_virtual_desktop_right": "向右切換桌面",
+      "key_volume_down": "減小音量",
+      "key_volume_up": "增大音量",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "關閉視窗",
+      "key_window_left": "左切桌面",
+      "key_window_maximize": "視窗最大化",
+      "key_window_minimize": "視窗最小化",
+      "key_window_right": "右切桌面",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "應用程式控制",
+      "tab_custom": "自訂",
+      "tab_media_control": "媒體控制",
+      "tab_other_actions": "其他功能",
+      "tab_recommended": "推薦",
+      "tab_scale_rotate": "縮放/旋轉",
+      "tab_translation": "平移",
+      "tab_virtual_desktop": "虛擬桌面",
+      "tab_window_arrange": "視窗控制",
+      "tab_window_control": "視窗控制",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "深",
       "distinguish_key": "左右鍵獨立",
       "gear": "檔位",
@@ -1470,10 +1590,13 @@
       "motor_tip": "設定震動強度。",
       "motor_trigger": "觸感回饋",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "右鍵",
       "rt_desc": "設定釋放並重新觸發所需的移動距離。",
       "rt_tip1": "快速觸發（RT）：</br>首次點擊觸發後，抬起設定的距離即判定為放開，再向下按壓設定的距離即可再次觸發，無需完全放開按鍵。</br>觸發行程決定首次點擊需要按下多深；快速觸發決定之後釋放及再次觸發所需的移動距離。",
       "rt_tip2": "共用行程限制：</br>觸發行程與快速觸發行程兩項設定之和不能超過總行程（例如，總行程為 12 檔時，若觸發行程設為 5 檔，快速觸發行程最高可設為 7 檔）。",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "滑鼠按鍵",
       "title": "滑鼠按鍵觸發設定",
       "travel_easy": "易於觸發",
@@ -1515,9 +1638,14 @@
       "email": "郵件",
       "fn": "Fn",
       "forward": "下一頁",
+      "gesture": "手勢鍵",
       "he": "光 / 磁微動",
       "home": "顯示桌面",
       "homePage": "打開主頁",
+      "km1": "向上滾動",
+      "km2": "下滾",
+      "km3": "向左滾動",
+      "km4": "向右滾動",
       "launchPad": "Launchpad",
       "left": "左鍵",
       "leftClick": "左鍵",
@@ -1535,6 +1663,7 @@
       "loopDpi": "循環 DPI",
       "loopOpticalMagnetic": "光磁微動循環",
       "loopPollingRate": "循環回報率",
+      "loopProfile": "Cycle Profile",
       "middle": "中鍵",
       "middleClick": "中鍵",
       "modeToggleAll": "光磁微動循環",
@@ -1597,6 +1726,7 @@
       "rate": "速率"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "流光溢彩",
       "flashLight": "霓虹閃爍",
       "fullColorCycle": "全彩循環",
@@ -1612,6 +1742,8 @@
       "dpi": "DPI 設定",
       "gestures": "Gesture",
       "he": "光磁微動",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "按鍵功能",
       "light": "燈效設定",
       "macro": "巨集設定",
@@ -1620,6 +1752,15 @@
       "sys": "高級功能"
     },
     "mouse": "滑鼠",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "辦公",
       "fps20k": "感測器取樣模式",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "在進階模式下，您可為每個按鍵個別設定獨立的回應延遲。",
       "angleDesc": "調整滑鼠感測器角度，讓略微傾斜握持的滑鼠仍能在水平軸上精準追蹤。",
       "delayDesc": "設定延遲以避免因滑鼠快速點擊／抖動造成的誤觸。",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "點擊此項將清除裝置目前的設定並恢復原廠預設值",
       "fps20kDesc": "滑鼠感測器每秒擷取 20,000 幀滑鼠墊表面影像，為滑鼠移動提供精準且無延遲的追蹤。",
       "indicatorDesc": "此開關僅控制正常電量的顯示，不影響低電量提醒。",
@@ -1718,7 +1860,7 @@
       "lodDesc": "仍能偵測並追蹤滑鼠移動的最大抬升高度。",
       "motionDesc": "同步感測器輸入與系統回應，減少游標卡頓或延遲。",
       "pairBondDesc": "自訂組合鍵，同時按住 4 秒即可進入 Bluetooth／2.4G 配對模式。",
-      "scrollDirDesc": "滾動滑鼠滾輪向上或向下時，畫面內容移動的方向",
+      "scrollDirDesc": "滾動滑鼠滾輪向上或向下時，畫面內容移動的方向。",
       "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
       "sensorDesc": "提升滑鼠在繪製直線、圓形等軌跡時的精準度與穩定性。",
       "sleepDesc": "支援在無線模式下裝置閒置逾時後自動睡眠。",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "例如：當按鍵 4 指派為「手勢模式」，並在「軌跡球」欄位中綁定想要輸出的按鍵值後，按住按鍵 4 並向上、下、左、右滑動軌跡球，即可輸出所設定的按鍵值。",
       "held": "按住時",
       "heldTerm": "按住超過 {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "旋鈕無法設定此功能",
       "layerDesc1": "支援 0-7 層，每一層的按鍵皆可設定綁定不同的角度與功能。",
       "layerDesc2": "例如，圖層 0 的按鍵 4 可綁定「上下滾動」，而圖層 1 的按鍵 4 可綁定「八方向切換」。",

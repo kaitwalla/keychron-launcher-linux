@@ -3,8 +3,8 @@
     "ballScroll": {
       "fast": "Fast",
       "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "tip": "Adjusts how fast content scrolls when you scroll with the trackball.",
+      "title": "Trackball Scroll Speed"
     },
     "common": {
       "notice": "Notice:"
@@ -62,7 +62,7 @@
     },
     "trackball": {
       "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "title": "Trackball Functions"
     },
     "trackballLayer": {
       "switchTip": "1. The trackball controls the cursor by default\\n2. When enabled, rolling the trackball a custom distance switches layers; it returns to the normal layer automatically after a period of inactivity\\n    (Customize it under “Enhanced Keys” → Trackball)",
@@ -636,11 +636,20 @@
     },
     "flashError": "Firmware upgrade failed",
     "flashSuccess": "Firmware updated successfully",
+    "history": "Firmware history",
     "info": {
       "currentVersion": "Current version",
       "latestVersion": "Latest Version",
       "updateSize": "Firmware size",
       "updateTime": "Last Update"
+    },
+    "list": {
+      "action": "Action",
+      "back": "Revert to this version",
+      "current": "Current version",
+      "desc": "Update details",
+      "updatetime": "Update date",
+      "version": "Version number"
     },
     "mouse": {
       "step1_hid_device": "Press the K, E, Y keys on the keyboard in order, and continue to the next step once the HID device connection prompt appears."
@@ -705,6 +714,7 @@
     "update_available": "There is an upgradeable firmware version",
     "update_latest": "This is the latest firmware version",
     "update_success": "Update successfully, click the \"Connect\" button to connect the current device.",
+    "updating": "Update now",
     "warning": "Please Do Not Remove The Device Or Refresh The Page To Prevent Any Potential Damage To The Device.",
     "write": "During Firmware Writing"
   },
@@ -787,7 +797,27 @@
       "7": "Please select the type of question"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Key mappings, advanced keys, and magnetic switch settings will be restored to their defaults, and local profiles will also be cleared.",
+      "issure": "Are you sure you want to restore factory settings?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -798,6 +828,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -849,6 +880,14 @@
       "trackball_gesture": "Gesture Mode"
     },
     "codeInput": "Enter a Keystroke",
+    "dpiKey": {
+      "cycle": "Cycle DPI",
+      "desc": "Choose the layer whose DPI to adjust, then click a key below to assign it to the selected key",
+      "fail": "Failed to set. Up to {{max}} DPI keys are allowed",
+      "next": "Next DPI",
+      "prev": "Prev DPI",
+      "unsupported": "The current firmware does not support DPI keys. Please update the firmware"
+    },
     "knob_not_support": "Current firmware does not support knob customization, please update the firmware.",
     "layer": {
       "1": "1. Press and hold to temporarily activate the target layer; the original value is restored once the key is released.",
@@ -865,12 +904,43 @@
       "error_info": "Your keyboard system setting does not match your computer system; modifier key functions may change.",
       "tip": "tip："
     },
+    "layerPanel": {
+      "add": "Add layer",
+      "cursor": {
+        "desc": "Cursor speed, chosen from the master DPI list",
+        "masterDpi": "Master DPI",
+        "title": "Cursor speed"
+      },
+      "gesture": {
+        "desc": "The trackball triggers four-direction gestures on this layer",
+        "keys": "Set gesture keys"
+      },
+      "pad": {
+        "high": "High",
+        "low": "Low",
+        "title": "Scroll pad sensitivity"
+      },
+      "scroll": {
+        "desc": "Scroll speed when the trackball scrolls on this layer",
+        "fast": "Fast",
+        "slow": "Slow",
+        "title": "Scroll sensitivity"
+      },
+      "settings": {
+        "desc": "MO: the layer is active only while held / TO: the layer stays active until you switch again",
+        "title": "Layer {{layer}} settings"
+      },
+      "trackball": {
+        "title": "Trackball function"
+      }
+    },
     "modal": {
       "combo": {
         "description": "Select one or more modifier keys and a primary key, then trigger with one key.",
         "modifier_keys": "Modifier keys",
         "press_primary_key": "Press the primary key",
         "primary_key": "Primary key",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Key Combo"
       },
       "launch_app": {
@@ -913,6 +983,15 @@
       "single": "Confirm to reset this key's settings ?",
       "title": "Are You Sure To Reset ?"
     },
+    "scrollPad": {
+      "continuous": "Continuous",
+      "continuousDesc": "Keeps sending input while you swipe",
+      "inputMode": "Input mode",
+      "left": "Scroll pad (left)",
+      "right": "Scroll pad (right)",
+      "single": "Single",
+      "singleDesc": "Sends input once per swipe"
+    },
     "scrollWheel": {
       "scroll": "Scroll left and right",
       "title": "Scroll Wheel",
@@ -942,9 +1021,11 @@
       "titlePlaceholder": "Please enter a title"
     },
     "tabs": {
+      "action": "Action",
       "assist": "Quick Start",
       "basic": "Basic",
       "custom": "Custom",
+      "dpikey": "DPI Key",
       "layers": "Layer",
       "macro": "Macro",
       "media": "Media",
@@ -979,10 +1060,12 @@
         "idleTime": "Idle Time",
         "idleTimeDesc": "Auto restore after no operation (s)",
         "idleTimePlaceholder": "Enter 0.1-3s",
+        "ignoreKey": "Ignore after key press",
+        "ignoreKeyDesc": "For this long after a key press, moving the trackball won't switch layers",
         "layer": "Target Layer",
         "layerDesc": "Switch to this key layer when rolling the trackball",
         "layerPlaceholder": "Enter 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Go to \"Advanced Mode\" and turn on \"Trackball Functions\" first.",
         "reset": "Reset to Default",
         "tip": "Rolling the trackball past the set distance switches to the target layer; it restores automatically after the idle time",
         "title": "Trackball Layer Switching"
@@ -990,13 +1073,13 @@
       "maxMods": "You can select at most two modifier keys",
       "mode": {
         "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
+        "cursorDesc": "Move the cursor with the trackball (default).",
         "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
+        "gestureDesc": "Use four-way trackball gestures.",
+        "layerConflict": "The \"Target Layer\" in \"Trackball Layer Switching\" is the same as the scroll or gesture layer. Change one of them first.",
         "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
+        "scrollDesc": "Scroll pages and lists.",
+        "tip": "1. Assign a layer to each of Cursor, Scroll, and Gesture. The active layer determines the trackball mode.\\n2. The scroll and gesture layers can't be the same as the \"Target Layer\" in \"Trackball Layer Switching\".",
         "title": "Trackball Mode"
       }
     }
@@ -1009,6 +1092,7 @@
     "confirm": "Confirm",
     "custom": "Custom {{index}}",
     "custom_shortcut": "Custom shortcut",
+    "delete": "Delete",
     "dictation": "Dictation settings",
     "dictation_desc": "Use this key for voice input. Choose a method:",
     "dictation_key": "Dictation",
@@ -1089,7 +1173,10 @@
       "1": "Solid",
       "2": "Breathing",
       "3": "Cycle Hue",
-      "4": "Horse Race"
+      "4": "Horse Race",
+      "5": "Spectrum Cycle",
+      "6": "Wave",
+      "7": "Sync Mode"
     },
     "effect": "Effect",
     "effect speed": "Speed",
@@ -1249,7 +1336,7 @@
       "title": "Switch Statistics"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Start Calibration",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1319,6 +1406,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Default",
       "gamepad": "Gamepad",
       "gaming": "Gaming"
@@ -1380,6 +1469,16 @@
     "addconnect": "Add device",
     "assist": "Quick Start",
     "bluetooth_firmware": "Wireless Firmware",
+    "charging": "Charging",
+    "configuration": {
+      "add": "Add Profile",
+      "apply": "Link App",
+      "copy": "Copy Profile",
+      "export": "Export Profile",
+      "import": "Import Profile",
+      "local": "Local Profiles",
+      "share": "Share Profile"
+    },
     "disconnect": "Disconnect",
     "expTools": "Expansion Tools",
     "fr_firmware": "Receiver Update",
@@ -1393,11 +1492,19 @@
     "keyboard_map": "Keymap",
     "keyboard_test": "Key Test",
     "keyset": "Action",
+    "lang": "Select language",
+    "manual": "User Manual",
+    "oldversion": "Legacy version",
     "scroll": "Enhanced Scrolling",
     "setting": "Settings",
+    "superkey": "Advanced keys",
     "switchSetting": "Switch Settings"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Improves connection stability in complex wireless environments. Recommended when there is heavy 2.4G signal interference.",
+      "title": "Anti-Interference Mode"
+    },
     "batteryLife": "battery life",
     "common": {
       "disableKey": "Are you sure you want to disable this button?",
@@ -1444,12 +1551,76 @@
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Action Center",
+      "key_app_expose": "App Windows",
+      "key_backward": "Back",
+      "key_brightness_down": "Brightness Down",
+      "key_brightness_up": "Brightness Up",
+      "key_calculator": "Calculator",
+      "key_clipboard": "Clipboard",
+      "key_control_center": "Mission Control",
+      "key_copy": "Copy",
+      "key_cut": "Cut",
+      "key_dictation": "Dictation",
+      "key_emoji": "Emoji",
+      "key_forward": "Forward",
+      "key_input_language": "Switch Input Method",
+      "key_keyboard_shortcut": "Custom Shortcut",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Lock Screen",
+      "key_media_control": "Play/Pause",
+      "key_media_next": "Next Track",
+      "key_media_previous": "Previous Track",
+      "key_middle_click": "Middle Click",
+      "key_mute": "Mute",
+      "key_my_computer": "This PC",
+      "key_new_browser_tab": "New Browser Tab",
+      "key_no_action": "No Action",
+      "key_open_app": "Spotlight",
+      "key_paste": "Paste",
+      "key_rotate_left": "Rotate Left",
+      "key_rotate_right": "Rotate Right",
+      "key_scale_down": "Zoom Out",
+      "key_scale_resize": "Reset Zoom",
+      "key_scale_up": "Zoom In",
+      "key_screenshot": "Screenshot",
+      "key_shift_down": "Pan Down",
+      "key_shift_left": "Pan Left",
+      "key_shift_right": "Pan Right",
+      "key_shift_up": "Pan Up",
+      "key_show_desktop": "Show/Hide Desktop",
+      "key_start_menu": "Start Menu",
+      "key_switch_app": "Switch Apps",
+      "key_switch_app_left": "Switch App Left",
+      "key_switch_app_right": "Switch App Right",
+      "key_task_view": "Task View",
+      "key_undo": "Undo",
+      "key_virtual_desktop_left": "Switch Desktop Left",
+      "key_virtual_desktop_right": "Switch Desktop Right",
+      "key_volume_down": "Volume Down",
+      "key_volume_up": "Volume Up",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Close Window",
+      "key_window_left": "Desktop Left",
+      "key_window_maximize": "Maximize Window",
+      "key_window_minimize": "Minimize Window",
+      "key_window_right": "Desktop Right",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "App Control",
+      "tab_custom": "Custom",
+      "tab_media_control": "Media Control",
+      "tab_other_actions": "Other Actions",
+      "tab_recommended": "Recommended",
+      "tab_scale_rotate": "Zoom/Rotate",
+      "tab_translation": "Pan",
+      "tab_virtual_desktop": "Virtual Desktops",
+      "tab_window_arrange": "Window Control",
+      "tab_window_control": "Window Control",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Deep",
       "distinguish_key": "Independent left/right buttons",
       "gear": "gear",
@@ -1466,11 +1637,14 @@
       "motor_tip": "Set the vibration strength.",
       "motor_trigger": "Haptic Feedback",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Right button",
       "rt_desc": "Set how far to move to release and retrigger.",
       "rt_tip": "Set how far to move to release and retrigger.",
       "rt_tip1": "Rapid Trigger :</br>After the first click registers, lift the button by the set distance to release it, then press down by the set distance to trigger another click. You don’t need to fully release the button.</br>Actuation sets how far you press for the first click. Rapid Trigger sets how far you move to release and trigger again.",
       "rt_tip2": "Shared Travel Limit : </br>The sum of the actuation travel and the rapid actuation travel settings cannot exceed the total travel (for example, if the total travel is 12 steps and the actuation travel is set to 5 steps, the maximum setting for the rapid actuation travel is 7 steps).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Mouse Buttons",
       "title": "Mouse Button Trigger Settings",
       "travel_easy": "Easy to trigger",
@@ -1512,9 +1686,14 @@
       "email": "Mail",
       "fn": "Fn",
       "forward": "Forward",
+      "gesture": "Gesture Button",
       "he": "Optical / Magnetic micro motion",
       "home": "Show Desktop",
       "homePage": "Open Homepage",
+      "km1": "Scroll Up",
+      "km2": "Scroll Down",
+      "km3": "Scroll Left",
+      "km4": "Scroll Right",
       "launchPad": "Launchpad",
       "left": "Left Click",
       "leftClick": "Left Click",
@@ -1532,6 +1711,7 @@
       "loopDpi": "Cycle DPI",
       "loopOpticalMagnetic": "Cycle Optical Magnetic",
       "loopPollingRate": "Cycle Polling Rate",
+      "loopProfile": "Cycle Profile",
       "middle": "Middle Click",
       "middleClick": "Middle Click",
       "modeToggleAll": "Cycle Optical Magnetic",
@@ -1594,6 +1774,7 @@
       "rate": "Rate"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "Of flashing neon lights",
       "fullColorCycle": "Full Color Cycle",
@@ -1609,6 +1790,8 @@
       "dpi": "DPI Settings",
       "gestures": "Gesture",
       "he": "MagOptic Mode",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Customize",
       "light": "Light",
       "macro": "Macro",
@@ -1617,6 +1800,15 @@
       "sys": "Advanced"
     },
     "mouse": "Mouse",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Office",
       "fps20k": "Sensor Sampling Mode",
@@ -1703,9 +1895,10 @@
       "leftLock": "Left-click configuration is locked and cannot be configured."
     },
     "tips": {
-      "advanceDelayDesc": "In Advanced Mode, you can set an independent response delay for each key individually.",
+      "advanceDelayDesc": "In advanced mode, you can set an independent response delay for each key individually.",
       "angleDesc": "Adjust the mouse sensor angle so that a mouse held at a slight tilt still tracks precisely on the horizontal axis.",
       "delayDesc": "Set delay to avoid false triggers from rapid mouse clicks or jitter.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Clicking this will erase the current settings of your device and restore it to factory defaults",
       "fps20kDesc": "The mouse sensor captures 20,000 frames of the mouse pad surface image per second, delivering accurate and lag-free tracking for mouse movements.",
       "indicatorDesc": "This switch only controls the display of normal battery status in 2.4G mode",
@@ -1715,7 +1908,7 @@
       "lodDesc": "The maximum height at which mouse movement is still detected and tracked.",
       "motionDesc": "Syncs sensor input with system response to reduce cursor stuttering or lag.",
       "pairBondDesc": "Customize the key combination, and press it simultaneously for 4 seconds to enter Bluetooth/2.4G pairing mode.",
-      "scrollDirDesc": "The direction of on-screen content movement when the mouse wheel is scrolled up or down",
+      "scrollDirDesc": "The direction of on-screen content movement when the mouse wheel is scrolled up or down.",
       "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
       "sensorDesc": "Enhances the precision and stability of the mouse when drawing linear, circular, and other trajectories.",
       "sleepDesc": "Supports automatic sleep when the device is idle for a timeout in wireless mode.",
@@ -1964,6 +2157,7 @@
       "gestureDesc": "For example: When key 4 is assigned to \"gesture mode\", and the desired key value to be output is bound in the \"trackball\" column, then by pressing key 4 and sliding the trackball up, down, left, or right, the set key value can be output.",
       "held": "While held",
       "heldTerm": "Hold for more than {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "The knob cannot set this function",
       "layerDesc1": "Supports 0-7 layers, and each layer's keys can be set to bind different angles and functions.",
       "layerDesc2": "For example, key 4 on layer 0 can be bound to \"scroll up and down\", and key 4 on layer 1 can be bound to \"eight-directional switching\".",

@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Rápido",
+      "slow": "Lento",
+      "tip": "Ajusta a velocidade de deslocamento do conteúdo quando se desloca com o trackball.",
+      "title": "Velocidade de deslocamento do trackball"
     },
     "common": {
       "notice": "Aviso:"
@@ -61,8 +61,8 @@
       "keepLayer": "Modo de Edição de Camadas"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Ao desligar esta opção, todas as funções do trackball são desativadas.",
+      "title": "Funções do trackball"
     },
     "trackballLayer": {
       "switchTip": "1. Por predefinição, o trackball controla o cursor\\n2. Com a função ativada, ao rodar o trackball uma distância personalizada, muda-se de camada; após um período de inatividade, regressa-se automaticamente à camada normal\\n    (Personalizável em “Snap Action” → Trackball)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Falha ao descarregar o firmware",
     "flashSuccess": "Firmware atualizado com sucesso",
+    "history": "Histórico de firmware",
     "info": {
       "currentVersion": "Versão atual",
       "latestVersion": "Versão mais recente",
       "updateSize": "Tamanho do firmware",
       "updateTime": "Última atualização"
+    },
+    "list": {
+      "action": "Ação",
+      "back": "Voltar a esta versão",
+      "current": "Versão atual",
+      "desc": "Detalhes da atualização",
+      "updatetime": "Data da atualização",
+      "version": "Número da versão"
     },
     "mouse": {
       "step1_hid_device": "Pressione as teclas K, E, Y no teclado em ordem e continue para a próxima etapa assim que o prompt de conexão do dispositivo HID aparecer."
@@ -709,6 +718,7 @@
     "update_available": "Existe uma versão de firmware atualizável",
     "update_latest": "Esta é a versão mais recente do firmware",
     "update_success": "«Atualização bem-sucedida, clique no botão «Ligar» para ligar o dispositivo atual.»",
+    "updating": "Atualizar agora",
     "warning": "Não remova o dispositivo nem atualize a página para evitar possíveis danos ao dispositivo.",
     "write": "Durante a gravação do firmware"
   },
@@ -791,7 +801,27 @@
       "7": "Selecione o tipo de feedback"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "As atribuições de teclas, as teclas avançadas e as definições dos interruptores magnéticos serão repostas nos valores predefinidos. Os perfis locais também serão eliminados.",
+      "issure": "Tem a certeza de que pretende restaurar as definições de fábrica?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Teclas modificadoras",
         "press_primary_key": "Prima a tecla principal",
         "primary_key": "Tecla principal",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Combinação de teclas"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Tecla especial",
       "touchpad": "Painel de deslocamento",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Iluminação"
     },
     "touchpad": {
@@ -986,7 +1018,7 @@
         "layer": "Camada de destino",
         "layerDesc": "Muda para esta camada de teclas ao rodar o trackball",
         "layerPlaceholder": "Introduza 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Aceda primeiro a «Modo avançado» e ative «Funções do trackball».",
         "reset": "Repor predefinições",
         "tip": "Ao rodar o trackball para além da distância definida, muda-se para a camada de destino; o restauro é automático após o tempo de inatividade",
         "title": "Mudança de camada com o trackball"
@@ -994,14 +1026,14 @@
       "maxMods": "Pode selecionar no máximo duas teclas modificadoras",
       "mode": {
         "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursorDesc": "Mover o cursor com o trackball (predefinido).",
+        "gesture": "Gestos",
+        "gestureDesc": "Utilizar gestos do trackball em quatro direções.",
+        "layerConflict": "A «Camada de destino» em «Mudança de camada com o trackball» é igual à camada de deslocamento ou de gestos. Altere primeiro uma delas.",
+        "scroll": "Deslocamento",
+        "scrollDesc": "Deslocar páginas e listas.",
+        "tip": "1. Atribua uma camada a cada modo: Cursor, Deslocamento e Gestos. A camada ativa determina o modo do trackball.\\n2. As camadas de deslocamento e de gestos não podem ser iguais à «Camada de destino» em «Mudança de camada com o trackball».",
+        "title": "Modo do trackball"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Confirmar",
     "custom": "Personalizado {{index}}",
     "custom_shortcut": "Atalho personalizado",
+    "delete": "Eliminar",
     "dictation": "Definições de ditado",
     "dictation_desc": "Utilize esta tecla para entrada de voz. Escolha um método:",
     "dictation_key": "Ditado",
@@ -1093,7 +1126,10 @@
       "1": "Sólido",
       "2": "Respiração",
       "3": "Matiz cíclico",
-      "4": "Corrida de cavalos"
+      "4": "Corrida de cavalos",
+      "5": "Ciclo do espectro",
+      "6": "Onda",
+      "7": "Modo de sincronização"
     },
     "effect": "Efeito",
     "effect speed": "Velocidade",
@@ -1253,7 +1289,7 @@
       "title": "Estatísticas de switches"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Iniciar calibração",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Padrão",
       "gamepad": "Gamepad",
       "gaming": "Modo de jogo"
@@ -1384,6 +1422,16 @@
     "addconnect": "Adicionar dispositivo",
     "assist": "Início rápido",
     "bluetooth_firmware": "Firmware sem fios",
+    "charging": "A carregar",
+    "configuration": {
+      "add": "Adicionar perfil",
+      "apply": "Associar aplicação",
+      "copy": "Copiar perfil",
+      "export": "Exportar perfil",
+      "import": "Importar perfil",
+      "local": "Perfis locais",
+      "share": "Partilhar perfil"
+    },
     "disconnect": "Desligar",
     "expTools": "Ferramentas de expansão",
     "fr_firmware": "Atualização do recetor",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Mapa de teclas",
     "keyboard_test": "Teste da tecla",
     "keyset": "Action",
+    "lang": "Selecionar idioma",
+    "manual": "Manual do utilizador",
+    "oldversion": "Versão anterior",
     "scroll": "Scroll melhorado",
     "setting": "Configurações",
+    "superkey": "Teclas avançadas",
     "switchSetting": "Definição do interruptor"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Melhora a estabilidade da ligação em ambientes sem fios complexos. Recomenda-se ativar quando existir muita interferência no sinal 2.4G.",
+      "title": "Modo anti-interferência"
+    },
     "batteryLife": "autonomia da bateria",
     "common": {
       "disableKey": "Tem a certeza de que pretende desativar este botão?",
@@ -1443,17 +1499,81 @@
       "title": "DPI dinâmico"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "Teclas básicas",
+      "tab_system": "Sistema"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Central de Ações",
+      "key_app_expose": "Janelas do app",
+      "key_backward": "Voltar",
+      "key_brightness_down": "Diminuir brilho",
+      "key_brightness_up": "Aumentar brilho",
+      "key_calculator": "Calculadora",
+      "key_clipboard": "Área de transferência",
+      "key_control_center": "Mission Control",
+      "key_copy": "Copiar",
+      "key_cut": "Recortar",
+      "key_dictation": "Ditado",
+      "key_emoji": "Emojis",
+      "key_forward": "Avançar",
+      "key_input_language": "Alternar método de entrada",
+      "key_keyboard_shortcut": "Atalho personalizado",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Bloquear tela",
+      "key_media_control": "Reproduzir/Pausar",
+      "key_media_next": "Próxima faixa",
+      "key_media_previous": "Faixa anterior",
+      "key_middle_click": "Clique do meio",
+      "key_mute": "Mudo",
+      "key_my_computer": "Este Computador",
+      "key_new_browser_tab": "Nova aba do navegador",
+      "key_no_action": "Nenhuma ação",
+      "key_open_app": "Spotlight",
+      "key_paste": "Colar",
+      "key_rotate_left": "Girar para a esquerda",
+      "key_rotate_right": "Girar para a direita",
+      "key_scale_down": "Reduzir",
+      "key_scale_resize": "Redefinir zoom",
+      "key_scale_up": "Ampliar",
+      "key_screenshot": "Captura de tela",
+      "key_shift_down": "Deslocar para baixo",
+      "key_shift_left": "Deslocar para a esquerda",
+      "key_shift_right": "Deslocar para a direita",
+      "key_shift_up": "Deslocar para cima",
+      "key_show_desktop": "Mostrar/Ocultar área de trabalho",
+      "key_start_menu": "Menu Iniciar",
+      "key_switch_app": "Alternar aplicativos",
+      "key_switch_app_left": "Alternar para o app à esquerda",
+      "key_switch_app_right": "Alternar para o app à direita",
+      "key_task_view": "Visão de Tarefas",
+      "key_undo": "Desfazer",
+      "key_virtual_desktop_left": "Alternar para a área de trabalho à esquerda",
+      "key_virtual_desktop_right": "Alternar para a área de trabalho à direita",
+      "key_volume_down": "Diminuir volume",
+      "key_volume_up": "Aumentar volume",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Fechar janela",
+      "key_window_left": "Área de trabalho à esquerda",
+      "key_window_maximize": "Maximizar janela",
+      "key_window_minimize": "Minimizar janela",
+      "key_window_right": "Área de trabalho à direita",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "Controle de aplicativos",
+      "tab_custom": "Personalizado",
+      "tab_media_control": "Controle de mídia",
+      "tab_other_actions": "Outras ações",
+      "tab_recommended": "Recomendados",
+      "tab_scale_rotate": "Zoom/Rotação",
+      "tab_translation": "Deslocamento",
+      "tab_virtual_desktop": "Áreas de trabalho virtuais",
+      "tab_window_arrange": "Controle de janelas",
+      "tab_window_control": "Controle de janelas",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Profundo",
       "distinguish_key": "Botões esquerdo/direito independentes",
       "gear": "nível",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Defina a intensidade da vibração.",
       "motor_trigger": "Feedback tátil",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Botão direito",
       "rt_desc": "Defina a distância necessária para libertar e voltar a acionar.",
       "rt_tip1": "Rapid Trigger:</br>Depois de o primeiro clique ser registado, deixe o botão subir a distância definida para o libertar e, em seguida, prima-o a distância definida para acionar outro clique. Não é necessário soltar totalmente o botão.</br>O acionamento define quanto tem de premir para o primeiro clique. O Rapid Trigger define a distância necessária para libertar e voltar a acionar.",
       "rt_tip2": "Limite de curso partilhado: </br>A soma das definições de curso de acionamento e de curso do Rapid Trigger não pode exceder o curso total (por exemplo, se o curso total for de 12 níveis e o curso de acionamento estiver definido para 5 níveis, o curso do Rapid Trigger pode ser definido, no máximo, para 7 níveis).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Botões do rato",
       "title": "Definições de acionamento dos botões do rato",
       "travel_easy": "Fácil de acionar",
@@ -1515,9 +1638,14 @@
       "email": "Correio",
       "fn": "Fn",
       "forward": "Avançar",
+      "gesture": "Botão de gestos",
       "he": "Micromovimento ótico / magnético",
       "home": "Mostrar área de trabalho",
       "homePage": "Abrir página inicial",
+      "km1": "Rolar para cima",
+      "km2": "Desça a página",
+      "km3": "Rolar para a esquerda",
+      "km4": "Rolar para a direita",
       "launchPad": "Launchpad",
       "left": "Clique esquerdo",
       "leftClick": "Clique esquerdo",
@@ -1535,6 +1663,7 @@
       "loopDpi": "Ciclar DPI",
       "loopOpticalMagnetic": "Ciclo ótico-magnético",
       "loopPollingRate": "Ciclar taxa de polling",
+      "loopProfile": "Cycle Profile",
       "middle": "Clique do meio",
       "middleClick": "Clique do meio",
       "modeToggleAll": "Alternar ótico/magnético",
@@ -1597,6 +1726,7 @@
       "rate": "Avalie"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "De luzes de néon intermitentes",
       "fullColorCycle": "Ciclo de cores completo",
@@ -1612,6 +1742,8 @@
       "dpi": "Definições de DPI",
       "gestures": "Gesture",
       "he": "Modo MagOptic",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Personalizar",
       "light": "Luz",
       "macro": "Macro",
@@ -1620,6 +1752,15 @@
       "sys": "Avançado"
     },
     "mouse": "Rato",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Escritório",
       "fps20k": "Modo de amostragem do sensor",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "No Modo Avançado, pode definir um atraso de resposta independente para cada tecla individualmente.",
       "angleDesc": "Ajuste o ângulo do sensor do rato para que um rato segurado ligeiramente inclinado continue a acompanhar com precisão no eixo horizontal.",
       "delayDesc": "Defina um atraso para evitar acionamentos falsos por cliques/tremor rápidos do rato.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Ao clicar aqui, apaga as definições atuais do dispositivo e repõe-no para as predefinições de fábrica",
       "fps20kDesc": "O sensor do rato capta 20.000 fotogramas da superfície do tapete por segundo, proporcionando um acompanhamento preciso e sem atrasos dos movimentos do rato.",
       "indicatorDesc": "Este interruptor apenas controla a apresentação do nível de bateria normal e não afeta os avisos de bateria fraca.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Por exemplo: Quando a tecla 4 é atribuída ao \"modo de gestos\" e o valor de tecla pretendido está associado na coluna \"trackball\", ao premir a tecla 4 e deslizar o trackball para cima, baixo, esquerda ou direita, o valor de tecla definido pode ser produzido.",
       "held": "Enquanto premido",
       "heldTerm": "Manter premido mais de {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "O botão rotativo não pode definir esta função",
       "layerDesc1": "Suporta 0-7 camadas, e as teclas de cada camada podem ser configuradas para associar diferentes ângulos e funções.",
       "layerDesc2": "Por exemplo, a tecla 4 na camada 0 pode ser associada a \"deslocar para cima e para baixo\", e a tecla 4 na camada 1 pode ser associada à \"comutação em oito direções\".",

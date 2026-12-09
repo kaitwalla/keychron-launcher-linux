@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Быстро",
+      "slow": "Медленно",
+      "tip": "Регулирует скорость прокрутки содержимого с помощью трекбола.",
+      "title": "Скорость прокрутки трекболом"
     },
     "common": {
       "notice": "Уведомление:"
@@ -61,8 +61,8 @@
       "keepLayer": "Режим редактирования слоёв"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "При отключении все функции трекбола станут недоступны.",
+      "title": "Функции трекбола"
     },
     "trackballLayer": {
       "switchTip": "1. По умолчанию трекбол управляет курсором\\n2. Если функция включена, прокрутка трекбола на заданное расстояние переключает слой; после периода бездействия происходит автоматический возврат к обычному слою\\n    (Настройте в разделе «Snap Action» → Трекбол)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Не удалось обновить микропрограмму",
     "flashSuccess": "Прошивка успешно обновлена",
+    "history": "История прошивок",
     "info": {
       "currentVersion": "Текущая версия",
       "latestVersion": "Последняя версия",
       "updateSize": "Размер микропрограммы",
       "updateTime": "Последнее обновление"
+    },
+    "list": {
+      "action": "Действие",
+      "back": "Вернуться к этой версии",
+      "current": "Текущая версия",
+      "desc": "Изменения",
+      "updatetime": "Дата обновления",
+      "version": "Номер версии"
     },
     "mouse": {
       "step1_hid_device": "Нажмите клавиши K, E, Y на клавиатуре по порядку и перейдите к следующему шагу, как только появится запрос на подключение HID-устройства."
@@ -709,6 +718,7 @@
     "update_available": "Есть обновляемая версия прошивки",
     "update_latest": "Это последняя версия прошивки.",
     "update_success": "Обновление успешно завершено, нажмите кнопку «Подключить», чтобы подключить текущее устройство.",
+    "updating": "Обновить сейчас",
     "warning": "Пожалуйста, не извлекайте устройство и не обновляйте страницу, чтобы предотвратить возможное повреждение устройства.",
     "write": "Во время записи прошивки"
   },
@@ -791,7 +801,27 @@
       "7": "Выберите тип вопроса"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Назначения клавиш, расширенные функции клавиш и настройки магнитных переключателей будут сброшены до значений по умолчанию. Локальные профили также будут удалены.",
+      "issure": "Восстановить заводские настройки?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Модификаторы",
         "press_primary_key": "Нажмите основную клавишу",
         "primary_key": "Основная клавиша",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Комбинация клавиш"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Особенный",
       "touchpad": "Панель прокрутки",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Подсветка"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Целевой слой",
         "layerDesc": "Переключение на этот слой клавиш при прокрутке трекбола",
         "layerPlaceholder": "Введите 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Сначала перейдите в раздел «Расширенный режим» и включите «Функции трекбола».",
         "reset": "Восстановить по умолчанию",
         "tip": "Когда трекбол прокручивается дальше заданного расстояния, включается целевой слой; по истечении времени бездействия происходит автоматический возврат",
         "title": "Переключение слоёв трекболом"
       },
       "maxMods": "Можно выбрать не более двух клавиш-модификаторов",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Курсор",
+        "cursorDesc": "Перемещение курсора трекболом (по умолчанию).",
+        "gesture": "Жесты",
+        "gestureDesc": "Использование жестов трекбола в четырёх направлениях.",
+        "layerConflict": "Параметр «Целевой слой» в разделе «Переключение слоёв трекболом» совпадает со слоем прокрутки или жестов. Сначала измените один из них.",
+        "scroll": "Прокрутка",
+        "scrollDesc": "Прокрутка страниц и списков.",
+        "tip": "1. Назначьте слой каждому из режимов: «Курсор», «Прокрутка» и «Жесты». Активный слой определяет режим трекбола.\\n2. Слои прокрутки и жестов не могут совпадать с параметром «Целевой слой» в разделе «Переключение слоёв трекболом».",
+        "title": "Режим трекбола"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Подтвердить",
     "custom": "Пользовательский {{index}}",
     "custom_shortcut": "Пользовательское сочетание клавиш",
+    "delete": "Удалить",
     "dictation": "Настройки диктовки",
     "dictation_desc": "Используйте эту клавишу для голосового ввода. Выберите способ:",
     "dictation_key": "Диктовка",
@@ -1093,7 +1126,10 @@
       "1": "Твердый",
       "2": "Дыхание",
       "3": "Циклический оттенок",
-      "4": "Скачки"
+      "4": "Скачки",
+      "5": "Цикл спектра",
+      "6": "Волна",
+      "7": "Режим синхронизации"
     },
     "effect": "Эффект",
     "effect speed": "Скорость",
@@ -1253,7 +1289,7 @@
       "title": "Статистика переключателей"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Начать калибровку",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "По умолчанию",
       "gamepad": "Геймпад",
       "gaming": "Игровой режим"
@@ -1384,6 +1422,16 @@
     "addconnect": "Добавить устройство",
     "assist": "Быстрый старт",
     "bluetooth_firmware": "Беспроводная прошивка",
+    "charging": "Заряжается",
+    "configuration": {
+      "add": "Добавить профиль",
+      "apply": "Связать с приложением",
+      "copy": "Копировать профиль",
+      "export": "Экспорт профиля",
+      "import": "Импорт профиля",
+      "local": "Локальные профили",
+      "share": "Поделиться профилем"
+    },
     "disconnect": "Отключить",
     "expTools": "Инструменты расширения",
     "fr_firmware": "Обновление приемника",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Раскладка клавиатуры",
     "keyboard_test": "Тест клавиш",
     "keyset": "Action",
+    "lang": "Выбрать язык",
+    "manual": "Руководство пользователя",
+    "oldversion": "Старая версия",
     "scroll": "Улучшенная прокрутка",
     "setting": "Настройки",
+    "superkey": "Расширенные клавиши",
     "switchSetting": "Настройка переключателей"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Повышает стабильность соединения в сложной беспроводной среде. Рекомендуется включать при сильных помехах сигнала 2.4G.",
+      "title": "Режим защиты от помех"
+    },
     "batteryLife": "время работы от батареи",
     "common": {
       "disableKey": "Вы уверены, что хотите отключить эту кнопку?",
@@ -1443,17 +1499,81 @@
       "title": "Динамический DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "Основные клавиши",
+      "tab_system": "Система"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Центр уведомлений",
+      "key_app_expose": "Окна приложения",
+      "key_backward": "Назад",
+      "key_brightness_down": "Уменьшить яркость",
+      "key_brightness_up": "Увеличить яркость",
+      "key_calculator": "Калькулятор",
+      "key_clipboard": "Буфер обмена",
+      "key_control_center": "Mission Control",
+      "key_copy": "Копировать",
+      "key_cut": "Вырезать",
+      "key_dictation": "Диктовка",
+      "key_emoji": "Эмодзи",
+      "key_forward": "Вперед",
+      "key_input_language": "Сменить способ ввода",
+      "key_keyboard_shortcut": "Пользовательское сочетание клавиш",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Заблокировать экран",
+      "key_media_control": "Воспроизведение/пауза",
+      "key_media_next": "Следующий трек",
+      "key_media_previous": "Предыдущий трек",
+      "key_middle_click": "Средняя кнопка мыши",
+      "key_mute": "Без звука",
+      "key_my_computer": "Этот компьютер",
+      "key_new_browser_tab": "Новая вкладка браузера",
+      "key_no_action": "Нет действия",
+      "key_open_app": "Spotlight",
+      "key_paste": "Вставить",
+      "key_rotate_left": "Повернуть влево",
+      "key_rotate_right": "Повернуть вправо",
+      "key_scale_down": "Уменьшить",
+      "key_scale_resize": "Сбросить масштаб",
+      "key_scale_up": "Увеличить",
+      "key_screenshot": "Снимок экрана",
+      "key_shift_down": "Сдвинуть вниз",
+      "key_shift_left": "Сдвинуть влево",
+      "key_shift_right": "Сдвинуть вправо",
+      "key_shift_up": "Сдвинуть вверх",
+      "key_show_desktop": "Показать/скрыть рабочий стол",
+      "key_start_menu": "Меню «Пуск»",
+      "key_switch_app": "Переключение приложений",
+      "key_switch_app_left": "Переключить приложение влево",
+      "key_switch_app_right": "Переключить приложение вправо",
+      "key_task_view": "Представление задач",
+      "key_undo": "Отменить",
+      "key_virtual_desktop_left": "Переключить рабочий стол влево",
+      "key_virtual_desktop_right": "Переключить рабочий стол вправо",
+      "key_volume_down": "Уменьшить громкость",
+      "key_volume_up": "Увеличить громкость",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Закрыть окно",
+      "key_window_left": "Рабочий стол слева",
+      "key_window_maximize": "Развернуть окно",
+      "key_window_minimize": "Свернуть окно",
+      "key_window_right": "Рабочий стол справа",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "Управление приложениями",
+      "tab_custom": "Пользовательские",
+      "tab_media_control": "Управление мультимедиа",
+      "tab_other_actions": "Другие действия",
+      "tab_recommended": "Рекомендуемые",
+      "tab_scale_rotate": "Масштаб/поворот",
+      "tab_translation": "Панорамирование",
+      "tab_virtual_desktop": "Виртуальные рабочие столы",
+      "tab_window_arrange": "Управление окнами",
+      "tab_window_control": "Управление окнами",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Глубоко",
       "distinguish_key": "Независимые левая/правая кнопки",
       "gear": "уровень",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Задайте силу вибрации.",
       "motor_trigger": "Тактильная отдача",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Правая кнопка",
       "rt_desc": "Задайте расстояние перемещения для отпускания и повторного срабатывания.",
       "rt_tip1": "Rapid Trigger:</br>После регистрации первого клика поднимите кнопку на заданное расстояние, чтобы она считалась отпущенной, затем нажмите на заданное расстояние, чтобы выполнить следующий клик. Полностью отпускать кнопку не нужно.</br>Срабатывание определяет, насколько глубоко нужно нажать для первого клика. Rapid Trigger определяет расстояние перемещения для отпускания и повторного срабатывания.",
       "rt_tip2": "Ограничение общего хода:</br>Сумма значений хода срабатывания и хода Rapid Trigger не может превышать полный ход (например, если полный ход составляет 12 уровней, а ход срабатывания — 5 уровней, максимальное значение хода Rapid Trigger — 7 уровней).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Кнопки мыши",
       "title": "Настройки срабатывания кнопок мыши",
       "travel_easy": "Легко срабатывает",
@@ -1515,9 +1638,14 @@
       "email": "Почта",
       "fn": "Fn",
       "forward": "Вперед",
+      "gesture": "Кнопка жестов",
       "he": "Оптический / магнитный микропереключатель",
       "home": "Показать рабочий стол",
       "homePage": "Открыть домашнюю страницу",
+      "km1": "Прокрутить вверх",
+      "km2": "Прокрутить вниз",
+      "km3": "Прокрутить влево",
+      "km4": "Прокрутить вправо",
       "launchPad": "Launchpad",
       "left": "Щелкните левой кнопкой мыши",
       "leftClick": "Щелкните левой кнопкой мыши",
@@ -1535,6 +1663,7 @@
       "loopDpi": "Циклический DPI",
       "loopOpticalMagnetic": "Циклический оптико-магнитный режим",
       "loopPollingRate": "Циклическая частота опроса",
+      "loopProfile": "Cycle Profile",
       "middle": "Средний щелчок",
       "middleClick": "Средний щелчок",
       "modeToggleAll": "Переключить оптический / магнитный",
@@ -1597,6 +1726,7 @@
       "rate": "Ставка"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Уорик Стример",
       "flashLight": "Мигающих неоновых огней",
       "fullColorCycle": "Полный цветовой цикл",
@@ -1612,6 +1742,8 @@
       "dpi": "Настройки DPI",
       "gestures": "Gesture",
       "he": "Оптико-магнитный режим",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Настроить",
       "light": "Свет",
       "macro": "Настройки макроса",
@@ -1620,6 +1752,15 @@
       "sys": "Продвинутый"
     },
     "mouse": "Мышь",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Офис",
       "fps20k": "Режим выборки сенсора",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "В расширенном режиме можно задать независимую задержку отклика для каждой клавиши по отдельности.",
       "angleDesc": "Отрегулируйте угол сенсора мыши, чтобы мышь, удерживаемая под небольшим наклоном, точно отслеживала движение по горизонтальной оси.",
       "delayDesc": "Задайте задержку, чтобы избежать ложных срабатываний от быстрых кликов/дребезга мыши.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Нажатие этого сотрёт текущие настройки устройства и восстановит заводские значения по умолчанию",
       "fps20kDesc": "Сенсор мыши захватывает 20 000 кадров изображения поверхности коврика в секунду, обеспечивая точное отслеживание движений мыши без задержек.",
       "indicatorDesc": "Этот переключатель управляет только показом обычного уровня заряда и не влияет на напоминания о низком заряде.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Например: когда клавиша 4 назначена на «режим жестов», а нужное значение клавиши привязано в столбце «трекбол», то при нажатии клавиши 4 и перемещении трекбола вверх, вниз, влево или вправо будет выводиться заданное значение клавиши.",
       "held": "При удержании",
       "heldTerm": "Удерживайте дольше {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Для колёсика эту функцию задать нельзя",
       "layerDesc1": "Поддерживается 0–7 слоёв, и для клавиш каждого слоя можно задать привязку разных углов и функций.",
       "layerDesc2": "Например, клавишу 4 на слое 0 можно привязать к «прокрутке вверх и вниз», а клавишу 4 на слое 1 — к «переключению по восьми направлениям».",

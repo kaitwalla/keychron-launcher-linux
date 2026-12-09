@@ -8,7 +8,7 @@ A native 1:1 Linux desktop application for **[Keychron Launcher](https://launche
 
 ---
 
-## macOS: pinned Hyper / Meh repair
+## macOS: pinned Hyper / Meh repair (Launcher V1.5.6)
 
 Run `./start-macos.command` to serve the patched existing Launcher locally and open Chrome. See [the repair guide](docs/hyper-meh-fix.md) for root cause, offline device-cache limits, diagnostics, rollback and hardware validation. Physical behavior still requires keyboard testing.
 

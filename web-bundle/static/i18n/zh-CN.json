@@ -636,11 +636,20 @@
     },
     "flashError": "固件更新失败",
     "flashSuccess": "固件更新成功",
+    "history": "历史固件",
     "info": {
       "currentVersion": "当前版本",
       "latestVersion": "最新版本",
       "updateSize": "固件大小",
       "updateTime": "更新时间"
+    },
+    "list": {
+      "action": "操作",
+      "back": "回到该版本",
+      "current": "当前版本",
+      "desc": "更新内容",
+      "updatetime": "更新日期",
+      "version": "版本号"
     },
     "mouse": {
       "step1_hid_device": "按顺序依次按下键盘上的 K、E、Y 三个字母键，待出现 HID 设备连接提示后，继续进行下一步操作。"
@@ -705,6 +714,7 @@
     "update_available": "有可升级的固件版本",
     "update_latest": "已是最新版本固件",
     "update_success": "更新成功，点击“连接”按钮连接当前设备。",
+    "updating": "立即更新",
     "warning": "请不要移除设备或刷新页面，以免对设备造成任何潜在的损坏。",
     "write": "写入中"
   },
@@ -787,7 +797,27 @@
       "7": "请选择反馈类型"
     }
   },
+  "kb_onboard": {
+    "custom_default": "自定义",
+    "custom_help": "保存在浏览器本地的键位配置，点击切换时由 Launcher 写入键盘",
+    "custom_in_use": "正在使用的配置不能删除，请先切换到其他配置",
+    "custom_title": "本地配置",
+    "export_json": "导出 JSON 文件",
+    "export_json_done": "已导出 {{name}}",
+    "rename_hint": "点击改名",
+    "share": "分享",
+    "slot_name": "配置{{n}}"
+  },
+  "kb_profile": {
+    "applied": "已应用「{{name}}」到键盘",
+    "apply_failed": "应用失败，请检查键盘连接",
+    "custom_removed": "已删除"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "键位、高级键、磁轴设置会恢复为默认值，本地配置也会清空",
+      "issure": "确定恢复出厂设置?"
+    },
     "screen": {
       "effects": {
         "breathing": "呼吸",
@@ -849,6 +879,14 @@
       "trackball_gesture": "手势模式"
     },
     "codeInput": "键码输入",
+    "dpiKey": {
+      "cycle": "DPI 循环",
+      "desc": "先选要调整 DPI 的层，再点击下方按键，把它设到键盘上选中的键",
+      "fail": "设置失败，DPI 键最多 {{max}} 个",
+      "next": "DPI 加档",
+      "prev": "DPI 减档",
+      "unsupported": "当前固件不支持 DPI 键，请升级固件"
+    },
     "knob_not_support": "当前固件不支持修改旋钮,请更新固件驱动",
     "layer": {
       "1": "1、长按临时激活目标层，一旦松开按键会恢复原有值",
@@ -865,12 +903,43 @@
       "error_info": "您的键盘系统开关和电脑系统不一致，修饰键功能可能改变",
       "tip": "提示："
     },
+    "layerPanel": {
+      "add": "添加层",
+      "cursor": {
+        "desc": "光标速度，从主 DPI 列表中选择",
+        "masterDpi": "主 DPI",
+        "title": "光标速度"
+      },
+      "gesture": {
+        "desc": "轨迹球在该层用于触发四向手势",
+        "keys": "设置手势按键"
+      },
+      "pad": {
+        "high": "高",
+        "low": "低",
+        "title": "滚动触控板灵敏度"
+      },
+      "scroll": {
+        "desc": "轨迹球在该层用于滚动时的速度",
+        "fast": "快",
+        "slow": "慢",
+        "title": "滚动灵敏度"
+      },
+      "settings": {
+        "desc": "MO：按住时该层生效 / TO：该层保持生效，直到再次切换",
+        "title": "层 {{layer}} 设置"
+      },
+      "trackball": {
+        "title": "轨迹球功能"
+      }
+    },
     "modal": {
       "combo": {
         "description": "选择一个或多个修饰键和一个主键，然后通过一个按键触发。",
         "modifier_keys": "修饰键",
         "press_primary_key": "请按下主键",
         "primary_key": "主键",
+        "select_key": "请先在上方键盘选中要分配的键",
         "title": "组合键"
       },
       "launch_app": {
@@ -913,6 +982,15 @@
       "single": "确认重置此键的设置吗？",
       "title": "您确定要重置吗？"
     },
+    "scrollPad": {
+      "continuous": "连续",
+      "continuousDesc": "滑动过程中持续发送输入",
+      "inputMode": "输入模式",
+      "left": "滚动触控板（左）",
+      "right": "滚动触控板（右）",
+      "single": "单次",
+      "singleDesc": "每次滑动只发送一次输入"
+    },
     "scrollWheel": {
       "scroll": "左右滚动",
       "title": "滚轮",
@@ -942,9 +1020,11 @@
       "titlePlaceholder": "请输入标题"
     },
     "tabs": {
+      "action": "动作",
       "assist": "快捷启动",
       "basic": "基本",
       "custom": "自定义",
+      "dpikey": "DPI 键",
       "layers": "层",
       "macro": "宏",
       "media": "媒体",
@@ -979,6 +1059,8 @@
         "idleTime": "无操作时间",
         "idleTimeDesc": "无操作后自动恢复的时间（s）",
         "idleTimePlaceholder": "请输入0.1-3s",
+        "ignoreKey": "按键防误触",
+        "ignoreKeyDesc": "按键后的这段时间内，转动轨迹球不会触发切层",
         "layer": "切换层",
         "layerDesc": "滚动轨迹球时切换到该按键层",
         "layerPlaceholder": "请输入0-{{max}}",
@@ -996,7 +1078,7 @@
         "layerConflict": "切换层与滚动层或手势层相同，请先修改其中一个",
         "scroll": "滚动",
         "scrollDesc": "滚动页面和列表",
-        "tip": "1、为光标、滚动、手势各指定一个按键层，切到哪一层就用哪种模式 \\n2、滚动层、手势层不能与「轨迹球切层」的切换层相同",
+        "tip": "1、为光标、滚动、手势各指定一个按键层，切到哪一层就用哪种模式\\n2、滚动层、手势层不能与「轨迹球切层」的切换层相同",
         "title": "轨迹球模式"
       }
     }
@@ -1009,6 +1091,7 @@
     "confirm": "确认",
     "custom": "自定义 {{index}}",
     "custom_shortcut": "自定义快捷键",
+    "delete": "删除",
     "dictation": "听写设置",
     "dictation_desc": "按这个键进行语音输入，选择一种方式：",
     "dictation_key": "听写",
@@ -1089,7 +1172,10 @@
       "1": "单色灯效",
       "2": "呼吸灯效",
       "3": "循环灯效",
-      "4": "跑马灯效"
+      "4": "跑马灯效",
+      "5": "光谱循环",
+      "6": "随波逐流",
+      "7": "联动模式"
     },
     "effect": "灯效",
     "effect speed": "速度",
@@ -1251,7 +1337,7 @@
       "title": "轴体统计"
     },
     "calibration": {
-      "1": "开始校准后，所有按键将统一显示为红色。依次将每个按键按压至底部，即可完成对应按键的磁轴校准。",
+      "1": "开始校准后，所有按键将统一显示为紫色。依次将每个按键按压至底部，即可完成对应按键的磁轴校准。",
       "2": "开始校准",
       "3": "校准成功后，按键及驱动界面中的对应按键将变为绿色。",
       "4": "待所有按键均完成校准后，系统将自动退出校准模式。",
@@ -1321,6 +1407,8 @@
       }
     },
     "mode": {
+      "auto": "自定义模式",
+      "axis": "磁轴模式",
       "default": "默认模式",
       "gamepad": "游戏手柄",
       "gaming": "电竞模式"
@@ -1390,6 +1478,16 @@
     "addconnect": "连接新设备",
     "assist": "快捷开启",
     "bluetooth_firmware": "无线更新",
+    "charging": "充电中",
+    "configuration": {
+      "add": "添加配置",
+      "apply": "关联应用",
+      "copy": "复制配置",
+      "export": "导出配置",
+      "import": "导入配置",
+      "local": "本地配置",
+      "share": "分享配置"
+    },
     "disconnect": "断开连接",
     "expTools": "拓展工具",
     "fr_firmware": "接收器更新",
@@ -1403,14 +1501,22 @@
     "keyboard_map": "键盘键位",
     "keyboard_test": "键盘测试",
     "keyset": "增强按键",
+    "lang": "选择语言",
+    "manual": "说明书",
+    "oldversion": "旧版",
     "scroll": "滚动增强",
     "setting": "设置",
+    "superkey": "高级键",
     "switchSetting": "轴体设置",
     "xg": {
       "keyboard_advance": "回报率"
     }
   },
   "mouse": {
+    "antiInterference": {
+      "description": "提升复杂无线环境下的连接稳定性，建议在 2.4G 信号干扰较多时开启。",
+      "title": "抗干扰模式"
+    },
     "batteryLife": "续航时间",
     "common": {
       "disableKey": "确定要禁用该按键吗？",
@@ -1457,12 +1563,76 @@
     },
     "gestures": {
       "custom_tip": "按住手势按钮并移动鼠标",
+      "key_action_center": "操作中心",
+      "key_app_expose": "应用程序窗口",
+      "key_backward": "后退",
+      "key_brightness_down": "降低亮度",
+      "key_brightness_up": "增加亮度",
+      "key_calculator": "计算器",
+      "key_clipboard": "剪贴板",
+      "key_control_center": "调度中心",
+      "key_copy": "复制",
+      "key_cut": "剪切",
+      "key_dictation": "语音听写",
+      "key_emoji": "表情符号",
+      "key_forward": "前进",
+      "key_input_language": "切换输入法",
+      "key_keyboard_shortcut": "自定义快捷键",
+      "key_launch_pad": "启动台",
+      "key_lock": "锁定屏幕",
+      "key_media_control": "播放/暂停",
+      "key_media_next": "下一曲",
+      "key_media_previous": "上一曲",
+      "key_middle_click": "鼠标中键",
+      "key_mute": "静音",
+      "key_my_computer": "此电脑",
+      "key_new_browser_tab": "新建浏览器标签页",
+      "key_no_action": "无操作",
+      "key_open_app": "聚焦搜索",
+      "key_paste": "粘贴",
+      "key_rotate_left": "向左旋转",
+      "key_rotate_right": "向右旋转",
+      "key_scale_down": "缩小",
+      "key_scale_resize": "缩放重置",
+      "key_scale_up": "放大",
+      "key_screenshot": "截屏",
+      "key_shift_down": "向下平移",
+      "key_shift_left": "向左平移",
+      "key_shift_right": "向右平移",
+      "key_shift_up": "向上平移",
+      "key_show_desktop": "显示/隐藏桌面",
+      "key_start_menu": "开始菜单",
+      "key_switch_app": "切换应用",
+      "key_switch_app_left": "向左切换应用",
+      "key_switch_app_right": "向右切换应用",
+      "key_task_view": "任务视图",
+      "key_undo": "撤销",
+      "key_virtual_desktop_left": "向左切换桌面",
+      "key_virtual_desktop_right": "向右切换桌面",
+      "key_volume_down": "减小音量",
+      "key_volume_up": "增大音量",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "关闭窗口",
+      "key_window_left": "左切桌面",
+      "key_window_maximize": "窗口最大化",
+      "key_window_minimize": "最小化窗口",
+      "key_window_right": "右切桌面",
       "select_gesture_tip": "需要先选择一个手势",
+      "tab_app_navigation": "应用控制",
+      "tab_custom": "自定义",
+      "tab_media_control": "媒体控制",
+      "tab_other_actions": "其他功能",
+      "tab_recommended": "推荐",
+      "tab_scale_rotate": "缩放/旋转",
+      "tab_translation": "平移",
+      "tab_virtual_desktop": "虚拟桌面",
+      "tab_window_arrange": "窗口控制",
+      "tab_window_control": "窗口控制",
       "tip": "选择上方的按钮，然后挑选一个预设项或选择“自定义”。按住该按钮并移动鼠标即可触发。",
       "title": "手势功能"
     },
     "he": {
-      "auto": "快速触发降档",
+      "auto": "轻触发模式",
       "deep": "Deep",
       "distinguish_key": "左右键分离",
       "gear": "档",
@@ -1479,11 +1649,14 @@
       "motor_tip": "Set the vibration strength.",
       "motor_trigger": "触觉反馈",
       "off": "关闭",
+      "press": "按下",
+      "release": "抬起",
       "right_btn": "右键",
       "rt_desc": "设置释放并重新触发所需的移动距离",
       "rt_tip": "Set how far to move to release and retrigger.",
       "rt_tip1": "快速触发（RT） ：</br>首次点击触发后，抬起设定的距离即可判定松开，再向下按压设定的距离即可再次触发，无需完全松开按键。</br>触发行程决定首次点击需要按下多深；快速触发决定之后释放和再次触发需要移动多少距离。",
       "rt_tip2": "共用行程限制 ：</br>触发行程与快速触发行程的总行程，两项设置之和不能超过总行程（例如，总行程为12档时，触发行程设为 5 档，RT 最高可设为 7 档）。",
+      "rt_trigger": "快速触发设置",
       "shared_btn": "鼠标按键",
       "title": "鼠标按键触发设置",
       "travel_easy": "易于触发",
@@ -1525,9 +1698,14 @@
       "email": "邮件",
       "fn": "Fn",
       "forward": "前侧键",
+      "gesture": "手势键",
       "he": "Optical / Magnetic micro motion",
       "home": "显示桌面",
       "homePage": "打开主页",
+      "km1": "向上滚动",
+      "km2": "向下滚动",
+      "km3": "向左滚动",
+      "km4": "向右滚动",
       "launchPad": "启动台",
       "left": "左键",
       "leftClick": "左键",
@@ -1545,6 +1723,7 @@
       "loopDpi": "DPI 循环",
       "loopOpticalMagnetic": "光磁微动循环",
       "loopPollingRate": "回报率循环",
+      "loopProfile": "配置循环",
       "middle": "中键",
       "middleClick": "中键",
       "modeToggleAll": "光磁微动循环",
@@ -1607,6 +1786,7 @@
       "rate": "速率"
     },
     "light": {
+      "chargingIndicator": "充电指示灯",
       "colorFlowing": "流光溢彩",
       "flashLight": "霓虹闪烁",
       "fullColorCycle": "全彩循环",
@@ -1622,6 +1802,8 @@
       "dpi": "DPI 设置",
       "gestures": "手势功能",
       "he": "光磁微动",
+      "he_light": "光学微动",
+      "he_magnetic": "磁微动",
       "key": "按键功能",
       "light": "灯效设置",
       "macro": "宏设置",
@@ -1630,6 +1812,15 @@
       "sys": "高级功能"
     },
     "mouse": "鼠标",
+    "onboard": {
+      "add": "添加配置",
+      "edit": "进入配置",
+      "link": "关联应用",
+      "profile": "板载",
+      "remove": "删除配置",
+      "tip": "保存在鼠标里，点击即可切换；按键、DPI、回报率等设置按配置分别保存",
+      "title": "板载配置"
+    },
     "polling_rate": {
       "daily": "日常办公",
       "fps20k": "传感器采样模式",
@@ -1719,6 +1910,7 @@
       "advanceDelayDesc": "在高级模式下，您可以为每个键单独设置独立的响应延迟。",
       "angleDesc": "调整鼠标传感器角度，使倾斜状态下的鼠标也能实现精准的水平移动。",
       "delayDesc": "设置延迟时间，避免因鼠标快速点击或抖动导致的误触发。",
+      "disableKeyDesc": "选中上方的按键，然后点击“提交”即可禁用该按键。",
       "factorySetDesc": "单击此按钮将清除设备的当前设置并恢复为出厂默认设置",
       "fps20kDesc": "鼠标传感器每秒捕捉 20,000 帧鼠标垫表面图像，为鼠标移动提供精准无延迟的追踪效果。",
       "indicatorDesc": "该开关仅控制 2.4G 模式的普通电量状态显示",
@@ -1728,7 +1920,7 @@
       "lodDesc": "可以检测和跟踪鼠标移动的最大工作距离。",
       "motionDesc": "同步传感器数据与系统响应节奏，减少光标跳动或卡顿。",
       "pairBondDesc": "自定义组合键，同时按下4秒，进入蓝牙/2.4G配对模式。",
-      "scrollDirDesc": "设置鼠标滚轮向上或向下滚动时屏幕上内容的移动方向",
+      "scrollDirDesc": "设置鼠标滚轮向上或向下滚动时屏幕上内容的移动方向。",
       "scrollGuardDesc": "“滚动防误触”功能可防止因误触而触发滚轮滚动。开启此功能后，系统会忽略单次滚轮拨动（即单个刻度）；只有在设定的时间间隔内紧接着出现下一次拨动时，滚动操作才会生效。时间间隔设置得越短，过滤条件就越严格。",
       "sensorDesc": "提高鼠标绘制直线、圆形和其他轨迹时的精度和稳定性。",
       "sleepDesc": "支持在无线模式下，设备闲置超时后自动休眠。",
@@ -1977,6 +2169,7 @@
       "gestureDesc": "例如：当键4绑定了“手势模式” ，并且在 “轨迹球”一栏绑定想要输出的键值，那么后续按压键4 并且上下左右滑动轨迹球，便可输出上述设置的键值",
       "held": "按住超过200毫秒时间",
       "heldTerm": "按住超过{{ms}}毫秒",
+      "knobNotSupportScrollLock": "滚轮不支持设置滚动锁定",
       "knobNotSupportSet": "旋钮无法设置此功能",
       "layerDesc1": "支持0-7层，每层按键都可设置绑定不同角度和功能；",
       "layerDesc2": "例如：0层的键4可绑定 “上下滚动”，1层的键4可绑定 “八向切换”",

@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "빠름",
+      "slow": "느림",
+      "tip": "트랙볼로 스크롤할 때 콘텐츠가 움직이는 속도를 조정합니다.",
+      "title": "트랙볼 스크롤 속도"
     },
     "common": {
       "notice": "주의:"
@@ -61,8 +61,8 @@
       "keepLayer": "레이어 편집 모드"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "끄면 모든 트랙볼 기능이 비활성화됩니다.",
+      "title": "트랙볼 기능"
     },
     "trackballLayer": {
       "switchTip": "1. 트랙볼은 기본적으로 커서를 제어합니다\\n2. 활성화하면 트랙볼을 사용자 지정 거리만큼 굴려 레이어를 전환할 수 있으며, 일정 시간 조작이 없으면 자동으로 일반 레이어로 돌아갑니다\\n    (“Snap Action” → 트랙볼에서 사용자 지정하세요)",
@@ -640,11 +640,20 @@
     },
     "flashError": "펌웨어 업데이트 실패",
     "flashSuccess": "펌웨어 업데이트 성공",
+    "history": "펌웨어 이력",
     "info": {
       "currentVersion": "현재 버전",
       "latestVersion": "최신 버전",
       "updateSize": "펌웨어 크기",
       "updateTime": "마지막 업데이트"
+    },
+    "list": {
+      "action": "작업",
+      "back": "이 버전으로 되돌리기",
+      "current": "현재 버전",
+      "desc": "업데이트 내용",
+      "updatetime": "업데이트 날짜",
+      "version": "버전 번호"
     },
     "mouse": {
       "step1_hid_device": "키보드의 K, E, Y 키를 순서대로 누른 후, HID 장치 연결 안내가 나타나면 다음 단계를 진행하세요."
@@ -709,6 +718,7 @@
     "update_available": "업그레이드 가능한 펌웨어 버전이 있습니다.",
     "update_latest": "최신 버전 펌웨어입니다.",
     "update_success": "업데이트 성공. '연결' 버튼을 클릭하여 현재 장치에 연결하세요.",
+    "updating": "지금 업데이트",
     "warning": "장치에 잠재적인 손상을 방지하기 위해 장치를 제거하거나 페이지를 새로고침하지 마십시오.",
     "write": "펌웨어 쓰는 중"
   },
@@ -791,7 +801,27 @@
       "7": "피드백 유형을 선택하세요."
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "키 매핑, 고급 키 및 마그네틱 스위치 설정이 기본값으로 복원되고 로컬 프로필도 삭제됩니다.",
+      "issure": "공장 설정으로 복원하시겠습니까?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "수정 키",
         "press_primary_key": "기본 키를 누르세요",
         "primary_key": "기본 키",
+        "select_key": "Select a key on the keyboard above first",
         "title": "조합 키"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "특수 키",
       "touchpad": "스크롤 패드",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "조명"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "대상 레이어",
         "layerDesc": "트랙볼을 굴리면 이 키 레이어로 전환됩니다",
         "layerPlaceholder": "0-{{max}} 입력",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "먼저 ‘고급 모드’에서 ‘트랙볼 기능’을 켜세요.",
         "reset": "기본값으로 재설정",
         "tip": "트랙볼을 설정한 거리 이상 굴리면 대상 레이어로 전환되며, 유휴 시간이 지나면 자동으로 복원됩니다",
         "title": "트랙볼 레이어 전환"
       },
       "maxMods": "수정자 키는 최대 2개까지 선택할 수 있습니다",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "커서",
+        "cursorDesc": "트랙볼로 커서를 이동합니다(기본값).",
+        "gesture": "제스처",
+        "gestureDesc": "트랙볼로 4방향 제스처를 사용합니다.",
+        "layerConflict": "‘트랙볼 레이어 전환’의 ‘대상 레이어’가 스크롤 레이어 또는 제스처 레이어와 같습니다. 먼저 둘 중 하나를 변경하세요.",
+        "scroll": "스크롤",
+        "scrollDesc": "페이지와 목록을 스크롤합니다.",
+        "tip": "1. 커서, 스크롤, 제스처에 각각 키 레이어를 하나씩 지정합니다. 활성화된 레이어에 따라 트랙볼 모드가 결정됩니다.\\n2. 스크롤 레이어와 제스처 레이어는 ‘트랙볼 레이어 전환’의 ‘대상 레이어’와 같을 수 없습니다.",
+        "title": "트랙볼 모드"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "확인",
     "custom": "사용자 지정 {{index}}",
     "custom_shortcut": "사용자 지정 단축키",
+    "delete": "삭제",
     "dictation": "받아쓰기 설정",
     "dictation_desc": "이 키로 음성 입력을 사용합니다. 방식을 선택하세요:",
     "dictation_key": "받아쓰기",
@@ -1093,7 +1126,10 @@
       "1": "단색",
       "2": "호흡",
       "3": "색조 순환",
-      "4": "폴리크롬 스트림"
+      "4": "폴리크롬 스트림",
+      "5": "스펙트럼 순환",
+      "6": "물결",
+      "7": "동기화 모드"
     },
     "effect": "효과",
     "effect speed": "속도",
@@ -1253,7 +1289,7 @@
       "title": "스위치 통계"
     },
     "calibration": {
-      "1": "보정을 시작하면 모든 키가 빨간색으로 표시됩니다. 각 키를 하나씩 끝까지 누르면 해당 키의 마그네틱 스위치 보정이 완료됩니다.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "보정 시작",
       "3": "보정이 완료되면 실제 키와 Launcher 화면의 해당 키가 녹색으로 표시됩니다.",
       "4": "모든 키의 보정이 완료되면 시스템이 자동으로 보정 모드를 종료합니다.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "기본 모드",
       "gamepad": "게임패드",
       "gaming": "게이밍 모드"
@@ -1384,6 +1422,16 @@
     "addconnect": "장치 추가",
     "assist": "빠른 시작",
     "bluetooth_firmware": "무선 펌웨어",
+    "charging": "충전 중",
+    "configuration": {
+      "add": "프로필 추가",
+      "apply": "앱 연결",
+      "copy": "프로필 복사",
+      "export": "프로필 내보내기",
+      "import": "프로필 가져오기",
+      "local": "로컬 프로필",
+      "share": "프로필 공유"
+    },
     "disconnect": "연결 해제",
     "expTools": "확장 도구",
     "fr_firmware": "리시버 업데이트",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "키맵",
     "keyboard_test": "키보드 테스트",
     "keyset": "Action",
+    "lang": "언어 선택",
+    "manual": "사용 설명서",
+    "oldversion": "이전 버전",
     "scroll": "향상된 스크롤",
     "setting": "설정",
+    "superkey": "고급 키",
     "switchSetting": "스위치 설정"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "복잡한 무선 환경에서 연결 안정성을 높입니다. 2.4G 신호 간섭이 많을 때 켜는 것을 권장합니다.",
+      "title": "간섭 방지 모드"
+    },
     "batteryLife": "배터리 사용 시간",
     "common": {
       "disableKey": "이 버튼을 비활성화하시겠습니까?",
@@ -1422,7 +1478,7 @@
       "previousSetting": "{{time}}초 동안 조작이 없으면 자동으로 확인됩니다. '복원'을 클릭하면 이전 설정으로 돌아갑니다.",
       "properties": "시스템 마우스 설정",
       "properties_open": "시스템 마우스 설정 열기",
-      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "properties_tip": "클릭하면 컴퓨터의 마우스 설정이 열립니다。",
       "reportRate": "폴링 레이트",
       "reportRateDesc": "최대 8000Hz 지원",
       "reportTip": "장치가 컴퓨터로 보고를 전송하는 빈도를 조정합니다.",
@@ -1443,17 +1499,81 @@
       "title": "동적 DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "기본 키",
+      "tab_system": "시스템"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "알림 센터",
+      "key_app_expose": "앱 윈도우",
+      "key_backward": "뒤로",
+      "key_brightness_down": "밝기 낮추기",
+      "key_brightness_up": "밝기 높이기",
+      "key_calculator": "계산기",
+      "key_clipboard": "클립보드",
+      "key_control_center": "Mission Control",
+      "key_copy": "복사",
+      "key_cut": "잘라내기",
+      "key_dictation": "받아쓰기",
+      "key_emoji": "이모지",
+      "key_forward": "앞으로",
+      "key_input_language": "입력기 전환",
+      "key_keyboard_shortcut": "사용자 지정 단축키",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "화면 잠금",
+      "key_media_control": "재생/일시정지",
+      "key_media_next": "다음 트랙",
+      "key_media_previous": "이전 트랙",
+      "key_middle_click": "가운데 클릭",
+      "key_mute": "음소거",
+      "key_my_computer": "내 PC",
+      "key_new_browser_tab": "새 브라우저 탭",
+      "key_no_action": "동작 없음",
+      "key_open_app": "Spotlight",
+      "key_paste": "붙여넣기",
+      "key_rotate_left": "왼쪽으로 회전",
+      "key_rotate_right": "오른쪽으로 회전",
+      "key_scale_down": "축소",
+      "key_scale_resize": "확대/축소 재설정",
+      "key_scale_up": "확대",
+      "key_screenshot": "스크린샷",
+      "key_shift_down": "아래로 이동",
+      "key_shift_left": "왼쪽으로 이동",
+      "key_shift_right": "오른쪽으로 이동",
+      "key_shift_up": "위로 이동",
+      "key_show_desktop": "데스크톱 보기/숨기기",
+      "key_start_menu": "시작 메뉴",
+      "key_switch_app": "앱 전환",
+      "key_switch_app_left": "왼쪽 앱으로 전환",
+      "key_switch_app_right": "오른쪽 앱으로 전환",
+      "key_task_view": "작업 보기",
+      "key_undo": "실행 취소",
+      "key_virtual_desktop_left": "왼쪽 데스크톱으로 전환",
+      "key_virtual_desktop_right": "오른쪽 데스크톱으로 전환",
+      "key_volume_down": "볼륨 낮추기",
+      "key_volume_up": "볼륨 높이기",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "창 닫기",
+      "key_window_left": "왼쪽 데스크톱",
+      "key_window_maximize": "창 최대화",
+      "key_window_minimize": "창 최소화",
+      "key_window_right": "오른쪽 데스크톱",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "앱 제어",
+      "tab_custom": "사용자 지정",
+      "tab_media_control": "미디어 제어",
+      "tab_other_actions": "기타 기능",
+      "tab_recommended": "추천",
+      "tab_scale_rotate": "확대·축소/회전",
+      "tab_translation": "이동",
+      "tab_virtual_desktop": "가상 데스크톱",
+      "tab_window_arrange": "창 제어",
+      "tab_window_control": "창 제어",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "깊게",
       "distinguish_key": "좌/우 버튼 개별 설정",
       "gear": "단계",
@@ -1470,10 +1590,13 @@
       "motor_tip": "진동 강도를 설정합니다.",
       "motor_trigger": "햅틱 피드백",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "오른쪽 버튼",
       "rt_desc": "해제 및 재트리거에 필요한 이동 거리를 설정합니다.",
       "rt_tip1": "래피드 트리거:</br>첫 클릭이 인식된 후 버튼을 설정한 거리만큼 올리면 해제되고, 다시 설정한 거리만큼 누르면 다음 클릭이 트리거됩니다. 버튼을 완전히 놓을 필요가 없습니다.</br>작동 거리는 첫 클릭을 위해 눌러야 하는 깊이를, 래피드 트리거는 해제 및 재트리거에 필요한 이동 거리를 설정합니다.",
       "rt_tip2": "공유 이동 거리 제한:</br>작동 거리와 래피드 트리거 거리 설정값의 합은 전체 이동 거리를 초과할 수 없습니다(예: 전체 이동 거리가 12단계이고 작동 거리를 5단계로 설정한 경우, 래피드 트리거 거리는 최대 7단계까지 설정할 수 있습니다).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "마우스 버튼",
       "title": "마우스 버튼 트리거 설정",
       "travel_easy": "작동 쉬움",
@@ -1515,9 +1638,14 @@
       "email": "메일",
       "fn": "Fn",
       "forward": "앞으로 가기",
+      "gesture": "제스처 버튼",
       "he": "광/자기 마이크로 스위치",
       "home": "바탕화면 보기",
       "homePage": "홈페이지 열기",
+      "km1": "위로 스크롤",
+      "km2": "아래로 스크롤",
+      "km3": "왼쪽으로 스크롤",
+      "km4": "오른쪽으로 스크롤",
       "launchPad": "Launchpad",
       "left": "왼쪽 클릭",
       "leftClick": "왼쪽 클릭",
@@ -1535,6 +1663,7 @@
       "loopDpi": "DPI 순환",
       "loopOpticalMagnetic": "광/자기 마이크로 스위치 순환",
       "loopPollingRate": "폴링 레이트 순환",
+      "loopProfile": "Cycle Profile",
       "middle": "가운데 클릭",
       "middleClick": "가운데 클릭",
       "modeToggleAll": "광학/자기 순환",
@@ -1597,6 +1726,7 @@
       "rate": "비율"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "네온 플래시",
       "fullColorCycle": "풀 컬러 순환",
@@ -1612,6 +1742,8 @@
       "dpi": "DPI 설정",
       "gestures": "Gesture",
       "he": "광/자기 마이크로 스위치",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "키 기능 설정",
       "light": "조명 설정",
       "macro": "매크로 설정",
@@ -1620,6 +1752,15 @@
       "sys": "고급 기능"
     },
     "mouse": "마우스",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "사무용",
       "fps20k": "센서 샘플링 모드",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "고급 모드에서는 각 키마다 독립적인 응답 지연을 개별적으로 설정할 수 있습니다.",
       "angleDesc": "마우스 센서 각도를 조정하여 마우스를 약간 기울여 잡아도 가로축에서 정확하게 추적되도록 합니다.",
       "delayDesc": "빠른 마우스 클릭/떨림으로 인한 오작동을 방지하기 위해 지연을 설정합니다.",
+      "disableKeyDesc": "위쪽에서 키를 선택한 다음 \"Confirm\"을 클릭하면 해당 키를 비활성화할 수 있습니다.",
       "factorySetDesc": "이를 클릭하면 장치의 현재 설정이 지워지고 공장 기본값으로 복원됩니다",
       "fps20kDesc": "마우스 센서가 초당 20,000프레임의 마우스 패드 표면 이미지를 캡처하여 마우스 움직임을 정확하고 지연 없이 추적합니다.",
       "indicatorDesc": "이 스위치는 정상 배터리 잔량 표시만 제어하며 배터리 부족 알림에는 영향을 주지 않습니다.",
@@ -1718,7 +1860,7 @@
       "lodDesc": "마우스 움직임이 여전히 감지되고 추적되는 최대 높이입니다.",
       "motionDesc": "센서 입력을 시스템 응답과 동기화하여 커서 끊김이나 지연을 줄입니다.",
       "pairBondDesc": "키 조합을 사용자 지정하고 4초 동안 동시에 눌러 Bluetooth/2.4G 페어링 모드로 진입합니다.",
-      "scrollDirDesc": "마우스 휠을 위 또는 아래로 스크롤할 때 화면 콘텐츠가 이동하는 방향입니다",
+      "scrollDirDesc": "마우스 휠을 위 또는 아래로 스크롤할 때 화면 콘텐츠가 이동하는 방향입니다.",
       "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
       "sensorDesc": "직선, 원형 및 기타 궤적을 그릴 때 마우스의 정밀도와 안정성을 향상시킵니다.",
       "sleepDesc": "무선 모드에서 장치가 일정 시간 유휴 상태일 때 자동 절전을 지원합니다.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "예를 들어 키 4에 \"제스처 모드\"를 할당하고 \"트랙볼\" 열에 출력하려는 키 값을 바인딩하면, 키 4를 누른 상태에서 트랙볼을 위, 아래, 왼쪽 또는 오른쪽으로 밀어 설정한 키 값을 출력할 수 있습니다.",
       "held": "누르고 있는 동안",
       "heldTerm": "{{ms}} ms보다 길게 누르기",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "노브로는 이 기능을 설정할 수 없습니다",
       "layerDesc1": "0~7 레이어를 지원하며, 각 레이어의 키에 서로 다른 각도와 기능을 바인딩할 수 있습니다.",
       "layerDesc2": "예를 들어 레이어 0의 키 4에는 \"위아래 스크롤\"을 바인딩하고, 레이어 1의 키 4에는 \"8방향 전환\"을 바인딩할 수 있습니다.",

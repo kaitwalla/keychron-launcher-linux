@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Nopea",
+      "slow": "Hidas",
+      "tip": "Säätää, kuinka nopeasti sisältö vierii, kun vierität ohjauspallolla.",
+      "title": "Ohjauspallon vieritysnopeus"
     },
     "common": {
       "notice": "Huomautus:"
@@ -61,8 +61,8 @@
       "keepLayer": "Tason muokkaustila"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Kun tämä on pois päältä, kaikki ohjauspallon toiminnot ovat poissa käytöstä.",
+      "title": "Ohjauspallon toiminnot"
     },
     "trackballLayer": {
       "switchTip": "1. Oletuksena ohjauspallolla liikutetaan kohdistinta\\n2. Kun toiminto on käytössä, tasoa vaihdetaan pyörittämällä ohjauspalloa asettamasi matkan verran; kun laitetta ei käytetä hetkeen, palataan automaattisesti normaalille tasolle\\n    (Mukauta asetusta kohdassa ”Snap Action” → Ohjauspallo)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Laiteohjelmiston päivitys epäonnistui",
     "flashSuccess": "Laiteohjelmisto päivitetty onnistuneesti",
+    "history": "Laiteohjelmiston historia",
     "info": {
       "currentVersion": "Nykyinen versio",
       "latestVersion": "Uusin versio",
       "updateSize": "Laiteohjelmiston koko",
       "updateTime": "Viimeisin päivitys"
+    },
+    "list": {
+      "action": "Toiminto",
+      "back": "Palaa tähän versioon",
+      "current": "Nykyinen versio",
+      "desc": "Päivityksen tiedot",
+      "updatetime": "Päivityspäivä",
+      "version": "Versionumero"
     },
     "mouse": {
       "step1_hid_device": "Paina näppäimistön näppäimiä K, E, Y järjestyksessä ja jatka seuraavaan vaiheeseen, kun HID-laitteen yhteyskehote tulee näkyviin."
@@ -709,6 +718,7 @@
     "update_available": "Saatavilla on päivitettävä laiteohjelmistoversio",
     "update_latest": "Tämä on uusin laiteohjelmistoversio",
     "update_success": "Päivitys onnistui, yhdistä nykyinen laite napsauttamalla \"Yhdistä\"-painiketta.",
+    "updating": "Päivitä nyt",
     "warning": "Älä irrota laitetta tai päivitä sivua, jotta laite ei vaurioidu.",
     "write": "Laiteohjelmiston kirjoituksen aikana"
   },
@@ -791,7 +801,27 @@
       "7": "Valitse kysymyksen tyyppi"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Näppäinmääritykset, edistyneet näppäimet ja magneettikytkinten asetukset palautetaan oletusarvoihin. Myös paikalliset profiilit poistetaan.",
+      "issure": "Haluatko varmasti palauttaa tehdasasetukset?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Muokkausnäppäimet",
         "press_primary_key": "Paina päänäppäintä",
         "primary_key": "Päänäppäin",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Näppäinyhdistelmä"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Erikoisnäppäimet",
       "touchpad": "Vierityslevy",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Valaistus"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Kohdetaso",
         "layerDesc": "Ohjauspalloa pyöritettäessä vaihdetaan tälle näppäintasolle",
         "layerPlaceholder": "Syötä 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Siirry ensin kohtaan ”Edistynyt tila” ja ota ”Ohjauspallon toiminnot” käyttöön.",
         "reset": "Palauta oletukset",
         "tip": "Kun ohjauspalloa pyöritetään asetettua matkaa pidemmälle, vaihdetaan kohdetasolle; joutoajan jälkeen taso palautuu automaattisesti",
         "title": "Tasonvaihto ohjauspallolla"
       },
       "maxMods": "Voit valita enintään kaksi muokkausnäppäintä",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Osoitin",
+        "cursorDesc": "Liikuta osoitinta ohjauspallolla (oletus).",
+        "gesture": "Eleet",
+        "gestureDesc": "Käytä ohjauspallon eleitä neljään suuntaan.",
+        "layerConflict": "Kohdassa ”Tasonvaihto ohjauspallolla” valittu ”Kohdetaso” on sama kuin vieritys- tai eletaso. Muuta ensin jompaakumpaa.",
+        "scroll": "Vieritys",
+        "scrollDesc": "Vieritä sivuja ja luetteloita.",
+        "tip": "1. Määritä taso kullekin tilalle: Osoitin, Vieritys ja Eleet. Aktiivinen taso määrää ohjauspallon tilan.\\n2. Vieritys- ja eletaso eivät saa olla samat kuin kohdassa ”Tasonvaihto ohjauspallolla” valittu ”Kohdetaso”.",
+        "title": "Ohjauspallon tila"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Vahvista",
     "custom": "Mukautettu {{index}}",
     "custom_shortcut": "Mukautettu oikotie",
+    "delete": "Poista",
     "dictation": "Saneluasetukset",
     "dictation_desc": "Käytä tätä näppäintä puhesyötteeseen. Valitse tapa:",
     "dictation_key": "Sanelu",
@@ -1093,7 +1126,10 @@
       "1": "Kiinteä",
       "2": "Hengittävä",
       "3": "Värikierto",
-      "4": "Juokseva valo"
+      "4": "Juokseva valo",
+      "5": "Spektrikierto",
+      "6": "Aalto",
+      "7": "Synkronointitila"
     },
     "effect": "Tehoste",
     "effect speed": "Nopeus",
@@ -1253,7 +1289,7 @@
       "title": "Kytkintilastot"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Aloita kalibrointi",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Oletus",
       "gamepad": "Peliohjain",
       "gaming": "Pelaaminen"
@@ -1384,6 +1422,16 @@
     "addconnect": "Lisää laite",
     "assist": "Pikakäynnistys",
     "bluetooth_firmware": "Langaton laiteohjelmisto",
+    "charging": "Latautuu",
+    "configuration": {
+      "add": "Lisää profiili",
+      "apply": "Liitä sovellus",
+      "copy": "Kopioi profiili",
+      "export": "Vie profiili",
+      "import": "Tuo profiili",
+      "local": "Paikalliset profiilit",
+      "share": "Jaa profiili"
+    },
     "disconnect": "Katkaise yhteys",
     "expTools": "Laajennustyökalut",
     "fr_firmware": "Vastaanottimen päivitys",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Näppäinkartta",
     "keyboard_test": "Näppäintesti",
     "keyset": "Action",
+    "lang": "Valitse kieli",
+    "manual": "Käyttöopas",
+    "oldversion": "Vanha versio",
     "scroll": "Parannettu vieritys",
     "setting": "Asetukset",
+    "superkey": "Edistyneet näppäimet",
     "switchSetting": "Kytkinasetukset"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Parantaa yhteyden vakautta monimutkaisissa langattomissa ympäristöissä. Suositellaan otettavaksi käyttöön, kun 2.4G-signaalissa on paljon häiriöitä.",
+      "title": "Häiriönestotila"
+    },
     "batteryLife": "Akunkesto",
     "common": {
       "disableKey": "Haluatko varmasti poistaa tämän painikkeen käytöstä?",
@@ -1448,12 +1504,15 @@
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_start_menu": "Käynnistä-valikko",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_other_actions": "Muut toiminnot",
+      "tab_recommended": "Suositellut",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Syvä",
       "distinguish_key": "Erilliset vasen/oikea-painikkeet",
       "gear": "taso",
@@ -1470,10 +1529,13 @@
       "motor_tip": "Aseta tärinän voimakkuus.",
       "motor_trigger": "Haptinen palaute",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Oikea painike",
       "rt_desc": "Aseta, kuinka pitkä liike tarvitaan vapautukseen ja uudelleenlaukaisuun.",
       "rt_tip1": "Rapid Trigger:</br>Kun ensimmäinen napsautus on rekisteröity, painike vapautuu heti, kun se on noussut asetetun matkan, ja kun painat sitä sitten asetetun matkan alas, uusi napsautus laukeaa. Painiketta ei tarvitse vapauttaa kokonaan.</br>Aktivointimatka määrittää, kuinka syvälle painat ensimmäistä napsautusta varten. Rapid Trigger määrittää, kuinka pitkä liike tarvitaan vapautukseen ja uudelleenlaukaisuun.",
       "rt_tip2": "Yhteinen matkaraja: </br>Aktivointimatkan ja Rapid Trigger -matkan summa ei voi ylittää kokonaismatkaa (esimerkiksi jos kokonaismatka on 12 tasoa ja aktivointimatkaksi on asetettu 5 tasoa, Rapid Trigger -matkan enimmäisasetus on 7 tasoa).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Hiiren painikkeet",
       "title": "Hiiren painikkeen laukaisuasetukset",
       "travel_easy": "Helppo laukaista",
@@ -1515,6 +1577,7 @@
       "email": "Sähköposti",
       "fn": "Fn",
       "forward": "Eteenpäin",
+      "gesture": "Elepainike",
       "he": "Optinen / magneettinen mikroliike",
       "home": "Näytä työpöytä",
       "homePage": "Avaa aloitussivu",
@@ -1535,6 +1598,7 @@
       "loopDpi": "Selaa DPI-arvoja",
       "loopOpticalMagnetic": "Kierrä optinen/magneettinen",
       "loopPollingRate": "Selaa pollausnopeuksia",
+      "loopProfile": "Cycle Profile",
       "middle": "Keskinapsautus",
       "middleClick": "Keskinapsautus",
       "modeToggleAll": "Vaihda optinen/magneettinen",
@@ -1597,6 +1661,7 @@
       "rate": "Nopeus"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick-virtaus",
       "flashLight": "Vilkkuvat neonvalot",
       "fullColorCycle": "Täysvärikierto",
@@ -1612,6 +1677,8 @@
       "dpi": "DPI-asetukset",
       "gestures": "Gesture",
       "he": "MagOptic-tila",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Mukauta",
       "light": "Valo",
       "macro": "Makro",
@@ -1620,6 +1687,15 @@
       "sys": "Lisäasetukset"
     },
     "mouse": "Hiiri",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Toimisto",
       "fps20k": "Anturin näytteenottotila",
@@ -1709,6 +1785,7 @@
       "advanceDelayDesc": "Lisäasetustilassa voit asettaa itsenäisen vasteviiveen jokaiselle näppäimelle erikseen.",
       "angleDesc": "Säädä hiiren anturin kulmaa niin, että hieman kallistettuna pidetty hiiri seuraa silti tarkasti vaaka-akselilla.",
       "delayDesc": "Aseta viive välttääksesi virheelliset laukaisut nopeista hiiren napsautuksista tai värinästä.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Tämän napsauttaminen poistaa laitteen nykyiset asetukset ja palauttaa sen tehdasasetuksiin",
       "fps20kDesc": "Hiiren anturi kaappaa 20 000 kuvaa hiirimaton pinnasta sekunnissa, mikä tuottaa tarkkaa ja viiveetöntä seurantaa hiiren liikkeille.",
       "indicatorDesc": "Tämä kytkin ohjaa vain normaalin akkutason näyttöä eikä vaikuta alhaisen akun muistutuksiin.",
@@ -1967,6 +2044,7 @@
       "gestureDesc": "Esimerkiksi: Kun näppäin 4 on määritetty \"eletilaan\" ja haluttu tulostettava näppäinarvo on sidottu \"ohjauspallo\"-sarakkeeseen, painamalla näppäintä 4 ja liu'uttamalla ohjauspalloa ylös, alas, vasemmalle tai oikealle voidaan tulostaa asetettu näppäinarvo.",
       "held": "Pohjassa pidettäessä",
       "heldTerm": "Pidä pohjassa yli {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Tätä toimintoa ei voi asettaa säätimelle",
       "layerDesc1": "Tukee tasoja 0–7, ja kunkin tason näppäimet voidaan asettaa sitomaan eri kulmia ja toimintoja.",
       "layerDesc2": "Esimerkiksi tason 0 näppäin 4 voidaan sitoa toimintoon \"vieritä ylös ja alas\", ja tason 1 näppäin 4 voidaan sitoa toimintoon \"kahdeksansuuntainen vaihto\".",

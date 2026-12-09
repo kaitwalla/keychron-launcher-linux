@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Rapid",
+      "slow": "Lent",
+      "tip": "Ajustează viteza cu care se derulează conținutul atunci când derulați cu trackball-ul.",
+      "title": "Viteză de derulare cu trackball"
     },
     "common": {
       "notice": "Notă:"
@@ -61,8 +61,8 @@
       "keepLayer": "Mod de editare a straturilor"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Dezactivarea acestei opțiuni oprește toate funcțiile trackball-ului.",
+      "title": "Funcții trackball"
     },
     "trackballLayer": {
       "switchTip": "1. În mod implicit, trackball-ul controlează cursorul\\n2. Când funcția este activată, rotirea trackball-ului pe o distanță personalizată comută stratul; după o perioadă de inactivitate, se revine automat la stratul normal\\n    (Personalizați în „Snap Action” → Trackball)",
@@ -791,6 +791,22 @@
       "7": "Selectați tipul de întrebare"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
     "screen": {
       "effects": {
@@ -802,6 +818,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +892,7 @@
         "modifier_keys": "Taste modificatoare",
         "press_primary_key": "Apăsați tasta principală",
         "primary_key": "Tastă principală",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Combinație de taste"
       },
       "launch_app": {
@@ -986,7 +1004,7 @@
         "layer": "Strat țintă",
         "layerDesc": "La rotirea trackball-ului, se comută la acest strat de taste",
         "layerPlaceholder": "Introduceți 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Accesați mai întâi „Mod avansat” și activați „Funcții trackball”.",
         "reset": "Resetare la valorile implicite",
         "tip": "Rotirea trackball-ului peste distanța setată comută la stratul țintă; după timpul de inactivitate, revenirea se face automat",
         "title": "Comutare straturi cu trackball"
@@ -994,14 +1012,14 @@
       "maxMods": "Puteți selecta cel mult două taste modificatoare",
       "mode": {
         "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursorDesc": "Deplasarea cursorului cu trackball-ul (implicit).",
+        "gesture": "Gesturi",
+        "gestureDesc": "Gesturi cu trackball-ul în patru direcții.",
+        "layerConflict": "„Strat țintă” din „Comutare straturi cu trackball” coincide cu stratul de derulare sau cu cel de gesturi. Modificați mai întâi unul dintre ele.",
+        "scroll": "Derulare",
+        "scrollDesc": "Derularea paginilor și a listelor.",
+        "tip": "1. Atribuiți câte un strat modurilor Cursor, Derulare și Gesturi. Stratul activ determină modul trackball-ului.\\n2. Straturile de derulare și de gesturi nu pot fi identice cu „Strat țintă” din „Comutare straturi cu trackball”.",
+        "title": "Mod trackball"
       }
     }
   },
@@ -1013,6 +1031,7 @@
     "confirm": "Confirmă",
     "custom": "Personalizat {{index}}",
     "custom_shortcut": "Scurtătură personalizată",
+    "delete": "Șterge",
     "dictation": "Configurări dictare",
     "dictation_desc": "Folosește această tastă pentru introducerea vocală. Alege o metodă:",
     "dictation_key": "Dictare",
@@ -1253,7 +1272,7 @@
       "title": "Statistici switch-uri"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Începeți calibrarea",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1342,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Implicit",
       "gamepad": "Gamepad",
       "gaming": "Gaming"
@@ -1384,6 +1405,16 @@
     "addconnect": "Adăugare dispozitiv",
     "assist": "Pornire rapidă",
     "bluetooth_firmware": "Firmware wireless",
+    "charging": "Se încarcă",
+    "configuration": {
+      "add": "Adaugă un profil",
+      "apply": "Asociază o aplicație",
+      "copy": "Copiază profilul",
+      "export": "Exportă profilul",
+      "import": "Importă profilul",
+      "local": "Profiluri locale",
+      "share": "Partajează profilul"
+    },
     "disconnect": "Deconectare",
     "expTools": "Instrumente de extindere",
     "fr_firmware": "Actualizare receptor",
@@ -1397,11 +1428,18 @@
     "keyboard_map": "Mapare taste",
     "keyboard_test": "Test taste",
     "keyset": "Action",
+    "lang": "Selectați limba",
+    "manual": "Manual de utilizare",
+    "oldversion": "Versiunea veche",
     "scroll": "Derulare îmbunătățită",
     "setting": "Setări",
     "switchSetting": "Setări comutatoare"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Îmbunătățește stabilitatea conexiunii în medii wireless complexe. Se recomandă activarea atunci când există multe interferențe ale semnalului 2.4G.",
+      "title": "Mod anti-interferență"
+    },
     "batteryLife": "autonomie baterie",
     "common": {
       "disableKey": "Sigur doriți să dezactivați acest buton?",
@@ -1448,12 +1486,15 @@
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_start_menu": "Meniul Start",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_other_actions": "Alte acțiuni",
+      "tab_recommended": "Recomandate",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Adânc",
       "distinguish_key": "Butoane stânga/dreapta independente",
       "gear": "treaptă",
@@ -1470,10 +1511,13 @@
       "motor_tip": "Setați intensitatea vibrației.",
       "motor_trigger": "Feedback haptic",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Buton dreapta",
       "rt_desc": "Setați distanța de deplasare necesară pentru eliberare și redeclanșare.",
       "rt_tip1": "Rapid Trigger:</br>După înregistrarea primului clic, ridicați butonul pe distanța setată pentru a-l elibera, apoi apăsați-l din nou pe distanța setată pentru a declanșa un nou clic. Nu este nevoie să eliberați complet butonul.</br>Acționarea stabilește cât de adânc apăsați pentru primul clic. Rapid Trigger stabilește distanța de deplasare necesară pentru eliberare și redeclanșare.",
       "rt_tip2": "Limita cursei comune:</br>Suma setărilor pentru cursa de acționare și cursa Rapid Trigger nu poate depăși cursa totală (de exemplu, dacă cursa totală este de 12 trepte, iar cursa de acționare este setată la 5 trepte, valoarea maximă pentru cursa Rapid Trigger este de 7 trepte).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Butoane mouse",
       "title": "Setări de declanșare a butoanelor mouse-ului",
       "travel_easy": "Ușor de declanșat",
@@ -1515,6 +1559,7 @@
       "email": "E-mail",
       "fn": "Fn",
       "forward": "Înainte",
+      "gesture": "Buton pentru gesturi",
       "he": "Microcomutator optic / magnetic",
       "home": "Afișare desktop",
       "homePage": "Deschidere pagină principală",
@@ -1535,6 +1580,7 @@
       "loopDpi": "Ciclare DPI",
       "loopOpticalMagnetic": "Ciclare optic / magnetic",
       "loopPollingRate": "Ciclare rată de raportare",
+      "loopProfile": "Cycle Profile",
       "middle": "Clic mijloc",
       "middleClick": "Clic mijloc",
       "modeToggleAll": "Ciclare optic / magnetic",
@@ -1597,6 +1643,7 @@
       "rate": "Rată"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Culori curgătoare",
       "flashLight": "Neon intermitent",
       "fullColorCycle": "Ciclu complet de culori",
@@ -1612,6 +1659,8 @@
       "dpi": "Setări DPI",
       "gestures": "Gesture",
       "he": "Mod MagOptic",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Personalizare",
       "light": "Iluminare",
       "macro": "Macrocomandă",
@@ -1620,6 +1669,15 @@
       "sys": "Avansat"
     },
     "mouse": "Mouse",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Birou",
       "fps20k": "Mod de eșantionare a senzorului",
@@ -1709,6 +1767,7 @@
       "advanceDelayDesc": "În modul avansat, puteți seta o întârziere de răspuns independentă pentru fiecare tastă în parte.",
       "angleDesc": "Reglați unghiul senzorului mouse-ului astfel încât un mouse ținut ușor înclinat să urmărească în continuare cu precizie pe axa orizontală.",
       "delayDesc": "Setați o întârziere pentru a evita declanșările false cauzate de clicurile rapide/tremurul mouse-ului.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Făcând clic aici, veți șterge setările curente ale dispozitivului și îl veți restabili la valorile implicite din fabrică",
       "fps20kDesc": "Senzorul mouse-ului captează 20.000 de cadre pe secundă ale imaginii suprafeței mouse pad-ului, oferind o urmărire precisă și fără întârzieri a mișcărilor mouse-ului.",
       "indicatorDesc": "Acest comutator controlează doar afișarea stării normale a bateriei în modul 2.4G",
@@ -1967,6 +2026,7 @@
       "gestureDesc": "De exemplu: când tasta 4 este atribuită „modului gesturi”, iar valoarea de tastă dorită este asociată în coloana „trackball”, apăsând tasta 4 și glisând trackball-ul în sus, în jos, la stânga sau la dreapta, se poate transmite valoarea de tastă setată.",
       "held": "Cât timp este ținut apăsat",
       "heldTerm": "Țineți apăsat mai mult de {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Butonul rotativ nu poate seta această funcție",
       "layerDesc1": "Acceptă straturile 0-7, iar tastele fiecărui strat pot fi setate pentru a asocia unghiuri și funcții diferite.",
       "layerDesc2": "De exemplu, tasta 4 din stratul 0 poate fi asociată cu „derulare în sus și în jos”, iar tasta 4 din stratul 1 poate fi asociată cu „comutare în opt direcții”.",

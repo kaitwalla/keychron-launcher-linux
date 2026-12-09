@@ -1,21 +1,21 @@
 #!/usr/bin/env node
-// Pinned, fail-closed patch for the supplied Launcher V1.5.5 bundle.
+// Pinned, fail-closed patch for the supplied Launcher V1.5.6 bundle.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-export const BUNDLE = 'main.9ac9d4627bb69ceb.js';
+export const BUNDLE = 'main.feac53d244a9d2a4.js';
 const digest = s => crypto.createHash('sha256').update(s).digest('hex');
-const ORIGINAL_SHA = '05ce845d107c26905523db50467abc6a7efeb4a206732d5da3402596e6e47971';
+const ORIGINAL_SHA = 'b3c701c200f531249045fb75e0587490aee555a8c80f6066854ff4549ec10bc8';
 const edits = [
- [':null!==this.advancedStringToKeycode(w)?this.advancedStringToKeycode(w):0)', ':null!==this.originalAdvancedStringToKeycode(w)?this.originalAdvancedStringToKeycode(w):0)'],
- ['setKeyMap(U,z){return new e.c', 'setKeyMap(U,z){z={...z,code:_.Eh.persistentModifierCode(z.code)};return new e.c'],
- ['setKeyMap(ee,Q){return new e.c', 'setKeyMap(ee,Q){Q={...Q,code:_.Eh.persistentModifierCode(Q.code)};return new e.c'],
- ['code2Byte(w){const le=', `persistentModifierCode(w){return 3840===w?4064:1792===w?2016:w}code2Byte(w){const raw=this.originalCode2Byte(w),value=this.persistentModifierCode(raw);globalThis.launcherDebug?.record("encode",{binding:w,raw,value,modifiers:value>>8&31,base:value&255,protocol:t.t.prototol});return value}originalCode2Byte(w){const le=`],
- ['advancedStringToKeycode(w){const L=', `advancedStringToKeycode(w){return this.persistentModifierCode(this.originalAdvancedStringToKeycode(w))}originalAdvancedStringToKeycode(w){const L=`],
- ['code2Key(w,L){const ve=', `code2Key(w,L){const kind=3840===w||4064===w?"HYPR":1792===w||2016===w?"MEH":null;const result=kind?{keyCode:kind+"(KC_NO)",keyName:"HYPR"===kind?"Hyper":"Meh",name:"HYPR"===kind?"Hyper":"Meh",keyTitle:"Hold "+("HYPR"===kind?"Control + Shift + Option + Command":"Control + Shift + Option")+" until release",keyVal:w,keyHex:w.toString(16),capName:"HYPR"===kind?"Hyper":"Meh"}:this.originalCode2Key(w,L);globalThis.launcherDebug?.record("decode",{model:L?.name,protocol:L?.protocol,value:w,binding:result.keyCode,modifiers:w>>8&31,base:w&255});return result}originalCode2Key(w,L){const ve=`],
- ['setJson(w,L={}){if(', `setJson(w,L={}){w=w.map(group=>"special"!==group.id?group:{...group,keycodes:[...group.keycodes.filter(key=>!['HYPR(KC_NO)','MEH(KC_NO)'].includes(key.code)),{name:"Hyper",shortName:"Hyper",code:"HYPR(KC_NO)",title:"Hold Control + Shift + Option + Command until release"},{name:"Meh",shortName:"Meh",code:"MEH(KC_NO)",title:"Hold Control + Shift + Option until release"}]});if(`],
+ [':null!==this.advancedStringToKeycode(f)?this.advancedStringToKeycode(f):0)', ':null!==this.originalAdvancedStringToKeycode(f)?this.originalAdvancedStringToKeycode(f):0)'],
+ ['setKeyMap(L,I){return new e.c', 'setKeyMap(L,I){I={...I,code:v.Eh.persistentModifierCode(I.code)};return new e.c'],
+ ['setKeyMap(q,Q){return new e.c', 'setKeyMap(q,Q){Q={...Q,code:v.Eh.persistentModifierCode(Q.code)};return new e.c'],
+ ['code2Byte(f){const W=', `persistentModifierCode(f){return 3840===f?4064:1792===f?2016:f}code2Byte(f){const raw=this.originalCode2Byte(f),value=this.persistentModifierCode(raw);globalThis.launcherDebug?.record("encode",{binding:f,raw,value,modifiers:value>>8&31,base:value&255,protocol:t.t.prototol});return value}originalCode2Byte(f){const W=`],
+ ['advancedStringToKeycode(f){const z=', `advancedStringToKeycode(f){return this.persistentModifierCode(this.originalAdvancedStringToKeycode(f))}originalAdvancedStringToKeycode(f){const z=`],
+ ['code2Key(f,z){const K=', `code2Key(f,z){const kind=3840===f||4064===f?"HYPR":1792===f||2016===f?"MEH":null;const result=kind?{keyCode:kind+"(KC_NO)",keyName:"HYPR"===kind?"Hyper":"Meh",name:"HYPR"===kind?"Hyper":"Meh",keyTitle:"Hold "+("HYPR"===kind?"Control + Shift + Option + Command":"Control + Shift + Option")+" until release",keyVal:f,keyHex:f.toString(16),capName:"HYPR"===kind?"Hyper":"Meh"}:this.originalCode2Key(f,z);globalThis.launcherDebug?.record("decode",{model:z?.name,protocol:z?.protocol,value:f,binding:result.keyCode,modifiers:f>>8&31,base:f&255});return result}originalCode2Key(f,z){const K=`],
+ ['setJson(f,z={}){if(', `setJson(f,z={}){f=f.map(group=>"special"!==group.id?group:{...group,keycodes:[...group.keycodes.filter(key=>!['HYPR(KC_NO)','MEH(KC_NO)'].includes(key.code)),{name:"Hyper",shortName:"Hyper",code:"HYPR(KC_NO)",title:"Hold Control + Shift + Option + Command until release"},{name:"Meh",shortName:"Meh",code:"MEH(KC_NO)",title:"Hold Control + Shift + Option until release"}]});if(`],
 ];
 function patched(original) {
  if (digest(original) !== ORIGINAL_SHA) throw new Error('Unsupported bundle: original SHA-256 mismatch; refusing to patch.');
@@ -69,6 +69,6 @@ export function verifyPatch(root=ROOT) {
  if (!fs.readFileSync(live).equals(patched(readOriginalBundle(root)))) throw new Error('Patch is missing or modified.');
  return 'patch verified';
 }
-if (process.argv[1] && path.resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
+if (process.argv[1] && fs.realpathSync(process.argv[1])===fs.realpathSync(fileURLToPath(import.meta.url))) {
  try {const action=process.argv[2]||'apply';const fn={apply:applyPatch,rollback:rollbackPatch,verify:verifyPatch}[action];if(!fn)throw new Error('Usage: node scripts/patch-hyper-meh.mjs [apply|rollback|verify]');console.log(fn())}catch(error){console.error(error.message);process.exitCode=1}
 }

@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Pantas",
+      "slow": "Perlahan",
+      "tip": "Melaraskan kelajuan tatal kandungan apabila anda menatal menggunakan trackball.",
+      "title": "Kelajuan Tatal Trackball"
     },
     "common": {
       "notice": "Perhatian:"
@@ -61,8 +61,8 @@
       "keepLayer": "Mod Penyuntingan Lapisan"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Jika dimatikan, semua fungsi trackball akan dilumpuhkan.",
+      "title": "Fungsi Trackball"
     },
     "trackballLayer": {
       "switchTip": "1. Secara lalai, trackball mengawal kursor\\n2. Apabila didayakan, memutar trackball sejauh jarak tersuai akan menukar lapisan; selepas tempoh tanpa aktiviti, ia kembali ke lapisan biasa secara automatik\\n    (Sesuaikan di \"Snap Action\" → Trackball)",
@@ -791,6 +791,22 @@
       "7": "Sila pilih jenis maklum balas"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
     "screen": {
       "effects": {
@@ -802,6 +818,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +892,7 @@
         "modifier_keys": "Kekunci pengubah",
         "press_primary_key": "Tekan kekunci utama",
         "primary_key": "Kekunci utama",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Gabungan Kekunci"
       },
       "launch_app": {
@@ -986,22 +1004,22 @@
         "layer": "Lapisan Sasaran",
         "layerDesc": "Beralih ke lapisan kekunci ini apabila memutar trackball",
         "layerPlaceholder": "Masukkan 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Sila pergi ke “Mod Lanjutan” dan hidupkan “Fungsi Trackball” terlebih dahulu.",
         "reset": "Set Semula kepada Lalai",
         "tip": "Apabila trackball diputar melepasi jarak yang ditetapkan, lapisan beralih ke lapisan sasaran; ia pulih secara automatik selepas masa melahu tamat",
         "title": "Pertukaran Lapisan Trackball"
       },
       "maxMods": "Anda boleh memilih paling banyak dua kekunci pengubah suai",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Kursor",
+        "cursorDesc": "Gerakkan kursor dengan trackball (lalai).",
+        "gesture": "Gerak Isyarat",
+        "gestureDesc": "Gunakan gerak isyarat trackball empat arah.",
+        "layerConflict": "“Lapisan Sasaran” dalam “Pertukaran Lapisan Trackball” sama dengan lapisan tatal atau lapisan gerak isyarat. Sila tukar salah satu daripadanya terlebih dahulu.",
+        "scroll": "Tatal",
+        "scrollDesc": "Tatal halaman dan senarai.",
+        "tip": "1. Tetapkan satu lapisan bagi setiap mod Kursor, Tatal dan Gerak Isyarat. Lapisan yang aktif menentukan mod trackball.\\n2. Lapisan tatal dan lapisan gerak isyarat tidak boleh sama dengan “Lapisan Sasaran” dalam “Pertukaran Lapisan Trackball”.",
+        "title": "Mod Trackball"
       }
     }
   },
@@ -1013,6 +1031,7 @@
     "confirm": "Sahkan",
     "custom": "Tersuai {{index}}",
     "custom_shortcut": "Pintasan tersuai",
+    "delete": "Padam",
     "dictation": "Tetapan Imlak",
     "dictation_desc": "Gunakan kekunci ini untuk input suara. Pilih satu kaedah:",
     "dictation_key": "Imlak",
@@ -1253,7 +1272,7 @@
       "title": "Statistik Suis"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Mulakan Penentukuran",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1342,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Lalai",
       "gamepad": "Gamepad",
       "gaming": "Gaming"
@@ -1384,6 +1405,16 @@
     "addconnect": "Tambah peranti",
     "assist": "Mula Pantas",
     "bluetooth_firmware": "Firmware Wayarles",
+    "charging": "Sedang dicas",
+    "configuration": {
+      "add": "Tambah profil",
+      "apply": "Pautkan aplikasi",
+      "copy": "Salin profil",
+      "export": "Eksport profil",
+      "import": "Import profil",
+      "local": "Profil setempat",
+      "share": "Kongsi profil"
+    },
     "disconnect": "Putuskan Sambungan",
     "expTools": "Alat Peluasan",
     "fr_firmware": "Kemas Kini Penerima",
@@ -1397,11 +1428,18 @@
     "keyboard_map": "Peta Kekunci",
     "keyboard_test": "Ujian Kekunci",
     "keyset": "Action",
+    "lang": "Pilih bahasa",
+    "manual": "Panduan pengguna",
+    "oldversion": "Versi lama",
     "scroll": "Penatalan Dipertingkat",
     "setting": "Tetapan",
     "switchSetting": "Tetapan Suis"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Meningkatkan kestabilan sambungan dalam persekitaran wayarles yang kompleks. Disyorkan untuk dihidupkan apabila terdapat banyak gangguan isyarat 2.4G.",
+      "title": "Mod Anti-Gangguan"
+    },
     "batteryLife": "hayat bateri",
     "common": {
       "disableKey": "Adakah anda pasti mahu melumpuhkan butang ini?",
@@ -1448,12 +1486,15 @@
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_start_menu": "Menu Mula",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_other_actions": "Tindakan Lain",
+      "tab_recommended": "Disyorkan",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Dalam",
       "distinguish_key": "Butang kiri/kanan bebas",
       "gear": "tahap",
@@ -1470,10 +1511,13 @@
       "motor_tip": "Tetapkan kekuatan getaran.",
       "motor_trigger": "Maklum Balas Haptik",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Butang kanan",
       "rt_desc": "Tetapkan jarak pergerakan untuk melepaskan dan mencetus semula.",
       "rt_tip1": "Rapid Trigger:</br>Selepas klik pertama didaftarkan, angkat jari sejauh jarak yang ditetapkan untuk melepaskan butang, kemudian tekan ke bawah sejauh jarak yang ditetapkan untuk mencetuskan klik seterusnya. Anda tidak perlu melepaskan butang sepenuhnya.</br>Jarak cetusan menentukan sejauh mana anda menekan untuk klik pertama. Rapid Trigger menentukan jarak pergerakan untuk melepaskan dan mencetus semula.",
       "rt_tip2": "Had Jarak Tekan Dikongsi:</br>Jumlah tetapan jarak cetusan dan jarak Rapid Trigger tidak boleh melebihi jarak tekan keseluruhan (contohnya, jika jarak tekan keseluruhan ialah 12 tahap dan jarak cetusan ditetapkan kepada 5 tahap, tetapan maksimum untuk jarak Rapid Trigger ialah 7 tahap).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Butang Tetikus",
       "title": "Tetapan Cetus Butang Tetikus",
       "travel_easy": "Mudah dicetuskan",
@@ -1515,6 +1559,7 @@
       "email": "Mel",
       "fn": "Fn",
       "forward": "Maju",
+      "gesture": "Butang Gerak Isyarat",
       "he": "Gerakan Mikro Optik / Magnetik",
       "home": "Tunjukkan Desktop",
       "homePage": "Buka Laman Utama",
@@ -1535,6 +1580,7 @@
       "loopDpi": "Kitar DPI",
       "loopOpticalMagnetic": "Kitar Optik Magnetik",
       "loopPollingRate": "Kitar Kadar Polling",
+      "loopProfile": "Cycle Profile",
       "middle": "Klik Tengah",
       "middleClick": "Klik Tengah",
       "modeToggleAll": "Kitar Optik/Magnetik",
@@ -1597,6 +1643,7 @@
       "rate": "Kadar"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Cahaya Mengalir Warna-warni",
       "flashLight": "Neon Berkelip",
       "fullColorCycle": "Kitaran Penuh Warna",
@@ -1612,6 +1659,8 @@
       "dpi": "Tetapan DPI",
       "gestures": "Gesture",
       "he": "Mod MagOptic",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Sesuaikan",
       "light": "Lampu",
       "macro": "Makro",
@@ -1620,6 +1669,15 @@
       "sys": "Lanjutan"
     },
     "mouse": "Tetikus",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Pejabat",
       "fps20k": "Mod Pensampelan Penderia",
@@ -1709,6 +1767,7 @@
       "advanceDelayDesc": "Dalam Mod Lanjutan, anda boleh menetapkan kelewatan tindak balas bebas untuk setiap kekunci secara individu.",
       "angleDesc": "Laraskan sudut penderia tetikus supaya tetikus yang dipegang pada kecondongan sedikit masih menjejak dengan tepat pada paksi mendatar.",
       "delayDesc": "Tetapkan kelewatan untuk mengelakkan cetusan palsu daripada klik/gegaran tetikus yang pantas.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Mengklik ini akan memadam tetapan semasa peranti anda dan memulihkannya kepada tetapan lalai kilang",
       "fps20kDesc": "Penderia tetikus menangkap 20,000 bingkai imej permukaan alas tetikus sesaat, memberikan penjejakan yang tepat dan bebas lag untuk pergerakan tetikus.",
       "indicatorDesc": "Suis ini hanya mengawal paparan status bateri biasa dalam mod 2.4G",
@@ -1967,6 +2026,7 @@
       "gestureDesc": "Sebagai contoh: Apabila kekunci 4 ditetapkan kepada \"mod gerak isyarat\", dan nilai kekunci yang ingin dikeluarkan diikat dalam lajur \"trackball\", maka dengan menekan kekunci 4 dan meleretkan trackball ke atas, bawah, kiri atau kanan, nilai kekunci yang ditetapkan itu boleh dikeluarkan.",
       "held": "Semasa ditahan",
       "heldTerm": "Tahan lebih daripada {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Tombol tidak boleh menetapkan fungsi ini",
       "layerDesc1": "Menyokong lapisan 0-7, dan kekunci setiap lapisan boleh ditetapkan untuk mengikat sudut dan fungsi yang berbeza.",
       "layerDesc2": "Sebagai contoh, kekunci 4 pada lapisan 0 boleh diikat pada \"tatal atas dan bawah\", dan kekunci 4 pada lapisan 1 boleh diikat pada \"pertukaran lapan arah\".",

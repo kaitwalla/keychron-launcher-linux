@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "速い",
+      "slow": "遅い",
+      "tip": "トラックボールでスクロールするときの速度を調整します。",
+      "title": "トラックボールのスクロール速度"
     },
     "common": {
       "notice": "通知:"
@@ -61,8 +61,8 @@
       "keepLayer": "レイヤー編集モード"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "オフにすると、トラックボールのすべての機能が無効になります。",
+      "title": "トラックボール機能"
     },
     "trackballLayer": {
       "switchTip": "1. トラックボールはデフォルトでカーソル操作に使用されます\\n2. オンにすると、トラックボールを設定した距離だけ転がしてレイヤーを切り替えられ、一定時間操作がないと自動的に通常のレイヤーに戻ります\\n    （「Snap Action」→ トラックボールで設定できます）",
@@ -640,11 +640,20 @@
     },
     "flashError": "ファームウェアのダウンロードに失敗",
     "flashSuccess": "ファームウェアのアップデートに成功しました。",
+    "history": "ファームウェア履歴",
     "info": {
       "currentVersion": "現在のバージョン",
       "latestVersion": "最新バージョン",
       "updateSize": "ファームウェアサイズ",
       "updateTime": "最終更新"
+    },
+    "list": {
+      "action": "操作",
+      "back": "このバージョンに戻す",
+      "current": "現在のバージョン",
+      "desc": "更新内容",
+      "updatetime": "更新日",
+      "version": "バージョン番号"
     },
     "mouse": {
       "step1_hid_device": "キーボードの K、E、Y キーを順番に押してください。HIDデバイス接続のプロンプトが表示されたら、次のステップに進んでください。"
@@ -709,6 +718,7 @@
     "update_available": "アップグレード可能なファームウェアがあります。",
     "update_latest": "これは最新のファームウェアバージョンです。",
     "update_success": "更新に成功しました。「接続」ボタンをクリックして現在のデバイスに接続してください。",
+    "updating": "今すぐ更新",
     "warning": "ファームウェアの書き込み中は、デバイスへの潜在的な損傷を防ぐためにデバイスを取り外したり、ページを更新したりしないでください。",
     "write": "書き込み"
   },
@@ -791,7 +801,27 @@
       "7": "質問の種類を選択してください"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "キー割り当て、高度なキー機能、磁気スイッチの設定が初期値に戻り、ローカルプロファイルも削除されます。",
+      "issure": "工場出荷時の設定に戻しますか？"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "修飾キー",
         "press_primary_key": "主キーを押してください",
         "primary_key": "主キー",
+        "select_key": "Select a key on the keyboard above first",
         "title": "キーコンボ"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "同時押し",
       "special": "スペシャル",
       "touchpad": "スクロールパッド",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "ライトニング"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "切り替え先レイヤー",
         "layerDesc": "トラックボールを転がすと、このキーレイヤーに切り替わります",
         "layerPlaceholder": "0-{{max}}で入力",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "先に「アドバンスモード」で「トラックボール機能」をオンにしてください。",
         "reset": "デフォルトに戻す",
         "tip": "トラックボールを設定した距離を超えて転がすと切り替え先レイヤーに切り替わり、無操作時間が経過すると自動的に元に戻ります",
         "title": "トラックボールでレイヤー切り替え"
       },
       "maxMods": "選択できる修飾キーは最大2つです",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "カーソル",
+        "cursorDesc": "トラックボールでカーソルを移動します（デフォルト）。",
+        "gesture": "ジェスチャー",
+        "gestureDesc": "トラックボールで4方向のジェスチャーを実行します。",
+        "layerConflict": "「トラックボールでレイヤー切り替え」の「切り替え先レイヤー」が、スクロール用またはジェスチャー用のレイヤーと同じです。先にいずれかを変更してください。",
+        "scroll": "スクロール",
+        "scrollDesc": "ページやリストをスクロールします。",
+        "tip": "1. カーソル、スクロール、ジェスチャーのそれぞれにキーレイヤーを1つずつ割り当てます。現在のレイヤーに応じて、トラックボールのモードが切り替わります。\\n2. スクロール用とジェスチャー用には、「トラックボールでレイヤー切り替え」の「切り替え先レイヤー」と同じレイヤーを割り当てられません。",
+        "title": "トラックボールモード"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "確定",
     "custom": "カスタム {{index}}",
     "custom_shortcut": "カスタムショートカット",
+    "delete": "削除",
     "dictation": "音声入力の設定",
     "dictation_desc": "このキーで音声入力します。方法を選んでください：",
     "dictation_key": "音声入力",
@@ -1093,7 +1126,10 @@
       "1": "単色ライティング効果",
       "2": "ブリージングライト効果",
       "3": "色相循環",
-      "4": "イルミネーション効果"
+      "4": "イルミネーション効果",
+      "5": "スペクトラムサイクル",
+      "6": "ウェーブ",
+      "7": "同期モード"
     },
     "effect": "効果",
     "effect speed": "スピード",
@@ -1253,7 +1289,7 @@
       "title": "スイッチ統計"
     },
     "calibration": {
-      "1": "キャリブレーションを開始すると、すべてのキーが赤色に点灯します。各キーを順番に底まで押し込むと、そのキーの磁気スイッチのキャリブレーションが完了します。",
+      "1": "キャリブレーションを開始すると、すべてのキーが紫色に点灯します。各キーを順番に底まで押し込むと、そのキーの磁気スイッチのキャリブレーションが完了します。",
       "2": "キャリブレーション開始",
       "3": "キャリブレーションが完了すると、キー本体とLauncher画面上の対応するキーが緑色に変わります。",
       "4": "すべてのキーのキャリブレーションが完了すると、システムは自動的にキャリブレーションモードを終了します。",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "デフォルト",
       "gamepad": "ゲームパッド",
       "gaming": "ゲーミング"
@@ -1384,6 +1422,16 @@
     "addconnect": "デバイスを追加",
     "assist": "クイックスタート",
     "bluetooth_firmware": "ワイヤレスファームウェア",
+    "charging": "充電中",
+    "configuration": {
+      "add": "プロファイルを追加",
+      "apply": "アプリを関連付ける",
+      "copy": "プロファイルをコピー",
+      "export": "プロファイルをエクスポート",
+      "import": "プロファイルをインポート",
+      "local": "ローカルプロファイル",
+      "share": "プロファイルを共有"
+    },
     "disconnect": "切断",
     "expTools": "拡張ツール",
     "fr_firmware": "受信機のアップデート",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "キーマップ",
     "keyboard_test": "キーテスト",
     "keyset": "Action",
+    "lang": "言語を選択",
+    "manual": "取扱説明書",
+    "oldversion": "旧バージョン",
     "scroll": "スクロール強化",
     "setting": "設定",
+    "superkey": "高度なキー",
     "switchSetting": "スイッチ設定"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "複雑な無線環境での接続の安定性を向上させます。2.4G信号の干渉が多い場合にオンにすることをおすすめします。",
+      "title": "干渉防止モード"
+    },
     "batteryLife": "バッテリー持続時間",
     "common": {
       "disableKey": "このボタンを無効にしてもよろしいですか？",
@@ -1422,7 +1478,7 @@
       "previousSetting": "{{time}}秒間操作がない場合、自動的に確認されます。「戻す」をクリックすると、前の設定に戻ります。",
       "properties": "システムのマウス設定",
       "properties_open": "システムのマウス設定を開く",
-      "properties_tip": "Click to open the mouse function settings for your computer system with a single click.",
+      "properties_tip": "クリックすると、パソコンのマウス設定が開きます。",
       "reportRate": "ポーリングレート",
       "reportRateDesc": "最大8000Hzまで対応",
       "reportTip": "デバイスがコンピュータにレポートを送信する頻度を調整します。",
@@ -1443,17 +1499,81 @@
       "title": "ダイナミックDPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "基本キー",
+      "tab_system": "システム"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "アクション センター",
+      "key_app_expose": "アプリケーションウインドウ",
+      "key_backward": "戻る",
+      "key_brightness_down": "明るさを下げる",
+      "key_brightness_up": "明るさを上げる",
+      "key_calculator": "電卓",
+      "key_clipboard": "クリップボード",
+      "key_control_center": "Mission Control",
+      "key_copy": "コピー",
+      "key_cut": "切り取り",
+      "key_dictation": "音声入力",
+      "key_emoji": "絵文字",
+      "key_forward": "進む",
+      "key_input_language": "入力方法の切り替え",
+      "key_keyboard_shortcut": "カスタムショートカット",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "画面をロック",
+      "key_media_control": "再生/一時停止",
+      "key_media_next": "次の曲",
+      "key_media_previous": "前の曲",
+      "key_middle_click": "中クリック",
+      "key_mute": "ミュート",
+      "key_my_computer": "PC",
+      "key_new_browser_tab": "新しいブラウザタブ",
+      "key_no_action": "動作なし",
+      "key_open_app": "Spotlight",
+      "key_paste": "貼り付け",
+      "key_rotate_left": "左に回転",
+      "key_rotate_right": "右に回転",
+      "key_scale_down": "縮小",
+      "key_scale_resize": "ズームをリセット",
+      "key_scale_up": "拡大",
+      "key_screenshot": "スクリーンショット",
+      "key_shift_down": "下にパン",
+      "key_shift_left": "左にパン",
+      "key_shift_right": "右にパン",
+      "key_shift_up": "上にパン",
+      "key_show_desktop": "デスクトップの表示/非表示",
+      "key_start_menu": "スタート メニュー",
+      "key_switch_app": "アプリの切り替え",
+      "key_switch_app_left": "左のアプリに切り替え",
+      "key_switch_app_right": "右のアプリに切り替え",
+      "key_task_view": "タスク ビュー",
+      "key_undo": "元に戻す",
+      "key_virtual_desktop_left": "左のデスクトップに切り替え",
+      "key_virtual_desktop_right": "右のデスクトップに切り替え",
+      "key_volume_down": "音量を下げる",
+      "key_volume_up": "音量を上げる",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "ウィンドウを閉じる",
+      "key_window_left": "左のデスクトップ",
+      "key_window_maximize": "ウィンドウを最大化",
+      "key_window_minimize": "ウィンドウを最小化",
+      "key_window_right": "右のデスクトップ",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "アプリコントロール",
+      "tab_custom": "カスタム",
+      "tab_media_control": "メディアコントロール",
+      "tab_other_actions": "その他の機能",
+      "tab_recommended": "おすすめ",
+      "tab_scale_rotate": "ズーム/回転",
+      "tab_translation": "パン",
+      "tab_virtual_desktop": "仮想デスクトップ",
+      "tab_window_arrange": "ウィンドウコントロール",
+      "tab_window_control": "ウィンドウコントロール",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "深い",
       "distinguish_key": "左右ボタンを独立設定",
       "gear": "段階",
@@ -1470,10 +1590,13 @@
       "motor_tip": "振動の強さを設定します。",
       "motor_trigger": "触覚フィードバック",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "右ボタン",
       "rt_desc": "リリースおよび再トリガーに必要な移動距離を設定します。",
       "rt_tip1": "ラピッドトリガー：</br>最初のクリックが登録された後、ボタンを設定した距離だけ戻すとリリースされ、そこから設定した距離だけ押し込むと次のクリックが登録されます。ボタンを完全に離す必要はありません。</br>アクチュエーションは最初のクリックに必要な押し込みの深さを、ラピッドトリガーはリリースおよび再トリガーに必要な移動距離を設定します。",
       "rt_tip2": "ストローク共有の制限：</br>アクチュエーションとラピッドトリガーのストローク設定値の合計は、総ストロークを超えることはできません（例：総ストロークが12段階で、アクチュエーションを5段階に設定した場合、ラピッドトリガーは最大7段階まで設定できます）。",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "マウスボタン",
       "title": "マウスボタントリガー設定",
       "travel_easy": "反応しやすい",
@@ -1515,9 +1638,14 @@
       "email": "メール",
       "fn": "Fn",
       "forward": "進む",
+      "gesture": "ジェスチャーボタン",
       "he": "光/磁マイクロスイッチ",
       "home": "デスクトップを表示",
       "homePage": "ホームページを開く",
+      "km1": "上にスクロール",
+      "km2": "下スクロール",
+      "km3": "左スクロール",
+      "km4": "右スクロール",
       "launchPad": "Launchpad",
       "left": "左クリック",
       "leftClick": "左クリック",
@@ -1535,6 +1663,7 @@
       "loopDpi": "DPIを循環",
       "loopOpticalMagnetic": "光/磁マイクロスイッチ循環",
       "loopPollingRate": "ポーリングレートを循環",
+      "loopProfile": "Cycle Profile",
       "middle": "ミドルクリック",
       "middleClick": "中クリック",
       "modeToggleAll": "光学/磁気を循環",
@@ -1597,6 +1726,7 @@
       "rate": "レート"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "ワーウィック ストリーマー",
       "flashLight": "点滅するネオンライト",
       "fullColorCycle": "フルカラーサイクル",
@@ -1612,6 +1742,8 @@
       "dpi": "DPI設定",
       "gestures": "Gesture",
       "he": "光/磁マイクロスイッチ",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "カスタマイズ",
       "light": "ライト",
       "macro": "マクロ",
@@ -1620,6 +1752,15 @@
       "sys": "アドバンス"
     },
     "mouse": "マウス",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "オフィス",
       "fps20k": "センサーサンプリングモード",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "詳細モードでは、各キーごとに独立した応答遅延を設定できます。",
       "angleDesc": "マウスセンサーの角度を調整し、少し傾けて持ったマウスでも水平軸で正確に追跡できるようにします。",
       "delayDesc": "遅延を設定して、マウスの高速クリックやチャタリングによる誤トリガーを防ぎます。",
+      "disableKeyDesc": "上部のキーを選択し、「保存」をクリックすると、そのキーを無効にできます。",
       "factorySetDesc": "これをクリックすると、デバイスの現在の設定が消去され、工場出荷時の状態に戻ります",
       "fps20kDesc": "マウスセンサーは毎秒20,000フレームのマウスパッド表面画像をキャプチャし、マウスの動きに対して正確で遅延のない追跡を実現します。",
       "indicatorDesc": "このスイッチは通常時のバッテリー残量表示のみを制御し、低残量の通知には影響しません。",
@@ -1718,7 +1860,7 @@
       "lodDesc": "マウスの動きが検出・追跡される最大の高さです。",
       "motionDesc": "センサー入力とシステム応答を同期させ、カーソルのカクつきや遅延を軽減します。",
       "pairBondDesc": "キーの組み合わせをカスタマイズし、4秒間同時に押すとBluetooth/2.4Gペアリングモードに入ります。",
-      "scrollDirDesc": "マウスホイールを上下にスクロールしたときの画面上のコンテンツの移動方向",
+      "scrollDirDesc": "マウスホイールを上下にスクロールしたときの画面上のコンテンツの移動方向。",
       "scrollGuardDesc": "Scroll Guard prevents accidental scroll wheel activation.When on, a single wheel notch is ignored. Scrolling only takes effect when the next notch follows within the set time, and a shorter time filters more strictly.",
       "sensorDesc": "直線や円などの軌跡を描く際のマウスの精度と安定性を向上させます。",
       "sleepDesc": "ワイヤレスモードで、デバイスが一定時間アイドル状態のときに自動スリープに対応します。",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "例：Key 4に「Gesture Mode」が割り当てられており、かつ「Trackball」セクション内で任意のキー値が設定されている場合、その後、Key 4を押しながらトラックボールを上下左右にスライドさせると、前述のキー値が出力されます。",
       "held": "（長く押し続けたとき）",
       "heldTerm": "{{ms}} msを超えて長押し",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "ノブではこの機能を設定できません",
       "layerDesc1": "0〜7層に対応し、各層のキーはそれぞれ異なる角度や機能に設定可能です。",
       "layerDesc2": "例：レイヤー0のキー4には「スクロール（上/下）」を割り当て、レイヤー1のキー4には「8方向トグル」を割り当てることができます。",

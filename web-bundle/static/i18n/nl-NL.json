@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Snel",
+      "slow": "Langzaam",
+      "tip": "Bepaalt hoe snel de inhoud verschuift wanneer u met de trackball scrolt.",
+      "title": "Scrollsnelheid trackball"
     },
     "common": {
       "notice": "Opmerking:"
@@ -61,8 +61,8 @@
       "keepLayer": "Laagbewerkingsmodus"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Als u deze optie uitschakelt, worden alle trackballfuncties gedeactiveerd.",
+      "title": "Trackballfuncties"
     },
     "trackballLayer": {
       "switchTip": "1. Standaard bestuurt de trackball de cursor\\n2. Als deze functie is ingeschakeld, wisselt u van laag door de trackball over een aangepaste afstand te rollen; na een periode van inactiviteit wordt automatisch teruggeschakeld naar de normale laag\\n    (Pas dit aan onder “Snap Action” → Trackball)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Downloaden van firmware mislukt",
     "flashSuccess": "Firmware succesvol bijgewerkt",
+    "history": "Firmwaregeschiedenis",
     "info": {
       "currentVersion": "Huidige versie",
       "latestVersion": "Laatste Versie",
       "updateSize": "Firmwaregrootte",
       "updateTime": "Laatste Update"
+    },
+    "list": {
+      "action": "Actie",
+      "back": "Terug naar deze versie",
+      "current": "Huidige versie",
+      "desc": "Updatedetails",
+      "updatetime": "Updatedatum",
+      "version": "Versienummer"
     },
     "mouse": {
       "step1_hid_device": "Druk op de K, E en Y toetsen in die volgorde en ga naar de volgende stap zodra de opdracht voor het verbinden van het HID-apparaat verschijnt."
@@ -709,6 +718,7 @@
     "update_available": "Er is een verbeterde firmware versie",
     "update_latest": "Dit is de laatste firmware versie",
     "update_success": "Bijwerken succesvol. Klik op de \"Verbind\" knop om te verbinden met het huidige apparaat.",
+    "updating": "Nu bijwerken",
     "warning": "Het apparaat verwijderen of de pagina verversen tijdens het bijwerken van de firmware kan het apparaat mogelijk beschadigen. Doe dit niet.",
     "write": "Schrijven"
   },
@@ -791,7 +801,27 @@
       "7": "Selecteer het type feedback"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Toetstoewijzingen, geavanceerde toetsen en instellingen voor magnetische schakelaars worden teruggezet naar de standaardwaarden. Lokale profielen worden ook gewist.",
+      "issure": "Weet u zeker dat u de fabrieksinstellingen wilt herstellen?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Modificatietoetsen",
         "press_primary_key": "Druk op de primaire toets",
         "primary_key": "Primaire toets",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Toetscombinatie"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Speciale toets",
       "touchpad": "Scrollpaneel",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Verlichting"
     },
     "touchpad": {
@@ -986,7 +1018,7 @@
         "layer": "Doellaag",
         "layerDesc": "Bij het rollen van de trackball wordt naar deze toetslaag gewisseld",
         "layerPlaceholder": "Voer 0-{{max}} in",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Ga eerst naar ‘Geavanceerde modus’ en schakel ‘Trackballfuncties’ in.",
         "reset": "Standaard herstellen",
         "tip": "Als u de trackball verder rolt dan de ingestelde afstand, wordt naar de doellaag gewisseld; na de inactiviteitstijd wordt de oorspronkelijke laag automatisch hersteld",
         "title": "Laagwisseling met trackball"
@@ -994,14 +1026,14 @@
       "maxMods": "U kunt maximaal twee modificatietoetsen selecteren",
       "mode": {
         "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursorDesc": "Cursor bewegen met de trackball (standaard).",
+        "gesture": "Gebaren",
+        "gestureDesc": "Trackballgebaren in vier richtingen gebruiken.",
+        "layerConflict": "De ‘Doellaag’ bij ‘Laagwisseling met trackball’ is gelijk aan de scroll- of gebarenlaag. Wijzig eerst een van beide.",
+        "scroll": "Scrollen",
+        "scrollDesc": "Door pagina's en lijsten scrollen.",
+        "tip": "1. Wijs aan de modi Cursor, Scrollen en Gebaren elk een laag toe. De actieve laag bepaalt de trackballmodus.\\n2. De scroll- en gebarenlaag mogen niet gelijk zijn aan de ‘Doellaag’ bij ‘Laagwisseling met trackball’.",
+        "title": "Trackballmodus"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Bevestigen",
     "custom": "Aangepast {{index}}",
     "custom_shortcut": "Aangepaste sneltoets",
+    "delete": "Verwijderen",
     "dictation": "Dicteerinstellingen",
     "dictation_desc": "Gebruik deze toets voor spraakinvoer. Kies een methode:",
     "dictation_key": "Dicteren",
@@ -1093,7 +1126,10 @@
       "1": "Effen",
       "2": "Ademend",
       "3": "Tint circuleren",
-      "4": "Paardenrace"
+      "4": "Paardenrace",
+      "5": "Spectrumcyclus",
+      "6": "Golf",
+      "7": "Synchronisatiemodus"
     },
     "effect": "Effect",
     "effect speed": "Snelheid",
@@ -1253,7 +1289,7 @@
       "title": "Switch-statistieken"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Start de kalibratie",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Standaard",
       "gamepad": "Spelcontroller",
       "gaming": "Gamemodus"
@@ -1384,6 +1422,16 @@
     "addconnect": "Apparaat toevoegen",
     "assist": "Start",
     "bluetooth_firmware": "Draadloze Firmware",
+    "charging": "Bezig met opladen",
+    "configuration": {
+      "add": "Profiel toevoegen",
+      "apply": "App koppelen",
+      "copy": "Profiel kopiëren",
+      "export": "Profiel exporteren",
+      "import": "Profiel importeren",
+      "local": "Lokale profielen",
+      "share": "Profiel delen"
+    },
     "disconnect": "Loskoppelen",
     "expTools": "Uitbreidingstools",
     "fr_firmware": "Ontvanger bijwerken",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Toetsenbordindeling",
     "keyboard_test": "Toetstest",
     "keyset": "Action",
+    "lang": "Taal kiezen",
+    "manual": "Gebruikershandleiding",
+    "oldversion": "Oude versie",
     "scroll": "Verbeterd scrollen",
     "setting": "Instellingen",
+    "superkey": "Geavanceerde toetsen",
     "switchSetting": "Knop Instelling"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Verbetert de verbindingsstabiliteit in complexe draadloze omgevingen. Aanbevolen om in te schakelen bij veel storing op het 2.4G-signaal.",
+      "title": "Anti-interferentiemodus"
+    },
     "batteryLife": "batterijduur",
     "common": {
       "disableKey": "Weet u zeker dat u deze knop wilt uitschakelen?",
@@ -1443,17 +1499,81 @@
       "title": "Dynamische DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "Basistoetsen",
+      "tab_system": "Systeem"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Actiecentrum",
+      "key_app_expose": "App Exposé",
+      "key_backward": "Terug",
+      "key_brightness_down": "Helderheid omlaag",
+      "key_brightness_up": "Helderheid omhoog",
+      "key_calculator": "Rekenmachine",
+      "key_clipboard": "Klembord",
+      "key_control_center": "Mission Control",
+      "key_copy": "Kopiëren",
+      "key_cut": "Knippen",
+      "key_dictation": "Dicteren",
+      "key_emoji": "Emoji",
+      "key_forward": "Vooruit",
+      "key_input_language": "Invoermethode wisselen",
+      "key_keyboard_shortcut": "Aangepaste sneltoets",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Scherm vergrendelen",
+      "key_media_control": "Afspelen/Pauzeren",
+      "key_media_next": "Volgende track",
+      "key_media_previous": "Vorige track",
+      "key_middle_click": "Middelklik",
+      "key_mute": "Dempen",
+      "key_my_computer": "Deze pc",
+      "key_new_browser_tab": "Nieuw browsertabblad",
+      "key_no_action": "Geen actie",
+      "key_open_app": "Spotlight",
+      "key_paste": "Plakken",
+      "key_rotate_left": "Linksom draaien",
+      "key_rotate_right": "Rechtsom draaien",
+      "key_scale_down": "Uitzoomen",
+      "key_scale_resize": "Zoom herstellen",
+      "key_scale_up": "Inzoomen",
+      "key_screenshot": "Schermafbeelding",
+      "key_shift_down": "Omlaag pannen",
+      "key_shift_left": "Naar links pannen",
+      "key_shift_right": "Naar rechts pannen",
+      "key_shift_up": "Omhoog pannen",
+      "key_show_desktop": "Bureaublad tonen/verbergen",
+      "key_start_menu": "Startmenu",
+      "key_switch_app": "Wisselen tussen apps",
+      "key_switch_app_left": "Naar app links",
+      "key_switch_app_right": "Naar app rechts",
+      "key_task_view": "Taakweergave",
+      "key_undo": "Ongedaan maken",
+      "key_virtual_desktop_left": "Naar bureaublad links",
+      "key_virtual_desktop_right": "Naar bureaublad rechts",
+      "key_volume_down": "Volume omlaag",
+      "key_volume_up": "Volume omhoog",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Venster sluiten",
+      "key_window_left": "Bureaublad links",
+      "key_window_maximize": "Venster maximaliseren",
+      "key_window_minimize": "Venster minimaliseren",
+      "key_window_right": "Bureaublad rechts",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "App-bediening",
+      "tab_custom": "Aangepast",
+      "tab_media_control": "Mediabediening",
+      "tab_other_actions": "Overige acties",
+      "tab_recommended": "Aanbevolen",
+      "tab_scale_rotate": "Zoomen/Draaien",
+      "tab_translation": "Pannen",
+      "tab_virtual_desktop": "Virtuele bureaubladen",
+      "tab_window_arrange": "Vensterbeheer",
+      "tab_window_control": "Vensterbeheer",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Diep",
       "distinguish_key": "Onafhankelijke linker-/rechterknoppen",
       "gear": "stand",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Stel de trillingssterkte in.",
       "motor_trigger": "Haptische feedback",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Rechterknop",
       "rt_desc": "Stel de afstand in die nodig is om los te laten en opnieuw te activeren.",
       "rt_tip1": "Rapid Trigger:</br>Nadat de eerste klik is geregistreerd, geldt de knop als losgelaten zodra deze de ingestelde afstand omhoog is gekomen; drukt u hem daarna de ingestelde afstand in, dan volgt een nieuwe klik. U hoeft de knop niet volledig los te laten.</br>De bedieningsafstand bepaalt hoe diep u indrukt voor de eerste klik. Rapid Trigger bepaalt de afstand die nodig is om los te laten en opnieuw te activeren.",
       "rt_tip2": "Gedeelde slaglimiet: </br>De som van de bedieningsafstand en de Rapid Trigger-afstand mag de totale slag niet overschrijden (als de totale slag bijvoorbeeld 12 standen bedraagt en de bedieningsafstand op 5 standen is ingesteld, kan de Rapid Trigger-afstand op maximaal 7 standen worden ingesteld).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Muisknoppen",
       "title": "Instellingen muisknoptrigger",
       "travel_easy": "Gemakkelijk te activeren",
@@ -1515,9 +1638,14 @@
       "email": "E-mail",
       "fn": "Fn",
       "forward": "Vooruit",
+      "gesture": "Gebarenknop",
       "he": "Optische / magnetische microbeweging",
       "home": "Bureaublad weergeven",
       "homePage": "Open homepagina",
+      "km1": "Scrol omhoog",
+      "km2": "Scroll naar beneden",
+      "km3": "Scrol links",
+      "km4": "Scrol rechts",
       "launchPad": "Launchpad",
       "left": "Linkerklik",
       "leftClick": "Linkerklik",
@@ -1535,6 +1663,7 @@
       "loopDpi": "DPI doorlopen",
       "loopOpticalMagnetic": "Optisch-magnetisch doorlopen",
       "loopPollingRate": "Polling rate doorlopen",
+      "loopProfile": "Cycle Profile",
       "middle": "Middel Klik",
       "middleClick": "Middel Klik",
       "modeToggleAll": "Optisch/magnetisch wisselen",
@@ -1597,6 +1726,7 @@
       "rate": "Snelheid"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Ambilight",
       "flashLight": "Knipperde Neonverlichting",
       "fullColorCycle": "Volledige kleuren ciculatie",
@@ -1612,6 +1742,8 @@
       "dpi": "DPI-instellingen",
       "gestures": "Gesture",
       "he": "MagOptic-modus",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Personaliseren",
       "light": "Lichteffect instellingen",
       "macro": "Macro",
@@ -1620,6 +1752,15 @@
       "sys": "Geavanceerd"
     },
     "mouse": "Muis",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Kantoor",
       "fps20k": "Sensorbemonsteringsmodus",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "In de geavanceerde modus kunt u voor elke toets afzonderlijk een onafhankelijke responsvertraging instellen.",
       "angleDesc": "Pas de hoek van de muissensor aan zodat een muis die licht schuin wordt gehouden nog steeds nauwkeurig op de horizontale as volgt.",
       "delayDesc": "Stel een vertraging in om valse triggers door snelle muisklikken/jitter te voorkomen.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Hierop klikken wist de huidige instellingen van uw apparaat en herstelt de fabrieksinstellingen",
       "fps20kDesc": "De muissensor legt 20.000 frames van het muismatoppervlak per seconde vast, wat nauwkeurige en vertragingsvrije tracking van muisbewegingen levert.",
       "indicatorDesc": "Deze schakelaar regelt alleen de weergave van het normale batterijniveau en heeft geen invloed op meldingen bij een laag batterijniveau.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Bijvoorbeeld: wanneer toets 4 is toegewezen aan \"gebarenmodus\" en de gewenste uit te voeren toetswaarde is gebonden in de kolom \"trackball\", dan kan door toets 4 in te drukken en de trackball omhoog, omlaag, naar links of naar rechts te schuiven de ingestelde toetswaarde worden uitgevoerd.",
       "held": "Terwijl ingedrukt",
       "heldTerm": "Houd langer dan {{ms}} ms ingedrukt",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "De knop kan deze functie niet instellen",
       "layerDesc1": "Ondersteunt lagen 0-7, en de toetsen van elke laag kunnen worden ingesteld om verschillende hoeken en functies te binden.",
       "layerDesc2": "Toets 4 op laag 0 kan bijvoorbeeld worden gebonden aan \"omhoog en omlaag scrollen\", en toets 4 op laag 1 kan worden gebonden aan \"acht-richtingen-schakeling\".",

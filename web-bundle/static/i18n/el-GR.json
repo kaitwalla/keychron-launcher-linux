@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Γρήγορη",
+      "slow": "Αργή",
+      "tip": "Ρυθμίζει πόσο γρήγορα κυλά το περιεχόμενο όταν κάνετε κύλιση με το trackball.",
+      "title": "Ταχύτητα κύλισης trackball"
     },
     "common": {
       "notice": "Σημείωση:"
@@ -61,8 +61,8 @@
       "keepLayer": "Λειτουργία Επεξεργασίας Layer"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Αν το απενεργοποιήσετε, όλες οι δυνατότητες του trackball θα είναι ανενεργές.",
+      "title": "Δυνατότητες trackball"
     },
     "trackballLayer": {
       "switchTip": "1. Από προεπιλογή, το trackball ελέγχει τον δρομέα\\n2. Όταν ενεργοποιηθεί, η περιστροφή του trackball κατά μια προσαρμοσμένη απόσταση αλλάζει επίπεδο· μετά από ένα διάστημα αδράνειας γίνεται αυτόματα επιστροφή στο κανονικό επίπεδο\\n    (Προσαρμόστε το στην ενότητα «Snap Action» → Trackball)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Η λήψη λογισμικού απέτυχε",
     "flashSuccess": "Ενημέρωση υλικολογισμικού με επιτυχία",
+    "history": "Ιστορικό υλικολογισμικού",
     "info": {
       "currentVersion": "Τρέχουσα έκδοση",
       "latestVersion": "Τελευταία έκδοση",
       "updateSize": "Μέγεθος firmware",
       "updateTime": "Τελευταία ενημέρωση"
+    },
+    "list": {
+      "action": "Ενέργεια",
+      "back": "Επαναφορά σε αυτήν την έκδοση",
+      "current": "Τρέχουσα έκδοση",
+      "desc": "Περιεχόμενο ενημέρωσης",
+      "updatetime": "Ημερομηνία ενημέρωσης",
+      "version": "Αριθμός έκδοσης"
     },
     "mouse": {
       "step1_hid_device": "Πατήστε τα πλήκτρα K, E, Y στο πληκτρολόγιο με τη σειρά και συνεχίστε στο επόμενο βήμα μόλις εμφανιστεί το μήνυμα σύνδεσης της συσκευής HID."
@@ -709,6 +718,7 @@
     "update_available": "Υπάρχει μια αναβαθμίσιμη έκδοση υλικολογισμικού",
     "update_latest": "Αυτή είναι η πιο πρόσφατη έκδοση υλικολογισμικού",
     "update_success": "Η ενημέρωση ολοκληρώθηκε με επιτυχία, κάντε κλικ στο κουμπί «Σύνδεση» για να συνδέσετε την τρέχουσα συσκευή.",
+    "updating": "Ενημέρωση τώρα",
     "warning": "Παρακαλούμε αποφύγετε την αφαίρεση της συσκευής ή την ανανέωση της σελίδας κατά τη διάρκεια της διαδικασίας εγγραφής λογισμικού για να αποφύγετε τυχόν ζημιά στη συσκευή.",
     "write": "Γραφή"
   },
@@ -791,7 +801,27 @@
       "7": "Παρακαλώ επιλέξτε τον τύπο του ερωτήματος"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Οι αντιστοιχίσεις πλήκτρων, τα προηγμένα πλήκτρα και οι ρυθμίσεις μαγνητικών διακοπτών θα επανέλθουν στις προεπιλογές και τα τοπικά προφίλ θα διαγραφούν.",
+      "issure": "Είστε βέβαιοι ότι θέλετε να επαναφέρετε τις εργοστασιακές ρυθμίσεις;"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Πλήκτρα τροποποιητή",
         "press_primary_key": "Πατήστε το κύριο πλήκτρο",
         "primary_key": "Κύριο πλήκτρο",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Συνδυασμός πλήκτρων"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Ειδικό πλήκτρο",
       "touchpad": "Πάνελ κύλισης",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Φωτισμός"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Επίπεδο προορισμού",
         "layerDesc": "Εναλλαγή σε αυτό το επίπεδο πλήκτρων κατά την περιστροφή του trackball",
         "layerPlaceholder": "Εισαγάγετε 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Μεταβείτε στη «Λειτουργία για προχωρημένους» και ενεργοποιήστε πρώτα τις «Δυνατότητες trackball».",
         "reset": "Επαναφορά προεπιλογών",
         "tip": "Όταν η περιστροφή του trackball ξεπεράσει την καθορισμένη απόσταση, γίνεται εναλλαγή στο επίπεδο προορισμού· μετά τον χρόνο αδράνειας γίνεται αυτόματη επαναφορά",
         "title": "Εναλλαγή επιπέδων με trackball"
       },
       "maxMods": "Μπορείτε να επιλέξετε έως δύο πλήκτρα τροποποίησης",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Δρομέας",
+        "cursorDesc": "Μετακίνηση του δρομέα με το trackball (προεπιλογή).",
+        "gesture": "Χειρονομίες",
+        "gestureDesc": "Χρήση χειρονομιών τεσσάρων κατευθύνσεων με το trackball.",
+        "layerConflict": "Το «Επίπεδο προορισμού» στην «Εναλλαγή επιπέδων με trackball» συμπίπτει με το επίπεδο κύλισης ή χειρονομιών. Αλλάξτε πρώτα ένα από τα δύο.",
+        "scroll": "Κύλιση",
+        "scrollDesc": "Κύλιση σελίδων και λιστών.",
+        "tip": "1. Αντιστοιχίστε ένα επίπεδο σε καθεμία από τις λειτουργίες Δρομέας, Κύλιση και Χειρονομίες. Το ενεργό επίπεδο καθορίζει τη λειτουργία του trackball.\\n2. Τα επίπεδα κύλισης και χειρονομιών δεν μπορούν να είναι ίδια με το «Επίπεδο προορισμού» στην «Εναλλαγή επιπέδων με trackball».",
+        "title": "Λειτουργία trackball"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Επιβεβαίωση",
     "custom": "Προσαρμοσμένο {{index}}",
     "custom_shortcut": "Προσαρμοσμένη συντόμευση",
+    "delete": "Διαγραφή",
     "dictation": "Ρυθμίσεις υπαγόρευσης",
     "dictation_desc": "Χρησιμοποιήστε αυτό το πλήκτρο για φωνητική εισαγωγή. Επιλέξτε μέθοδο:",
     "dictation_key": "Υπαγόρευση",
@@ -1093,7 +1126,10 @@
       "1": "Στερεό",
       "2": "Αναπνοή",
       "3": "Κύκλος απόχρωσης",
-      "4": "Ιπποδρομία"
+      "4": "Ιπποδρομία",
+      "5": "Κύκλος φάσματος",
+      "6": "Κύμα",
+      "7": "Λειτουργία συγχρονισμού"
     },
     "effect": "Εφέ",
     "effect speed": "Ταχύτητα",
@@ -1253,7 +1289,7 @@
       "title": "Στατιστικά διακοπτών"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Έναρξη βαθμονόμησης",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Προεπιλογή",
       "gamepad": "Χειριστήριο",
       "gaming": "Λειτουργία παιχνιδιού"
@@ -1384,6 +1422,16 @@
     "addconnect": "Προσθήκη συσκευής",
     "assist": "Γρήγορη εκκίνηση",
     "bluetooth_firmware": "Ασύρματο λογισμικό",
+    "charging": "Φορτίζει",
+    "configuration": {
+      "add": "Προσθήκη προφίλ",
+      "apply": "Σύνδεση εφαρμογής",
+      "copy": "Αντιγραφή προφίλ",
+      "export": "Εξαγωγή προφίλ",
+      "import": "Εισαγωγή προφίλ",
+      "local": "Τοπικά προφίλ",
+      "share": "Κοινή χρήση προφίλ"
+    },
     "disconnect": "Αποσύνδεση",
     "expTools": "Εργαλεία επέκτασης",
     "fr_firmware": "Ενημέρωση δέκτη",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "keymap",
     "keyboard_test": "Δοκιμή",
     "keyset": "Action",
+    "lang": "Επιλογή γλώσσας",
+    "manual": "Εγχειρίδιο χρήσης",
+    "oldversion": "Παλιά έκδοση",
     "scroll": "Βελτιωμένη κύλιση",
     "setting": "Ρυθμίσεις",
+    "superkey": "Προηγμένα πλήκτρα",
     "switchSetting": "Ρύθμιση διακόπτη"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Βελτιώνει τη σταθερότητα της σύνδεσης σε πολύπλοκα ασύρματα περιβάλλοντα. Συνιστάται η ενεργοποίηση όταν υπάρχουν πολλές παρεμβολές στο σήμα 2.4G.",
+      "title": "Λειτουργία κατά των παρεμβολών"
+    },
     "batteryLife": "διάρκεια μπαταρίας",
     "common": {
       "disableKey": "Είστε βέβαιοι ότι θέλετε να απενεργοποιήσετε αυτό το κουμπί;",
@@ -1443,17 +1499,81 @@
       "title": "Δυναμικό DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "Βασικά πλήκτρα",
+      "tab_system": "Σύστημα"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Κέντρο ενεργειών",
+      "key_app_expose": "App Exposé",
+      "key_backward": "Πίσω",
+      "key_brightness_down": "Μείωση φωτεινότητας",
+      "key_brightness_up": "Αύξηση φωτεινότητας",
+      "key_calculator": "Αριθμομηχανή",
+      "key_clipboard": "Πρόχειρο",
+      "key_control_center": "Mission Control",
+      "key_copy": "Αντιγραφή",
+      "key_cut": "Αποκοπή",
+      "key_dictation": "Υπαγόρευση",
+      "key_emoji": "Emoji",
+      "key_forward": "Εμπρός",
+      "key_input_language": "Εναλλαγή μεθόδου εισαγωγής",
+      "key_keyboard_shortcut": "Προσαρμοσμένη συντόμευση",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Κλείδωμα οθόνης",
+      "key_media_control": "Αναπαραγωγή/Παύση",
+      "key_media_next": "Επόμενο κομμάτι",
+      "key_media_previous": "Προηγούμενο κομμάτι",
+      "key_middle_click": "Μεσαίο κλικ",
+      "key_mute": "Σίγαση",
+      "key_my_computer": "Αυτός ο υπολογιστής",
+      "key_new_browser_tab": "Νέα καρτέλα προγράμματος περιήγησης",
+      "key_no_action": "Καμία ενέργεια",
+      "key_open_app": "Spotlight",
+      "key_paste": "Επικόλληση",
+      "key_rotate_left": "Περιστροφή αριστερά",
+      "key_rotate_right": "Περιστροφή δεξιά",
+      "key_scale_down": "Σμίκρυνση",
+      "key_scale_resize": "Επαναφορά μεγέθυνσης",
+      "key_scale_up": "Μεγέθυνση",
+      "key_screenshot": "Στιγμιότυπο οθόνης",
+      "key_shift_down": "Μετατόπιση κάτω",
+      "key_shift_left": "Μετατόπιση αριστερά",
+      "key_shift_right": "Μετατόπιση δεξιά",
+      "key_shift_up": "Μετατόπιση πάνω",
+      "key_show_desktop": "Εμφάνιση/Απόκρυψη επιφάνειας εργασίας",
+      "key_start_menu": "Μενού Έναρξη",
+      "key_switch_app": "Εναλλαγή εφαρμογών",
+      "key_switch_app_left": "Εναλλαγή εφαρμογής αριστερά",
+      "key_switch_app_right": "Εναλλαγή εφαρμογής δεξιά",
+      "key_task_view": "Προβολή εργασιών",
+      "key_undo": "Αναίρεση",
+      "key_virtual_desktop_left": "Εναλλαγή επιφάνειας εργασίας αριστερά",
+      "key_virtual_desktop_right": "Εναλλαγή επιφάνειας εργασίας δεξιά",
+      "key_volume_down": "Μείωση έντασης",
+      "key_volume_up": "Αύξηση έντασης",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Κλείσιμο παραθύρου",
+      "key_window_left": "Επιφάνεια εργασίας αριστερά",
+      "key_window_maximize": "Μεγιστοποίηση παραθύρου",
+      "key_window_minimize": "Ελαχιστοποίηση παραθύρου",
+      "key_window_right": "Επιφάνεια εργασίας δεξιά",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "Έλεγχος εφαρμογών",
+      "tab_custom": "Προσαρμογή",
+      "tab_media_control": "Έλεγχος πολυμέσων",
+      "tab_other_actions": "Άλλες ενέργειες",
+      "tab_recommended": "Προτεινόμενα",
+      "tab_scale_rotate": "Μεγέθυνση/Περιστροφή",
+      "tab_translation": "Μετατόπιση",
+      "tab_virtual_desktop": "Εικονικές επιφάνειες εργασίας",
+      "tab_window_arrange": "Έλεγχος παραθύρων",
+      "tab_window_control": "Έλεγχος παραθύρων",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Βαθύ",
       "distinguish_key": "Ανεξάρτητα αριστερό/δεξί κουμπί",
       "gear": "βαθμίδα",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Ορίστε την ένταση της δόνησης.",
       "motor_trigger": "Απτική ανάδραση",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Δεξί κουμπί",
       "rt_desc": "Ορίστε πόση κίνηση απαιτείται για απελευθέρωση και επανενεργοποίηση.",
       "rt_tip1": "Rapid Trigger:</br>Αφού καταγραφεί το πρώτο κλικ, σηκώστε το κουμπί κατά την καθορισμένη απόσταση για να απελευθερωθεί και μετά πατήστε το κατά την καθορισμένη απόσταση για να ενεργοποιηθεί νέο κλικ. Δεν χρειάζεται να αφήσετε εντελώς το κουμπί.</br>Η διαδρομή ενεργοποίησης ορίζει πόσο βαθιά πατάτε για το πρώτο κλικ. Το Rapid Trigger ορίζει πόση κίνηση απαιτείται για απελευθέρωση και επανενεργοποίηση.",
       "rt_tip2": "Όριο κοινής διαδρομής:</br>Το άθροισμα των ρυθμίσεων της διαδρομής ενεργοποίησης και της διαδρομής Rapid Trigger δεν μπορεί να υπερβαίνει τη συνολική διαδρομή (για παράδειγμα, αν η συνολική διαδρομή είναι 12 βαθμίδες και η διαδρομή ενεργοποίησης έχει οριστεί στις 5 βαθμίδες, η μέγιστη τιμή της διαδρομής Rapid Trigger είναι 7 βαθμίδες).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Κουμπιά ποντικιού",
       "title": "Ρυθμίσεις ενεργοποίησης κουμπιών ποντικιού",
       "travel_easy": "Εύκολη ενεργοποίηση",
@@ -1515,9 +1638,14 @@
       "email": "Αλληλογραφία",
       "fn": "Fn",
       "forward": "Προς τα εμπρός",
+      "gesture": "Κουμπί χειρονομιών",
       "he": "Οπτικός / Μαγνητικός μικροδιακόπτης",
       "home": "Εμφάνιση επιφάνειας εργασίας",
       "homePage": "Ανοίξτε την αρχική σελίδα",
+      "km1": "Μετακίνηση προς τα πάνω",
+      "km2": "Κύλιση προς τα κάτω",
+      "km3": "Κύλιση αριστερά",
+      "km4": "Κύλιση δεξιά",
       "launchPad": "Launchpad",
       "left": "Αριστερό κλικ",
       "leftClick": "Αριστερό κλικ",
@@ -1535,6 +1663,7 @@
       "loopDpi": "Εναλλαγή DPI",
       "loopOpticalMagnetic": "Κυκλική εναλλαγή οπτικού/μαγνητικού",
       "loopPollingRate": "Εναλλαγή ρυθμού polling",
+      "loopProfile": "Cycle Profile",
       "middle": "Μεσαίο κλικ",
       "middleClick": "Μεσαίο κλικ",
       "modeToggleAll": "Εναλλαγή οπτικού / μαγνητικού",
@@ -1597,6 +1726,7 @@
       "rate": "Ποσοστό"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "Από φώτα νέον που αναβοσβήνουν",
       "fullColorCycle": "Πλήρης έγχρωμος κύκλος",
@@ -1612,6 +1742,8 @@
       "dpi": "Ρυθμίσεις DPI",
       "gestures": "Gesture",
       "he": "Λειτουργία MagOptic",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Προσαρμογή",
       "light": "Φωτισμός",
       "macro": "Ρύθμιση μακροεντολής",
@@ -1620,6 +1752,15 @@
       "sys": "Σύνθετη"
     },
     "mouse": "Ποντίκι",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Γραφείο",
       "fps20k": "Λειτουργία δειγματοληψίας αισθητήρα",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "Στην Προηγμένη λειτουργία, μπορείτε να ορίσετε μια ανεξάρτητη καθυστέρηση απόκρισης για κάθε πλήκτρο ξεχωριστά.",
       "angleDesc": "Ρυθμίστε τη γωνία του αισθητήρα του ποντικιού ώστε ένα ποντίκι που κρατιέται με ελαφριά κλίση να παρακολουθεί με ακρίβεια στον οριζόντιο άξονα.",
       "delayDesc": "Ορίστε καθυστέρηση για να αποφύγετε τις λανθασμένες ενεργοποιήσεις από γρήγορα κλικ/τρεμούλιασμα του ποντικιού.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Κάνοντας κλικ σε αυτό θα διαγραφούν οι τρέχουσες ρυθμίσεις της συσκευής σας και θα επαναφερθεί στις εργοστασιακές προεπιλογές",
       "fps20kDesc": "Ο αισθητήρας του ποντικιού καταγράφει 20.000 καρέ της εικόνας της επιφάνειας του mousepad ανά δευτερόλεπτο, παρέχοντας ακριβή και χωρίς καθυστέρηση παρακολούθηση για τις κινήσεις του ποντικιού.",
       "indicatorDesc": "Αυτός ο διακόπτης ελέγχει μόνο την εμφάνιση της κανονικής στάθμης μπαταρίας και δεν επηρεάζει τις υπενθυμίσεις χαμηλής μπαταρίας.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Για παράδειγμα: Όταν το πλήκτρο 4 αντιστοιχιστεί στη «λειτουργία χειρονομιών» και η επιθυμητή τιμή πλήκτρου προς έξοδο αντιστοιχιστεί στη στήλη «trackball», τότε πατώντας το πλήκτρο 4 και σύροντας την trackball προς τα πάνω, κάτω, αριστερά ή δεξιά, μπορεί να εξαχθεί η ορισμένη τιμή πλήκτρου.",
       "held": "Ενώ κρατιέται πατημένο",
       "heldTerm": "Κρατήστε πατημένο για πάνω από {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Το περιστροφικό κουμπί δεν μπορεί να ορίσει αυτή τη λειτουργία",
       "layerDesc1": "Υποστηρίζει 0-7 επίπεδα, και τα πλήκτρα κάθε επιπέδου μπορούν να οριστούν ώστε να αντιστοιχούν σε διαφορετικές γωνίες και λειτουργίες.",
       "layerDesc2": "Για παράδειγμα, το πλήκτρο 4 στο επίπεδο 0 μπορεί να αντιστοιχιστεί στην «κύλιση πάνω και κάτω», και το πλήκτρο 4 στο επίπεδο 1 μπορεί να αντιστοιχιστεί στην «εναλλαγή οκτώ κατευθύνσεων».",

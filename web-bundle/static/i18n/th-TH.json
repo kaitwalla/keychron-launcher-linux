@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "เร็ว",
+      "slow": "ช้า",
+      "tip": "ปรับความเร็วในการเลื่อนเนื้อหาเมื่อเลื่อนด้วยแทร็กบอล",
+      "title": "ความเร็วการเลื่อนของแทร็กบอล"
     },
     "common": {
       "notice": "ประกาศ:"
@@ -61,8 +61,8 @@
       "keepLayer": "โหมดแก้ไขเลเยอร์"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "เมื่อปิดไว้ ฟังก์ชันทั้งหมดของแทร็กบอลจะใช้งานไม่ได้",
+      "title": "ฟังก์ชันแทร็กบอล"
     },
     "trackballLayer": {
       "switchTip": "1. แทร็กบอลใช้ควบคุมเคอร์เซอร์เป็นค่าเริ่มต้น\\n2. เมื่อเปิดใช้งาน การหมุนแทร็กบอลตามระยะที่กำหนดเองจะสลับเลเยอร์ และจะกลับสู่เลเยอร์ปกติโดยอัตโนมัติเมื่อไม่มีการใช้งานช่วงระยะเวลาหนึ่ง\\n    (ปรับแต่งได้ที่ “Snap Action” → แทร็กบอล)",
@@ -640,11 +640,20 @@
     },
     "flashError": "ดาวน์โหลดเฟิร์มแวร์ไม่สำเร็จ",
     "flashSuccess": "อัปเดตเฟิร์มแวร์เรียบร้อยแล้ว",
+    "history": "ประวัติเฟิร์มแวร์",
     "info": {
       "currentVersion": "เวอร์ชันปัจจุบัน",
       "latestVersion": "เวอร์ชันล่าสุด",
       "updateSize": "ขนาดเฟิร์มแวร์",
       "updateTime": "อัพเดตล่าสุด"
+    },
+    "list": {
+      "action": "การดำเนินการ",
+      "back": "กลับไปใช้เวอร์ชันนี้",
+      "current": "เวอร์ชันปัจจุบัน",
+      "desc": "รายละเอียดการอัปเดต",
+      "updatetime": "วันที่อัปเดต",
+      "version": "หมายเลขเวอร์ชัน"
     },
     "mouse": {
       "step1_hid_device": "กดปุ่ม K, E, Y บนคีย์บอร์ดตามลำดับและดำเนินการขั้นตอนถัดไปเมื่อมีข้อความแจ้งเชื่อมต่ออุปกรณ์ HID ปรากฏขึ้น"
@@ -709,6 +718,7 @@
     "update_available": "มีเวอร์ชันเฟิร์มแวร์ที่สามารถอัปเกรดได้",
     "update_latest": "นี่คือเวอร์ชันเฟิร์มแวร์ล่าสุด",
     "update_success": "อัปเดตสำเร็จแล้ว คลิกปุ่ม 'เชื่อมต่อ' เพื่อเชื่อมต่ออุปกรณ์ปัจจุบัน",
+    "updating": "อัปเดตทันที",
     "warning": "กรุณาอย่าถอดอุปกรณ์หรือรีเฟรชหน้าจอเพื่อป้องกันความเสียหายที่อาจเกิดขึ้นกับอุปกรณ์",
     "write": "ระหว่างการเขียนเฟิร์มแวร์"
   },
@@ -791,7 +801,27 @@
       "7": "โปรดเลือกประเภทของคำถาม"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "การกำหนดปุ่ม ฟังก์ชันปุ่มขั้นสูง และการตั้งค่าสวิตช์แม่เหล็กจะกลับเป็นค่าเริ่มต้น และโปรไฟล์ในเครื่องจะถูกล้างด้วย",
+      "issure": "ยืนยันการคืนค่าเป็นการตั้งค่าจากโรงงานหรือไม่?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "ปุ่มมอดิฟายเออร์",
         "press_primary_key": "กดปุ่มหลัก",
         "primary_key": "ปุ่มหลัก",
+        "select_key": "Select a key on the keyboard above first",
         "title": "คีย์ผสม"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "ปุ่มพิเศษ",
       "touchpad": "สกรอลล์แพด",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "การตั้งค่าไฟ"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "เลเยอร์เป้าหมาย",
         "layerDesc": "สลับไปยังเลเยอร์ปุ่มนี้เมื่อหมุนแทร็กบอล",
         "layerPlaceholder": "กรุณาป้อน 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "กรุณาไปที่ “โหมดขั้นสูง” และเปิด “ฟังก์ชันแทร็กบอล” ก่อน",
         "reset": "รีเซ็ตเป็นค่าเริ่มต้น",
         "tip": "เมื่อหมุนแทร็กบอลเกินระยะที่ตั้งไว้ จะสลับไปยังเลเยอร์เป้าหมาย และจะคืนค่าอัตโนมัติหลังจากครบเวลาไม่มีการใช้งาน",
         "title": "สลับเลเยอร์ด้วยแทร็กบอล"
       },
       "maxMods": "เลือกปุ่ม Modifier ได้สูงสุดสองปุ่ม",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "เคอร์เซอร์",
+        "cursorDesc": "ใช้แทร็กบอลควบคุมการเคลื่อนที่ของเคอร์เซอร์ (ค่าเริ่มต้น)",
+        "gesture": "เจสเจอร์",
+        "gestureDesc": "ใช้เจสเจอร์แทร็กบอล 4 ทิศทาง",
+        "layerConflict": "“เลเยอร์เป้าหมาย” ใน “สลับเลเยอร์ด้วยแทร็กบอล” ซ้ำกับเลเยอร์ของโหมดเลื่อนหรือโหมดเจสเจอร์ กรุณาเปลี่ยนเลเยอร์ใดเลเยอร์หนึ่งก่อน",
+        "scroll": "เลื่อน",
+        "scrollDesc": "เลื่อนหน้าและรายการ",
+        "tip": "1. กำหนดเลเยอร์ให้โหมดเคอร์เซอร์ โหมดเลื่อน และโหมดเจสเจอร์ โหมดละหนึ่งเลเยอร์ เลเยอร์ที่ใช้งานอยู่จะเป็นตัวกำหนดโหมดของแทร็กบอล\\n2. เลเยอร์ของโหมดเลื่อนและโหมดเจสเจอร์ต้องไม่ซ้ำกับ “เลเยอร์เป้าหมาย” ใน “สลับเลเยอร์ด้วยแทร็กบอล”",
+        "title": "โหมดแทร็กบอล"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "ยืนยัน",
     "custom": "กำหนดเอง {{index}}",
     "custom_shortcut": "ปุ่มลัดแบบกำหนดเอง",
+    "delete": "ลบ",
     "dictation": "การตั้งค่าการพิมพ์ด้วยเสียง",
     "dictation_desc": "ใช้ปุ่มนี้สำหรับการป้อนข้อมูลด้วยเสียง เลือกวิธีการ:",
     "dictation_key": "การพิมพ์ด้วยเสียง",
@@ -1093,7 +1126,10 @@
       "1": "สีทึบ",
       "2": "หายใจ",
       "3": "วนสีตามเฉดสี",
-      "4": "ไฟวิ่ง"
+      "4": "ไฟวิ่ง",
+      "5": "วนรอบสเปกตรัม",
+      "6": "คลื่น",
+      "7": "โหมดซิงค์"
     },
     "effect": "เอฟเฟค",
     "effect speed": "ความเร็ว",
@@ -1253,7 +1289,7 @@
       "title": "สถิติสวิตช์"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "เริ่มต้น Calibrate",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "ค่าเริ่มต้น",
       "gamepad": "Gamepad",
       "gaming": "โหมดเกม"
@@ -1384,6 +1422,16 @@
     "addconnect": "เพิ่มอุปกรณ์",
     "assist": "Quick Start",
     "bluetooth_firmware": "เฟิร์มแวร์โหมดไร้สาย",
+    "charging": "กำลังชาร์จ",
+    "configuration": {
+      "add": "เพิ่มโปรไฟล์",
+      "apply": "เชื่อมโยงแอป",
+      "copy": "คัดลอกโปรไฟล์",
+      "export": "ส่งออกโปรไฟล์",
+      "import": "นำเข้าโปรไฟล์",
+      "local": "โปรไฟล์ในเครื่อง",
+      "share": "แชร์โปรไฟล์"
+    },
     "disconnect": "ตัดการเชื่อมต่อ",
     "expTools": "เครื่องมือเสริม",
     "fr_firmware": "อัพเดตตัวรับสัญญาณ",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "ตั้งค่า Keymap",
     "keyboard_test": "ทดสอบปุ่ม",
     "keyset": "Action",
+    "lang": "เลือกภาษา",
+    "manual": "คู่มือการใช้งาน",
+    "oldversion": "เวอร์ชันเก่า",
     "scroll": "การเลื่อนขั้นสูง",
     "setting": "การตั้งค่า",
+    "superkey": "ปุ่มขั้นสูง",
     "switchSetting": "การตั้งค่าสวิตช์"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "ช่วยเพิ่มความเสถียรของการเชื่อมต่อในสภาพแวดล้อมไร้สายที่ซับซ้อน แนะนำให้เปิดใช้เมื่อสัญญาณ 2.4G มีการรบกวนมาก",
+      "title": "โหมดป้องกันสัญญาณรบกวน"
+    },
     "batteryLife": "ระยะเวลาใช้งานแบตเตอรี่",
     "common": {
       "disableKey": "คุณแน่ใจหรือไม่ว่าต้องการปิดใช้งานปุ่มนี้?",
@@ -1443,17 +1499,81 @@
       "title": "DPI แบบไดนามิก"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "ปุ่มพื้นฐาน",
+      "tab_system": "ระบบ"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "ศูนย์ปฏิบัติการ",
+      "key_app_expose": "หน้าต่างแอป",
+      "key_backward": "ย้อนกลับ",
+      "key_brightness_down": "ลดความสว่าง",
+      "key_brightness_up": "เพิ่มความสว่าง",
+      "key_calculator": "เครื่องคิดเลข",
+      "key_clipboard": "คลิปบอร์ด",
+      "key_control_center": "Mission Control",
+      "key_copy": "คัดลอก",
+      "key_cut": "ตัด",
+      "key_dictation": "การป้อนตามคำบอก",
+      "key_emoji": "อีโมจิ",
+      "key_forward": "ไปข้างหน้า",
+      "key_input_language": "สลับวิธีการป้อนข้อมูล",
+      "key_keyboard_shortcut": "ทางลัดแบบกำหนดเอง",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "ล็อกหน้าจอ",
+      "key_media_control": "เล่น/หยุดชั่วคราว",
+      "key_media_next": "เพลงถัดไป",
+      "key_media_previous": "เพลงก่อนหน้า",
+      "key_middle_click": "คลิกกลาง",
+      "key_mute": "ปิดเสียง",
+      "key_my_computer": "พีซีเครื่องนี้",
+      "key_new_browser_tab": "แท็บเบราว์เซอร์ใหม่",
+      "key_no_action": "ไม่มีการทำงาน",
+      "key_open_app": "Spotlight",
+      "key_paste": "วาง",
+      "key_rotate_left": "หมุนซ้าย",
+      "key_rotate_right": "หมุนขวา",
+      "key_scale_down": "ซูมออก",
+      "key_scale_resize": "รีเซ็ตการซูม",
+      "key_scale_up": "ซูมเข้า",
+      "key_screenshot": "ภาพหน้าจอ",
+      "key_shift_down": "เลื่อนลง",
+      "key_shift_left": "เลื่อนไปทางซ้าย",
+      "key_shift_right": "เลื่อนไปทางขวา",
+      "key_shift_up": "เลื่อนขึ้น",
+      "key_show_desktop": "แสดง/ซ่อนเดสก์ท็อป",
+      "key_start_menu": "เมนูเริ่ม",
+      "key_switch_app": "สลับแอป",
+      "key_switch_app_left": "สลับไปแอปทางซ้าย",
+      "key_switch_app_right": "สลับไปแอปทางขวา",
+      "key_task_view": "มุมมองงาน",
+      "key_undo": "เลิกทำ",
+      "key_virtual_desktop_left": "สลับไปเดสก์ท็อปซ้าย",
+      "key_virtual_desktop_right": "สลับไปเดสก์ท็อปขวา",
+      "key_volume_down": "ลดระดับเสียง",
+      "key_volume_up": "เพิ่มระดับเสียง",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "ปิดหน้าต่าง",
+      "key_window_left": "เดสก์ท็อปซ้าย",
+      "key_window_maximize": "ขยายหน้าต่างให้ใหญ่สุด",
+      "key_window_minimize": "ย่อหน้าต่าง",
+      "key_window_right": "เดสก์ท็อปขวา",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "ควบคุมแอป",
+      "tab_custom": "กำหนดเอง",
+      "tab_media_control": "ควบคุมสื่อ",
+      "tab_other_actions": "การทำงานอื่นๆ",
+      "tab_recommended": "แนะนำ",
+      "tab_scale_rotate": "ซูม/หมุน",
+      "tab_translation": "เลื่อน",
+      "tab_virtual_desktop": "เดสก์ท็อปเสมือน",
+      "tab_window_arrange": "ควบคุมหน้าต่าง",
+      "tab_window_control": "ควบคุมหน้าต่าง",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "ลึก",
       "distinguish_key": "แยกปุ่มซ้าย/ขวาอิสระ",
       "gear": "ระดับ",
@@ -1470,10 +1590,13 @@
       "motor_tip": "ตั้งค่าความแรงของการสั่น",
       "motor_trigger": "การตอบสนองแบบสัมผัส",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "ปุ่มขวา",
       "rt_desc": "ตั้งค่าระยะเคลื่อนที่สำหรับการปล่อยและทริกเกอร์ซ้ำ",
       "rt_tip1": "Rapid Trigger:</br>หลังจากการคลิกครั้งแรกถูกลงทะเบียนแล้ว ให้ยกปุ่มขึ้นตามระยะที่ตั้งไว้เพื่อปล่อย จากนั้นกดลงตามระยะที่ตั้งไว้เพื่อทริกเกอร์การคลิกครั้งถัดไป โดยไม่จำเป็นต้องปล่อยปุ่มจนสุด</br>จุดทำงานกำหนดความลึกที่ต้องกดสำหรับการคลิกครั้งแรก ส่วน Rapid Trigger กำหนดระยะเคลื่อนที่สำหรับการปล่อยและทริกเกอร์ซ้ำ",
       "rt_tip2": "ข้อจำกัดระยะกดที่ใช้ร่วมกัน:</br>ผลรวมของค่าระยะจุดทำงานและระยะ Rapid Trigger ต้องไม่เกินระยะกดทั้งหมด (ตัวอย่างเช่น หากระยะกดทั้งหมดคือ 12 ระดับ และตั้งค่าจุดทำงานไว้ที่ 5 ระดับ ระยะ Rapid Trigger จะตั้งได้สูงสุด 7 ระดับ)",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "ปุ่มเมาส์",
       "title": "การตั้งค่าทริกเกอร์ปุ่มเมาส์",
       "travel_easy": "ทริกเกอร์ง่าย",
@@ -1515,9 +1638,14 @@
       "email": "อีเมล",
       "fn": "Fn",
       "forward": "ไปข้างหน้า",
+      "gesture": "ปุ่มท่าทาง",
       "he": "ไมโครโมชันออปติคอล / แม่เหล็ก",
       "home": "แสดงเดสก์ท็อป",
       "homePage": "เปิดหน้าแรก",
+      "km1": "เลื่อนขึ้น",
+      "km2": "เลื่อนลง",
+      "km3": "เลื่อนซ้าย",
+      "km4": "เลื่อนขวา",
       "launchPad": "Launchpad",
       "left": "คลิกซ้าย",
       "leftClick": "คลิกซ้าย",
@@ -1535,6 +1663,7 @@
       "loopDpi": "วน DPI",
       "loopOpticalMagnetic": "วนโหมดออปติคอล/แม่เหล็ก",
       "loopPollingRate": "วน Polling Rate",
+      "loopProfile": "Cycle Profile",
       "middle": "คลิกกลาง",
       "middleClick": "คลิกกลาง",
       "modeToggleAll": "วนสลับออปติคอล/แม่เหล็ก",
@@ -1597,6 +1726,7 @@
       "rate": "เรท"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "ไฟนีออนกะพริบ",
       "fullColorCycle": "วนสีเต็มรูปแบบ",
@@ -1612,6 +1742,8 @@
       "dpi": "การตั้งค่า DPI",
       "gestures": "Gesture",
       "he": "โหมด MagOptic",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "การปรับแต่ง",
       "light": "ไฟ",
       "macro": "การตั้งค่ามาโคร",
@@ -1620,6 +1752,15 @@
       "sys": "ขั้นสูง"
     },
     "mouse": "เมาส์",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "สำนักงาน",
       "fps20k": "โหมดสุ่มตัวอย่างเซ็นเซอร์",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "ในโหมดขั้นสูง คุณสามารถตั้งค่าการหน่วงตอบสนองอิสระ สำหรับแต่ละปุ่มแยกกันได้",
       "angleDesc": "ปรับมุมเซ็นเซอร์เมาส์เพื่อให้เมาส์ที่ถือเอียงเล็กน้อยยังคงติดตามได้อย่างแม่นยำในแนวแกนนอน",
       "delayDesc": "ตั้งค่าการหน่วงเพื่อหลีกเลี่ยงการทริกเกอร์ผิดพลาดจากการคลิก/การสั่นของเมาส์ที่รวดเร็ว",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "การคลิกนี้จะลบการตั้งค่าปัจจุบันของอุปกรณ์และคืนค่าเป็นค่าเริ่มต้นจากโรงงาน",
       "fps20kDesc": "เซ็นเซอร์เมาส์จับภาพพื้นผิวแผ่นรองเมาส์ 20,000 เฟรมต่อวินาที มอบการติดตามการเคลื่อนไหวเมาส์ที่แม่นยำและไร้ความหน่วง",
       "indicatorDesc": "สวิตช์นี้ควบคุมเฉพาะการแสดงระดับแบตเตอรี่ปกติ และไม่มีผลต่อการแจ้งเตือนแบตเตอรี่ต่ำ",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "ตัวอย่างเช่น เมื่อปุ่ม 4 ถูกกำหนดเป็น \"โหมดเจสเจอร์\" และค่าปุ่มที่ต้องการส่งออกถูกผูกไว้ในคอลัมน์ \"แทร็กบอล\" จากนั้นการกดปุ่ม 4 และเลื่อนแทร็กบอลขึ้น ลง ซ้าย หรือขวา จะสามารถส่งออกค่าปุ่มที่ตั้งไว้ได้",
       "held": "ขณะกดค้าง",
       "heldTerm": "กดค้างนานกว่า {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "ลูกบิดไม่สามารถตั้งค่าฟังก์ชันนี้ได้",
       "layerDesc1": "รองรับเลเยอร์ 0-7 และปุ่มของแต่ละเลเยอร์สามารถตั้งค่าให้ผูกกับมุมและฟังก์ชันที่แตกต่างกันได้",
       "layerDesc2": "ตัวอย่างเช่น ปุ่ม 4 บนเลเยอร์ 0 สามารถผูกกับ \"เลื่อนขึ้นและลง\" และปุ่ม 4 บนเลเยอร์ 1 สามารถผูกกับ \"การสลับ 8 ทิศทาง\"",

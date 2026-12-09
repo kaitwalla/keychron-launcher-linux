@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Snabb",
+      "slow": "Långsam",
+      "tip": "Justerar hur snabbt innehållet rullar när du rullar med styrkulan.",
+      "title": "Rullningshastighet för styrkulan"
     },
     "common": {
       "notice": "Meddelande:"
@@ -61,8 +61,8 @@
       "keepLayer": "Lagerredigeringsläge"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Om du stänger av detta inaktiveras alla styrkulefunktioner.",
+      "title": "Styrkulefunktioner"
     },
     "trackballLayer": {
       "switchTip": "1. Som standard används styrkulan för att flytta markören\\n2. När funktionen är aktiverad växlar du lager genom att rulla styrkulan en anpassad sträcka; efter en stunds inaktivitet växlas det automatiskt tillbaka till det normala lagret\\n    (Anpassa detta under ”Snap Action” → Styrkula)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Nedladdning av firmware misslyckades",
     "flashSuccess": "Firmware uppdaterad framgångsrikt",
+    "history": "Firmwarehistorik",
     "info": {
       "currentVersion": "Aktuell version",
       "latestVersion": "Senaste version",
       "updateSize": "Storlek på fast programvara",
       "updateTime": "Senaste uppdatering"
+    },
+    "list": {
+      "action": "Åtgärd",
+      "back": "Återgå till den här versionen",
+      "current": "Aktuell version",
+      "desc": "Uppdateringsdetaljer",
+      "updatetime": "Uppdateringsdatum",
+      "version": "Versionsnummer"
     },
     "mouse": {
       "step1_hid_device": "Tryck på tangenterna K, E, Y på tangentbordet i ordning och fortsätt till nästa steg när HID-enhetsanslutningsmeddelandet visas."
@@ -709,6 +718,7 @@
     "update_available": "Det finns en uppgraderingsbar firmware-version",
     "update_latest": "Detta är den senaste firmware-versionen",
     "update_success": "Uppdateringen lyckades. Klicka på knappen ”Anslut” för att ansluta den aktuella enheten.",
+    "updating": "Uppdatera nu",
     "warning": "Ta inte bort enheten eller uppdatera sidan under firmware-skrivprocessen för att förhindra eventuell skada på enheten.",
     "write": "Skriver"
   },
@@ -791,7 +801,27 @@
       "7": "Välj typ av fråga"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Tangentmappningar, avancerade tangenter och inställningar för magnetiska brytare återställs till standardvärdena. Lokala profiler raderas också.",
+      "issure": "Vill du återställa fabriksinställningarna?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Modifierartangenter",
         "press_primary_key": "Tryck på den primära tangenten",
         "primary_key": "Primär tangent",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Tangentkombination"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Special",
       "touchpad": "Rullpanel",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Belysning"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Mållager",
         "layerDesc": "Växlar till det här tangentlagret när du rullar styrkulan",
         "layerPlaceholder": "Ange 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Gå först till ”Avancerat läge” och aktivera ”Styrkulefunktioner”.",
         "reset": "Återställ till standard",
         "tip": "Om du rullar styrkulan längre än det inställda avståndet växlar du till mållagret; efter inaktivitetstiden växlas det automatiskt tillbaka",
         "title": "Lagerväxling med styrkula"
       },
       "maxMods": "Du kan välja högst två modifieringstangenter",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Pekare",
+        "cursorDesc": "Flytta pekaren med styrkulan (standard).",
+        "gesture": "Gester",
+        "gestureDesc": "Använd styrkulegester i fyra riktningar.",
+        "layerConflict": "”Mållager” i ”Lagerväxling med styrkula” är samma som rullnings- eller gestlagret. Ändra ett av dem först.",
+        "scroll": "Rullning",
+        "scrollDesc": "Rulla sidor och listor.",
+        "tip": "1. Tilldela ett lager till vart och ett av lägena Pekare, Rullning och Gester. Det aktiva lagret avgör styrkulans läge.\\n2. Rullnings- och gestlagren får inte vara samma som ”Mållager” i ”Lagerväxling med styrkula”.",
+        "title": "Styrkuleläge"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Bekräfta",
     "custom": "Anpassad {{index}}",
     "custom_shortcut": "Anpassat kortkommando",
+    "delete": "Ta bort",
     "dictation": "Dikteringsinställningar",
     "dictation_desc": "Använd den här tangenten för röstinmatning. Välj en metod:",
     "dictation_key": "Diktering",
@@ -1093,7 +1126,10 @@
       "1": "Fast",
       "2": "Andning (ljuseffekt)",
       "3": "Cykla genom nyanser (Hue)",
-      "4": "Hästkapplöpning"
+      "4": "Hästkapplöpning",
+      "5": "Spektrumcykel",
+      "6": "Våg",
+      "7": "Synkroniseringsläge"
     },
     "effect": "Effekt",
     "effect speed": "Hastighet",
@@ -1253,7 +1289,7 @@
       "title": "Brytarstatistik"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Starta kalibrering",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Standard",
       "gamepad": "Styrhandtag",
       "gaming": "Spel"
@@ -1384,6 +1422,16 @@
     "addconnect": "Lägg till enhet",
     "assist": "Snabbstart",
     "bluetooth_firmware": "Trådlös firmware",
+    "charging": "Laddar",
+    "configuration": {
+      "add": "Lägg till profil",
+      "apply": "Koppla en app",
+      "copy": "Kopiera profil",
+      "export": "Exportera profil",
+      "import": "Importera profil",
+      "local": "Lokala profiler",
+      "share": "Dela profil"
+    },
     "disconnect": "Koppla från",
     "expTools": "Utökningsverktyg",
     "fr_firmware": "Mottagaruppdatering",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Tangentbordskarta",
     "keyboard_test": "Tangentest",
     "keyset": "Action",
+    "lang": "Välj språk",
+    "manual": "Användarhandbok",
+    "oldversion": "Tidigare version",
     "scroll": "Förbättrad rullning",
     "setting": "Inställningar",
+    "superkey": "Avancerade tangenter",
     "switchSetting": "Inställning för växling"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Förbättrar anslutningens stabilitet i komplexa trådlösa miljöer. Rekommenderas när det finns mycket störningar på 2.4G-signalen.",
+      "title": "Antistörningsläge"
+    },
     "batteryLife": "Batteritid",
     "common": {
       "disableKey": "Är du säker på att du vill inaktivera den här knappen?",
@@ -1443,17 +1499,81 @@
       "title": "Dynamisk DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
+      "tab_basicKey": "Grundknappar",
       "tab_system": "System"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Åtgärdscenter",
+      "key_app_expose": "App Exposé",
+      "key_backward": "Bakåt",
+      "key_brightness_down": "Minska ljusstyrka",
+      "key_brightness_up": "Öka ljusstyrka",
+      "key_calculator": "Kalkylator",
+      "key_clipboard": "Urklipp",
+      "key_control_center": "Mission Control",
+      "key_copy": "Kopiera",
+      "key_cut": "Klipp ut",
+      "key_dictation": "Diktering",
+      "key_emoji": "Emoji",
+      "key_forward": "Framåt",
+      "key_input_language": "Byt inmatningsmetod",
+      "key_keyboard_shortcut": "Anpassat kortkommando",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Lås skärmen",
+      "key_media_control": "Spela/Pausa",
+      "key_media_next": "Nästa spår",
+      "key_media_previous": "Föregående spår",
+      "key_middle_click": "Mittenklick",
+      "key_mute": "Ljud av",
+      "key_my_computer": "Den här datorn",
+      "key_new_browser_tab": "Ny webbläsarflik",
+      "key_no_action": "Ingen åtgärd",
+      "key_open_app": "Spotlight",
+      "key_paste": "Klistra in",
+      "key_rotate_left": "Rotera åt vänster",
+      "key_rotate_right": "Rotera åt höger",
+      "key_scale_down": "Zooma ut",
+      "key_scale_resize": "Återställ zoom",
+      "key_scale_up": "Zooma in",
+      "key_screenshot": "Skärmdump",
+      "key_shift_down": "Panorera nedåt",
+      "key_shift_left": "Panorera åt vänster",
+      "key_shift_right": "Panorera åt höger",
+      "key_shift_up": "Panorera uppåt",
+      "key_show_desktop": "Visa/dölj skrivbord",
+      "key_start_menu": "Startmenyn",
+      "key_switch_app": "Växla appar",
+      "key_switch_app_left": "Byt till appen till vänster",
+      "key_switch_app_right": "Byt till appen till höger",
+      "key_task_view": "Aktivitetsvy",
+      "key_undo": "Ångra",
+      "key_virtual_desktop_left": "Byt till skrivbordet till vänster",
+      "key_virtual_desktop_right": "Byt till skrivbordet till höger",
+      "key_volume_down": "Sänk volymen",
+      "key_volume_up": "Höj volymen",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Stäng fönster",
+      "key_window_left": "Skrivbord vänster",
+      "key_window_maximize": "Maximera fönster",
+      "key_window_minimize": "Minimera fönster",
+      "key_window_right": "Skrivbord höger",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "Appkontroll",
+      "tab_custom": "Anpassad",
+      "tab_media_control": "Mediekontroll",
+      "tab_other_actions": "Övriga åtgärder",
+      "tab_recommended": "Rekommenderade",
+      "tab_scale_rotate": "Zooma/Rotera",
+      "tab_translation": "Panorera",
+      "tab_virtual_desktop": "Virtuella skrivbord",
+      "tab_window_arrange": "Fönsterkontroll",
+      "tab_window_control": "Fönsterkontroll",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Djup",
       "distinguish_key": "Oberoende vänster/höger knappar",
       "gear": "steg",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Ställ in vibrationsstyrkan.",
       "motor_trigger": "Haptisk återkoppling",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Höger knapp",
       "rt_desc": "Ange hur långt knappen måste röra sig för att släppas och utlösas igen.",
       "rt_tip1": "Rapid Trigger:</br>När det första klicket har registrerats släpps knappen så fort den har gått upp det inställda avståndet, och när du sedan trycker ned knappen det inställda avståndet utlöses ett nytt klick. Du behöver inte släppa knappen helt.</br>Aktiveringsavståndet anger hur djupt du trycker för det första klicket. Rapid Trigger anger hur långt knappen måste röra sig för att släppas och utlösas igen.",
       "rt_tip2": "Gemensam vandringsgräns: </br>Summan av aktiveringsavståndet och Rapid Trigger-avståndet får inte överstiga den totala vandringen (om den totala vandringen till exempel är 12 steg och aktiveringsavståndet är inställt på 5 steg, kan Rapid Trigger-avståndet ställas in på högst 7 steg).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Musknappar",
       "title": "Inställningar för utlösning av musknapp",
       "travel_easy": "Lätt att utlösa",
@@ -1515,9 +1638,14 @@
       "email": "E-post",
       "fn": "Fn",
       "forward": "Framåt",
+      "gesture": "Gestknapp",
       "he": "Optisk/magnetisk mikrorörelse",
       "home": "Visa skrivbord",
       "homePage": "Öppna startsida",
+      "km1": "Scroll Up",
+      "km2": "Scroll Down",
+      "km3": "Scrolla åt vänster",
+      "km4": "Scrolla åt höger",
       "launchPad": "Launchpad",
       "left": "Vänsterklick",
       "leftClick": "Vänsterklicka",
@@ -1535,6 +1663,7 @@
       "loopDpi": "Växla DPI",
       "loopOpticalMagnetic": "Växla optisk/magnetisk",
       "loopPollingRate": "Växla avläsningsfrekvens",
+      "loopProfile": "Cycle Profile",
       "middle": "Mittenklick",
       "middleClick": "Mittenklicka",
       "modeToggleAll": "Växla optisk/magnetisk",
@@ -1597,6 +1726,7 @@
       "rate": "Hastighet"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "Av blinkande neonljus",
       "fullColorCycle": "Full färgcykel",
@@ -1612,6 +1742,8 @@
       "dpi": "DPI-inställningar",
       "gestures": "Gesture",
       "he": "MagOptic-läge",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Anpassa",
       "light": "Ljus",
       "macro": "Makroinställningar",
@@ -1620,6 +1752,15 @@
       "sys": "Avancerat"
     },
     "mouse": "Mus",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Kontor",
       "fps20k": "Sensoravläsningsläge",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "I Avancerat läge kan du ställa in en oberoende svarsfördröjning för varje tangent individuellt.",
       "angleDesc": "Justera musens sensorvinkel så att en mus som hålls med en lätt lutning ändå spårar exakt på den horisontella axeln.",
       "delayDesc": "Ställ in fördröjning för att undvika felaktiga utlösningar från snabba musklick/skakningar.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Om du klickar på detta raderas enhetens aktuella inställningar och den återställs till fabriksinställningarna",
       "fps20kDesc": "Musens sensor fångar 20 000 bilder av musmattans ytbild per sekund, vilket ger exakt och fördröjningsfri spårning av musrörelser.",
       "indicatorDesc": "Den här inställningen styr endast visningen av normal batterinivå och påverkar inte påminnelser om lågt batteri.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Till exempel: När tangent 4 tilldelas \"gestläge\" och det önskade tangentvärdet som ska matas ut är bundet i kolumnen \"styrkula\", kan det inställda tangentvärdet matas ut genom att trycka på tangent 4 och föra styrkulan uppåt, nedåt, vänster eller höger.",
       "held": "Vid hållning",
       "heldTerm": "Håll ned längre än {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Vredet kan inte ställa in denna funktion",
       "layerDesc1": "Stöder lager 0–7, och varje lagers tangenter kan ställas in för att binda olika vinklar och funktioner.",
       "layerDesc2": "Till exempel kan tangent 4 på lager 0 bindas till \"rulla upp och ner\", och tangent 4 på lager 1 kan bindas till \"åttavägsväxling\".",

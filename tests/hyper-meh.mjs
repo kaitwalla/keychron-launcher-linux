@@ -10,7 +10,7 @@ import { applyPatch, rollbackPatch, verifyPatch, readOriginalBundle, BUNDLE } fr
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const bundle = fs.readFileSync(path.join(root, 'web-bundle/main.9ac9d4627bb69ceb.js'), 'utf8');
+const bundle = fs.readFileSync(path.join(root, 'web-bundle/'+BUNDLE), 'utf8');
 const modules = {};
 const storage = new Map();
 const localStorage = { getItem: k => storage.get(k) ?? null, setItem: (k, v) => storage.set(k, v) };
@@ -81,13 +81,13 @@ converter.setJson(converter.getJson());
 for (const code of ['HYPR(KC_NO)', 'MEH(KC_NO)']) equal(converter.getJson().flatMap(category => category.keycodes).filter(key => key.code === code).length, 1, `preset dedup ${code}`);
 
 // The class is extracted from the real bundle; no protocol implementation is duplicated.
-const serializerStart = bundle.indexOf('class Ge{constructor(ee){this.keyboard=ee}');
-const serializerEnd = bundle.indexOf('var Ve=function', serializerStart);
+const serializerStart = bundle.indexOf('class Fe{constructor(q){this.keyboard=q}');
+const serializerEnd = bundle.indexOf('var je=function', serializerStart);
 assert.ok(serializerStart > 0 && serializerEnd > serializerStart, 'serializer boundaries');
 const Ge = vm.runInNewContext(`(${bundle.slice(serializerStart, serializerEnd)})`, {
-  e: { c: Observable }, W: { Buffer: () => new Uint8Array(32) },
-  h: { WL: { DYNAMIC_KEYMAP_SET_KEYCODE: 5 } }, _: { Eh: converter },
-  w: { yt: { colorfulLog() {} } }, S: { A3: { KeymapBuffer: 1 } }, localStorage,
+  e: { c: Observable }, V: { Buffer: () => new Uint8Array(32) },
+  h: { WL: { DYNAMIC_KEYMAP_SET_KEYCODE: 5 } }, v: { Eh: converter },
+  f: { yt: { colorfulLog() {} } }, S: { A3: { KeymapBuffer: 1 } }, localStorage,
 });
 const reports = [];
 const mockHid = { sendReport: async (id, bytes) => { reports.push({ id, bytes: [...bytes] }); } };
@@ -107,12 +107,12 @@ for (const [binding, high] of [['HYPR(KC_NO)', 15], ['MEH(KC_NO)', 7]]) {
   assert.deepEqual(reports.at(-1).bytes.slice(0, 6), [5, 3, 0, 1, high, 224], 'legacy numeric import normalized');
 }
 // Both shipped keyboard base-command implementations receive numeric imports.
-const olderStart = bundle.indexOf('class ve{constructor(U){this.keyboard=U}');
-const olderEnd = bundle.indexOf('class Ne{constructor(U)', olderStart);
+const olderStart = bundle.indexOf('class K{constructor(L){this.keyboard=L}');
+const olderEnd = bundle.indexOf('class le{constructor(L)', olderStart);
 assert.ok(olderStart > 0 && olderEnd > olderStart, 'older serializer boundaries');
 const OlderSerializer = vm.runInNewContext(`(${bundle.slice(olderStart, olderEnd)})`, {
-  e: { c: Observable }, T: { x: { Buffer: () => new Uint8Array(32) } },
-  h: { WL: { DYNAMIC_KEYMAP_SET_KEYCODE: 5 } }, _: { Eh: converter },
+  e: { c: Observable }, j: { x: { Buffer: () => new Uint8Array(32) } },
+  h: { WL: { DYNAMIC_KEYMAP_SET_KEYCODE: 5 } }, v: { Eh: converter },
 });
 const older = new OlderSerializer(keyboard);
 for (const [value, expected] of [[0x0f00, [15, 224]], [0x0700, [7, 224]], [13, [0, 13]], [0x010d, [1, 13]]]) {
@@ -160,7 +160,7 @@ try {
 } finally { fs.rmSync(sandbox, { recursive: true, force: true }); }
 
 // Run the actual UI export and import methods, including their numeric format and checksum gate.
-const uiSource = fs.readFileSync(path.join(root, 'web-bundle/554.15af81c42dc78195.js'), 'utf8');
+const uiSource = fs.readFileSync(path.join(root, 'web-bundle/147.c608463df8e2f72b.js'), 'utf8');
 const importStart = uiSource.indexOf('onFileSelected(e){const t=e.target;');
 const importEnd = uiSource.indexOf('knobIds(){', importStart);
 const exportStart = uiSource.indexOf('export(){const e=this.currentHidDevice.layerCount');
@@ -183,8 +183,8 @@ const exportedPromise = new Promise(resolve => { exportedResolve = resolve; });
 const uiErrors = [];
 const uiMethods = vm.runInNewContext(`({${uiSource.slice(importStart, importEnd)},${uiSource.slice(exportStart, exportEnd)}})`, {
   FileReader: class { readAsText(file) { this.onload({ target: { result: file.text } }); } },
-  bn: () => ({ MD5: text => ({ toString: () => crypto.createHash('md5').update(text).digest('hex') }) }),
-  cn: { cj: () => null }, q: { A: asyncGenerator }, O: { JW: { KeyboardJsonVersion: 3 } },
+  jn: () => ({ MD5: text => ({ toString: () => crypto.createHash('md5').update(text).digest('hex') }) }),
+  cn: { cj: () => null }, v: { A: asyncGenerator }, q: { JW: { KeyboardJsonVersion: 3 } },
   setTimeout: callback => { queueMicrotask(callback); return 0; },
   document: {
     createElement: () => ({ style: {}, attrs: {}, setAttribute(k, v) { this.attrs[k] = v; }, click() { exportedResolve(JSON.parse(decodeURIComponent(this.attrs.href.split(',').slice(1).join(',')))); } }),

@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "Cepat",
+      "slow": "Lambat",
+      "tip": "Mengatur kecepatan gulir konten saat Anda menggulir dengan trackball.",
+      "title": "Kecepatan Gulir Trackball"
     },
     "common": {
       "notice": "Catatan"
@@ -61,8 +61,8 @@
       "keepLayer": "Mode Penyuntingan Layer"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "Jika dimatikan, semua fungsi trackball akan dinonaktifkan.",
+      "title": "Fungsi Trackball"
     },
     "trackballLayer": {
       "switchTip": "1. Secara default, trackball mengontrol kursor\\n2. Saat diaktifkan, memutar trackball sejauh jarak kustom akan mengganti layer; setelah tidak ada aktivitas selama beberapa saat, trackball otomatis kembali ke layer normal\\n    (Sesuaikan di \"Snap Action\" → Trackball)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Downloading Firmware Failed",
     "flashSuccess": "Firmware berhasil diperbarui",
+    "history": "Riwayat firmware",
     "info": {
       "currentVersion": "Versi saat ini",
       "latestVersion": "Versi Terbaru",
       "updateSize": "Ukuran firmware",
       "updateTime": "Pembaruan Terakhir"
+    },
+    "list": {
+      "action": "Tindakan",
+      "back": "Kembali ke versi ini",
+      "current": "Versi saat ini",
+      "desc": "Rincian pembaruan",
+      "updatetime": "Tanggal pembaruan",
+      "version": "Nomor versi"
     },
     "mouse": {
       "step1_hid_device": "Tekan Key K, E, Y pada Keyboard secara berurutan, lalu lanjutkan ke langkah berikutnya setelah prompt koneksi HID Device muncul."
@@ -709,6 +718,7 @@
     "update_available": "Tersedia versi Firmware yang dapat diperbarui",
     "update_latest": "Ini adalah versi Firmware terbaru",
     "update_success": "Update berhasil, klik tombol \"Connect\" untuk menghubungkan Device saat ini.",
+    "updating": "Perbarui sekarang",
     "warning": "Jangan Lepas Device atau Refresh Halaman untuk mencegah potensi kerusakan pada Device",
     "write": "Selama Penulisan Firmware"
   },
@@ -791,7 +801,27 @@
       "7": "Harap pilih jenis pertanyaan"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "Pemetaan tombol, tombol lanjutan, dan pengaturan sakelar magnetik akan dikembalikan ke nilai default, dan profil lokal juga akan dihapus.",
+      "issure": "Yakin ingin memulihkan pengaturan pabrik?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "Tombol modifier",
         "press_primary_key": "Tekan tombol utama",
         "primary_key": "Tombol utama",
+        "select_key": "Select a key on the keyboard above first",
         "title": "Kombinasi Tombol"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Tombol Khusus",
       "touchpad": "Panel Gulir",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "Pencahayaan"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "Layer Tujuan",
         "layerDesc": "Beralih ke layer tombol ini saat memutar trackball",
         "layerPlaceholder": "Masukkan 0-{{max}}",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "Silakan buka “Mode Lanjutan” dan aktifkan “Fungsi Trackball” terlebih dahulu.",
         "reset": "Atur Ulang ke Bawaan",
         "tip": "Saat trackball diputar melewati jarak yang ditentukan, layer beralih ke layer tujuan; layer otomatis kembali setelah waktu tidak aktif berlalu",
         "title": "Peralihan Layer Trackball"
       },
       "maxMods": "Anda dapat memilih maksimal dua tombol modifier",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "Kursor",
+        "cursorDesc": "Gerakkan kursor dengan trackball (default).",
+        "gesture": "Gestur",
+        "gestureDesc": "Gunakan gestur trackball empat arah.",
+        "layerConflict": "“Layer Tujuan” di “Peralihan Layer Trackball” sama dengan layer gulir atau layer gestur. Silakan ubah salah satunya terlebih dahulu.",
+        "scroll": "Gulir",
+        "scrollDesc": "Gulir halaman dan daftar.",
+        "tip": "1. Tetapkan satu layer untuk masing-masing mode Kursor, Gulir, dan Gestur. Layer yang aktif menentukan mode trackball.\\n2. Layer gulir dan layer gestur tidak boleh sama dengan “Layer Tujuan” di “Peralihan Layer Trackball”.",
+        "title": "Mode Trackball"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "Konfirmasi",
     "custom": "Khusus {{index}}",
     "custom_shortcut": "Pintasan khusus",
+    "delete": "Hapus",
     "dictation": "Pengaturan Dikte",
     "dictation_desc": "Gunakan tombol ini untuk input suara. Pilih metode:",
     "dictation_key": "Dikte",
@@ -1093,7 +1126,10 @@
       "1": "Solid",
       "2": "Efek Pernapasan",
       "3": "Siklus Hue",
-      "4": "Efek Balapan"
+      "4": "Efek Balapan",
+      "5": "Siklus Spektrum",
+      "6": "Gelombang",
+      "7": "Mode Sinkronisasi"
     },
     "effect": "Efek",
     "effect speed": "Kecepatan",
@@ -1253,7 +1289,7 @@
       "title": "Statistik Switch"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "Mulai Kalibrasi",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "Default",
       "gamepad": "Gamepad",
       "gaming": "Gaming"
@@ -1384,6 +1422,16 @@
     "addconnect": "Tambah perangkat",
     "assist": "Quick Start",
     "bluetooth_firmware": "Firmware Nirkabel",
+    "charging": "Sedang mengisi daya",
+    "configuration": {
+      "add": "Tambah profil",
+      "apply": "Tautkan aplikasi",
+      "copy": "Salin profil",
+      "export": "Ekspor profil",
+      "import": "Impor profil",
+      "local": "Profil lokal",
+      "share": "Bagikan profil"
+    },
     "disconnect": "Putuskan Sambungan",
     "expTools": "Alat Ekspansi",
     "fr_firmware": "Pembaruan Receiver",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "Keymap",
     "keyboard_test": "Tes Tombol",
     "keyset": "Action",
+    "lang": "Pilih bahasa",
+    "manual": "Panduan pengguna",
+    "oldversion": "Versi lama",
     "scroll": "Pengguliran yang Ditingkatkan",
     "setting": "Pengaturan",
+    "superkey": "Tombol lanjutan",
     "switchSetting": "Switch Setting"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "Meningkatkan stabilitas koneksi di lingkungan nirkabel yang kompleks. Disarankan untuk diaktifkan saat terdapat banyak gangguan sinyal 2.4G.",
+      "title": "Mode Anti-Interferensi"
+    },
     "batteryLife": "Daya tahan baterai",
     "common": {
       "disableKey": "Yakin ingin menonaktifkan tombol ini?",
@@ -1443,17 +1499,81 @@
       "title": "DPI Dinamis"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "Tombol dasar",
+      "tab_system": "Sistem"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "Pusat Tindakan",
+      "key_app_expose": "App Exposé",
+      "key_backward": "Kembali",
+      "key_brightness_down": "Turunkan Kecerahan",
+      "key_brightness_up": "Tingkatkan Kecerahan",
+      "key_calculator": "Kalkulator",
+      "key_clipboard": "Papan Klip",
+      "key_control_center": "Mission Control",
+      "key_copy": "Salin",
+      "key_cut": "Potong",
+      "key_dictation": "Dikte",
+      "key_emoji": "Emoji",
+      "key_forward": "Maju",
+      "key_input_language": "Ganti Metode Input",
+      "key_keyboard_shortcut": "Pintasan Kustom",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "Kunci Layar",
+      "key_media_control": "Putar/Jeda",
+      "key_media_next": "Lagu Berikutnya",
+      "key_media_previous": "Lagu Sebelumnya",
+      "key_middle_click": "Klik Tengah",
+      "key_mute": "Bisukan",
+      "key_my_computer": "PC Ini",
+      "key_new_browser_tab": "Tab Browser Baru",
+      "key_no_action": "Tanpa Tindakan",
+      "key_open_app": "Spotlight",
+      "key_paste": "Tempel",
+      "key_rotate_left": "Putar ke Kiri",
+      "key_rotate_right": "Putar ke Kanan",
+      "key_scale_down": "Perkecil",
+      "key_scale_resize": "Atur Ulang Zoom",
+      "key_scale_up": "Perbesar",
+      "key_screenshot": "Tangkapan Layar",
+      "key_shift_down": "Geser ke Bawah",
+      "key_shift_left": "Geser ke Kiri",
+      "key_shift_right": "Geser ke Kanan",
+      "key_shift_up": "Geser ke Atas",
+      "key_show_desktop": "Tampilkan/Sembunyikan Desktop",
+      "key_start_menu": "Menu Mulai",
+      "key_switch_app": "Beralih Aplikasi",
+      "key_switch_app_left": "Beralih Aplikasi ke Kiri",
+      "key_switch_app_right": "Beralih Aplikasi ke Kanan",
+      "key_task_view": "Tampilan Tugas",
+      "key_undo": "Urungkan",
+      "key_virtual_desktop_left": "Beralih Desktop ke Kiri",
+      "key_virtual_desktop_right": "Beralih Desktop ke Kanan",
+      "key_volume_down": "Volume Turun",
+      "key_volume_up": "Volume Naik",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "Tutup Jendela",
+      "key_window_left": "Desktop Kiri",
+      "key_window_maximize": "Maksimalkan Jendela",
+      "key_window_minimize": "Minimalkan Jendela",
+      "key_window_right": "Desktop Kanan",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "Kontrol Aplikasi",
+      "tab_custom": "Kustom",
+      "tab_media_control": "Kontrol Media",
+      "tab_other_actions": "Tindakan Lainnya",
+      "tab_recommended": "Direkomendasikan",
+      "tab_scale_rotate": "Zoom/Putar",
+      "tab_translation": "Geser",
+      "tab_virtual_desktop": "Desktop Virtual",
+      "tab_window_arrange": "Kontrol Jendela",
+      "tab_window_control": "Kontrol Jendela",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "Dalam",
       "distinguish_key": "Tombol kiri/kanan independen",
       "gear": "tingkat",
@@ -1470,10 +1590,13 @@
       "motor_tip": "Atur kekuatan getaran.",
       "motor_trigger": "Umpan Balik Haptik",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "Tombol kanan",
       "rt_desc": "Atur jarak gerakan untuk melepas dan memicu ulang.",
       "rt_tip1": "Rapid Trigger:</br>Setelah klik pertama terdaftar, angkat jari sejauh jarak yang ditentukan untuk melepas tombol, lalu tekan ke bawah sejauh jarak yang ditentukan untuk memicu klik berikutnya. Anda tidak perlu melepas tombol sepenuhnya.</br>Aktuasi menentukan seberapa dalam Anda menekan untuk klik pertama. Rapid Trigger menentukan jarak gerakan untuk melepas dan memicu ulang.",
       "rt_tip2": "Batas Jarak Tempuh Bersama:</br>Jumlah pengaturan jarak aktuasi dan jarak Rapid Trigger tidak boleh melebihi total jarak tempuh (misalnya, jika total jarak tempuh adalah 12 tingkat dan jarak aktuasi diatur ke 5 tingkat, pengaturan maksimum untuk jarak Rapid Trigger adalah 7 tingkat).",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "Tombol Mouse",
       "title": "Pengaturan Pemicu Tombol Mouse",
       "travel_easy": "Mudah terpicu",
@@ -1515,9 +1638,14 @@
       "email": "Email",
       "fn": "Fn",
       "forward": "Maju",
+      "gesture": "Tombol Gestur",
       "he": "Gerakan mikro optik / magnetik",
       "home": "Tampilkan Desktop",
       "homePage": "Buka Beranda",
+      "km1": "Gulir ke Atas",
+      "km2": "Gulir ke Bawah",
+      "km3": "Scroll Left",
+      "km4": "Gulir ke Kanan",
       "launchPad": "Launchpad",
       "left": "Klik Kiri",
       "leftClick": "Klik Kiri",
@@ -1535,6 +1663,7 @@
       "loopDpi": "Putar DPI",
       "loopOpticalMagnetic": "Siklus Optik Magnetik",
       "loopPollingRate": "Putar Polling Rate",
+      "loopProfile": "Cycle Profile",
       "middle": "Klik Tengah",
       "middleClick": "Klik Tengah",
       "modeToggleAll": "Putar Optik/Magnetik",
@@ -1597,6 +1726,7 @@
       "rate": "Laju"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick Streamer",
       "flashLight": "Of Flashing Neon Lights",
       "fullColorCycle": "Siklus Warna Penuh",
@@ -1612,6 +1742,8 @@
       "dpi": "Pengaturan DPI",
       "gestures": "Gesture",
       "he": "Mode MagOptic",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "Kustomisasi",
       "light": "Cahaya",
       "macro": "Makro",
@@ -1620,6 +1752,15 @@
       "sys": "Lanjutan"
     },
     "mouse": "Mouse",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "Kantor",
       "fps20k": "Mode Sampling Sensor",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "Dalam Mode Lanjutan, Anda dapat mengatur penundaan respons independen untuk setiap tombol secara terpisah.",
       "angleDesc": "Sesuaikan sudut sensor mouse sehingga mouse yang dipegang sedikit miring tetap melacak dengan presisi pada sumbu horizontal.",
       "delayDesc": "Atur penundaan untuk menghindari pemicuan palsu dari klik/getaran mouse yang cepat.",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "Mengeklik ini akan menghapus pengaturan perangkat Anda saat ini dan mengembalikannya ke setelan pabrik",
       "fps20kDesc": "Sensor mouse menangkap 20.000 frame gambar permukaan mouse pad per detik, memberikan pelacakan gerakan mouse yang akurat dan bebas lag.",
       "indicatorDesc": "Sakelar ini hanya mengatur tampilan level baterai normal dan tidak memengaruhi pengingat baterai lemah.",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "Misalnya: Saat tombol 4 ditetapkan ke \"mode gestur\", dan nilai tombol yang diinginkan untuk dikeluarkan diikat pada kolom \"trackball\", maka dengan menekan tombol 4 dan menggeser trackball ke atas, bawah, kiri, atau kanan, nilai tombol yang diatur dapat dikeluarkan.",
       "held": "Saat ditahan",
       "heldTerm": "Tahan lebih dari {{ms}} ms",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "Kenop tidak dapat mengatur fungsi ini",
       "layerDesc1": "Mendukung 0-7 layer, dan tombol setiap layer dapat diatur untuk mengikat sudut dan fungsi yang berbeda.",
       "layerDesc2": "Misalnya, tombol 4 pada layer 0 dapat diikat ke \"gulir atas dan bawah\", dan tombol 4 pada layer 1 dapat diikat ke \"peralihan delapan arah\".",

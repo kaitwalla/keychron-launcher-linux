@@ -1,10 +1,10 @@
 {
   "advance": {
     "ballScroll": {
-      "fast": "Fast",
-      "slow": "Slow",
-      "tip": "Adjusts how fast content scrolls when the trackball is used for scrolling.",
-      "title": "Ball Scroll Speed"
+      "fast": "तेज़",
+      "slow": "धीमा",
+      "tip": "ट्रैकबॉल से स्क्रॉल करते समय सामग्री के स्क्रॉल होने की गति समायोजित करता है।",
+      "title": "ट्रैकबॉल स्क्रॉल गति"
     },
     "common": {
       "notice": "सूचना:"
@@ -61,8 +61,8 @@
       "keepLayer": "लेयर संपादन मोड"
     },
     "trackball": {
-      "desc": "Turning this off disables all trackball functions.",
-      "title": "Trackball Function"
+      "desc": "इसे बंद करने पर ट्रैकबॉल के सभी फ़ंक्शन अक्षम हो जाएँगे।",
+      "title": "ट्रैकबॉल फ़ंक्शन"
     },
     "trackballLayer": {
       "switchTip": "1. डिफ़ॉल्ट रूप से ट्रैकबॉल कर्सर को नियंत्रित करता है\\n2. इसे चालू करने पर, ट्रैकबॉल को कस्टम दूरी तक घुमाने से लेयर स्विच हो जाती है; कुछ देर तक कोई गतिविधि न होने पर यह अपने-आप सामान्य लेयर पर लौट आता है\\n    (इसे \"स्नैप एक्शन\" → ट्रैकबॉल में कस्टमाइज़ करें)",
@@ -640,11 +640,20 @@
     },
     "flashError": "Downloading firmware failed",
     "flashSuccess": "फ़र्मवेयर सफलतापूर्वक अपडेट हो गया",
+    "history": "फ़र्मवेयर इतिहास",
     "info": {
       "currentVersion": "वर्तमान संस्करण",
       "latestVersion": "नवीनतम संस्करण",
       "updateSize": "फ़र्मवेयर आकार",
       "updateTime": "अंतिम अपडेट"
+    },
+    "list": {
+      "action": "कार्रवाई",
+      "back": "इस संस्करण पर वापस जाएँ",
+      "current": "वर्तमान संस्करण",
+      "desc": "अपडेट का विवरण",
+      "updatetime": "अपडेट की तारीख",
+      "version": "संस्करण संख्या"
     },
     "mouse": {
       "step1_hid_device": "कीबोर्ड पर क्रम से K, E, Y कुंजियाँ दबाएँ, और HID डिवाइस कनेक्शन संकेत प्रकट होने के बाद अगले चरण पर जाएँ।"
@@ -709,6 +718,7 @@
     "update_available": "एक अपग्रेड योग्य फ़र्मवेयर संस्करण उपलब्ध है",
     "update_latest": "यह नवीनतम फ़र्मवेयर संस्करण है",
     "update_success": "सफलतापूर्वक अपडेट हो गया, वर्तमान डिवाइस को कनेक्ट करने के लिए \"Connect\" बटन पर क्लिक करें।",
+    "updating": "अभी अपडेट करें",
     "warning": "कृपया डिवाइस को न हटाएँ या पेज को रीफ़्रेश न करें ताकि डिवाइस को किसी भी संभावित नुकसान से बचाया जा सके।",
     "write": "फ़र्मवेयर लिखे जाने के दौरान"
   },
@@ -791,7 +801,27 @@
       "7": "कृपया प्रश्न का प्रकार चुनें"
     }
   },
+  "kb_onboard": {
+    "custom_default": "Custom",
+    "custom_help": "Keymap profiles saved in this browser. Launcher writes one to the keyboard when you switch to it.",
+    "custom_in_use": "A profile in use can't be deleted. Switch to another one first.",
+    "custom_title": "Local profiles",
+    "export_json": "Export JSON file",
+    "export_json_done": "Exported {{name}}",
+    "rename_hint": "Click to rename",
+    "share": "Share",
+    "slot_name": "Profile {{n}}"
+  },
+  "kb_profile": {
+    "applied": "Applied \"{{name}}\" to the keyboard",
+    "apply_failed": "Failed to apply. Check the keyboard connection.",
+    "custom_removed": "Deleted"
+  },
   "keyboard": {
+    "reset": {
+      "desc": "की मैपिंग, उन्नत कुंजियाँ और मैग्नेटिक स्विच की सेटिंग डिफ़ॉल्ट पर बहाल हो जाएँगी और स्थानीय प्रोफ़ाइल भी मिटा दी जाएँगी।",
+      "issure": "क्या आप वाकई फ़ैक्टरी सेटिंग बहाल करना चाहते हैं?"
+    },
     "screen": {
       "effects": {
         "breathing": "Breathing",
@@ -802,6 +832,7 @@
       },
       "mode": {
         "1": "Basic Light",
+        "basic": "Basic",
         "clock": "Clock",
         "custom": "Custom",
         "typing": "Typing"
@@ -875,6 +906,7 @@
         "modifier_keys": "मॉडिफ़ायर कुंजियाँ",
         "press_primary_key": "प्राइमरी कुंजी दबाएँ",
         "primary_key": "प्राइमरी कुंजी",
+        "select_key": "Select a key on the keyboard above first",
         "title": "की कॉम्बो"
       },
       "launch_app": {
@@ -960,7 +992,7 @@
       "simultaneous": "simultaneous",
       "special": "Special",
       "touchpad": "स्क्रॉल पैड",
-      "trackball": "trackball",
+      "trackball": "Trackball",
       "wt_lighting": "lighting"
     },
     "touchpad": {
@@ -986,22 +1018,22 @@
         "layer": "लक्ष्य लेयर",
         "layerDesc": "ट्रैकबॉल घुमाने पर इस कुंजी लेयर पर स्विच करें",
         "layerPlaceholder": "0-{{max}} दर्ज करें",
-        "needEnable": "Please enable Trackball Function in “Advanced Mode” first.",
+        "needEnable": "पहले “उन्नत मोड” में जाकर “ट्रैकबॉल फ़ंक्शन” चालू करें।",
         "reset": "डिफ़ॉल्ट पर रीसेट करें",
         "tip": "ट्रैकबॉल को सेट की गई दूरी से अधिक घुमाने पर लक्ष्य लेयर पर स्विच हो जाता है; निष्क्रिय समय बीतने के बाद यह अपने-आप पुनर्स्थापित हो जाता है",
         "title": "ट्रैकबॉल लेयर स्विचिंग"
       },
       "maxMods": "आप अधिकतम दो मॉडिफ़ायर कुंजियाँ चुन सकते हैं",
       "mode": {
-        "cursor": "Cursor",
-        "cursorDesc": "Trackball moves the cursor (default)",
-        "gesture": "Gesture",
-        "gestureDesc": "Four-way trackball gestures",
-        "layerConflict": "The target layer is the same as the scroll or gesture layer. Change one of them first\t",
-        "scroll": "Scroll",
-        "scrollDesc": "Scroll pages and lists",
-        "tip": "1. Assign a layer to Cursor, Scroll and Gesture. The trackball uses the mode of the active layer \\n2. The scroll and gesture layers can't be the same as the Target Layer in \"Trackball Layer Switching\"",
-        "title": "Trackball Mode"
+        "cursor": "कर्सर",
+        "cursorDesc": "ट्रैकबॉल से कर्सर चलाएँ (डिफ़ॉल्ट)।",
+        "gesture": "जेस्चर",
+        "gestureDesc": "चार दिशाओं वाले ट्रैकबॉल जेस्चर का उपयोग करें।",
+        "layerConflict": "“ट्रैकबॉल लेयर स्विचिंग” में “लक्ष्य लेयर” स्क्रॉल लेयर या जेस्चर लेयर के समान है। पहले इनमें से किसी एक को बदलें।",
+        "scroll": "स्क्रॉल",
+        "scrollDesc": "पेज और सूचियाँ स्क्रॉल करें।",
+        "tip": "1. कर्सर, स्क्रॉल और जेस्चर मोड में से प्रत्येक के लिए एक लेयर असाइन करें। सक्रिय लेयर से ट्रैकबॉल मोड तय होता है।\\n2. स्क्रॉल और जेस्चर लेयर को “ट्रैकबॉल लेयर स्विचिंग” की “लक्ष्य लेयर” के समान सेट नहीं किया जा सकता।",
+        "title": "ट्रैकबॉल मोड"
       }
     }
   },
@@ -1013,6 +1045,7 @@
     "confirm": "पुष्टि करें",
     "custom": "कस्टम {{index}}",
     "custom_shortcut": "कस्टम शॉर्टकट",
+    "delete": "हटाएँ",
     "dictation": "डिक्टेशन सेटिंग्ज़",
     "dictation_desc": "वॉइस इनपुट के लिए इस कुंजी का उपयोग करें। कोई तरीका चुनें:",
     "dictation_key": "डिक्टेशन",
@@ -1093,7 +1126,10 @@
       "1": "ठोस",
       "2": "ब्रीदिंग",
       "3": "साइकल ह्यू",
-      "4": "हॉर्स रेस"
+      "4": "हॉर्स रेस",
+      "5": "वर्णक्रम चक्र",
+      "6": "तरंग",
+      "7": "सिंक मोड"
     },
     "effect": "प्रभाव",
     "effect speed": "रफ़्तार",
@@ -1253,7 +1289,7 @@
       "title": "स्विच आँकड़े"
     },
     "calibration": {
-      "1": "Once calibration starts, all keys will turn red. Press each key all the way down one by one to complete its magnetic switch calibration.",
+      "1": "Once calibration starts, all keys will turn purple. Press each key all the way down one by one to complete its magnetic switch calibration.",
       "2": "कैलिब्रेशन शुरू करें",
       "3": "Once calibration is complete, the key and its corresponding key in the Launcher interface will turn green.",
       "4": "Once all keys have been calibrated, the system will automatically exit calibration mode.",
@@ -1323,6 +1359,8 @@
       }
     },
     "mode": {
+      "auto": "Custom mode",
+      "axis": "magnetic axis mode",
       "default": "डिफ़ॉल्ट",
       "gamepad": "गेमपैड",
       "gaming": "गेमिंग"
@@ -1384,6 +1422,16 @@
     "addconnect": "डिवाइस जोड़ें",
     "assist": "क्विक स्टार्ट",
     "bluetooth_firmware": "वायरलेस फ़र्मवेयर",
+    "charging": "चार्ज हो रहा है",
+    "configuration": {
+      "add": "प्रोफ़ाइल जोड़ें",
+      "apply": "ऐप लिंक करें",
+      "copy": "प्रोफ़ाइल कॉपी करें",
+      "export": "प्रोफ़ाइल एक्सपोर्ट करें",
+      "import": "प्रोफ़ाइल इंपोर्ट करें",
+      "local": "स्थानीय प्रोफ़ाइलें",
+      "share": "प्रोफ़ाइल शेयर करें"
+    },
     "disconnect": "डिस्कनेक्ट",
     "expTools": "विस्तार उपकरण",
     "fr_firmware": "रिसीवर अपडेट",
@@ -1397,11 +1445,19 @@
     "keyboard_map": "कीमैप",
     "keyboard_test": "key test",
     "keyset": "Action",
+    "lang": "भाषा चुनें",
+    "manual": "उपयोगकर्ता पुस्तिका",
+    "oldversion": "पुराना संस्करण",
     "scroll": "उन्नत स्क्रॉलिंग",
     "setting": "सेटिंग्स",
+    "superkey": "उन्नत कुंजियाँ",
     "switchSetting": "Switch Setting"
   },
   "mouse": {
+    "antiInterference": {
+      "description": "जटिल वायरलेस वातावरण में कनेक्शन की स्थिरता बढ़ाता है। 2.4G सिग्नल में अधिक हस्तक्षेप होने पर इसे चालू करने की सलाह दी जाती है।",
+      "title": "हस्तक्षेप-रोधी मोड"
+    },
     "batteryLife": "बैटरी लाइफ़",
     "common": {
       "disableKey": "क्या आप वाकई इस बटन को अक्षम करना चाहते हैं?",
@@ -1443,17 +1499,81 @@
       "title": "डायनामिक DPI"
     },
     "geature": {
-      "tab_basicKey": "Basic keys",
-      "tab_system": "System"
+      "tab_basicKey": "मूल कुंजियाँ",
+      "tab_system": "सिस्टम"
     },
     "gestures": {
       "custom_tip": "Hold the gesture button and move the mouse",
+      "key_action_center": "एक्शन सेंटर",
+      "key_app_expose": "App Exposé",
+      "key_backward": "पीछे",
+      "key_brightness_down": "चमक घटाएँ",
+      "key_brightness_up": "चमक बढ़ाएँ",
+      "key_calculator": "कैलकुलेटर",
+      "key_clipboard": "क्लिपबोर्ड",
+      "key_control_center": "Mission Control",
+      "key_copy": "कॉपी करें",
+      "key_cut": "कट करें",
+      "key_dictation": "डिक्टेशन",
+      "key_emoji": "इमोजी",
+      "key_forward": "आगे",
+      "key_input_language": "इनपुट विधि बदलें",
+      "key_keyboard_shortcut": "कस्टम शॉर्टकट",
+      "key_launch_pad": "Launchpad",
+      "key_lock": "स्क्रीन लॉक करें",
+      "key_media_control": "चलाएँ/रोकें",
+      "key_media_next": "अगला ट्रैक",
+      "key_media_previous": "पिछला ट्रैक",
+      "key_middle_click": "मध्य क्लिक",
+      "key_mute": "म्यूट",
+      "key_my_computer": "यह पीसी",
+      "key_new_browser_tab": "नया ब्राउज़र टैब",
+      "key_no_action": "कोई क्रिया नहीं",
+      "key_open_app": "Spotlight",
+      "key_paste": "पेस्ट करें",
+      "key_rotate_left": "बाएँ घुमाएँ",
+      "key_rotate_right": "दाएँ घुमाएँ",
+      "key_scale_down": "ज़ूम आउट",
+      "key_scale_resize": "ज़ूम रीसेट करें",
+      "key_scale_up": "ज़ूम इन",
+      "key_screenshot": "स्क्रीनशॉट",
+      "key_shift_down": "नीचे पैन करें",
+      "key_shift_left": "बाएँ पैन करें",
+      "key_shift_right": "दाएँ पैन करें",
+      "key_shift_up": "ऊपर पैन करें",
+      "key_show_desktop": "डेस्कटॉप दिखाएँ/छिपाएँ",
+      "key_start_menu": "प्रारंभ मेनू",
+      "key_switch_app": "ऐप स्विच करें",
+      "key_switch_app_left": "बाएँ ऐप पर जाएँ",
+      "key_switch_app_right": "दाएँ ऐप पर जाएँ",
+      "key_task_view": "कार्य दृश्य",
+      "key_undo": "पूर्ववत करें",
+      "key_virtual_desktop_left": "बाएँ डेस्कटॉप पर जाएँ",
+      "key_virtual_desktop_right": "दाएँ डेस्कटॉप पर जाएँ",
+      "key_volume_down": "वॉल्यूम घटाएँ",
+      "key_volume_up": "वॉल्यूम बढ़ाएँ",
+      "key_windows_copilot": "Windows Copilot",
+      "key_window_close": "विंडो बंद करें",
+      "key_window_left": "बायाँ डेस्कटॉप",
+      "key_window_maximize": "विंडो अधिकतम करें",
+      "key_window_minimize": "विंडो छोटा करें",
+      "key_window_right": "दायाँ डेस्कटॉप",
       "select_gesture_tip": "You need to select a gesture first",
+      "tab_app_navigation": "ऐप नियंत्रण",
+      "tab_custom": "कस्टम",
+      "tab_media_control": "मीडिया नियंत्रण",
+      "tab_other_actions": "अन्य क्रियाएँ",
+      "tab_recommended": "अनुशंसित",
+      "tab_scale_rotate": "ज़ूम/घुमाएँ",
+      "tab_translation": "पैन",
+      "tab_virtual_desktop": "वर्चुअल डेस्कटॉप",
+      "tab_window_arrange": "विंडो नियंत्रण",
+      "tab_window_control": "विंडो नियंत्रण",
       "tip": "Select a button above, then pick a preset or Custom. Hold the button and move the mouse to trigger.",
       "title": "Gesture"
     },
     "he": {
-      "auto": "Quickly Trigger Down",
+      "auto": "light trigger mode",
       "deep": "गहरा",
       "distinguish_key": "स्वतंत्र बाएँ/दाएँ बटन",
       "gear": "स्तर",
@@ -1470,10 +1590,13 @@
       "motor_tip": "वाइब्रेशन की तीव्रता सेट करें।",
       "motor_trigger": "हैप्टिक फ़ीडबैक",
       "off": "OFF",
+      "press": "Press",
+      "release": "Release",
       "right_btn": "दायाँ बटन",
       "rt_desc": "रिलीज़ और फिर से ट्रिगर करने के लिए आवश्यक दूरी सेट करें।",
       "rt_tip1": "रैपिड ट्रिगर:</br>पहला क्लिक दर्ज होने के बाद, बटन को रिलीज़ करने के लिए उसे सेट की गई दूरी तक ऊपर उठने दें, फिर एक और क्लिक ट्रिगर करने के लिए सेट की गई दूरी तक नीचे दबाएँ। बटन को पूरी तरह छोड़ने की ज़रूरत नहीं है।</br>एक्चुएशन यह निर्धारित करता है कि पहले क्लिक के लिए कितना गहरा दबाना है। रैपिड ट्रिगर यह निर्धारित करता है कि रिलीज़ और फिर से ट्रिगर करने के लिए बटन को कितनी दूरी तक हिलाना है।",
       "rt_tip2": "साझा ट्रैवल सीमा:</br>एक्चुएशन ट्रैवल और रैपिड ट्रिगर ट्रैवल सेटिंग्स का योग कुल ट्रैवल से अधिक नहीं हो सकता (उदाहरण के लिए, यदि कुल ट्रैवल 12 स्तर है और एक्चुएशन ट्रैवल 5 स्तर पर सेट है, तो रैपिड ट्रिगर ट्रैवल को अधिकतम 7 स्तर पर सेट किया जा सकता है)।",
+      "rt_trigger": "Rapid Trigger",
       "shared_btn": "माउस बटन",
       "title": "माउस बटन ट्रिगर सेटिंग्स",
       "travel_easy": "ट्रिगर करना आसान",
@@ -1515,9 +1638,14 @@
       "email": "मेल",
       "fn": "Fn",
       "forward": "आगे",
+      "gesture": "जेस्चर बटन",
       "he": "ऑप्टिकल / मैग्नेटिक माइक्रो मोशन",
       "home": "डेस्कटॉप दिखाएँ",
       "homePage": "होमपेज खोलें",
+      "km1": "Scroll Up",
+      "km2": "Scroll Down",
+      "km3": "Scroll Left",
+      "km4": "Scroll Right",
       "launchPad": "Launchpad",
       "left": "बायाँ क्लिक",
       "leftClick": "बायाँ क्लिक",
@@ -1535,6 +1663,7 @@
       "loopDpi": "DPI साइकल करें",
       "loopOpticalMagnetic": "ऑप्टिकल-मैग्नेटिक साइकल",
       "loopPollingRate": "पोलिंग दर साइकल करें",
+      "loopProfile": "Cycle Profile",
       "middle": "मध्य क्लिक",
       "middleClick": "मध्य क्लिक",
       "modeToggleAll": "ऑप्टिकल/मैग्नेटिक साइकल करें",
@@ -1597,6 +1726,7 @@
       "rate": "दर"
     },
     "light": {
+      "chargingIndicator": "Charging indicator",
       "colorFlowing": "Warwick स्ट्रीमर",
       "flashLight": "चमकती नियॉन लाइट्स",
       "fullColorCycle": "Full color cycle",
@@ -1612,6 +1742,8 @@
       "dpi": "DPI सेटिंग्स",
       "gestures": "Gesture",
       "he": "ऑप्टिकल/मैग्नेटिक मोड",
+      "he_light": "Optical mode",
+      "he_magnetic": "Magnetic",
       "key": "कस्टमाइज़ करें",
       "light": "लाइट",
       "macro": "मैक्रो सेटिंग",
@@ -1620,6 +1752,15 @@
       "sys": "उन्नत"
     },
     "mouse": "माउस",
+    "onboard": {
+      "add": "Add profile",
+      "edit": "Open profile",
+      "link": "Link apps",
+      "profile": "Onboard",
+      "remove": "Delete profile",
+      "tip": "Stored on the mouse. Click one to switch. Buttons, DPI, polling rate and other settings are saved per profile.",
+      "title": "Onboard profiles"
+    },
     "polling_rate": {
       "daily": "ऑफ़िस",
       "fps20k": "सेंसर सैंपलिंग मोड",
@@ -1709,6 +1850,7 @@
       "advanceDelayDesc": "एडवांस्ड मोड में, आप प्रत्येक कुंजी के लिए अलग-अलग रिस्पॉन्स डिले सेट कर सकते हैं।",
       "angleDesc": "माउस सेंसर के कोण को समायोजित करें ताकि हल्का झुका हुआ माउस भी क्षैतिज अक्ष पर सटीक ट्रैक करे।",
       "delayDesc": "तेज़ माउस क्लिक/जिटर से गलत ट्रिगर से बचने के लिए डिले सेट करें।",
+      "disableKeyDesc": "Select a key above, then click \"Confirm\" to disable it.",
       "factorySetDesc": "इस पर क्लिक करने से आपके डिवाइस की वर्तमान सेटिंग्स मिट जाएँगी और यह फ़ैक्टरी डिफ़ॉल्ट पर पुनर्स्थापित हो जाएगा",
       "fps20kDesc": "माउस सेंसर प्रति सेकंड माउस पैड सतह की छवि के 20,000 फ्रेम कैप्चर करता है, जो माउस की गतिविधियों के लिए सटीक और लैग-मुक्त ट्रैकिंग प्रदान करता है।",
       "indicatorDesc": "यह स्विच केवल सामान्य बैटरी स्तर के प्रदर्शन को नियंत्रित करता है और कम-बैटरी सूचनाओं को प्रभावित नहीं करता।",
@@ -1967,6 +2109,7 @@
       "gestureDesc": "उदाहरण के लिए: जब कुंजी 4 को \"जेस्चर मोड\" असाइन किया जाता है, और आउटपुट किए जाने वाले वांछित कुंजी मान को \"ट्रैकबॉल\" कॉलम में बाइंड किया जाता है, तो कुंजी 4 दबाकर और ट्रैकबॉल को ऊपर, नीचे, बाएँ या दाएँ स्लाइड करके, सेट किया गया कुंजी मान आउटपुट किया जा सकता है।",
       "held": "होल्ड करते समय",
       "heldTerm": "{{ms}} ms से अधिक समय तक होल्ड करें",
+      "knobNotSupportScrollLock": "Scroll Lock cannot be assigned to the scroll wheel",
       "knobNotSupportSet": "नॉब इस फ़ंक्शन को सेट नहीं कर सकता",
       "layerDesc1": "0-7 लेयर का समर्थन करता है, और प्रत्येक लेयर की कुंजियों को अलग-अलग कोण और फ़ंक्शन बाइंड करने के लिए सेट किया जा सकता है।",
       "layerDesc2": "उदाहरण के लिए, लेयर 0 पर कुंजी 4 को \"ऊपर और नीचे स्क्रॉल\" से बाइंड किया जा सकता है, और लेयर 1 पर कुंजी 4 को \"आठ-दिशा स्विचिंग\" से बाइंड किया जा सकता है।",
