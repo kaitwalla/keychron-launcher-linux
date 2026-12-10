@@ -6,7 +6,8 @@ import path from 'node:path';
 import vm from 'node:vm';
 import os from 'node:os';
 import crypto from 'node:crypto';
-import { applyPatch, rollbackPatch, verifyPatch, readOriginalBundle, BUNDLE } from '../scripts/patch-hyper-meh.mjs';
+import { test } from 'node:test';
+import { applyPatch, rollbackPatch, verifyPatch, readOriginalBundle, previousEdits, BUNDLE } from '../scripts/patch-hyper-meh.mjs';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -221,3 +222,115 @@ uiMethods.onFileSelected.call(ui, { target: { files: [{ text: JSON.stringify({ .
 equal(reports.length, beforeInvalid, 'invalid checksum performs no writes');
 equal(uiErrors.length, 1, 'invalid checksum rejected');
 console.log('[PASS] Actual UI numeric keymap export/import, checksum validation, and ordinary-binding preservation');
+
+const layerWireValues = [
+  [5, 0x5f10, 0x5f11, 0x5101, 0x5102],
+  [10, 0x5f10, 0x5f11, 0x5101, 0x5102],
+  [11, 0x7700, 0x7701, 0x5221, 0x5222],
+  [12, 0x7c77, 0x7c78, 0x5221, 0x5222],
+  [13, 0x7c77, 0x7c78, 0x5221, 0x5222],
+];
+const fnLayerKeys = [['FN_MO13', 'Fn(1)', 'Fn(2)'], ['FN_MO23', 'Fn(2)', 'Fn(1)']];
+
+test('tri-layer Fn encoding uses the active protocol table', () => {
+  const allFnCodes = new Set(layerWireValues.flatMap(([, fn1, fn2]) => [fn1, fn2]));
+  for (const [version, fn1, fn2, mo1, mo2] of layerWireValues) {
+    protocol.prototol = version;
+    for (const value of allFnCodes) {
+      if (value !== fn1 && value !== fn2) {
+        assert.equal(converter.persistentModifierCode(value), value, `${version}: foreign Fn code ${value.toString(16)}`);
+      }
+    }
+    assert.equal(converter.code2Byte('FN_MO13'), mo1, `${version}: FN_MO13 writes MO(1)`);
+    assert.equal(converter.code2Byte('FN_MO23'), mo2, `${version}: FN_MO23 writes MO(2)`);
+    assert.equal(converter.advancedStringToKeycode('FN_MO13'), 15, `${version}: advanced parser result`);
+    for (let layer = 0; layer <= 7; layer++) {
+      assert.equal(converter.code2Byte(`MO(${layer})`), mo1 - 1 + layer, `${version}: MO(${layer})`);
+    }
+    for (const symbol of ['LT(1,KC_SPC)', 'TG(1)', 'TO(1)']) {
+      assert.equal(converter.code2Byte(symbol), converter.originalCode2Byte(symbol), `${version}: ${symbol}`);
+    }
+  }
+});
+
+test('both WebHID serializers remap numeric tri-layer imports', () => {
+  for (const [version, fn1, fn2, mo1, mo2] of layerWireValues) {
+    protocol.prototol = version;
+    for (const device of [serializer, older]) {
+      for (const [value, expected] of [[fn1, mo1], [fn2, mo2]]) {
+        device.setKeyMap(3, { row: 0, col: 1, code: value }).subscribe();
+        assert.deepEqual(reports.at(-1).bytes.slice(0, 6), [5, 3, 0, 1, expected >> 8, expected & 255],
+          `${version}: ${device.constructor.name} writes ${expected.toString(16)}`);
+      }
+    }
+  }
+});
+
+test('tri-layer menu labels describe momentary holds and readback retains its labels', () => {
+  const { keycodes } = converter.buildLayerMenu(4);
+  fnLayerKeys.forEach(([code, name], index) => {
+    assert.deepEqual({ ...keycodes[index] }, { code, name, shortName: name, title: `Hold = Layer ${index + 1}` });
+  });
+  for (const [version, fn1, fn2] of layerWireValues) {
+    protocol.prototol = version;
+    [fn1, fn2].forEach((value, index) => {
+      const [code, name, other] = fnLayerKeys[index];
+      const decoded = converter.code2Key(value);
+      assert.equal(decoded.keyCode, code);
+      assert.equal(decoded.keyVal, value);
+      assert.equal(decoded.keyName, name);
+      assert.equal(decoded.name, `${name}\n(Fn3)`);
+      assert.equal(decoded.keyTitle, `Hold = Layer ${index + 1}, Hold with ${other.replace(/[()]/g, '')} = Layer 3`);
+    });
+  }
+});
+
+test('previous patch upgrades and rolls back with or without a snapshot', () => {
+  const originalSha = '05ce845d107c26905523db50467abc6a7efeb4a206732d5da3402596e6e47971';
+  const sha = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
+  const original = readOriginalBundle(root);
+  const previous = Buffer.from(previousEdits.reduce((contents, [before, after]) => {
+    assert.equal(contents.split(before).length, 2, 'previous anchor occurs exactly once');
+    return contents.replace(before, after);
+  }, original.toString('utf8')));
+  assert.equal(sha(previous), '0bff19ccfaddda12bbc7a36a36d22f8ae14b55c17737e4ac431a28469c4360e0');
+
+  for (const hasBackup of [false, true]) {
+    const copy = fs.mkdtempSync(path.join(os.tmpdir(), 'launcher-prior-test-'));
+    try {
+      const live = path.join(copy, 'web-bundle', BUNDLE);
+      const backup = path.join(copy, '.launcher-original/web-bundle', BUNDLE);
+      fs.mkdirSync(path.dirname(live));
+      const restorePrevious = () => {
+        fs.writeFileSync(live, previous);
+        if (hasBackup) {
+          fs.mkdirSync(path.dirname(backup), { recursive: true });
+          fs.writeFileSync(backup, original);
+        } else {
+          fs.rmSync(path.join(copy, '.launcher-original'), { recursive: true, force: true });
+        }
+      };
+
+      restorePrevious();
+      assert.equal(sha(readOriginalBundle(copy)), originalSha);
+      assert.equal(applyPatch(copy), 'patched', `upgrade previous patch (backup: ${hasBackup})`);
+      assert.equal(verifyPatch(copy), 'patch verified');
+      assert.deepEqual(fs.readFileSync(backup), original);
+
+      restorePrevious();
+      assert.throws(() => verifyPatch(copy), /missing or modified/);
+      assert.equal(rollbackPatch(copy), 'rolled back');
+      assert.deepEqual(fs.readFileSync(live), original);
+
+      restorePrevious();
+      fs.appendFileSync(live, '\n// foreign edit');
+      const tampered = fs.readFileSync(live);
+      assert.throws(() => applyPatch(copy), hasBackup ? /refusing overwrite/ : /SHA-256 mismatch/);
+      assert.throws(() => rollbackPatch(copy), hasBackup ? /refusing rollback/ : /SHA-256 mismatch/);
+      assert.deepEqual(fs.readFileSync(live), tampered);
+      assert.equal(fs.existsSync(backup), hasBackup);
+    } finally {
+      fs.rmSync(copy, { recursive: true, force: true });
+    }
+  }
+});

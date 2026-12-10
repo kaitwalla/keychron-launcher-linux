@@ -40,12 +40,18 @@ This establishes a credible source-level cause for Keychron ZMK. QMK already tre
 
 Using a real modifier as the base makes the mask explicit on Keychron ZMK. Full-mask Ctrl plus base Ctrl is balanced by ZMK's reference counts; QMK uses idempotent modifier bit operations. QMK also supports these anchored encodings. This is a shared **QMK wire format** repair, not an assumption that native QMK and ZMK encodings are interchangeable. No native 32-bit ZMK code is put on the 16-bit wire.
 
-Only those two modifier-only values are normalized. Modified regular keys such as HYPR(KC_J), other modifier combinations, right modifiers, ordinary mappings, macros, mod-tap and layer codes retain their encodings. This also leaves firmware-specific tap/hold features alone. The patch adds labeled Special presets at layout-load time, so all supplied language layouts retain their established content. Readback recognizes both old and corrected values as Hyper/Meh. Display aliases are `HYPR(KC_NO)` and `MEH(KC_NO)`; their patched encoder always produces the anchored values.
+Modified regular keys such as HYPR(KC_J), other modifier combinations, right modifiers, ordinary mappings, macros and mod-tap codes retain their encodings. This also leaves firmware-specific tap/hold features alone. The patch adds labeled Special presets at layout-load time, so all supplied language layouts retain their established content. Readback recognizes both old and corrected values as Hyper/Meh. Display aliases are `HYPR(KC_NO)` and `MEH(KC_NO)`; their patched encoder always produces the anchored values.
+
+## Fn(1)/Fn(2) tri-layer keys
+
+The Keychron B Pro ZMK bridge treats the Launcher’s tri-layer Fn codes as `NONE`, leaving the assigned keys dead. [Keychron ZMK keycode bridge](https://github.com/Keychron/zmk/blob/keychron_bpro/app/src/launcher/map_keycode.c#L235-L485)
+
+The Layers menu now shows **Fn(1)** and **Fn(2)**. On every board, Launcher writes `FN_MO13` as `MO(1)` and `FN_MO23` as `MO(2)`, including during keymap import. These assignments remove the QMK shortcut that activates layer 3 when both Fn keys are held. Reassign any dead Fn keys already stored on the keyboard.
 
 ## Trace through the supplied application
 
 1. Layout JSON loads into `44148.setJson`; the patch adds two Special presets.
-2. Keyboard UI (chunk `554.15af81c42dc78195.js`) calls `exchangeKeys` with the selected symbolic code. The shared `code2Byte`/`advancedStringToKeycode` path normalizes the two numeric results.
+2. Keyboard UI (chunk `554.15af81c42dc78195.js`) calls `exchangeKeys` with the selected symbolic code. The shared `code2Byte`/`advancedStringToKeycode` path normalizes writes.
 3. Protocol table selector **13814** chooses legacy/default, 10, 11, or 12/13 QMK enums. It does not select native ZMK encodings. The detection path reads VIA protocol and JSON version, product VID/PID, and device features. Base, HE, SCREEN and receiver/transceiver implementations are distinct; firmware-family identification is not supplied by the VIA version.
 4. The base keyboard implementations (`ve` and `Ge` in the main bundle) build a 32-byte report: `[0x05, layer, row, col, code>>8, code&255, ...zeros]`. Hyper on layer 0 row 1 col 2 is `[05 00 01 02 0f e0 ...]`. Their `setKeyMap` numeric path also normalizes legacy import values.
 5. Keyboard writes go through the existing transceiver queue to `HIDDevice.sendReport`, report ID 0. The patch does not change packet layout, checksums, queueing or transport.
@@ -65,7 +71,7 @@ node scripts/patch-hyper-meh.mjs rollback
 node scripts/patch-hyper-meh.mjs apply
 ```
 
-Reload Chrome after switching. Rollback restores the original main bundle byte for byte; the local server and optional diagnostics stay available for comparison. On a fresh clone, the ignored backup is absent. The script can reconstruct the original main bundle by reversing each exact replacement and verifying the original SHA-256. `apply` creates a snapshot with that recovered original main; `verify` and `rollback` also work without the backup. The original local 22 MB snapshot remains untouched. Each replacement must occur exactly once. Already-patched application is idempotent; edited, unknown or upgraded bundles are rejected. Rollback also rejects unrelated edits instead of overwriting them. Keep the original snapshot for future comparisons.
+Reload Chrome after switching. Rollback restores the original main bundle byte for byte; the local server and optional diagnostics stay available for comparison. On a fresh clone, the ignored backup is absent. The script can reconstruct the original main bundle by reversing each exact replacement and verifying the original SHA-256. `apply` creates a snapshot with that recovered original main; `verify` and `rollback` also work without the backup. The original local 22 MB snapshot remains untouched. Each replacement must occur exactly once. `apply` upgrades the previous Hyper/Meh patch and is idempotent on the current patch. `rollback` accepts either patch version, and `verify` requires the current version. Unknown or edited bundles are rejected.
 
 The new Chrome path serves only this checkout's bundle and a temporary empty API cache with `forceOffline=true`. It does not start Electron, run the sync script, consult an auto-updated user vault, or fetch fallback data. Launcher resource URLs are localized in responses; telemetry endpoints are local no-ops. CSP permits only same-origin resource/network connections, blocks workers/service workers and external scripts. No service worker was present in the supplied bundle. Missing definitions remain missing; the B11 metadata addition is explicitly recorded in `docs/b11-cache-provenance.json`. The original Linux Electron entrypoint still has its original update behavior: use **start-macos.command** for the pinned repair. Running `npm run sync` explicitly can replace bundled files and is outside this pinned path.
 
