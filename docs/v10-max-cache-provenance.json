@@ -1,0 +1,21 @@
+{
+  "retrieved": "2026-12-16",
+  "purpose": "Offline V10 Max ANSI Knob metadata only; no firmware payload",
+  "files": [
+    {
+      "path": "web-bundle/vapi/v2/product/875825568",
+      "source": "https://launcher.keychron.com/vapi/v2/product/875825568",
+      "sha256": "4a300b1a89bd59b698f07cb220c1b25c91fff55a3a384ca6c52c95d33ad02770"
+    },
+    {
+      "path": "web-bundle/static/device/875825568/json/v3.json",
+      "source": "https://launcher.keychron.com/static/device/875825568/json/v3.json",
+      "sha256": "9c5329ab7c981cc0f36115951fcf9d1508bcb80f8307dfb39300f5f43f096b6d"
+    },
+    {
+      "path": "web-bundle/vapi/v2/firmware/875825568",
+      "source": "https://launcher.keychron.com/vapi/v2/firmware/875825568",
+      "sha256": "deafb02c76ca6f8fb9357a42b13bf8a53bad7f609aa3eaa5b7eb8d7e3ef4dd19"
+    }
+  ]
+}

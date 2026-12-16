@@ -24,6 +24,12 @@ try {
   const b11 = await fetch(`${base}/static/device/875825072/json/v3.json`);
   assert.equal(b11.status, 200);
   assert.equal((await b11.json()).vendorProductId, 875825072);
+  const v10Max = await fetch(`${base}/static/device/875825568/json/v3.json`);
+  assert.equal(v10Max.status, 200);
+  assert.equal((await v10Max.json()).vendorProductId, 0x343409a0);
+  const v10MaxProduct = await fetch(`${base}/vapi/v2/product/875825568`);
+  assert.equal(v10MaxProduct.status, 200);
+  assert.equal((await v10MaxProduct.json()).data.product.pid, '0x09A0');
   const api = await fetch(`${base}/vapi/v2/version`);
   assert.equal(api.status, 200);
   assert.equal((await fetch(`${base}/.git/config`)).status, 400);
